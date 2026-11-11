@@ -49,10 +49,10 @@ Nhánh làm việc: [`phase7b_index_v3`](file:///C:/Users/nguye/.gemini/antigrav
 
 ### GĐ2 — Mở Khóa Lexicon 5 Nhóm & Hồi Quy (Commit `cf5b9bc` - Đã xong)
 Đã mở khóa từ khóa tiếng Việt (có dấu và không dấu) cho 5 nhóm `pending_lexicon` trong [`src/lexicon_vi.json`](file:///C:/Users/nguye/.gemini/antigravity/worktrees/Hoc_sau_ver4/phase7b_index_v3/src/lexicon_vi.json):
-- **Swimwear** (18 từ khóa): đồ bơi, bikini, áo tắm, đồ tắm, áo bơi, quần bơi, đồ bơi một mảnh/hai mảnh/liền thân, monokini, swimwear, swimsuit(s), bộ đồ bơi, set đồ bơi, swimming trunks, speedo.
-- **Jumpsuit** (16 từ khóa): jumpsuit, jump suit, jumpsuits, áo liền quần, bộ áo liền quần, bộ jumpsuit, đồ bay, bộ đồ bay, set jumpsuit/jump, playsuit, romper, quần liền áo, bộ liền thân, áo liền quần jumpsuit.
+- **Swimwear** (18 từ khóa): đồ bơi, bikini, áo tắm, đồ tắm, áo bơi, quần bơi, đồ bơi một mảnh/hai mảnh/liền thân, monokini, swimwear, swimsuit(s), bộ đồ bơi, set đồ bơi, swimming trunks, swim trunks, speedo.
+- **Jumpsuit** (16 từ khóa): jumpsuit, jump suit, jumpsuits, áo liền quần, bộ áo liền quần, bộ jumpsuit, đồ bay, bộ đồ bay, set jumpsuit/jump, playsuit, romper, quần liền áo, bộ liền thân, áo liền quần jumpsuit, bộ liền quần.
 - **Bath Robe** (9 từ khóa): áo choàng tắm, áo choàng ngủ, áo choàng tắm khách sạn, áo choàng bông, bathrobe, bath robe, bathrobes, áo choàng bath robe, áo choàng mặc ở nhà.
-- **Tracksuits** (16 từ khóa): bộ đồ thể thao, bộ thể thao, bộ nỉ thể thao, set đồ thể thao, set thể thao, bộ quần áo thể thao, tracksuit(s), bộ đồ thể dục, bộ thể dục, bộ quần áo thể dục, bộ nỉ, set nỉ, set đồ nỉ, bộ tập gym.
+- **Tracksuits** (16 từ khóa): bộ đồ thể thao, bộ thể thao, bộ nỉ thể thao, set đồ thể thao, set thể thao, bộ quần áo thể thao, tracksuit(s), bộ đồ thể dục, bộ thể dục, bộ quần áo thể dục, bộ nỉ, set nỉ, set đồ nỉ, bộ tập gym, set đồ tập thể thao.
 - **Track Pants** (15 từ khóa): giữ 7 từ khóa cũ + bổ sung: tracksuit bottoms/bottom, quần track pants, quần bo gấu, quần nỉ bo gấu, sweatpants/sweat pants, quần ống bo.
 
 **Kết quả kiểm tra hồi quy đóng băng trên 870 câu truy vấn (`index_v2`)**:

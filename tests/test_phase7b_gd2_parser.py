@@ -126,3 +126,58 @@ def test_no_cross_collisions(parser):
     assert parser.parse("quần lót tam giác")["articleType"] == "Briefs"
     assert parser.parse("đồ thể thao")["articleType"] is None  # Generic apparel -> Usage: Sports
     assert parser.parse("đồ thể thao")["usage"] == "Sports"
+
+def test_negative_cases(parser):
+    """
+    Step 0.1: ~20 negative test cases ensuring new keywords do NOT falsely match.
+    Design expectations:
+    - 'áo nỉ' -> Sweatshirts, 'bộ nỉ' -> Tracksuits (clean boundary between single top vs full suit)
+    - 'áo choàng tắm' / 'áo choàng ngủ' -> Bath Robe
+    - 'áo choàng' alone -> None (generic, does not falsely trigger Bath Robe)
+    - 'khăn choàng' -> Scarves (does not falsely trigger Bath Robe)
+    - 'quần bơi' -> Swimwear vs 'quần short' -> Shorts
+    - 'quần thể thao' -> Track Pants vs 'bộ thể thao' / 'bộ đồ thể thao' -> Tracksuits
+    - 'bộ', 'set', 'set đồ' alone -> None (does not trigger any articleType)
+    - 'đồ bơi' / 'do boi' -> articleType=Swimwear, baseColour=None (STRICTLY NOT Red!)
+    - 'áo thun' / 'ao thun' -> Tshirts
+    """
+    neg_cases = [
+        ("áo nỉ", "Sweatshirts", None),
+        ("ao ni", "Sweatshirts", None),
+        ("bộ nỉ", "Tracksuits", None),
+        ("bo ni", "Tracksuits", None),
+        ("áo choàng tắm", "Bath Robe", None),
+        ("ao choang tam", "Bath Robe", None),
+        ("áo choàng ngủ", "Bath Robe", None),
+        ("ao choang ngu", "Bath Robe", None),
+        ("áo choàng", None, None),
+        ("ao choang", None, None),
+        ("khăn choàng", "Scarves", None),
+        ("khan choang", "Scarves", None),
+        ("quần bơi", "Swimwear", None),
+        ("quan boi", "Swimwear", None),
+        ("quần short", "Shorts", None),
+        ("quan short", "Shorts", None),
+        ("quần thể thao", "Track Pants", None),
+        ("quan the thao", "Track Pants", None),
+        ("bộ thể thao", "Tracksuits", None),
+        ("bo the thao", "Tracksuits", None),
+        ("bộ đồ thể thao", "Tracksuits", None),
+        ("bo do the thao", "Tracksuits", None),
+        ("bộ", None, None),
+        ("bo", None, None),
+        ("set", None, None),
+        ("set đồ", None, None),
+        ("đồ bơi", "Swimwear", None),
+        ("do boi", "Swimwear", None),
+        ("áo thun", "Tshirts", None),
+        ("ao thun", "Tshirts", None),
+    ]
+    for text, expected_at, expected_col in neg_cases:
+        res = parser.parse(text)
+        assert res.get("articleType") == expected_at, f"NegTest failed for '{text}': expected AT {expected_at}, got {res.get('articleType')}"
+        if expected_col is not None:
+            assert res.get("baseColour") == expected_col, f"NegTest failed for '{text}': expected Color {expected_col}, got {res.get('baseColour')}"
+        else:
+            # Ensure no false color is inferred
+            assert res.get("baseColour") is None, f"NegTest failed for '{text}': expected Color None, got {res.get('baseColour')}"
