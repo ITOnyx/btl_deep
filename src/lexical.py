@@ -31,6 +31,7 @@ try:
         ARTICLE_TYPE_MAP,
         USAGE_MAP
     )
+    from src.path_utils import resolve_input_path
 except ImportError:
     from vi_vocab import (
         remove_diacritics,
@@ -39,6 +40,7 @@ except ImportError:
         ARTICLE_TYPE_MAP,
         USAGE_MAP
     )
+    from path_utils import resolve_input_path
 
 class BM25Index:
     def __init__(
@@ -52,14 +54,14 @@ class BM25Index:
         self.b = b
 
         # 1. Load bilingual terms expansion mapping
-        t_path = Path(terms_map_path)
+        t_path = resolve_input_path(terms_map_path)
         self.vi_to_en = {}
         if t_path.exists():
             with open(t_path, "r", encoding="utf-8") as f:
                 self.vi_to_en = json.load(f)
 
         # 2. Load catalog in_scope
-        df = pd.read_parquet(catalog_path)
+        df = pd.read_parquet(resolve_input_path(catalog_path))
         self.df = df[df["in_scope"] == True].reset_index(drop=True)
         self.N = len(self.df)
         self.item_ids = self.df["item_id"].tolist()

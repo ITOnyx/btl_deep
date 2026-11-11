@@ -10,12 +10,14 @@ import numpy as np
 from pathlib import Path
 from typing import Optional, Tuple, Dict, Any
 
+from src.path_utils import resolve_input_path
+
 class Scorer:
     def __init__(
         self,
         stats_path: str = "data/checkpoints_siglip-vit/vit_zero_train_stats.npz"
     ):
-        p = Path(stats_path)
+        p = resolve_input_path(stats_path)
         if p.exists():
             data = np.load(str(p))
             self.mu_shared = data["mu_shared"].astype(np.float32) # (1, D)

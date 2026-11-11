@@ -133,13 +133,21 @@ def run_gd5(config_path: str | Path | None = None, merged_dir_override: str | Pa
     print(f"Đã xuất {candidates_v3_path} ({len(df_v3):,} dòng x {df_v3.shape[1]} cột)")
 
     # 2. Load index_v2 & dense_captions_catalog.json for Phase 7b analytics (Req 4 & 7)
-    id_map = json.loads((repo_root / "index_v2" / "id_map_v2.json").read_text(encoding="utf-8"))
+    id_map_p = paths["checkpoint_dir"].parent.parent / "index_v2" / "id_map_v2.json"
+    if not id_map_p.exists():
+        id_map_p = repo_root / "index_v2" / "id_map_v2.json"
+    id_map = json.loads(id_map_p.read_text(encoding="utf-8"))
     v2_clean = [r for r in id_map if str(r["item_id"]) not in {"43230", "42066"}]
     v2_df = pd.DataFrame(v2_clean)
     v2_slot_cnt = Counter(zip(v2_df["articleType"], v2_df["gender"]))
 
+    from src.phase7b.gd1_dense_caption_align import build_uid_to_dense_caption_keys
+
     dc_raw = json.loads((paths["checkpoint_dir"] / "dense_captions_catalog.json").read_text(encoding="utf-8"))
-    dc_ids = set(str(k) for k in dc_raw.keys())
+    pm_old_path = paths["checkpoint_dir"] / "product_metadata_old.json"
+    pm_old = json.loads(pm_old_path.read_text(encoding="utf-8")) if pm_old_path.exists() else []
+    df_all_src = pd.read_parquet(paths["merged_dir"] / "annotations" / "all.parquet")
+    uid_to_dc_matches, _ = build_uid_to_dense_caption_keys(dc_raw, pm_old, df_all_src)
 
     sh = df_v3[df_v3["source"] == "shopping100k"].copy()
     sh_high = sh[sh["attr_confidence"] == "high"]
@@ -172,7 +180,7 @@ def run_gd5(config_path: str | Path | None = None, merged_dir_override: str | Pa
 
     # Req 7(c): eval_ext_eligible & dense_captions_catalog match
     ext_df = df_v3[df_v3["eval_ext_eligible"]].copy()
-    ext_df["in_dense_captions"] = ext_df["orig_id"].isin(dc_ids) | ext_df["item_id"].isin(dc_ids)
+    ext_df["in_dense_captions"] = ext_df["item_id"].map(lambda uid: len(uid_to_dc_matches.get(str(uid), [])) > 0)
     ext_summary = ext_df.groupby(["source", "in_dense_captions"]).size().to_dict()
 
     # Req 7(a) & (b): Slot analysis (all serving_eligible candidates) vs index_v2
@@ -320,6 +328,13 @@ def run_gd5(config_path: str | Path | None = None, merged_dir_override: str | Pa
         tag = "**KÉM**" if fm < 35.0 else ("Trung bình" if fm < 70.0 else "Tốt")
         lines.append(f"| `{fname}` | {fc:,} | {fs:,} ({fm:.1f}%) | {a100}/{n100} | {v100}/{n100} ({v100/max(1,n100)*100:.0f}%) | {tag} |")
 
+    sh_high_c = sh_high["baseColour"].value_counts()
+    sh_high_black = int(sh_high_c.get("Black", 0))
+    sh_high_blue = int(sh_high_c.get("Blue", 0))
+    sh_high_navy = int(sh_high_c.get("Navy Blue", 0))
+    sh_high_bn = sh_high_blue + sh_high_navy
+    sh_high_top3_pct = (sh_high_black + sh_high_bn + sh_high_white) / max(1, len(sh_high)) * 100.0
+
     lines.extend([
         "",
         "- **Các họ màu ước lượng kém cần lưu ý:** `Brown` (khớp 6,1% — áo nâu nhạt/be dễ ra White/Orange hoặc đen tối), `Multi` (11,3% — hay bị chọn màu nền chủ đạo), `Orange` (20,2% — dễ lệch `Yellow`/`Red`/`Beige`), `Pink` (20,7% — hồng nhạt ra `White`, hồng đậm ra `Red`), `Purple` (20,8% — ranh giới `Navy`/`Black`/`Red`), `Beige` (25,8% — nhạt ra `White`), `Grey` (28,3% — xám sáng ra `White`, xám đậm ra `Charcoal`), `Green` (32,5% — rêu/xanh đậm lệch `Grey`/`Black`/`Brown`).",
@@ -328,8 +343,8 @@ def run_gd5(config_path: str | Path | None = None, merged_dir_override: str | Pa
         "",
         "## 4. Hạn chế còn lại & Đề xuất cho Pha 7b",
         "",
-        "1. **Lệch phân bố nặng (Bias nguồn & màu):** Riêng Shopping100k `high` (`33,101` ảnh) tập trung 75%+ vào `Black` (`10,602`), `Blue/Navy` (`10,956`), `White` (`3,987`), và dồn rất mạnh vào vài slot (`(Dresses, Women) +6,522`, `(Tshirts, Men) +5,027`). Nếu nhúng toàn bộ 33k ảnh vào index, không gian vector và prior truy vấn text→ảnh sẽ lệch mạnh sang ảnh studio châu Âu (ghost-mannequin) của Shopping100k.",
-        "2. **Độ tin cậy màu & nhãn gốc:** Shopping100k có ~12–15% nhãn màu gốc sai (ví dụ `Navy Blue` trên áo hồng đậm, `Beige` trên áo trắng) và `3,987` ảnh `high + White` mang rủi ro *double-agreement bias* (`label=White` + `pixel=White`).",
+        f"1. **Lệch phân bố nặng (Bias nguồn & màu):** Riêng Shopping100k `high` (`{len(sh_high):,}` ảnh) tập trung **{sh_high_top3_pct:.2f}%** (`{sh_high_black + sh_high_bn + sh_high_white:,} / {len(sh_high):,}`) vào `Black` (`{sh_high_black:,}`), `Blue + Navy Blue` (`{sh_high_bn:,}` = `{sh_high_blue:,} Blue` + `{sh_high_navy:,} Navy Blue`), `White` (`{sh_high_white:,}`), và dồn rất mạnh vào vài slot (`(Dresses, Women) +6,522`, `(Tshirts, Men) +5,027`). Nếu nhúng toàn bộ 33k ảnh vào index, không gian vector và prior truy vấn text→ảnh sẽ lệch mạnh sang ảnh studio châu Âu (ghost-mannequin) của Shopping100k.",
+        f"2. **Độ tin cậy màu & nhãn gốc:** Shopping100k có ~12–15% nhãn màu gốc sai (ví dụ `Navy Blue` trên áo hồng đậm, `Beige` trên áo trắng) và `{sh_high_white:,}` ảnh `high + White` mang rủi ro *double-agreement bias* (`label=White` + `pixel=White`).",
         "3. **Đề xuất chọn lọc cho Pha 7b:** **KHÔNG đưa toàn bộ 33.203 ảnh `high` vào index.** Áp dụng **cap theo từng slot `(articleType × gender)`** (ví dụ: ưu tiên lấp các slot `index_v2 < 300` đến ngưỡng mục tiêu `300–400 sp/slot`; các slot đã dày như `(Tshirts, Men) = 5,089` hoặc `(Shirts, Men) = 2,597` chỉ lấy mẫu nhỏ `<= 200–300` đa dạng màu hoặc bằng `0` cho `AttributeIndex`, đồng thời rà nhanh slot `White`). Với 5 nhóm `pending_lexicon=True`, hoàn thiện `lexicon_vi.json` + test parser trước khi mở khóa vào `AttributeIndex`.",
         "",
         "---",
@@ -338,8 +353,8 @@ def run_gd5(config_path: str | Path | None = None, merged_dir_override: str | Pa
         "",
         "### (7c) Tập đánh giá mở rộng `eval_ext_eligible` (`seen_in_train == 'no'`) & đối chiếu ID với `dense_captions_catalog.json`",
         "",
-        f"- `fashion` (`eval_ext_eligible=True`): **{ext_summary.get(('fashion', True), 0) + ext_summary.get(('fashion', False), 0):,}** ảnh — có ID trong `dense_captions_catalog.json`: **{ext_summary.get(('fashion', True), 0):,}** (`0` thiếu).",
-        f"- `shopping100k` (`eval_ext_eligible=True`): **{ext_summary.get(('shopping100k', True), 0) + ext_summary.get(('shopping100k', False), 0):,}** ảnh — có ID trong `dense_captions_catalog.json`: **{ext_summary.get(('shopping100k', True), 0):,}** (tất cả 1.468 ảnh Shopping100k chưa từng có caption trong file train/test gốc).",
+        f"- `fashion` (`eval_ext_eligible=True`): **{ext_summary.get(('fashion', True), 0) + ext_summary.get(('fashion', False), 0):,}** ảnh — khớp khóa trong `dense_captions_catalog.json`: **{ext_summary.get(('fashion', True), 0):,}** (`{ext_summary.get(('fashion', False), 0)}` thiếu).",
+        f"- `shopping100k` (`eval_ext_eligible=True`): **{ext_summary.get(('shopping100k', True), 0) + ext_summary.get(('shopping100k', False), 0):,}** ảnh — khớp khóa trong `dense_captions_catalog.json`: **{ext_summary.get(('shopping100k', True), 0):,}** (`{ext_summary.get(('shopping100k', False), 0)}` thiếu).",
         "",
         "### (7b) Các slot mỏng trong `index_v2` (`< 300` sản phẩm) có ứng viên Pha 7a bổ sung (gồm cả `pending_lexicon`)",
         "",

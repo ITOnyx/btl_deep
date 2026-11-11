@@ -24,6 +24,7 @@ from src.cir_normalizer import (
     normalize_cir_modifier,
     recover_color_from_typos,
 )
+from src.path_utils import resolve_item_image_path
 from app.engine import SearchService
 
 def test_normalizer_and_state_classification():
@@ -98,9 +99,8 @@ def test_vector_interpolation_math():
 def test_engine_locking_shortage_fallback_lambda(service: SearchService):
     print("[3/5] Testing Dynamic Locking (State A & State B)...")
     shirt_id = "15970"
-    shirt_img = ROOT_DIR / "data" / "fashion-dataset" / "images" / f"{shirt_id}.jpg"
-    if not shirt_img.exists():
-        shirt_img = str(service.engine.df[service.engine.df["item_id"].astype(str) == shirt_id].iloc[0]["path"])
+    shirt_row_path = service.engine.df[service.engine.df["item_id"].astype(str) == shirt_id].iloc[0]["path"]
+    shirt_img = resolve_item_image_path(shirt_row_path, service.kaggle_images_dir, cfg=service.config)
 
     # State A locking on Shirts
     res_a, meta_a = service.search_cir(
@@ -126,7 +126,7 @@ def test_engine_locking_shortage_fallback_lambda(service: SearchService):
     # Case 4a: Truly rare category WITH a related family in eval/families.json: Shrug (only 6 in catalog, family includes Tops/Tshirts/Tunics)
     shrug_row = service.engine.df[service.engine.df["articleType"] == "Shrug"].iloc[0]
     res_fam, meta_fam = service.search_cir(
-        ref_image=str(shrug_row["path"]), modifier_text="màu đen", top_k=10,
+        ref_image=resolve_item_image_path(shrug_row["path"], service.kaggle_images_dir, cfg=service.config), modifier_text="màu đen", top_k=10,
         ref_id=str(shrug_row["item_id"]), dynamic_category_anchor=True
     )
     allowed_types = {"Shrug", "Tops", "Tshirts", "Tunics"}
@@ -147,7 +147,7 @@ def test_engine_locking_shortage_fallback_lambda(service: SearchService):
     # Case 4c: Truly rare catalog category (< 10 total items in whole catalog): Umbrellas (6 items)
     umb_row = service.engine.df[service.engine.df["articleType"] == "Umbrellas"].iloc[0]
     res_umb, meta_umb = service.search_cir(
-        ref_image=str(umb_row["path"]), modifier_text="màu đen", top_k=10,
+        ref_image=resolve_item_image_path(umb_row["path"], service.kaggle_images_dir, cfg=service.config), modifier_text="màu đen", top_k=10,
         ref_id=str(umb_row["item_id"]), dynamic_category_anchor=True
     )
     assert len(res_umb) < 10, f"Expected < 10 Umbrellas, got {len(res_umb)}"

@@ -10,6 +10,7 @@ import torch
 from PIL import Image
 
 from app.engine import SearchService
+from src.path_utils import resolve_input_path, resolve_item_image_path
 
 def test_keychain_masking_and_row_alignment():
     print("\n--- 1. Initializing SearchService & Engine ---")
@@ -29,7 +30,7 @@ def test_keychain_masking_and_row_alignment():
 
     # 3. DIRECT ASSERT: mask[idx] == False for 43230 and 42066 in raw index
     print("Direct assert on raw index mask...")
-    with open("index_v2/id_map_v2.json", "r", encoding="utf-8") as f:
+    with open(resolve_input_path("index_v2/id_map_v2.json", cfg=service.config), "r", encoding="utf-8") as f:
         raw_id_map = json.load(f)
     raw_ids = [str(x["item_id"] if isinstance(x, dict) else x) for x in raw_id_map]
     in_scope_set = set(engine.item_ids)
@@ -55,7 +56,7 @@ def test_keychain_masking_and_row_alignment():
     for sample_id in ["15970", "1855", "39386"]:
         idx = engine.id_to_idx[sample_id]
         stored_raw = engine.emb_img_raw[idx]
-        img_p = f"data/fashion-dataset/images/{sample_id}.jpg"
+        img_p = resolve_item_image_path(f"data/fashion-dataset/images/{sample_id}.jpg", service.kaggle_images_dir, cfg=service.config)
         im = Image.open(img_p).convert("RGB")
         t = engine.img_transform(im).unsqueeze(0).to(engine.device)
         if engine.device == "cuda":
@@ -78,7 +79,7 @@ def test_keychain_masking_and_row_alignment():
 
     # 7. Test Image-to-Image & CIR using KEYCHAIN IMAGE (43230.jpg) as query
     print("Testing Image->Image & CIR with actual Keychain image (43230.jpg)...")
-    keychain_img_path = str(Path("data/fashion-dataset/images/43230.jpg"))
+    keychain_img_path = resolve_item_image_path("data/fashion-dataset/images/43230.jpg", service.kaggle_images_dir, cfg=service.config)
     assert Path(keychain_img_path).exists(), "43230.jpg must exist for this test!"
 
     # Image->Image query

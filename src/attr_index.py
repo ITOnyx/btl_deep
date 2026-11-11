@@ -22,8 +22,10 @@ if root_dir not in sys.path:
 
 try:
     from src.vi_vocab import remove_diacritics
+    from src.path_utils import resolve_input_path
 except ImportError:
     from vi_vocab import remove_diacritics
+    from path_utils import resolve_input_path
 
 class AttributeIndex:
     def __init__(
@@ -33,14 +35,14 @@ class AttributeIndex:
         families_path: str = "eval/families.json"
     ):
         # 1. Load catalog in_scope
-        df = pd.read_parquet(catalog_path)
+        df = pd.read_parquet(resolve_input_path(catalog_path))
         self.df = df[df["in_scope"] == True].reset_index(drop=True)
         self.N = len(self.df)
         self.item_ids = self.df["item_id"].tolist()
         self.id_to_idx = {item_id: idx for idx, item_id in enumerate(self.item_ids)}
 
         # 2. Load families
-        fam_p = Path(families_path)
+        fam_p = resolve_input_path(families_path)
         self.color_to_family = {}
         if fam_p.exists():
             with open(fam_p, "r", encoding="utf-8") as f:
@@ -50,7 +52,7 @@ class AttributeIndex:
                         self.color_to_family[col.lower()] = fam_name
 
         # 3. Load brands
-        b_p = Path(brands_path)
+        b_p = resolve_input_path(brands_path)
         self.known_brands = {}
         if b_p.exists():
             with open(b_p, "r", encoding="utf-8") as f:
@@ -68,7 +70,7 @@ class AttributeIndex:
 
     def _extract_product_brands(self):
         """Extracts brand for each catalog item matching known brands (cached for speed)."""
-        cache_p = Path("data/catalog/product_brands.json")
+        cache_p = resolve_input_path("data/catalog/product_brands.json")
         if cache_p.exists():
             with open(cache_p, "r", encoding="utf-8") as f:
                 extracted_brands = json.load(f)

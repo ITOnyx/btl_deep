@@ -33,6 +33,7 @@ from src.attr_index import AttributeIndex
 from src.query_parser_v2 import QueryParserV2
 from src.lexical import BM25Index, rrf_merge
 from src.vi_vocab import generate_vietnamese_title
+from src.path_utils import resolve_input_path, resolve_item_image_path
 
 class VisualSearchEngine:
     """
@@ -73,6 +74,14 @@ class VisualSearchEngine:
         self.use_usage = use_usage
         self.use_season = use_season
 
+        # Resolve paths via repo_root -> project_root
+        checkpoint_path = str(resolve_input_path(checkpoint_path))
+        stats_path = str(resolve_input_path(stats_path))
+        image_index_path = str(resolve_input_path(image_index_path))
+        text_index_path = str(resolve_input_path(text_index_path))
+        catalog_path = str(resolve_input_path(catalog_path))
+        self.fallback_images_dir = resolve_input_path("data/fashion-dataset/images")
+
         # 1. Attribute index & catalog (in_scope only: 38,644 items)
         self.attr_idx = AttributeIndex(catalog_path=catalog_path)
         self.df = self.attr_idx.df
@@ -81,7 +90,7 @@ class VisualSearchEngine:
         self.id_to_idx = {iid: idx for idx, iid in enumerate(self.item_ids)}
 
         # 2. Query Parser V2 & BM25
-        self.parser = QueryParserV2(brands_path="src/brands_v2.json")
+        self.parser = QueryParserV2(brands_path=str(resolve_input_path("src/brands_v2.json")))
         self.bm25 = BM25Index(catalog_path=catalog_path)
 
         # 3. Scorer & Centering
@@ -93,7 +102,9 @@ class VisualSearchEngine:
         raw_txt_emb = np.load(text_index_path)
 
         # Align with in_scope catalog if id_map has 38,646 items
-        id_map_path = Path("index_v2/id_map_v2.json")
+        id_map_path = Path(image_index_path).parent / "id_map_v2.json"
+        if not id_map_path.exists():
+            id_map_path = resolve_input_path("index_v2/id_map_v2.json")
         if id_map_path.exists() and len(raw_img_emb) > self.N:
             with open(id_map_path, "r", encoding="utf-8") as f:
                 id_map = json.load(f)
@@ -131,7 +142,7 @@ class VisualSearchEngine:
         ])
 
         # 7. Families
-        with open("eval/families.json", "r", encoding="utf-8") as f:
+        with open(resolve_input_path("eval/families.json"), "r", encoding="utf-8") as f:
             self.families = json.load(f)
         self.gender_compat = self.families.get("gender_compatibility", {})
         self.art_families = self.families.get("article_type_families", {})
@@ -294,9 +305,7 @@ class VisualSearchEngine:
         results = []
         for rank, (idx, score) in enumerate(zip(final_idxs, rrf_scores), start=1):
             row = self.df.iloc[idx]
-            img_p = str(row["path"])
-            if not Path(img_p).exists():
-                img_p = str(Path("data/fashion-dataset/images") / Path(img_p).name)
+            img_p = resolve_item_image_path(row["path"], self.fallback_images_dir)
             results.append({
                 "rank": rank,
                 "item_id": str(row["item_id"]),
@@ -402,9 +411,7 @@ class VisualSearchEngine:
         results = []
         for rank, (idx, score) in enumerate(zip(final_idxs, final_scores), start=1):
             row = self.df.iloc[idx]
-            img_p = str(row["path"])
-            if not Path(img_p).exists():
-                img_p = str(Path("data/fashion-dataset/images") / Path(img_p).name)
+            img_p = resolve_item_image_path(row["path"], self.fallback_images_dir)
             results.append({
                 "rank": rank,
                 "item_id": str(row["item_id"]),
@@ -508,9 +515,7 @@ class VisualSearchEngine:
         results = []
         for rank, (idx, score) in enumerate(zip(final_idxs, final_scores), start=1):
             row = self.df.iloc[idx]
-            img_p = str(row["path"])
-            if not Path(img_p).exists():
-                img_p = str(Path("data/fashion-dataset/images") / Path(img_p).name)
+            img_p = resolve_item_image_path(row["path"], self.fallback_images_dir)
             results.append({
                 "rank": rank,
                 "item_id": str(row["item_id"]),

@@ -25,6 +25,7 @@ sys.path.insert(0, str(ROOT_DIR))
 
 from src.search_pipeline import VisualSearchEngine
 from src.vi_vocab import generate_vietnamese_title
+from src.path_utils import load_config, resolve_config_path, resolve_input_path, resolve_item_image_path
 from src.cir_normalizer import (
     normalize_cir_modifier,
     sanitize_parsed_modifier,
@@ -39,16 +40,15 @@ def verify_rule_7_checkpoint_hash(
     Enforces Invariant Rule 7:
     Index must match checkpoint. Manifest records checkpoint hash; app refuses to load if mismatched.
     """
-    cfg_p = ROOT_DIR / config_path
-    man_p = ROOT_DIR / manifest_path
-
+    cfg_p = resolve_config_path(config_path)
     if not cfg_p.exists():
         raise FileNotFoundError(f"Config file not found: {cfg_p}")
+
+    cfg = load_config(cfg_p)
+    man_p = resolve_input_path(manifest_path, cfg=cfg)
     if not man_p.exists():
         raise FileNotFoundError(f"Index manifest not found: {man_p}")
 
-    with open(cfg_p, "r", encoding="utf-8") as f:
-        cfg = yaml.safe_load(f)
     with open(man_p, "r", encoding="utf-8") as f:
         manifest = json.load(f)
 
@@ -74,8 +74,7 @@ class SearchService:
         # 1. Enforce Rule 7
         self.verified, self.cfg_hash, self.man_hash = verify_rule_7_checkpoint_hash(config_path)
 
-        with open(ROOT_DIR / config_path, "r", encoding="utf-8") as f:
-            self.config = yaml.safe_load(f)
+        self.config = load_config(config_path)
 
         inf_cfg = self.config.get("inference", {})
         paths_cfg = self.config.get("paths", {}) or {}
@@ -90,16 +89,17 @@ class SearchService:
             "cir_upload": float(flows_cfg.get("cir_upload", {}).get("sla_ms", default_sla)),
         }
 
-        ckpt_dir = ROOT_DIR / paths_cfg.get("checkpoint_dir", "data/checkpoints_siglip-vit")
-        catalog_p = ROOT_DIR / paths_cfg.get("catalog", "data/catalog/catalog.parquet")
-        kaggle_dir = ROOT_DIR / paths_cfg.get("kaggle_dir", "data/fashion-dataset")
+        ckpt_dir = resolve_input_path(paths_cfg.get("checkpoint_dir", "data/checkpoints_siglip-vit"), cfg=self.config)
+        catalog_p = resolve_input_path(paths_cfg.get("catalog", "data/catalog/catalog.parquet"), cfg=self.config)
+        kaggle_dir = resolve_input_path(paths_cfg.get("kaggle_dir", "data/fashion-dataset"), cfg=self.config)
         self.kaggle_images_dir = kaggle_dir / "images"
+        index_dir = resolve_input_path("index_v2", cfg=self.config)
 
         self.engine = VisualSearchEngine(
             checkpoint_path=str(ckpt_dir / "best_model.pt"),
             stats_path=str(ckpt_dir / "vit_zero_train_stats.npz"),
-            image_index_path=str(ROOT_DIR / "index_v2/image_embeddings_v2.npy"),
-            text_index_path=str(ROOT_DIR / "index_v2/text_embeddings_v2.npy"),
+            image_index_path=str(index_dir / "image_embeddings_v2.npy"),
+            text_index_path=str(index_dir / "text_embeddings_v2.npy"),
             catalog_path=str(catalog_p),
             gamma=inf_cfg.get("gamma", 0.3),
             alpha=inf_cfg.get("alpha", 1.0),
@@ -177,9 +177,7 @@ class SearchService:
                 results = []
                 for rank, (idx, score) in enumerate(zip(sparse_order[:top_k], sparse_scores[:top_k]), start=1):
                     row = self.engine.df.iloc[idx]
-                    img_p = str(row["path"])
-                    if not Path(img_p).exists():
-                        img_p = str(self.kaggle_images_dir / Path(img_p).name)
+                    img_p = resolve_item_image_path(row["path"], self.kaggle_images_dir, cfg=self.config)
                     results.append({
                         "rank": rank,
                         "item_id": str(row["item_id"]),
@@ -254,7 +252,11 @@ class SearchService:
         use_flip_aug = self.resolve_i2i_flip(use_flip_aug, mode)
         self._sync()
         t0 = time.perf_counter()
-        im = Image.open(image_input).convert("RGB") if isinstance(image_input, (str, Path)) else image_input.convert("RGB")
+        if isinstance(image_input, (str, Path)):
+            img_resolved = resolve_item_image_path(image_input, self.kaggle_images_dir, cfg=self.config)
+            im = Image.open(img_resolved).convert("RGB")
+        else:
+            im = image_input.convert("RGB")
         t_dec = time.perf_counter()
 
         if use_flip_aug:
@@ -318,9 +320,7 @@ class SearchService:
         results = []
         for rank, (idx, score) in enumerate(zip(final_idxs, final_scores), start=1):
             row = self.engine.df.iloc[idx]
-            img_p = str(row["path"])
-            if not Path(img_p).exists():
-                img_p = str(self.kaggle_images_dir / Path(img_p).name)
+            img_p = resolve_item_image_path(row["path"], self.kaggle_images_dir, cfg=self.config)
             results.append({
                 "rank": rank,
                 "item_id": str(row["item_id"]),
@@ -632,7 +632,11 @@ class SearchService:
             e_img_raw = e_img_raw / max(float(np.linalg.norm(e_img_raw)), 1e-12)
             t_ref_emb = torch.tensor(self.engine.emb_img_raw[idx], dtype=torch.float16 if self.engine.device == "cuda" else torch.float32, device=self.engine.device).unsqueeze(0)
         else:
-            im = Image.open(ref_image).convert("RGB") if isinstance(ref_image, (str, Path)) else ref_image.convert("RGB")
+            if isinstance(ref_image, (str, Path)):
+                ref_resolved = resolve_item_image_path(ref_image, self.kaggle_images_dir, cfg=self.config)
+                im = Image.open(ref_resolved).convert("RGB")
+            else:
+                im = ref_image.convert("RGB")
             t_dec = time.perf_counter()
             img_tensor = self.engine.img_transform(im).unsqueeze(0).to(self.engine.device)
             if self.engine.device == "cuda":
@@ -762,9 +766,7 @@ class SearchService:
         results = []
         for rank, (idx, score, m_tier) in enumerate(zip(final_idxs, final_scores, match_tiers), start=1):
             row = self.engine.df.iloc[int(idx)]
-            img_p = str(row["path"])
-            if not Path(img_p).exists():
-                img_p = str(self.kaggle_images_dir / Path(img_p).name)
+            img_p = resolve_item_image_path(row["path"], self.kaggle_images_dir, cfg=self.config)
             results.append({
                 "rank": rank,
                 "item_id": str(row["item_id"]),

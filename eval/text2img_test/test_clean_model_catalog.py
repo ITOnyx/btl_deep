@@ -7,9 +7,13 @@ from pathlib import Path
 sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT_DIR = Path(__file__).resolve().parent.parent.parent
+if str(ROOT_DIR) not in sys.path:
+    sys.path.insert(0, str(ROOT_DIR))
+
+from src.path_utils import resolve_input_path
 
 # Load vi_map.json
-with open("eval/text2img_test/vi_map.json", "r", encoding="utf-8") as f:
+with open(ROOT_DIR / "eval/text2img_test/vi_map.json", "r", encoding="utf-8") as f:
     VI_MAP = json.load(f)
 
 # Comprehensive catalog stop words (genders, colors, basic product types)
@@ -129,21 +133,22 @@ def format_vietnamese_title_v3(prod: dict) -> str:
 
     return title
 
-# Test on 20 catalog products
-df = pd.read_parquet("data/catalog/catalog.parquet")
-sample_items = df[df["in_scope"] == True].head(20).to_dict(orient="records")
+if __name__ == "__main__":
+    # Test on 20 catalog products
+    df = pd.read_parquet(resolve_input_path("data/catalog/catalog.parquet"))
+    sample_items = df[df["in_scope"] == True].head(20).to_dict(orient="records")
 
-print("--- KIỂM TRA 20 SẢN PHẨM THẬT TRONG CATALOG ---")
-forbidden_check = [r"\bWomen\b", r"\bMen\b", r"\bPink\b", r"\bHandbag\b", r"\bTshirts\b", r"\bYellow\b"]
+    print("--- KIỂM TRA 20 SẢN PHẨM THẬT TRONG CATALOG ---")
+    forbidden_check = [r"\bWomen\b", r"\bMen\b", r"\bPink\b", r"\bHandbag\b", r"\bTshirts\b", r"\bYellow\b"]
 
-total_leaks = 0
-for it in sample_items:
-    vi_t = format_vietnamese_title_v3(it)
-    has_leak = any(re.search(p, vi_t) for p in forbidden_check)
-    if has_leak:
-        total_leaks += 1
-        print(f"❌ LEAK: Gốc: '{it['name']}' -> VI: '{vi_t}'")
-    else:
-        print(f"🟢 OK:   Gốc: '{it['name']}' -> VI: '{vi_t}'")
+    total_leaks = 0
+    for it in sample_items:
+        vi_t = format_vietnamese_title_v3(it)
+        has_leak = any(re.search(p, vi_t) for p in forbidden_check)
+        if has_leak:
+            total_leaks += 1
+            print(f"❌ LEAK: Gốc: '{it['name']}' -> VI: '{vi_t}'")
+        else:
+            print(f"🟢 OK:   Gốc: '{it['name']}' -> VI: '{vi_t}'")
 
-print(f"\nTổng số leak trên 20 mẫu: {total_leaks}/20")
+    print(f"\nTổng số leak trên 20 mẫu: {total_leaks}/20")

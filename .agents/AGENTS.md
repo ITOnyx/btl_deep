@@ -9,7 +9,7 @@ Chỉ tiêu: Recall@10 ≥ 0.85, mAP ≥ 0.75 (text→ảnh, KHÔNG lọc thuộ
 ## Luật bất biến
 1. Không train lại, không ghi đè checkpoint SigLIP (chỉ đọc).
 2. Không xóa file vĩnh viễn. Ảnh bị loại chuyển vào `data/_quarantine/<lý_do>/` và ghi `reports/quarantine_log.csv`.
-3. Không sửa `notebooks/` và `docs/`. Chỉ ghi vào: `data/catalog/`, `data/_quarantine/`, `index/`, `reports/`, `eval/`, `src/`, `app/`, `config.yaml`, `README_run.md`. Ngoài dự án chỉ đọc.
+3. Không sửa `notebooks/` và `docs/`. Chỉ ghi vào: `data/catalog/`, `data/_quarantine/`, `index/`, `index_v2/`, `index_v3_*/`, `tests/`, `reports/`, `eval/`, `src/`, `app/`, `_backup_ui/`, `scripts/`, `config.yaml`, `README_run.md`. Ngoài dự án chỉ đọc. Không ghi đè `index_v2/` hay checkpoint; index mới phải ở thư mục mới có manifest riêng.
 4. Tiền xử lý ảnh/text khi tạo embedding phải giống hệt lúc train. Không xác định được thì dừng và hỏi.
 5. Mọi số liệu (Recall, mAP, latency) phải do script chạy thật. Không bịa, không làm tròn có lợi. Không đạt thì nói thẳng.
 6. Không crop hay sửa ảnh gốc. Ảnh chỉ bị loại vì chất lượng (mờ, nhỏ, trùng, banner), không vì "khó truy vấn". Không loại ảnh khỏi bộ test để tăng điểm.
@@ -37,4 +37,4 @@ Chỉ tiêu: Recall@10 ≥ 0.85, mAP ≥ 0.75 (text→ảnh, KHÔNG lọc thuộ
 - Mỗi cấu hình latency đo >= `latency.min_runs` run độc lập, có warm-up, `torch.cuda.synchronize()` quanh forward; ghi đủ từng run (p50/p95/p99), không chỉ trung bình. Ghi nhiệt độ GPU nếu đọc được.
 - Tối ưu tiền xử lý chỉ được bật khi embedding mới khớp embedding gốc (cosine >= `serving.gpu_preprocess_min_cosine` trên >= 200 ảnh). Không khớp thì dừng và hỏi (luật 4).
 - Chính sách GT giới tính (`eval/gender_gt_policy.json`) phải được tạo và đóng băng (ghi sha256 vào `run_manifest.json`) TRƯỚC khi chấm điểm. Không sửa sau khi đã thấy kết quả. Báo cáo cả Hybrid (chính thức), Strict và Relaxed.
-- Luật 2 (index khớp checkpoint) áp dụng cả với `index_v2`: không rebuild index và không sửa embedding trong pha SLA/GT.
+- Luật 7 (index khớp checkpoint) áp dụng cả với `index_v2`: không ghi đè `index_v2` và không sửa embedding trong pha SLA/GT.

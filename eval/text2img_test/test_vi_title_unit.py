@@ -12,7 +12,7 @@ sys.path.insert(0, str(ROOT_DIR))
 from src.vi_vocab import ARTICLE_TYPE_MAP, COLOUR_MAP, GENDER_MAP
 
 # Load VI_MAP
-with open("eval/text2img_test/vi_map.json", "r", encoding="utf-8") as f:
+with open(ROOT_DIR / "eval/text2img_test/vi_map.json", "r", encoding="utf-8") as f:
     VI_MAP = json.load(f)
 
 # Import the actual functions
