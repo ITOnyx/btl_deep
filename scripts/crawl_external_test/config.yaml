@@ -1,0 +1,232 @@
+# Cấu hình crawl bộ dữ liệu kiểm thử ngoài phân phối (external test set)
+# Chỉ dùng cho mục đích học thuật. Tuân thủ robots.txt, delay 1-2s/request, concurrency <= 2.
+
+seed: 42
+
+http:
+  user_agent: "AcademicResearchBot/1.0 (FashionVisualSearch; non-commercial)"
+  delay_min_sec: 1.0
+  delay_max_sec: 2.0
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  max_workers: 2
+
+paths:
+  output_dir: "data/external_test"
+  images_dir: "data/external_test/images"
+  suspect_dir: "data/external_test/suspect"
+  reports_dir: "data/external_test/reports"
+  crawl_log: "data/external_test/crawl_log.jsonl"
+  raw_state_file: "data/external_test/raw_crawled.jsonl"
+  vi_map_path: "data/_quarantine/legacy_rebuild_20261111/eval/eval/text2img_test/vi_map.json"
+  taxonomy_path: "src/serve/taxonomy.json"
+  old_catalog_parquet: "data/catalog/catalog_rebuild.parquet"
+  old_image_dirs:
+    - "data/merged_dataset/images"
+    - "data/images"
+    - "data/images_crawled"
+  old_faiss_index: "index/reference_gallery/faiss_hnsw.bin"
+  old_faiss_id_map: "index/reference_gallery/id_map.json"
+  checkpoint_file: "data/checkpoints_siglip-vit/best_model.pt"
+  checkpoint_hash: "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d"
+  siglip_model_name: "google/siglip-so400m-patch14-224"
+
+image_filter:
+  min_short_side: 224
+  min_aspect_ratio: 0.35
+  max_aspect_ratio: 2.8
+  jpeg_quality: 92
+  save_alt_image: false
+  reject_url_keywords:
+    - "size-chart"
+    - "sizechart"
+    - "bang-size"
+    - "bang_size"
+    - "huong-dan-chon-size"
+    - "banner"
+    - "promo"
+    - "khuyen-mai"
+    - "voucher"
+    - "logo"
+    - "icon"
+    - "placeholder"
+    - "no-image"
+
+dedup:
+  phash_hamming_threshold: 8
+  internal_phash_threshold: 8
+  semantic_cosine_threshold: 0.95
+  embed_batch_size: 32
+
+pilot:
+  per_source_limit: 20
+
+full:
+  target_total: 1500
+  per_source_target:
+    yame: 150
+    bitis: 150
+    juno: 150
+    ivymoda: 150
+    coolmate: 150
+    watchstore: 120
+    leonardo: 150
+    aristino: 180
+    rabity: 150
+    matkinhshady: 80
+    mia: 120
+
+sources:
+  yame:
+    enabled: true
+    base_url: "https://yame.vn"
+    brand_default: "YaMe"
+    collections:
+      - "ao-thun"
+      - "ao-so-mi"
+      - "ao-thun-polo"
+      - "ao-khoac"
+      - "quan-jeans"
+      - "quan-tay"
+      - "quan-short"
+      - "quan-dai"
+      - "balo"
+      - "tui-deo"
+      - "non"
+      - "day-nit"
+      - "vi-ngang"
+      - "vo-cong-thai-hoc"
+      - "dep"
+      - "giay"
+      - "gang-tay"
+  bitis:
+    enabled: true
+    base_url: "https://bitis.com.vn"
+    brand_default: "Biti's"
+    collections:
+      - "hunter-nam"
+      - "hunter-nu"
+      - "giay-the-thao-nam"
+      - "giay-the-thao-nu"
+      - "sandal-nam"
+      - "sandal-nu"
+      - "dep-nam"
+      - "dep-nu"
+      - "giay-tay-nam"
+      - "giay-bup-be-nu"
+      - "giay-the-thao-be-trai"
+      - "giay-the-thao-be-gai"
+      - "balo-tui-xach"
+  juno:
+    enabled: true
+    base_url: "https://juno.vn"
+    brand_default: "Juno"
+    sitemap_index: "https://juno.vn/sitemap/product"
+  ivymoda:
+    enabled: true
+    base_url: "https://ivymoda.com"
+    brand_default: "IVY moda"
+    sitemap_index: "https://ivymoda.com/sitemap.xml"
+  coolmate:
+    enabled: true
+    base_url: "https://www.coolmate.me"
+    brand_default: "Coolmate"
+    sitemaps:
+      - "https://www.coolmate.me/sitemap/product0.xml"
+      - "https://www.coolmate.me/sitemap/product1.xml"
+  watchstore:
+    enabled: true
+    base_url: "https://www.watchstore.vn"
+    brand_default: "WatchStore"
+    page_limit: 50
+    extra_delay_sec: 3.5
+    collections:
+      - "dong-ho-nam"
+      - "dong-ho-nu"
+      - "dong-ho-g-shock"
+      - "dong-ho-orient-nu"
+      - "day-chuyen"
+  leonardo:
+    enabled: true
+    base_url: "https://www.leonardo.vn"
+    brand_default: "Leonardo"
+    page_limit: 50
+    extra_delay_sec: 3.5
+    collections:
+      - "vi-da-nam"
+      - "that-lung-nam"
+      - "balo"
+      - "balo-nu"
+      - "tui-deo-cheo"
+      - "tui-bao-t"
+      - "tui-tote"
+      - "tui-xach-nu"
+      - "giay-da-dep-nam"
+      - "dep-da-nam"
+      - "dep-sandals"
+  aristino:
+    enabled: true
+    base_url: "https://aristino.com"
+    brand_default: "Aristino"
+    default_gender: "Men"
+    page_limit: 50
+    extra_delay_sec: 0.5
+    collections:
+      - "ao-so-mi"
+      - "ao-blazer"
+      - "suit"
+      - "ao-khoac"
+      - "ao-len"
+      - "ao-ni-sweatshirt"
+      - "quan-au"
+      - "quan-kaki"
+      - "quan-jeans"
+      - "quan-the-thao"
+      - "quan-boxer"
+      - "ca-vat"
+      - "that-lung"
+      - "vi-da"
+      - "giay-da"
+      - "tat"
+  rabity:
+    enabled: true
+    base_url: "https://rabity.vn"
+    brand_default: "Rabity"
+    page_limit: 50
+    extra_delay_sec: 0.5
+    collections:
+      - "ao-thun-be-trai"
+      - "ao-thun-be-gai"
+      - "ao-so-mi-be-trai"
+      - "ao-so-mi-be-gai"
+      - "ao-khoac-be-gai"
+      - "ao-hoodie-be-trai"
+      - "dam-vay-be-gai"
+      - "quan-short-be-trai"
+      - "quan-dai-be-trai"
+      - "quan-dai-be-gai"
+      - "do-bo-be-trai"
+      - "do-bo-ngan-tay-be-gai"
+      - "do-boi-be-trai"
+      - "sandal-be-trai"
+      - "sneaker-be-trai"
+      - "dep-be-trai"
+      - "giay-bup-be-be-gai"
+      - "mu-be-gai"
+      - "balo-tui-xach-be-trai"
+  matkinhshady:
+    enabled: true
+    base_url: "https://matkinhshady.com"
+    brand_default: "Mắt Kính Shady"
+    page_limit: 50
+    extra_delay_sec: 0.5
+    collections:
+      - "kinh-mat-nam"
+      - "kinh-mat-nu"
+      - "kinh-mat-unisex"
+  mia:
+    enabled: true
+    base_url: "https://mia.vn"
+    brand_default: "MIA.vn"
+    sitemap_url: "https://mia.vn/sitemap/products.xml"
