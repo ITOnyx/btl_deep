@@ -4,8 +4,8 @@ Handles:
 - Hash Guard verification (Luật 6)
 - Model & Faiss HNSW index loading (st.cache_resource)
 - 4 Search Streams: Text->Image, Image->Image, CIR Catalog, CIR Upload
-- Configuration mapping (cfg_v5_10, cfg_v5_09, cfg_v5_01, model_only, cir_v1_06, cir_v1_05, cir_v1_01)
-- 3-tier taxonomy constraints & cross-domain guard (cfg_v5_10, cir_v1_06)
+- Configuration mapping (cfg_v5_12, cfg_v5_11, cfg_v5_10, cfg_v5_09, cfg_v5_01, model_only, cir_v1_08, cir_v1_07, cir_v1_06, cir_v1_05, cir_v1_01)
+- 3-tier taxonomy constraints & cross-domain guard (cfg_v5_10/11, cir_v1_06/07)
 - In-memory image processing and validation (Luật 4, no disk writes for user uploads)
 - Precise timing with torch.cuda.synchronize()
 """
@@ -20,17 +20,18 @@ import time
 from typing import Any, Dict, List, Optional, Tuple, Union
 
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageOps
 import torch
 import yaml
 
-from src.model.siglip_model import load_siglip_model, compute_file_sha256
+from src.model.siglip_model import load_siglip_model
 from src.preprocess.pipeline import SigLIPPreprocessor
 from src.index.faiss_index import FaissHNSWIndex
 from src.serve.parser import VietnameseQueryParser, compute_soft_attribute_match
 from src.serve.parser_v3 import VietnameseQueryParserV3
-from src.serve.query_rewriter import restore_diacritics_for_query
+from src.serve.query_rewriter import restore_diacritics_for_query_v3
 from src.serve.taxonomy import get_taxonomy, match_query_taxonomy
+from src.serve.colour_profile import FAM_IDX, VISUAL_BONUS, VISUAL_TAU, label_family, visual_colour_evidence
 
 
 class HashGuardError(Exception):
@@ -58,8 +59,24 @@ class SearchRuntimeError(RuntimeError):
     pass
 
 
-T2I_CONFIGS = ("cfg_v5_11", "cfg_v5_10", "cfg_v5_09", "cfg_v5_01", "model_only")
-CIR_CONFIGS = ("cir_v1_07", "cir_v1_06", "cir_v1_05", "cir_v1_01")
+T2I_CONFIGS = ("cfg_v5_12", "cfg_v5_11", "cfg_v5_10", "cfg_v5_09", "cfg_v5_01", "model_only")
+CIR_CONFIGS = ("cir_v1_08", "cir_v1_07", "cir_v1_06", "cir_v1_05", "cir_v1_01")
+# cfg_v5_12 / cir_v1_08 = cfg_v5_11 / cir_v1_07 + điểm màu kết hợp nhãn catalog và màu đo trên ảnh
+# (src/serve/colour_profile.py, cần index/<gallery>/colour_profile.npy; thiếu tệp thì chỉ dùng nhãn như cũ).
+V11_FAMILY = ("cfg_v5_11", "cfg_v5_12")
+V07_FAMILY = ("cir_v1_07", "cir_v1_08")
+# (cir_v1_09 — chỉ dùng nhãn màu, ưu tiên màu x3 — đã bỏ 27/11/2026 theo yêu cầu; kết quả cũ: reports/crawl_v3/cir_cases_v09)
+COLOUR_PRIORITY_CONFIGS = {"cir_v1_08": 2.0}
+VISUAL_COLOUR_CONFIGS = ("cfg_v5_12", "cir_v1_08")
+# Mặc định = cấu hình tốt nhất trên bộ ngoài miền crawl_v2 (reports/crawl_v2_eval/report.md):
+# cfg_v5_11 R@10 0.844 vs cfg_v5_09 0.676; cir_v1_07 R@10 0.717 vs cir_v1_05 0.358 (lần chạy đóng băng, checkpoint vit-1).
+# Checkpoint vit-2 đang dùng: cfg_v5_11 0.872 vs 0.644; cir_v1_07 0.950 vs 0.317 (reports/crawl_v2_eval/vit2_sau_sua2).
+# Số chính thức trên held-out v2 vẫn là cfg_v5_09 / cir_v1_05 — truyền config_id tường minh để tái lập.
+DEFAULT_T2I_CONFIG = "cfg_v5_11"
+# CIR mặc định cir_v1_08 (27/11/2026, người dùng chọn): = cir_v1_07 + màu đo trên ảnh + ưu tiên màu x2 khi câu nêu màu.
+# Trên ảnh crawl mới (reports/crawl_v3/cir_cases): đổi màu 59,5% -> 68,0%, phủ định màu 45,8% -> 58,1%,
+# đổi giới + màu 54,2% -> 74,5%; các dạng khác thay đổi < 1 điểm. Cần index/<gallery>/colour_profile.npy.
+DEFAULT_CIR_CONFIG = "cir_v1_08"
 MAX_TOP_K = 100
 MAX_QUERY_CHARS = 500  # tokenizer cắt ở 128 token; câu dài hơn thế này gần như chắc chắn là dán nhầm
 
@@ -115,6 +132,22 @@ MAX_UPLOAD_BYTES = 10 * 1024 * 1024  # 10 MB limit
 ALLOWED_EXTENSIONS = {".jpg", ".jpeg", ".png", ".webp"}
 
 
+def _to_rgb_upright(img: Image.Image) -> Image.Image:
+    """Ảnh người dùng tải lên -> RGB đúng chiều:
+    - xoay theo cờ EXIF (ảnh chụp điện thoại lưu điểm ảnh nằm ngang kèm cờ xoay);
+    - ghép lên nền trắng nếu có kênh trong suốt (ảnh sản phẩm đã tách nền), giống nền trắng của ảnh catalog,
+      thay vì để convert('RGB') biến nền trong suốt thành màu lưu sẵn trong điểm ảnh (thường là đen).
+    Đo trên 30 ảnh test_gallery: tự truy xuất hạng 1 từ 29/30 lên 30/30 (PNG nền trong suốt)
+    và từ 27/30 lên 30/30 (JPEG có cờ xoay). Ảnh gallery dựng index không đi qua hàm này."""
+    img = ImageOps.exif_transpose(img)
+    if img.mode in ("RGBA", "LA", "PA") or (img.mode == "P" and "transparency" in img.info):
+        rgba = img.convert("RGBA")
+        bg = Image.new("RGB", rgba.size, (255, 255, 255))
+        bg.paste(rgba, mask=rgba.getchannel("A"))
+        return bg
+    return img.convert("RGB")
+
+
 def validate_and_load_image(file_data: Union[bytes, io.BytesIO], filename: str = "upload.jpg") -> Image.Image:
     """
     Validates uploaded image strictly in-memory:
@@ -159,7 +192,7 @@ def validate_and_load_image(file_data: Union[bytes, io.BytesIO], filename: str =
                 raise ImageValidationError(f"Kích thước ảnh quá nhỏ ({w}x{h} px). Yêu cầu tối thiểu 10x10 px.")
             if w > 8000 or h > 8000:
                 raise ImageValidationError(f"Kích thước ảnh quá lớn ({w}x{h} px). Yêu cầu tối đa 8000x8000 px.")
-            return img_raw.convert("RGB")  # ảnh động (GIF/WebP động): chỉ lấy khung đầu
+            return _to_rgb_upright(img_raw)  # ảnh động (GIF/WebP động): chỉ lấy khung đầu
     except ImageValidationError:
         raise
     except Exception as e:
@@ -175,8 +208,26 @@ NEAR_DUPLICATE_COSINE = 0.995
 # Ngưỡng phụ thuộc mật độ gallery (gallery càng dày, ảnh lạ càng dễ có láng giềng gần):
 # - test_gallery (1,290): 0.50 -> 7/31 ảnh không phải thời trang lọt qua, 9/300 ảnh thời trang thật bị chuyển sang ràng buộc mềm.
 # - reference_gallery (38,646): 0.70 -> 6/32 ảnh lạ lọt qua, 0/300 ảnh thật bị chặn (0.50 để lọt 18/32).
-FASHION_MIN_TOP1_COSINE_BY_GALLERY = {"reference_gallery": 0.70}
+# - reference_plus_crawl_gallery (~48,700): dùng lại 0.70 của reference_gallery (cùng cỡ mật độ lớn); chưa hiệu chỉnh riêng.
+FASHION_MIN_TOP1_COSINE_BY_GALLERY = {"reference_gallery": 0.70, "reference_plus_crawl_gallery": 0.70,
+                                      "reference_plus_crawl_v4_gallery": 0.70,
+                                      "reference_plus_crawl_v4_s100k_gallery": 0.70}
 FASHION_MIN_TOP1_COSINE = 0.50  # mặc định cho gallery khác (vd. test_gallery)
+
+
+_MODEL_CACHE: Dict[Tuple[str, str, str], Tuple[SigLIPPreprocessor, Any]] = {}
+
+
+def _shared_model(ckpt_path: str, expected_hash: str, device: str) -> Tuple[SigLIPPreprocessor, Any]:
+    """Nạp (preprocessor, model) một lần cho mỗi (checkpoint, hash, thiết bị); các gallery dùng chung.
+    Hash Guard vẫn chạy ở lần nạp đầu (load_siglip_model kiểm SHA-256 của checkpoint)."""
+    key = (ckpt_path, expected_hash, device)
+    if key not in _MODEL_CACHE:
+        pre = SigLIPPreprocessor(device=device)
+        model = load_siglip_model(checkpoint_path=ckpt_path, expected_hash=expected_hash,
+                                  device=device, fp16=(device == "cuda"))
+        _MODEL_CACHE[key] = (pre, model)
+    return _MODEL_CACHE[key]
 
 
 class AppSearchService:
@@ -265,6 +316,17 @@ class AppSearchService:
         self._emb_normed = None
         self._normed_embeddings()
 
+        # Hồ sơ màu trên ảnh (tùy chọn, cho cfg_v5_12 / cir_v1_08)
+        self.colour_profile = None
+        cp_path = self.index_dir / "colour_profile.npy"
+        if cp_path.is_file():
+            try:
+                cp = np.load(cp_path).astype(np.float32)
+                if cp.ndim == 2 and cp.shape[0] == len(self.id_map):
+                    self.colour_profile = cp
+            except Exception:
+                self.colour_profile = None
+
         # Load FAISS HNSW Index
         hnsw_path = self._require_file(self.index_dir / "faiss_hnsw.bin")
         try:
@@ -279,13 +341,8 @@ class AppSearchService:
 
         # 4. Load SigLIP Model & Preprocessor (Rule 4: identical preprocessing)
         ckpt_path = self._require_file(self.project_root / self.cfg["paths"]["checkpoint_file"], what="checkpoint")
-        self.preprocessor = SigLIPPreprocessor(device=self.device)
-        self.model = load_siglip_model(
-            checkpoint_path=str(ckpt_path),
-            expected_hash=expected_hash,
-            device=self.device,
-            fp16=(self.device == "cuda")
-        )
+        # Đổi gallery không nạp thêm bản model thứ hai (~1.7 GB VRAM fp16): dùng chung theo (checkpoint, hash, thiết bị).
+        self.preprocessor, self.model = _shared_model(str(ckpt_path.resolve()), expected_hash, self.device)
 
         # 5. Vietnamese Parser
         self.parser = VietnameseQueryParser()
@@ -299,9 +356,11 @@ class AppSearchService:
             w_col = w.get("color_match_bonus", 0.4)
             w_typ = w.get("type_match_bonus", 0.5)
             w_typ_mis = abs(w.get("type_mismatch_penalty", 0.1))
-            assert w_grp > w_col, "Cấu hình vi phạm: |group_mismatch_penalty| phải > color_match_bonus"
-            assert w_typ > w_col, "Cấu hình vi phạm: type_match_bonus phải > color_match_bonus"
-            assert w_typ_mis < w_grp, "Cấu hình vi phạm: |type_mismatch_penalty| phải < |group_mismatch_penalty|"
+            for ok, msg in ((w_grp > w_col, "|group_mismatch_penalty| phải > color_match_bonus"),
+                            (w_typ > w_col, "type_match_bonus phải > color_match_bonus"),
+                            (w_typ_mis < w_grp, "|type_mismatch_penalty| phải < |group_mismatch_penalty|")):
+                if not ok:
+                    raise IndexLoadError(f"Cấu hình domain_ranking.weights vi phạm: {msg}")
 
     @staticmethod
     def _require_file(path: Path, what: str = "tệp index") -> Path:
@@ -397,14 +456,13 @@ class AppSearchService:
                 "rank": rank_idx + 1,
                 "item_id": str(meta.get("item_id", meta.get("product_id", "N/A"))),
                 "product_id": str(meta.get("product_id", meta.get("item_id", "N/A"))),
-                "title": f"{meta.get('gender', '')} {meta.get('baseColour', '')} {meta.get('articleType', '')}".strip() or f"Sản phẩm #{meta.get('item_id')}",
+                "title": " ".join(str(meta.get(k) or "").strip() for k in ("gender", "baseColour", "articleType") if meta.get(k)) or f"Sản phẩm #{meta.get('item_id')}",
                 "articleType": meta.get("articleType", "N/A"),
                 "gender": meta.get("gender", "N/A"),
                 "baseColour": meta.get("baseColour", "N/A"),
                 "domain": tax[0],
                 "group": tax[1],
                 "image_path": str(img_full_path),
-                "image_exists": img_full_path.exists(),
                 "cosine_score": base_cos,
                 "attribute_bonus": bonus,
                 "final_score": final_score,
@@ -416,7 +474,15 @@ class AppSearchService:
             for new_rank, r in enumerate(results[:top_k], 1):
                 r["rank"] = new_rank
 
-        return results[:top_k]
+        return self._attach_image_exists(results[:top_k])
+
+    @staticmethod
+    def _attach_image_exists(results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+        """Kiểm tra file ảnh chỉ cho các kết quả trả về, không cho cả pool ứng viên
+        (stat đĩa ~0.03 ms/ảnh khi nóng; cả 38.646 ảnh của reference_gallery mất ~3 s)."""
+        for r in results:
+            r["image_exists"] = Path(r["image_path"]).exists()
+        return results
 
     def item_image_path(self, item_id: str) -> Optional[Path]:
         """Đường dẫn ảnh của sản phẩm trong gallery đang nạp (None nếu ID không có trong gallery)."""
@@ -464,6 +530,10 @@ class AppSearchService:
         gender_scale: float = 1.0,
         inject_attr_match: bool = False,
         inject_type: bool = False,
+        avoid_colours: Optional[List[str]] = None,
+        avoid_genders: Optional[List[str]] = None,
+        visual_colour: bool = False,
+        colour_priority: float = 0.0,
     ) -> List[Dict[str, Any]]:
         """
         Executes 3-tier taxonomy ranking & cross-domain guard:
@@ -481,6 +551,20 @@ class AppSearchService:
         w_col_match = weights.get("color_match_bonus", 0.4)
         w_gen_match = weights.get("gender_match_bonus", 0.2) * gender_scale
         w_gen_mis = weights.get("gender_mismatch_penalty", 0.2) * gender_scale
+        cprof = self.colour_profile if visual_colour else None
+        # colour_priority (cir_v1_08 khi câu chỉnh sửa NÊU màu): màu người dùng gõ phải thắng việc giữ đúng loại của ảnh gốc.
+        # Thứ tự mong muốn: đúng loại+đúng màu > cùng nhóm+đúng màu > đúng loại+màu cũ (trước đây áo khoác đen
+        # + "màu vàng" ra 3 áo khoác vàng rồi 7 áo khoác đen vì thưởng loại 0,85 > thưởng màu 0,75 và cosine cao).
+        # colour_priority = hệ số nhân thưởng màu (0 = tắt). cir_v1_08: 2 (cộng thêm bằng chứng màu trên ảnh).
+        w_col_eff = w_col_match * (colour_priority if (colour_priority and target_color) else 1.0)
+
+        def colour_evidence(idx: int, meta: Dict[str, Any], colour: str) -> float:
+            """Bằng chứng sản phẩm có màu `colour`: nhãn catalog (0/1), cộng VISUAL_BONUS × bằng chứng trên ảnh (nếu bật)."""
+            label_ok = 1.0 if meta.get("baseColour") == colour else 0.0
+            if cprof is None:
+                return label_ok
+            vis = visual_colour_evidence(cprof[idx], colour, VISUAL_TAU)
+            return label_ok if vis is None else label_ok + VISUAL_BONUS * vis
 
         total_items = len(self.id_map)
         k_steps = [pool_k, min(400, total_items), min(800, total_items), total_items]
@@ -522,7 +606,15 @@ class AppSearchService:
                         cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in tid])
                         g_ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(tid), bool)
                         c_ok = (cols == target_color) if target_color else np.ones(len(tid), bool)
-                        for mask in (g_ok, g_ok & c_ok):
+                        masks = [g_ok, g_ok & c_ok]
+                        if target_color and cprof is not None:
+                            # thêm một nhóm RIÊNG: sản phẩm trông đúng màu (>= VISUAL_TAU điểm ảnh) nhưng nhãn khác.
+                            # Không gộp vào c_ok: gộp lại thì 30 suất bị sản phẩm giống ảnh gốc chiếm hết
+                            # (áo trắng mặc với quần đen "trông đen") và sản phẩm đúng nhãn không còn được bổ sung.
+                            fam = label_family(target_color)
+                            if fam is not None:
+                                masks.append(g_ok & ~c_ok & (cprof[tid, FAM_IDX[fam]] >= VISUAL_TAU))
+                        for mask in masks:
                             sub = np.flatnonzero(mask)
                             top.extend(sub[np.argsort(-cs[sub])[:30]].tolist())
                     have = set(int(x) for x in cand_indices if x >= 0)
@@ -535,6 +627,35 @@ class AppSearchService:
                             add_s.append(float(cs[j]))
                     cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray(add_i, dtype=np.int64)])
                     cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray(add_s, dtype=np.float32)])
+
+            if colour_priority and target_color and target_domain and target_group:
+                # bổ sung top-30 theo cosine trong CÙNG NHÓM (vd. Áo), đúng giới, đúng màu (nhãn hoặc ảnh)
+                gmap = getattr(self, "_group_index_map", None)
+                if gmap is None:
+                    gmap = {}
+                    for ii, mm in enumerate(self.id_map):
+                        gmap.setdefault(get_taxonomy(mm)[:2], []).append(ii)
+                    self._group_index_map = {k: np.asarray(v, dtype=np.int64) for k, v in gmap.items()}
+                    gmap = self._group_index_map
+                gid = gmap.get((target_domain, target_group))
+                if gid is not None and len(gid):
+                    gens = np.asarray([self.id_map[int(i)].get("gender") for i in gid])
+                    cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in gid])
+                    ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(gid), bool)
+                    c_ok = cols == target_color
+                    fam = label_family(target_color)
+                    if cprof is not None and fam is not None:
+                        c_ok = c_ok | (cprof[gid, FAM_IDX[fam]] >= VISUAL_TAU)
+                    sub = gid[ok & c_ok]
+                    if len(sub):
+                        qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
+                        qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+                        cs = self._normed_embeddings()[sub] @ qv
+                        have = set(int(x) for x in cand_indices if x >= 0)
+                        pick = [(int(sub[j]), float(cs[j])) for j in np.argsort(-cs)[:30] if int(sub[j]) not in have]
+                        if pick:
+                            cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray([p_[0] for p_ in pick], dtype=np.int64)])
+                            cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray([p_[1] for p_ in pick], dtype=np.float32)])
 
             results = []
             for idx, base_score in zip(cand_indices, cand_scores):
@@ -569,8 +690,10 @@ class AppSearchService:
                         tax_penalty += w_dom_mis
 
                 if target_color:
-                    if meta.get("baseColour") == target_color:
-                        col_bonus += w_col_match
+                    col_bonus += w_col_eff * colour_evidence(int(idx), meta, target_color)
+                if avoid_colours:
+                    # màu người dùng phủ định ('không phải màu đen'): trừ đúng bằng mức thưởng màu
+                    col_bonus -= w_col_match * max(colour_evidence(int(idx), meta, c) for c in avoid_colours)
 
                 if target_gender:
                     cand_gen = meta.get("gender")
@@ -580,6 +703,9 @@ class AppSearchService:
                         gen_bonus += w_gen_match * 0.5
                     else:
                         gen_bonus -= w_gen_mis
+                if avoid_genders and meta.get("gender") in avoid_genders and meta.get("gender") != target_gender:
+                    # giới tính người dùng phủ định ('không phải cho nam'): trừ như lệch giới tính
+                    gen_bonus -= w_gen_mis
 
                 bonus_net = tax_bonus - tax_penalty + col_bonus + gen_bonus
                 final_score = base_cos + bonus_net
@@ -591,14 +717,13 @@ class AppSearchService:
                     "rank": 0,
                     "item_id": str(meta.get("item_id", meta.get("product_id", "N/A"))),
                     "product_id": str(meta.get("product_id", meta.get("item_id", "N/A"))),
-                    "title": f"{meta.get('gender', '')} {meta.get('baseColour', '')} {meta.get('articleType', '')}".strip() or f"Sản phẩm #{meta.get('item_id')}",
+                    "title": " ".join(str(meta.get(k) or "").strip() for k in ("gender", "baseColour", "articleType") if meta.get(k)) or f"Sản phẩm #{meta.get('item_id')}",
                     "articleType": meta.get("articleType", "N/A"),
                     "gender": meta.get("gender", "N/A"),
                     "baseColour": meta.get("baseColour", "N/A"),
                     "domain": d_c,
                     "group": g_c,
                     "image_path": str(img_full_path),
-                    "image_exists": img_full_path.exists(),
                     "cosine_score": base_cos,
                     "tax_bonus": tax_bonus,
                     "tax_penalty": tax_penalty,
@@ -619,13 +744,13 @@ class AppSearchService:
         for r_idx, r in enumerate(final_top, start=1):
             r["rank"] = r_idx
 
-        return final_top
+        return self._attach_image_exists(final_top)
 
     @_gpu_guard
     def search_text_to_image(
         self,
         query_text: str,
-        config_id: str = "cfg_v5_09",
+        config_id: str = DEFAULT_T2I_CONFIG,
         top_k: int = 10
     ) -> Tuple[List[Dict[str, Any]], Dict[str, Any], float]:
         """
@@ -641,8 +766,8 @@ class AppSearchService:
         t0 = time.perf_counter()
 
         # cfg_v5_11 (DEV SET): khôi phục dấu trước khi encode (đúng mô tả docs bước 1) + parser v3
-        is_v11 = (config_id == "cfg_v5_11")
-        encode_text = restore_diacritics_for_query(query_text) if is_v11 else query_text
+        is_v11 = config_id in V11_FAMILY
+        encode_text = restore_diacritics_for_query_v3(query_text) if is_v11 else query_text
 
         # Rule 4: single preprocessing path
         inputs = self.preprocessor.preprocess_single_text(encode_text, device=self.device)
@@ -660,7 +785,7 @@ class AppSearchService:
         else:
             parsed = self.parser.parse(query_text)
 
-        if config_id in ("cfg_v5_10", "cfg_v5_11"):
+        if config_id in ("cfg_v5_10",) + V11_FAMILY:
             tax_match = match_query_taxonomy(query_text, parsed)
             t_dom = tax_match["domain"]
             t_grp = tax_match["group"]
@@ -680,6 +805,9 @@ class AppSearchService:
                 unrecognized_domain_warning=False,
                 inject_type=is_v11,
                 gender_scale=(3.0 if is_v11 else 1.0),  # DEV SET: giới tính nêu tường minh phải thắng thưởng màu
+                avoid_colours=parsed.get("neg_baseColour"),
+                avoid_genders=parsed.get("neg_gender"),
+                visual_colour=(config_id in VISUAL_COLOUR_CONFIGS),
             )
         else:
             results = self._execute_ranking(
@@ -738,7 +866,7 @@ class AppSearchService:
         self,
         product_id: str,
         modifier_text: str,
-        config_id: str = "cir_v1_05",
+        config_id: str = DEFAULT_CIR_CONFIG,
         top_k: int = 10,
         exclude_reference: bool = True,
     ) -> Tuple[List[Dict[str, Any]], Dict[str, Any], float]:
@@ -766,31 +894,31 @@ class AppSearchService:
             torch.cuda.synchronize()
         t0 = time.perf_counter()
 
-        mod_inputs = self.preprocessor.preprocess_single_text(modifier_text, device=self.device)
-        with torch.no_grad():
-            mod_txt_emb = self.model.encode_text(
-                input_ids=mod_inputs["input_ids"],
-                attention_mask=mod_inputs.get("attention_mask")
-            )
-            ref_vec = self.embeddings[cat_idx : cat_idx + 1]
-            ref_img_emb = torch.from_numpy(ref_vec).to(self.device)
-            if self.device == "cuda":
-                ref_img_emb = ref_img_emb.half()
-
-            if config_id == "cir_v1_07":
-                # combiner chưa huấn luyện hiệu quả: dùng vector ảnh tham chiếu + ràng buộc thuộc tính (DEV SET)
-                q_vec = ref_img_emb.float().cpu().numpy()
-            else:
+        ref_vec = self.embeddings[cat_idx : cat_idx + 1]
+        if config_id in V07_FAMILY:
+            # combiner chưa huấn luyện hiệu quả: dùng vector ảnh tham chiếu + ràng buộc thuộc tính (DEV SET);
+            # câu chỉnh sửa chỉ đi qua parser nên không cần chạy text encoder
+            q_vec = np.array(ref_vec, dtype=np.float32)
+        else:
+            mod_inputs = self.preprocessor.preprocess_single_text(modifier_text, device=self.device)
+            with torch.no_grad():
+                mod_txt_emb = self.model.encode_text(
+                    input_ids=mod_inputs["input_ids"],
+                    attention_mask=mod_inputs.get("attention_mask")
+                )
+                ref_img_emb = torch.from_numpy(ref_vec).to(self.device)
+                if self.device == "cuda":
+                    ref_img_emb = ref_img_emb.half()
                 cir_emb = self.model.cir_combiner(ref_img_emb, mod_txt_emb)
                 q_vec = cir_emb.float().cpu().numpy()
         q_vec = _check_query_vector(q_vec)
 
-        if config_id == "cir_v1_07":
+        if config_id in V07_FAMILY:
             parsed = self.parser_v3.parse(modifier_text)
         else:
             parsed = self.parser.parse(modifier_text) if config_id != "cir_v1_01" else {}
 
-        if config_id in ("cir_v1_06", "cir_v1_07"):
+        if config_id == "cir_v1_06" or config_id in V07_FAMILY:
             ref_meta = self.id_map[cat_idx]
             ref_d, ref_g, ref_t = get_taxonomy(ref_meta)
             ref_gen = ref_meta.get("gender")
@@ -807,14 +935,17 @@ class AppSearchService:
                 target_g = ref_g
                 target_t = ref_t
 
-            target_gen = parsed.get("gender") or ref_gen
+            neg_gens = parsed.get("neg_gender") or []
+            # giữ giới tính gốc khi modifier không nêu, trừ khi chính giới tính đó bị phủ định
+            target_gen = parsed.get("gender") or (ref_gen if ref_gen not in neg_gens else None)
             target_col = parsed.get("baseColour", [None])[0] if parsed.get("baseColour") else None
-            if config_id == "cir_v1_07" and target_col is None:
+            neg_cols = parsed.get("neg_baseColour") or []
+            if config_id in V07_FAMILY and target_col is None and ref_meta.get("baseColour") not in neg_cols:
                 target_col = ref_meta.get("baseColour")  # giữ màu gốc khi modifier không đổi màu
 
             results = self._execute_ranking_3tier(
                 query_vec=q_vec,
-                top_k=top_k + (1 if (exclude_reference or config_id == "cir_v1_07") else 0),
+                top_k=top_k + (1 if (exclude_reference or config_id in V07_FAMILY) else 0),
                 target_domain=target_d,
                 target_group=target_g,
                 target_type=target_t,
@@ -823,9 +954,13 @@ class AppSearchService:
                 domain_hard_filter=True,
                 unrecognized_domain_warning=False,
                 # cir_v1_07: khi modifier nêu giới tính tường minh, giới tính phải thắng màu gốc được giữ lại
-                gender_scale=(5.0 if (config_id == "cir_v1_07" and parsed.get("gender")) else 1.0),
-                inject_type=(config_id == "cir_v1_07"),
-                inject_attr_match=(config_id == "cir_v1_07"),
+                gender_scale=(5.0 if (config_id in V07_FAMILY and (parsed.get("gender") or parsed.get("neg_gender"))) else 1.0),
+                inject_type=(config_id in V07_FAMILY),
+                inject_attr_match=(config_id in V07_FAMILY),
+                avoid_colours=neg_cols,
+                avoid_genders=neg_gens,
+                visual_colour=(config_id in VISUAL_COLOUR_CONFIGS),
+                colour_priority=(COLOUR_PRIORITY_CONFIGS.get(config_id, 0.0) if parsed.get("baseColour") else 0.0),
             )
         else:
             results = self._execute_ranking(
@@ -835,7 +970,10 @@ class AppSearchService:
                 config_id=config_id
             )
 
-        if exclude_reference or config_id == "cir_v1_07":
+        if config_id in V07_FAMILY and parsed.get("baseColour"):
+            parsed = dict(parsed)
+            parsed["colour_supply"] = self._colour_supply(target_t, target_gen, target_col)
+        if exclude_reference or config_id in V07_FAMILY:
             results = [r for r in results if str(r.get("item_id", "")) != pid_clean][:top_k]
             for r_i, r in enumerate(results, start=1):
                 r["rank"] = r_i
@@ -848,11 +986,12 @@ class AppSearchService:
 
     def _predict_image_taxonomy(
         self, img_emb: torch.Tensor
-    ) -> Tuple[Optional[str], Optional[str], Optional[str], Optional[str], bool]:
+    ) -> Tuple[Optional[str], Optional[str], Optional[str], Optional[str], bool, Optional[str]]:
         """
         Infers taxonomy of an uploaded image via top-5 nearest neighbors in gallery.
         Runs in < 1 ms without external dependencies.
-        Returns: (domain, group, type, gender, is_confident)
+        Returns: (domain, group, type, gender, is_confident, colour)
+        colour: màu đa số của các láng giềng thuộc đúng (lĩnh vực, nhóm, loại) đã bầu.
         """
         q_vec = img_emb.float().cpu().numpy()
         scores, indices = self.hnsw.search(q_vec, top_k=5)
@@ -861,18 +1000,20 @@ class AppSearchService:
 
         min_top1 = FASHION_MIN_TOP1_COSINE_BY_GALLERY.get(self.index_dir.name, FASHION_MIN_TOP1_COSINE)
         if len(cand_scores) == 0 or cand_scores[0] < min_top1:
-            return (None, None, None, None, False)
+            return (None, None, None, None, False, None)
 
         tax_votes = []
         gen_votes = []
+        col_votes = []
         for idx in cand_indices:
             if idx >= 0:
                 meta = self.id_map[int(idx)]
                 tax_votes.append(get_taxonomy(meta))
                 gen_votes.append(meta.get("gender"))
+                col_votes.append(meta.get("baseColour"))
 
         if not tax_votes:
-            return (None, None, None, None, False)
+            return (None, None, None, None, False, None)
 
         # Bầu theo tầng: nhóm chỉ bầu trong lĩnh vực thắng, loại chỉ bầu trong nhóm thắng,
         # để (lĩnh vực, nhóm, loại) luôn nhất quán (vd. 3 phiếu Giày + 2 phiếu cùng một nhóm Túi
@@ -882,15 +1023,43 @@ class AppSearchService:
         top_typ = Counter([t[2] for t in tax_votes if t[0] == top_dom[0] and t[1] == top_grp[0]]).most_common(1)[0]
         top_gen = Counter([g for g in gen_votes if g]).most_common(1)[0][0] if any(gen_votes) else None
 
+        win = (top_dom[0], top_grp[0], top_typ[0])
+        cols = [c for t, c in zip(tax_votes, col_votes) if t == win and c]
+        top_col = Counter(cols).most_common(1)[0][0] if cols else None
+
         is_confident = (top_dom[1] >= 3)
-        return (top_dom[0], top_grp[0], top_typ[0], top_gen, is_confident)
+        return (top_dom[0], top_grp[0], top_typ[0], top_gen, is_confident, top_col)
+
+    def _colour_supply(self, t_type: Optional[str], gender: Optional[str], colour: Optional[str]) -> Optional[Dict[str, Any]]:
+        """Số sản phẩm trong gallery cùng loại, đúng giới (hoặc unisex), có nhãn màu `colour` — để báo khi kho thiếu."""
+        if not (t_type and colour):
+            return None
+        cnt = getattr(self, "_supply_counter", None)
+        if cnt is None:
+            cnt = Counter((get_taxonomy(m)[2], m.get("gender"), m.get("baseColour")) for m in self.id_map)
+            self._supply_counter = cnt
+        n = cnt[(t_type, gender, colour)] + (cnt[(t_type, "Unisex", colour)] if gender and gender != "Unisex" else 0)             if gender else sum(v for (t, _, c), v in cnt.items() if t == t_type and c == colour)
+        return {"type": t_type, "gender": gender, "colour": colour, "n_supply": int(n)}
+
+    def _infer_upload(self, img_emb: torch.Tensor) -> Dict[str, Any]:
+        """Như _predict_image_taxonomy, kèm số phiếu (trên 5 láng giềng) của nhóm thắng — chỉ để báo cho người dùng
+        khi ảnh mơ hồ (DEV crawl_v2: 5/5 phiếu đúng nhóm 87%, <= 4/5 chỉ 27-51%). Đã thử bỏ ràng buộc nhóm khi
+        <= 4/5 phiếu: trên 3.587 ảnh crawl, kết quả đúng ở nhóm truy vấn đó giảm (đổi màu 44% -> 22%) nên không dùng."""
+        d, g, t, gen, conf, col = self._predict_image_taxonomy(img_emb)
+        votes = 0
+        if d is not None:
+            q_vec = img_emb.float().detach().cpu().numpy()
+            _, indices = self.hnsw.search(q_vec, top_k=5)
+            votes = sum(1 for i in indices[0] if i >= 0 and get_taxonomy(self.id_map[int(i)])[:2] == (d, g))
+        return {"domain": d, "group": g, "type": t, "gender": gen, "is_confident": conf, "colour": col,
+                "group_votes": votes}
 
     @_gpu_guard
     def search_cir_upload(
         self,
         uploaded_image: Image.Image,
         modifier_text: str,
-        config_id: str = "cir_v1_05",
+        config_id: str = DEFAULT_CIR_CONFIG,
         top_k: int = 10,
         exclude_near_duplicates: bool = True,
     ) -> Tuple[List[Dict[str, Any]], Dict[str, Any], float]:
@@ -913,22 +1082,23 @@ class AppSearchService:
         pixel_values = self.preprocessor.preprocess_single_image(
             uploaded_image, device=self.device, half_precision=(self.device == "cuda")
         )
-        mod_inputs = self.preprocessor.preprocess_single_text(modifier_text, device=self.device)
 
         with torch.no_grad():
             ref_img_emb = self.model.encode_image(pixel_values)
-            mod_txt_emb = self.model.encode_text(
-                input_ids=mod_inputs["input_ids"],
-                attention_mask=mod_inputs.get("attention_mask")
-            )
-            if config_id == "cir_v1_07":
+            if config_id in V07_FAMILY:
+                # câu chỉnh sửa chỉ đi qua parser: không chạy text encoder
                 q_vec = ref_img_emb.float().cpu().numpy()
             else:
+                mod_inputs = self.preprocessor.preprocess_single_text(modifier_text, device=self.device)
+                mod_txt_emb = self.model.encode_text(
+                    input_ids=mod_inputs["input_ids"],
+                    attention_mask=mod_inputs.get("attention_mask")
+                )
                 cir_emb = self.model.cir_combiner(ref_img_emb, mod_txt_emb)
                 q_vec = cir_emb.float().cpu().numpy()
         q_vec = _check_query_vector(q_vec)
 
-        if config_id == "cir_v1_07":
+        if config_id in V07_FAMILY:
             parsed = self.parser_v3.parse(modifier_text)
         else:
             parsed = self.parser.parse(modifier_text) if config_id != "cir_v1_01" else {}
@@ -943,8 +1113,10 @@ class AppSearchService:
             near_dup_pos = set(np.flatnonzero(sims_all >= NEAR_DUPLICATE_COSINE).tolist())
         fetch_k = top_k + len(near_dup_pos)
 
-        if config_id in ("cir_v1_06", "cir_v1_07"):
-            inf_d, inf_g, inf_t, inf_gen, is_confident = self._predict_image_taxonomy(ref_img_emb)
+        if config_id == "cir_v1_06" or config_id in V07_FAMILY:
+            inf = self._infer_upload(ref_img_emb)
+            inf_d, inf_g, inf_t, inf_gen = inf["domain"], inf["group"], inf["type"], inf["gender"]
+            is_confident, inf_col = inf["is_confident"], inf["colour"]
 
             # Check if modifier requested a change of domain/type
             mod_tax = match_query_taxonomy(modifier_text, parsed)
@@ -968,8 +1140,23 @@ class AppSearchService:
                 hard_filter = False
                 unrec_warn = True
 
-            target_gen = parsed.get("gender") or inf_gen
+            neg_gens = parsed.get("neg_gender") or []
+            target_gen = parsed.get("gender") or (inf_gen if inf_gen not in neg_gens else None)
             target_col = parsed.get("baseColour", [None])[0] if parsed.get("baseColour") else None
+            neg_cols = parsed.get("neg_baseColour") or []
+            if config_id in V07_FAMILY and target_col is None and is_confident and inf_col not in neg_cols:
+                # Giữ màu của ảnh tải lên khi modifier không đổi màu (giống CIR Catalog giữ màu sản phẩm gốc);
+                # ảnh không nhận diện được thì không đoán màu.
+                target_col = inf_col
+            # thông tin cho giao diện: ảnh được hiểu là gì và ràng buộc nào được áp dụng
+            parsed = dict(parsed)
+            parsed["upload_inference"] = {
+                "domain": inf_d, "group": inf_g, "type": inf_t, "gender": inf_gen, "colour": inf_col,
+                "group_votes": inf["group_votes"],
+                "constraint": ("theo câu chỉnh sửa" if mod_tax["domain"] is not None else
+                               "chỉ lĩnh vực" if (target_d and not target_g) else
+                               "lĩnh vực, nhóm và loại" if target_d else "không"),
+            }
 
             results = self._execute_ranking_3tier(
                 query_vec=q_vec,
@@ -981,9 +1168,13 @@ class AppSearchService:
                 target_color=target_col,
                 domain_hard_filter=hard_filter,
                 unrecognized_domain_warning=unrec_warn,
-                gender_scale=(5.0 if (config_id == "cir_v1_07" and parsed.get("gender")) else 1.0),
-                inject_type=(config_id == "cir_v1_07"),
-                inject_attr_match=(config_id == "cir_v1_07"),
+                gender_scale=(5.0 if (config_id in V07_FAMILY and (parsed.get("gender") or parsed.get("neg_gender"))) else 1.0),
+                inject_type=(config_id in V07_FAMILY),
+                inject_attr_match=(config_id in V07_FAMILY),
+                avoid_colours=neg_cols,
+                avoid_genders=neg_gens,
+                visual_colour=(config_id in VISUAL_COLOUR_CONFIGS),
+                colour_priority=(COLOUR_PRIORITY_CONFIGS.get(config_id, 0.0) if parsed.get("baseColour") else 0.0),
             )
         else:
             results = self._execute_ranking(
@@ -993,6 +1184,9 @@ class AppSearchService:
                 config_id=config_id
             )
 
+        if config_id in V07_FAMILY and parsed.get("baseColour"):
+            parsed = dict(parsed)
+            parsed["colour_supply"] = self._colour_supply(target_t, target_gen, target_col)
         if near_dup_pos:
             results = [r for r in results if int(r["index_pos"]) not in near_dup_pos]
         results = results[:top_k]

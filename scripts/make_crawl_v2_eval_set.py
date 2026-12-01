@@ -10,11 +10,16 @@ CIR: ảnh tham chiếu trong gallery + câu đổi màu hoặc đổi giới t�
   (đổi giới tính giữ màu gốc, như eval/cir_eval_val.json); chỉ lấy cặp có >= 3 sản phẩm đích (trừ ảnh gốc).
 
 Chạy MỘT lần sau khi dựng gallery; không sinh lại sau khi đã chạy đánh giá.
+
+Bộ khác (cùng thuật toán): đặt EVAL_NAME=crawl_v2_dev | crawl_v2_test | crawl_v3 -> đọc index/<EVAL_NAME>_gallery,
+ghi eval/<EVAL_NAME>_*.json. Mặc định crawl_v2 (giữ nguyên hành vi cũ). Không ghi đè bộ đã có (trừ FORCE=1).
+Ảnh label_status != ok (nếu id_map có trường này) không được chọn làm truy vấn / ảnh tham chiếu / đích.
 """
 from __future__ import annotations
 
 import hashlib
 import json
+import os
 import random
 import sys
 from collections import Counter, defaultdict
@@ -26,10 +31,12 @@ sys.path.insert(0, str(ROOT))
 from app.i18n_vi import ARTICLE_VI, COLOR_VI, GENDER_VI  # noqa: E402
 from src.serve.parser_v1 import remove_diacritics  # noqa: E402
 
-GAL = ROOT / "index" / "crawl_v2_gallery" / "id_map.json"
-OUT_T2I = ROOT / "eval" / "crawl_v2_t2i_queries.json"
-OUT_CIR = ROOT / "eval" / "crawl_v2_cir_pairs.json"
-OUT_SHA = ROOT / "eval" / "crawl_v2_eval_set.sha256"
+NAME = os.environ.get("EVAL_NAME", "crawl_v2")
+PREFIX = {"crawl_v2": "cv2", "crawl_v2_dev": "cv2d", "crawl_v2_test": "cv2t", "crawl_v3": "cv3"}[NAME]
+GAL = ROOT / "index" / f"{NAME}_gallery" / "id_map.json"
+OUT_T2I = ROOT / "eval" / f"{NAME}_t2i_queries.json"
+OUT_CIR = ROOT / "eval" / f"{NAME}_cir_pairs.json"
+OUT_SHA = ROOT / "eval" / f"{NAME}_eval_set.sha256"
 
 N_TEMPLATE, N_TITLE, N_CIR = 150, 100, 120
 MAX_PER_TYPE = 10
@@ -46,8 +53,10 @@ def vi_col(c: str) -> str:
 
 
 def main() -> None:
+    if OUT_SHA.exists() and os.environ.get("FORCE") != "1":
+        raise SystemExit(f"{OUT_SHA.name} đã tồn tại (bộ truy vấn đã đóng băng) — không sinh lại.")
     rng = random.Random(42)
-    items = json.load(open(GAL, encoding="utf-8"))
+    items = [it for it in json.load(open(GAL, encoding="utf-8")) if it.get("label_status", "ok") == "ok"]
     for it in items:
         assert GENDER_VI.get(it["gender"]) or it["gender"] in GENDER_WORD, it["gender"]
 
@@ -81,7 +90,7 @@ def main() -> None:
             spec["gender"] = gen
         if use_col:
             spec["baseColour"] = [col]
-        t2i.append({"id": f"cv2_t{i:03d}", "kind": "template", "query": text, "has_diacritics": not unacc,
+        t2i.append({"id": f"{PREFIX}_t{i:03d}", "kind": "template", "query": text, "has_diacritics": not unacc,
                     "spec": spec})
 
     # ---------------- Text→Ảnh: title (tên sản phẩm thật)
@@ -98,7 +107,7 @@ def main() -> None:
         k += 1
         if by_type[t]:
             it = by_type[t].pop(rng.randrange(len(by_type[t])))
-            titles.append({"id": f"cv2_n{len(titles):03d}", "kind": "title", "query": it["productDisplayName"],
+            titles.append({"id": f"{PREFIX}_n{len(titles):03d}", "kind": "title", "query": it["productDisplayName"],
                            "has_diacritics": True, "spec": {"articleType": [it["articleType"]]},
                            "source_item": it["item_id"]})
     t2i += titles
@@ -136,12 +145,12 @@ def main() -> None:
         if rng.random() < 0.25:
             mod = remove_diacritics(mod)
         seen_tasks[changed] += 1
-        cir.append({"id": f"cv2_c{len(cir):03d}", "ref_product_id": ref["item_id"],
+        cir.append({"id": f"{PREFIX}_c{len(cir):03d}", "ref_product_id": ref["item_id"],
                     "ref_attrs": {"articleType": t, "gender": gen, "baseColour": col},
                     "changed_attr": changed, "modifier_vi": mod, "target_attrs": target,
                     "gt_product_ids": sorted(gt), "n_gt": len(gt)})
 
-    meta = {"source_gallery": "index/crawl_v2_gallery", "seed": 42,
+    meta = {"source_gallery": f"index/{NAME}_gallery", "seed": 42,
             "gallery_id_map_sha256": hashlib.sha256(GAL.read_bytes()).hexdigest()}
     json.dump({**meta, "queries": t2i}, open(OUT_T2I, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     json.dump({**meta, "pairs": cir}, open(OUT_CIR, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

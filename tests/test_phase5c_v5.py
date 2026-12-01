@@ -68,6 +68,11 @@ def test_template_cache_v5_equivalence_and_fallback():
     src_dir = PROJECT_ROOT / "index/template_cache_v5"
     if not (src_dir / "manifest.json").exists():
         pytest.skip("index/template_cache_v5 chưa được dựng")
+    import yaml
+    cfg_hash = yaml.safe_load((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"))["checkpoint"]["checkpoint_hash"]
+    for d in (src_dir, PROJECT_ROOT / "index/val_gallery"):
+        if json.loads((d / "manifest.json").read_text(encoding="utf-8")).get("checkpoint_hash") != cfg_hash:
+            pytest.skip(f"{d.name} là chỉ mục nghiên cứu Pha 5c dựng bằng checkpoint cũ; app không dùng")
 
     cache = TemplateCacheV5.load(src_dir)
     engine = ECommerceSearchEngine(index_dir="index/val_gallery", use_mean_centering=False)

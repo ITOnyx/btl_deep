@@ -48,10 +48,61 @@ def test_deterministic_merger():
     core_caption = "Bức ảnh chụp một chiếc áo sơ mi nam màu trắng dài tay cổ bẻ thanh lịch."
     res = merge_caption_v1(core_caption=core_caption, metadata=metadata, aux_caption="")
     
-    assert res["version"] == "merge_v1"
+    assert res["version"] == "merge_v1.1"
     assert res["prefix"].lower().startswith("áo sơ mi nam màu trắng")
     assert res["token_len"] <= 128
     assert res["caption"].lower().startswith("áo sơ mi nam màu trắng")
+
+
+LONG_AUX = (
+    "Ảnh hiển thị một chiếc áo khoác ngoài màu trắng tinh khiết. Đây là một chiếc áo khoác ngoài nữ, "
+    "có kiểu dáng đơn giản, lịch sự. Màu sắc chủ đạo là trắng, tạo cảm giác thanh lịch, nhẹ nhàng; "
+    "chất liệu vải dày dặn, đường may tỉ mỉ, cổ áo bẻ, tay áo dài, có túi hai bên hông tiện dụng. "
+) * 3
+
+
+def test_merger_truncation_keeps_text_intact():
+    """Caption quá 128 token: cắt theo ranh giới từ, không vỡ ký tự UTF-8, giữ dấu câu, chữ hoa và tiền tố."""
+    from src.caption.merger import get_siglip_tokenizer
+    meta = {"articleType_vi": "áo blazer", "gender_vi": "nữ", "baseColour_vi": "be"}
+    res = merge_caption_v1(core_caption="", metadata=meta, aux_caption=LONG_AUX, max_tokens=128)
+    cap = res["caption"]
+    tok = get_siglip_tokenizer()
+    assert res["token_len"] == len(tok.encode(cap, add_special_tokens=True)) <= 128
+    assert "�" not in cap
+    assert cap.startswith("Áo blazer nữ màu be. ")  # chữ hoa + dấu chấm của tiền tố còn nguyên
+    assert cap.endswith((".", "!", "?"))
+    # mọi từ trong caption là từ có thật trong chuỗi gốc (không có từ bị cắt dở)
+    src_words = set(("Áo blazer nữ màu be. " + LONG_AUX).replace(".", " ").replace(",", " ").split())
+    assert all(w.strip(".,;") in src_words for w in cap.split())
+    assert res["token_len"] >= 100  # không cắt hụt quá nhiều
+
+
+def test_merger_missing_metadata_not_printed_as_nan():
+    """Màu / loại / giới thiếu (NaN, None, 'nan') không được in ra 'nan' trong caption."""
+    aux = "Ảnh chụp một người đàn ông mặc quần jeans màu xanh."
+    for missing in (float("nan"), None, "nan", "None"):
+        res = merge_caption_v1("", {"articleType_vi": "quần jean", "gender_vi": "nam", "baseColour_vi": missing}, aux)
+        assert "nan" not in res["caption"].lower().split() and "none" not in res["caption"].lower()
+        assert res["caption"].startswith("Quần jean nam.")
+    res = merge_caption_v1("", {"articleType_vi": float("nan"), "gender_vi": None, "baseColour_vi": "đen"}, aux)
+    assert res["caption"].startswith("Trang phục unisex màu đen.")
+    # chuỗi rỗng vẫn giữ là rỗng (dùng khi cố ý bỏ tiền tố metadata)
+    res = merge_caption_v1("", {"articleType_vi": "", "gender_vi": "", "baseColour_vi": ""}, aux)
+    assert not res["caption"].lower().startswith("trang phục")
+
+
+def test_truncate_to_token_budget_short_text_unchanged():
+    from src.caption.merger import get_siglip_tokenizer, truncate_to_token_budget
+    tok = get_siglip_tokenizer()
+    s = "Áo thun nam màu đen, cổ tròn."
+    assert truncate_to_token_budget(s, tok, 128) == s
+    out = truncate_to_token_budget("một hai ba bốn năm sáu bảy tám chín mười, mười một", tok, 8)
+    assert len(tok.encode(out, add_special_tokens=True)) <= 8 and out.endswith(".") and "," not in out[-2:]
+    # một "từ" dài hơn cả ngân sách: không được trả về chuỗi rỗng
+    long_word = "a" * 2000
+    out = truncate_to_token_budget(long_word, tok, 128)
+    assert out and long_word.startswith(out) and len(tok.encode(out, add_special_tokens=True)) <= 128
 
 
 def test_pilot_sample_integrity_and_zero_test_leak():

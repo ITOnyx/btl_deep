@@ -95,7 +95,10 @@ def search_service():
 def test_system_metadata(search_service):
     """Verifies metadata dictionary structure for sidebar."""
     meta = search_service.get_system_metadata()
-    assert meta["checkpoint_hash"] == "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d"
+    import yaml
+    cfg = yaml.safe_load(Path("config.yaml").read_text(encoding="utf-8"))
+    assert meta["checkpoint_hash"] == cfg["checkpoint"]["checkpoint_hash"]
+    assert len(meta["checkpoint_hash"]) == 64
     assert meta["total_items"] == 1290
     assert meta["seed"] == 42
 

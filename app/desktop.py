@@ -48,9 +48,14 @@ def _message_box(text: str, title: str = APP_TITLE, error: bool = True) -> None:
 
 
 def _single_instance_lock():
-    """Mutex có tên: phiên thứ hai sẽ thấy ERROR_ALREADY_EXISTS (183) và thoát."""
-    handle = ctypes.windll.kernel32.CreateMutexW(None, False, f"Local\\{APP_ID}")
-    if ctypes.windll.kernel32.GetLastError() == 183:
+    """Mutex có tên: phiên thứ hai sẽ thấy ERROR_ALREADY_EXISTS (183) và thoát.
+    Dùng use_last_error để đọc đúng mã lỗi của chính lệnh CreateMutexW: ctypes.windll.kernel32.GetLastError()
+    có thể đọc phải mã lỗi đã bị Python ghi đè, khiến phiên thứ hai không bị chặn và nạp thêm một bản mô hình."""
+    kernel32 = ctypes.WinDLL("kernel32", use_last_error=True)
+    handle = kernel32.CreateMutexW(None, False, f"Local\\{APP_ID}")
+    if ctypes.get_last_error() == 183:
+        if handle:
+            kernel32.CloseHandle(handle)
         return None
     return handle
 
@@ -72,10 +77,13 @@ def _start_server(port: int) -> tuple[subprocess.Popen, Path]:
     ]
     env = dict(os.environ, PYTHONIOENCODING="utf-8")
     log.info("Khởi động server: %s", " ".join(cmd))
-    proc = subprocess.Popen(
-        cmd, cwd=str(ROOT), stdout=out, stderr=subprocess.STDOUT, env=env,
-        creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
-    )
+    try:
+        proc = subprocess.Popen(
+            cmd, cwd=str(ROOT), stdout=out, stderr=subprocess.STDOUT, env=env,
+            creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+        )
+    finally:
+        out.close()  # tiến trình con đã giữ handle riêng của tệp log; đóng bản của tiến trình cha
     return proc, server_log
 
 

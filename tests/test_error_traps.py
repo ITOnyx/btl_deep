@@ -207,3 +207,15 @@ def test_load_sample_image_handles_missing_and_corrupt(tmp_path):
     bad = tmp_path / "bad.jpg"
     bad.write_bytes(b"not an image")
     assert load_sample_image(bad) is None
+
+
+def test_defaults_are_best_configs():
+    import inspect
+    from app.engine_service import DEFAULT_CIR_CONFIG, DEFAULT_T2I_CONFIG, CIR_CONFIGS, T2I_CONFIGS
+
+    assert DEFAULT_T2I_CONFIG == "cfg_v5_11" and DEFAULT_T2I_CONFIG in T2I_CONFIGS
+    assert DEFAULT_CIR_CONFIG == "cir_v1_08" and DEFAULT_CIR_CONFIG in CIR_CONFIGS
+    for fn, want in ((AppSearchService.search_text_to_image, DEFAULT_T2I_CONFIG),
+                     (AppSearchService.search_cir_catalog, DEFAULT_CIR_CONFIG),
+                     (AppSearchService.search_cir_upload, DEFAULT_CIR_CONFIG)):
+        assert inspect.signature(fn).parameters["config_id"].default == want

@@ -7,15 +7,20 @@ from __future__ import annotations
 from typing import Any, Dict
 import streamlit as st
 
+from app.engine_service import DEFAULT_CIR_CONFIG, DEFAULT_T2I_CONFIG
+
 
 def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
     with st.sidebar:
         st.markdown('<div class="sidebar-title">Cài đặt</div>', unsafe_allow_html=True)
 
         # 1. Gallery Selection
-        gallery_options = {
-            "test_gallery": "test_gallery",
+        gallery_options = {  # phần tử đầu là mặc định, khớp DEFAULT_GALLERY trong app/main.py
+            "reference_plus_crawl_v4_s100k_gallery": "kho lớn: mọi nguồn trừ crawl_v3, chỉ ảnh đủ nhãn",
             "reference_gallery": "reference_gallery",
+            "test_gallery": "test_gallery",
+            "reference_plus_crawl_gallery": "kho gộp (Myntra + thương hiệu Việt Nam)",
+            "reference_plus_crawl_v4_gallery": "kho gộp + màu bổ sung (crawl_v4)",
         }
         selected_gallery = st.selectbox(
             "Bộ sưu tập",
@@ -25,54 +30,24 @@ def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
             key="sidebar_gallery",
             help=(
                 "test_gallery: 1,290 sản phẩm test split dùng để đánh giá chuẩn.\n"
-                "reference_gallery: 38,646 sản phẩm catalog lớn (ước lượng lạc quan do chứa ảnh train)."
+                "reference_gallery: 38,646 sản phẩm catalog lớn (ước lượng lạc quan do chứa ảnh train).\n"
+                "kho gộp: reference_gallery + ảnh crawl từ các thương hiệu Việt Nam (~48.700 sản phẩm), dùng để demo.\n"
+                "kho lớn (mặc định): kho gộp + crawl_v4 + Shopping100k, chỉ ảnh đủ loại/màu/giới (~110.700 sản phẩm), dùng để demo."
             ),
         )
 
-        # 2. Text to Image Configurations
-        t2i_configs = {
-            "cfg_v5_11": "cfg_v5_11",
-            "cfg_v5_10": "cfg_v5_10",
-            "cfg_v5_09": "cfg_v5_09",
-            "cfg_v5_01": "cfg_v5_01",
-            "model_only": "model_only",
-        }
-        selected_t2i_cfg = st.selectbox(
-            "Cấu hình Text - Ảnh",
-            options=list(t2i_configs.keys()),
-            format_func=lambda k: t2i_configs[k],
-            index=0,
-            help=(
-                "cfg_v5_11 (mặc định, DEV SET): cfg_v5_10 + khôi phục dấu trước khi encode + parser v3; "
-                "xử lý tốt truy vấn không dấu (chưa chạy trên held-out).\n"
-                "cfg_v5_10: Phân loại 3 tầng + Chặn lệch lĩnh vực sản phẩm (có số liệu held-out; "
-                "kém với truy vấn không dấu).\n"
-                "cfg_v5_09: Cấu hình baseline Pha 5c (gamma 1.0, tier_soft bonus).\n"
-                "cfg_v5_01: Cấu hình an toàn baseline (gamma 1.5).\n"
-                "model_only: Cosine thô của mô hình SigLIP, không dùng parser."
-            ),
-        )
-
-        # 3. CIR Configurations
-        cir_configs = {
-            "cir_v1_07": "cir_v1_07",
-            "cir_v1_06": "cir_v1_06",
-            "cir_v1_05": "cir_v1_05",
-            "cir_v1_01": "cir_v1_01",
-        }
-        selected_cir_cfg = st.selectbox(
-            "Cấu hình CIR",
-            options=list(cir_configs.keys()),
-            format_func=lambda k: cir_configs[k],
-            index=0,
-            help=(
-                "cir_v1_07 (mặc định, DEV SET): dùng vector ảnh tham chiếu (không qua combiner) + giữ loại/màu/giới tính, "
-                "đổi theo modifier; xử lý tốt đổi giới tính và câu không dấu (chưa chạy trên held-out).\n"
-                "cir_v1_06: Phân loại 3 tầng + Giữ nguyên lĩnh vực/loại ảnh tham chiếu (có số liệu held-out; "
-                "kém khi đổi giới tính).\n"
-                "cir_v1_05: Cấu hình baseline Pha 5c (bộ nối F.2 + C3 soft attribute bonus).\n"
-                "cir_v1_01: Bộ nối fused combiner thuần tiếng Anh."
-            ),
+        # 2-3. Cấu hình: giao diện chỉ dùng cấu hình tốt nhất.
+        # Các cấu hình cũ (T2I_CONFIGS, CIR_CONFIGS) vẫn còn trong engine_service để script đánh giá tái lập số liệu.
+        selected_t2i_cfg = DEFAULT_T2I_CONFIG
+        selected_cir_cfg = DEFAULT_CIR_CONFIG
+        st.markdown(
+            f"""
+            <div class="system-info-box">
+                <div>Cấu hình Text - Ảnh: {selected_t2i_cfg}</div>
+                <div>Cấu hình CIR: {selected_cir_cfg}</div>
+            </div>
+            """,
+            unsafe_allow_html=True,
         )
 
         # 4. Top-K Slider

@@ -158,7 +158,7 @@ def run_batch_captioning(
             row["caption_model"] = f"{CORE_MODEL_ID} + {AUX_MODEL_ID}"
             row["model_revision"] = f"{CORE_REVISION} + {AUX_REVISION}"
             row["seed"] = SEED
-            row["combination_method"] = "merge_v1"
+            row["combination_method"] = m_res["version"]
             row["gen_params"] = json.dumps({"max_new_tokens": 96, "do_sample": False, "num_beams": 1, "quantization": quantization})
             
             # Configurations A, B, C outputs

@@ -30,7 +30,8 @@ def test_span_compatible_never_relaxes_colour():
     ("áo đỏ ngủ", []),
     ("quần đỏ lót", []),
     ("đồ đỏ bơi", []),
-    ("áo chống nắng vì da nhạy cảm", ["Tshirts"]),
+    # không thành Wallets ("vì da" không nới khi đã có "áo"); trước đây ra Tshirts chỉ vì khớp mờ đọc nhầm "chống" thành "phông"
+    ("áo chống nắng vì da nhạy cảm", []),
     ("áo đẹp tông trắng", []),
     ("quần đẹp tông xám", []),
     ("giày đẹp kẹp", []),

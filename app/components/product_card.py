@@ -67,9 +67,11 @@ def render_result_card(item: Dict[str, Any]) -> None:
     color_raw = str(item.get("baseColour", "N/A"))
     gender_raw = str(item.get("gender", "N/A"))
 
-    cat_vi = translate_article_type(cat_raw) if cat_raw != "N/A" else "Không xác định"
-    color_vi = translate_color(color_raw) if color_raw != "N/A" else "Không xác định"
-    gender_vi = translate_gender(gender_raw) if gender_raw != "N/A" else "Không xác định"
+    # Thiếu nhãn ('N/A', chuỗi rỗng như 2.900 sản phẩm crawl không có màu) -> "Không xác định", không để trống
+    _missing = ("N/A", "", "None")
+    cat_vi = translate_article_type(cat_raw) if cat_raw.strip() not in _missing else "Không xác định"
+    color_vi = translate_color(color_raw) if color_raw.strip() not in _missing else "Không xác định"
+    gender_vi = translate_gender(gender_raw) if gender_raw.strip() not in _missing else "Không xác định"
 
     # Taxonomy 3-tier fields
     domain_val = item.get("domain")
@@ -123,6 +125,8 @@ def render_result_card(item: Dict[str, Any]) -> None:
             detail_lines.append(f'<div>Thưởng giữ loại: <code>{_num(tax_b):+.4f}</code></div>')
             detail_lines.append(f'<div>Phạt lệch nhóm: <code>{-_num(tax_p):+.4f}</code></div>')
             detail_lines.append(f'<div>Thưởng màu mới: <code>{_num(col_b):+.4f}</code></div>')
+            if item.get("gender_bonus") is not None:  # để các dòng chi tiết cộng lại đúng bằng điểm tổng
+                detail_lines.append(f'<div>Thưởng/phạt giới tính: <code>{_num(item.get("gender_bonus")):+.4f}</code></div>')
             if constraint_str:
                 detail_lines.append(f'<div>Ràng buộc: <b>{_e(constraint_str)}</b></div>')
         else:

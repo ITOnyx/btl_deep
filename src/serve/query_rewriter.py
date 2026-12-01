@@ -84,6 +84,38 @@ def restore_diacritics_for_query(query: str) -> str:
     return out
 
 
+_RESTORATION_PATTERNS_V3: Optional[List[Tuple[re.Pattern, str, int]]] = None
+
+
+def restore_diacritics_for_query_v3(query: str) -> str:
+    """Như restore_diacritics_for_query nhưng thêm từ vựng loại sản phẩm của parser v3
+    ('dep lao' -> 'dép lào', 'quan lot' -> 'quần lót'), dùng cho cfg_v5_11.
+    Bảng v2 giữ nguyên để các cấu hình cũ tái lập đúng số liệu."""
+    global _RESTORATION_PATTERNS_V3
+    if _RESTORATION_PATTERNS_V3 is None:
+        from src.serve.parser_v3 import build_lexicon  # import muộn: tránh vòng import
+        have = {p.pattern for p, _, _ in _RESTORATION_PATTERNS}
+        extra = []
+        for kws in build_lexicon().values():
+            for kw in kws:
+                kw_low = re.sub(r"\s+", " ", kw.lower()).strip()
+                kw_norm = remove_diacritics(kw_low)
+                pat = rf"(?<!\w){re.escape(kw_norm)}(?!\w)"
+                if kw_norm != kw_low and pat not in have:
+                    have.add(pat)
+                    extra.append((re.compile(pat), kw_low, len(kw_norm)))
+        _RESTORATION_PATTERNS_V3 = sorted(_RESTORATION_PATTERNS + extra, key=lambda x: x[2], reverse=True)
+    text = re.sub(r"\s+", " ", (query or "").strip())
+    if not text:
+        return ""
+    if remove_diacritics(text) != text.lower():
+        return text
+    out = text.lower()
+    for pat, replacement, _ in _RESTORATION_PATTERNS_V3:
+        out = pat.sub(replacement, out)
+    return out
+
+
 def dual_encode_texts(engine, queries: List[str]) -> np.ndarray:
     """
     Mã hóa kép: trung bình L2-normalized giữa câu gốc và câu đã khôi phục dấu.

@@ -13,7 +13,22 @@ os.environ.pop("SSL_CERT_FILE", None)
 
 from transformers import AutoTokenizer
 
-MERGE_VERSION = "merge_v1"
+# merge_v1.1 (so với merge_v1):
+#   - cắt theo ranh giới từ trên chuỗi gốc (merge_v1 cắt token rồi decode, làm vỡ ký tự UTF-8);
+#   - metadata thiếu (None / NaN / "nan" / "none") dùng giá trị mặc định thay vì in ra "màu nan".
+# Chỉ mục index/*_text_v5 (Pha 5c) dựng từ caption merge_v1 và được giữ nguyên.
+MERGE_VERSION = "merge_v1.1"
+
+_MISSING = {"nan", "none", "null"}
+
+
+def _meta_value(metadata: dict, key: str, default: str) -> str:
+    """Giá trị metadata đã chuẩn hóa. Thiếu khóa / None / NaN / 'nan' -> default; chuỗi rỗng giữ là rỗng."""
+    v = metadata.get(key, default)
+    if v is None or (isinstance(v, float) and v != v):
+        return default
+    s = str(v).strip().lower()
+    return default if s in _MISSING else s
 
 # Shared tokenizer cache
 _SIGLIP_TOKENIZER = None
@@ -64,6 +79,56 @@ def detect_and_resolve_conflicts(text: str, expected_gender_vi: str, expected_co
     return cleaned, conflicts
 
 
+_TRAILING_JUNK = " ,;:-–—(\"'"
+
+
+def _n_tokens(tokenizer, text: str) -> int:
+    return len(tokenizer.encode(text, add_special_tokens=True))
+
+
+def truncate_to_token_budget(text: str, tokenizer, max_tokens: int, min_keep_ratio: float = 0.85) -> str:
+    """Cắt `text` cho vừa `max_tokens` token SigLIP mà vẫn giữ nguyên chữ gốc.
+
+    Bản merge_v1 cũ cắt mảng token rồi decode lại, nên câu mất dấu câu / chữ hoa và hay vỡ giữa
+    một ký tự UTF-8 tiếng Việt (để lại '�'). Ở đây chỉ cắt trên chuỗi gốc:
+    1. Lấy số từ (tách theo khoảng trắng) lớn nhất còn vừa ngân sách (tìm nhị phân).
+    2. Nếu có dấu kết câu ('.', '!', '?') ở sau `min_keep_ratio` độ dài đoạn giữ lại thì cắt ở đó.
+       Nếu không, bỏ dấu phẩy/gạch thừa ở cuối và thêm '.' (bỏ thêm từ nếu dấu chấm làm vượt ngân sách).
+    """
+    if _n_tokens(tokenizer, text) <= max_tokens:
+        return text
+    words = text.split()
+    lo, hi = 0, len(words)
+    while lo < hi:  # số từ lớn nhất k sao cho k từ đầu vừa ngân sách
+        mid = (lo + hi + 1) // 2
+        if _n_tokens(tokenizer, " ".join(words[:mid])) <= max_tokens:
+            lo = mid
+        else:
+            hi = mid - 1
+    while lo > 0:
+        cut = " ".join(words[:lo])
+        end = max(cut.rfind(". "), cut.rfind("! "), cut.rfind("? "))
+        if cut[-1:] in ".!?":
+            end = len(cut) - 1
+        if end >= 0 and end + 1 >= min_keep_ratio * len(cut):
+            cand = cut[:end + 1]
+        else:
+            cand = cut.rstrip(_TRAILING_JUNK)
+            cand = (cand + ".") if cand and cand[-1] not in ".!?" else cand
+        if cand and _n_tokens(tokenizer, cand) <= max_tokens:
+            return cand
+        lo -= 1
+    # Từ đầu tiên đã vượt ngân sách (chuỗi không có khoảng trắng): cắt theo ký tự, vẫn trên chuỗi gốc
+    lo, hi = 0, len(text)
+    while lo < hi:
+        mid = (lo + hi + 1) // 2
+        if _n_tokens(tokenizer, text[:mid]) <= max_tokens:
+            lo = mid
+        else:
+            hi = mid - 1
+    return text[:lo].rstrip()
+
+
 def merge_caption_v1(
     core_caption: str,
     metadata: dict,
@@ -77,9 +142,9 @@ def merge_caption_v1(
     3. Integration of visual details from core InternVL2-2B and auxiliary Vintern
     4. Truncation control ensuring <= 128 tokens
     """
-    art_type = str(metadata.get("articleType_vi", "trang phục")).strip().lower()
-    gender = str(metadata.get("gender_vi", "unisex")).strip().lower()
-    colour = str(metadata.get("baseColour_vi", "")).strip().lower()
+    art_type = _meta_value(metadata, "articleType_vi", "trang phục")
+    gender = _meta_value(metadata, "gender_vi", "unisex")
+    colour = _meta_value(metadata, "baseColour_vi", "")
 
     # Anchor prefix (Discriminative first rule)
     if colour:
@@ -119,22 +184,10 @@ def merge_caption_v1(
     merged_text = re.sub(r"\s+", " ", merged_text).strip()
     merged_text = re.sub(r"\.\s*\.", ".", merged_text)
 
-    # Measure exact token length with SigLIP tokenizer
+    # Measure exact token length with SigLIP tokenizer; truncate on word boundaries if too long
     tokenizer = get_siglip_tokenizer()
-    tokens = tokenizer.encode(merged_text, add_special_tokens=True)
-    token_len = len(tokens)
-
-    # Truncate strictly if exceeding max_tokens while preserving the prefix
-    if token_len > max_tokens:
-        tokens = tokens[:max_tokens - 1]
-        merged_text = tokenizer.decode(tokens, skip_special_tokens=True).strip()
-        tokens = tokenizer.encode(merged_text, add_special_tokens=True)
-        token_len = len(tokens)
-        while token_len > max_tokens and len(tokens) > 1:
-            tokens = tokens[:-1]
-            merged_text = tokenizer.decode(tokens, skip_special_tokens=True).strip()
-            tokens = tokenizer.encode(merged_text, add_special_tokens=True)
-            token_len = len(tokens)
+    merged_text = truncate_to_token_budget(merged_text, tokenizer, max_tokens)
+    token_len = _n_tokens(tokenizer, merged_text)
 
     return {
         "caption": merged_text,

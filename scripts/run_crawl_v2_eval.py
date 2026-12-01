@@ -31,14 +31,18 @@ from app.engine_service import CIR_CONFIGS, T2I_CONFIGS, AppSearchService  # noq
 from src.eval.metrics import bootstrap_ci_diff, compute_average_precision, is_item_relevant, load_gender_gt_policy  # noqa: E402
 from src.serve.taxonomy import get_taxonomy  # noqa: E402
 
+# EVAL_NAME: crawl_v2 (mặc định) | crawl_v2_dev | crawl_v2_test | crawl_v3 -> index/<EVAL_NAME>_gallery, eval/<EVAL_NAME>_*
 # RUN_TAG: thư mục con cho các lần chạy lại sau sửa lỗi (lần chạy đóng băng ghi ở thư mục gốc)
-OUT = ROOT / "reports" / "crawl_v2_eval" / os.environ.get("RUN_TAG", "")
-T2I_FILE = ROOT / "eval" / "crawl_v2_t2i_queries.json"
-CIR_FILE = ROOT / "eval" / "crawl_v2_cir_pairs.json"
-SHA_FILE = ROOT / "eval" / "crawl_v2_eval_set.sha256"
+NAME = os.environ.get("EVAL_NAME", "crawl_v2")
+OUT = ROOT / "reports" / f"{NAME}_eval" / os.environ.get("RUN_TAG", "")
+T2I_FILE = ROOT / "eval" / f"{NAME}_t2i_queries.json"
+CIR_FILE = ROOT / "eval" / f"{NAME}_cir_pairs.json"
+SHA_FILE = ROOT / "eval" / f"{NAME}_eval_set.sha256"
+# Tập test chính thức: chỉ được chạy MỘT lần (không cho chạy lại, kể cả với RUN_TAG khác).
+RUN_ONCE = {"crawl_v3"}
 K = 10
-T2I_ORDER = ["model_only", "cfg_v5_01", "cfg_v5_09", "cfg_v5_10", "cfg_v5_11"]
-CIR_ORDER = ["cir_v1_01", "cir_v1_05", "cir_v1_06", "cir_v1_07"]
+T2I_ORDER = ["model_only", "cfg_v5_01", "cfg_v5_09", "cfg_v5_10", "cfg_v5_11", "cfg_v5_12"]
+CIR_ORDER = ["cir_v1_01", "cir_v1_05", "cir_v1_06", "cir_v1_07", "cir_v1_08"]
 T2I_BASE, CIR_BASE = "cfg_v5_09", "cir_v1_05"
 
 
@@ -78,11 +82,15 @@ def agg(rows):
 
 def main() -> None:
     verify_frozen()
+    if NAME in RUN_ONCE:
+        done = list((ROOT / "reports" / f"{NAME}_eval").rglob("summary.json"))
+        if done:
+            raise SystemExit(f"{NAME} là tập test chính thức và đã chạy ({done[0]}) — không chạy lại.")
     t2i = json.load(open(T2I_FILE, encoding="utf-8"))["queries"]
     cir = json.load(open(CIR_FILE, encoding="utf-8"))["pairs"]
     policy = load_gender_gt_policy(ROOT / "eval" / "gender_gt_policy.json")
     strict = set(policy["policies"]["hybrid"].get("strict_categories", []))
-    svc = AppSearchService(index_dir="index/crawl_v2_gallery")
+    svc = AppSearchService(index_dir=f"index/{NAME}_gallery")
     assert set(T2I_ORDER) == set(T2I_CONFIGS) and set(CIR_ORDER) == set(CIR_CONFIGS)
     for _ in range(5):
         svc.search_text_to_image("áo thun nam", "cfg_v5_09", K)
@@ -116,7 +124,7 @@ def main() -> None:
                              ";".join(f"{r['articleType']}/{r['gender']}/{r['baseColour']}" for r in res[:3])])
         print("cir", cfg, agg(list(per[("cir", cfg)].values())), flush=True)
 
-    summary = {"gallery": "crawl_v2_gallery", "n_gallery": len(svc.id_map), "k": K,
+    summary = {"gallery": f"{NAME}_gallery", "n_gallery": len(svc.id_map), "k": K,
                "eval_set_sha256": SHA_FILE.read_text(encoding="utf-8"), "configs": {}, "vs_baseline": {}}
     for (stream, cfg), d in per.items():
         rows = list(d.values())
