@@ -17,8 +17,8 @@ targets:
 # ---------------------------------------------------------------- Đường dẫn
 paths:
   kaggle_dir: "data/fashion-dataset"
-  checkpoint_dir: "data/checkpoints_siglip-vit"
-  checkpoint_file: "data/checkpoints_siglip-vit/best_model.pt"   # chỉ đọc
+  checkpoint_dir: "data/checkpoints_siglip-vit-2"
+  checkpoint_file: "data/checkpoints_siglip-vit-2/best_model.pt"   # chỉ đọc
   train_code: "notebooks/siglip_vietnamese_ecommerce_colab_ver2.ipynb"  # chỉ đọc, để lấy preprocessing
   old_images: "data/images"
   crawled_images: "data/images_crawled/new/images"
@@ -35,7 +35,7 @@ paths:
 # ---------------------------------------------------------------- Quyền ghi (Luật 2, 3)
 safety:
   allowed_write: ["src/", "app/", "reports/", "eval/", "index/", "data/catalog/", "data/_quarantine/", "scripts/", "config.yaml", "README_run.md"]
-  read_only: ["notebooks/", "docs/", "data/checkpoints_siglip-vit/"]
+  read_only: ["notebooks/", "docs/", "data/checkpoints_siglip-vit/", "data/checkpoints_siglip-vit-2/"]
   never_overwrite_existing: ["index_v*/", "data/catalog/catalog.parquet"]
   permanent_delete: false                  # chỉ chuyển vào quarantine + ghi log
   hash_guard: true                         # Luật 6: so checkpoint_hash với manifest.json trước khi nạp
@@ -46,7 +46,7 @@ checkpoint:
   format: "pt_state_dict"
   model_name: "google/siglip-so400m-patch14-224"
   text_language_in_training: "vi"
-  checkpoint_hash: "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d"
+  checkpoint_hash: "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111"  # vit-ver2 (merged_dataset, Colab A100); bản cũ e2f82fee... ở config.yaml.bak_vit1
   embedding_dim: 1152
   l2_normalize: true
   max_text_length: 128
@@ -194,7 +194,16 @@ scope:
 eval:
   seed: 42
   topk: [1, 5, 10]
-  official_gallery: "test_split"           # chỉ tiêu chính thức chỉ đối chiếu trên gallery test split
+  official_gallery: "test_split"           # TRONG MIỀN: gallery test split (Myntra chưa thấy khi train)
+  # Vai trò các tập (cập nhật 2026-11-26):
+  #   - official_test_out_of_domain: crawl_v3 — crawl mới, chưa ai xem kết quả; khóa SHA-256, chạy MỘT lần.
+  #   - dev_set: crawl_v2_dev (30% crawl_v2 theo mẫu sản phẩm) — mô hình CHƯA thấy khi train; dùng để chỉnh
+  #     tham số suy luận và báo cáo "val" thay cho eval/val_split.json (val cũ lấy từ phần train nên mô hình đã thấy).
+  #   - crawl_v2_test (70% còn lại): tham khảo phụ; crawl_v2 từng được xem kết quả khi sửa code nên có thể lạc quan.
+  official_test_out_of_domain: "crawl_v3"
+  dev_set: "crawl_v2_dev"
+  reference_test_out_of_domain: "crawl_v2_test"
+  legacy_val_split_note: "eval/val_split.json lấy từ phần train (mô hình đã thấy) — chỉ dùng so sánh tương đối, không báo cáo như val."
   reference_gallery: "full"                # chứa ảnh train => ghi nhãn "ước lượng lạc quan (tham khảo)"
   report_separately: ["model_only", "system"]   # Model thuần vs Hệ thống (parser, lexicon, soft bonus)
   report_caption_configs_separately: ["internvl2_only", "internvl2_plus_auxiliary"]  # Luật 5: tách riêng baseline và kết hợp bổ trợ
@@ -339,3 +348,98 @@ crawl_v2:
       rabity: 850
       mia: 220
       leonardo: 180
+
+# ---------------------------------------------------------------- Crawl v3 (TẬP TEST CHÍNH THỨC ngoài miền, crawl mới)
+# Chỉ lấy sản phẩm CHƯA có trong crawl_v2 / external_test (khử theo URL, SHA-1, pHash).
+# crawl_v2 trở thành tập phát triển (dev/val); crawl_v3 khóa SHA-256 và chỉ chạy đánh giá MỘT lần.
+crawl_v3:
+  seed: 42
+  user_agent: "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)"
+  max_req_per_sec_per_domain: 1.0
+  max_concurrent_per_domain: 2
+  max_domain_workers: 16
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  one_image_per_product: true
+  preserve_raw_bytes: true
+  exclude_url_sources: ["data/crawl_v2/raw_crawled.jsonl", "data/external_test/raw_crawled.jsonl"]
+  paths:
+    data_dir: "data/crawl_v3"
+    images_dir: "data/crawl_v3/images"
+    quarantine_dir: "data/crawl_v3/_quarantine"
+    raw_state_file: "data/crawl_v3/raw_crawled.jsonl"
+    reports_dir: "reports/crawl_v3"
+    robots_dir: "reports/crawl_v3/robots"
+    crawl_log_csv: "reports/crawl_v3/crawl_log.csv"
+    quarantine_log_csv: "reports/crawl_v3/quarantine_log.csv"
+    metadata_csv: "reports/crawl_v3/metadata.csv"
+    metadata_jsonl: "reports/crawl_v3/metadata.jsonl"
+    run_manifest_json: "reports/crawl_v3/run_manifest.json"
+  quality_filter:
+    min_short_side: 224
+    blur_laplacian_threshold: 12.0
+    phash_hamming_threshold: 1          # khử trùng nội bộ (giống crawl_v2)
+    cross_phash_hamming_threshold: 4    # khử trùng chéo với crawl_v2 + catalog (chặt hơn)
+  quotas:
+    pilot_per_source: 8
+    per_source:                         # số ảnh pass mục tiêu
+      pantio: 700
+      cardina: 600
+      oldsailor: 450
+      teelab: 160
+      dottie: 100
+      chautfifth: 80
+      coolmate: 600
+      yame: 500
+      ivymoda_v3: 500
+      watchstore: 350
+      aristino: 250
+      bitis: 220
+      rabity: 110
+      matkinhshady: 20                  # MIA bỏ: các trang đầu toàn sản phẩm đã có trong crawl_v2
+  crawl_v2_split:                       # chia crawl_v2 theo sản phẩm (phân tầng brand × articleType)
+    dev_fraction: 0.30
+    dev_list_path: "eval/crawl_v2_dev_split.json"
+    test_list_path: "eval/crawl_v2_test_split.json"
+
+crawl_v4:                               # biến thể màu (colourway) để lấp tổ hợp loại/giới/màu còn thiếu trong kho DEMO
+  seed: 42
+  user_agent: "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)"
+  max_req_per_sec_per_domain: 1.0
+  max_concurrent_per_domain: 2
+  max_domain_workers: 6
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  preserve_raw_bytes: true
+  # loại MỌI màu của sản phẩm đã có ở các bộ này (so theo URL gốc); crawl_v3 là tập test nên không được lộ màu khác
+  exclude_url_sources: ["data/crawl_v2/raw_crawled.jsonl", "data/external_test/raw_crawled.jsonl", "data/crawl_v3/raw_crawled.jsonl"]
+  paths:
+    data_dir: "data/crawl_v4"
+    images_dir: "data/crawl_v4/images"
+    quarantine_dir: "data/crawl_v4/_quarantine"
+    raw_state_file: "data/crawl_v4/raw_crawled.jsonl"
+    reports_dir: "reports/crawl_v4"
+    robots_dir: "reports/crawl_v4/robots"
+    crawl_log_csv: "reports/crawl_v4/crawl_log.csv"
+    quarantine_log_csv: "reports/crawl_v4/quarantine_log.csv"
+    metadata_csv: "reports/crawl_v4/metadata.csv"
+    metadata_jsonl: "reports/crawl_v4/metadata.jsonl"
+    run_manifest_json: "reports/crawl_v4/run_manifest.json"
+  quality_filter:
+    min_short_side: 224
+    blur_laplacian_threshold: 12.0
+    phash_hamming_threshold: 1          # nội bộ: chỉ coi là trùng khi pHash gần VÀ cùng màu (biến thể màu có ảnh xám giống nhau)
+    cross_phash_hamming_threshold: 4    # chéo với crawl_v2, crawl_v3, catalog
+  quotas:
+    pilot_per_source: 8
+    per_source:                         # số ảnh pass mục tiêu (mỗi ảnh = một màu của một sản phẩm)
+      teelab: 600
+      cardina: 700
+      pantio: 700
+      oldsailor: 600
+      dottie: 250
+      chautfifth: 150
+      coolmate: 900                     # đồ nam: biến thể màu đọc từ dữ liệu trang
+      yame: 500                         # đồ nam: mỗi màu là một sản phẩm riêng

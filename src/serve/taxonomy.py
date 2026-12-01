@@ -7,11 +7,9 @@ Provides a 3-tier product taxonomy derived from real catalog metadata:
 """
 from __future__ import annotations
 
-import json
-from pathlib import Path
 import re
 import unicodedata
-from typing import Any, Dict, List, Optional, Set, Tuple
+from typing import Any, Dict, List, Optional, Tuple
 
 from src.serve.vn_text import normalize_query, span_compatible, strip_keep_len
 
@@ -341,6 +339,27 @@ def product_keyword_spans(q_low: str) -> List[Tuple[int, int]]:
     return sorted(spans)
 
 
+# Từ đệm có thể đứng trước danh từ chính ('tìm mua áo...', 'nhưng là quần short', 'một chiếc túi...')
+_LEAD_FILLERS = {"tim", "mua", "can", "toi", "minh", "shop", "oi", "co", "muon", "xem", "mot", "cai", "chiec",
+                 "doi", "cap", "nhung", "la", "thanh", "sang", "kieu", "dang", "loai", "mau", "ban"}
+
+
+def _head_keyword(q_low: str) -> Optional[Tuple[int, str, str, Optional[str]]]:
+    """Từ khóa sản phẩm khớp CHẶT đứng ĐẦU câu (sau các từ đệm): (vị trí, lĩnh vực, nhóm, loại); None nếu
+    câu không mở đầu bằng một từ khóa sản phẩm. Khớp dài trước, không chồng lấn ('áo thun' thắng 'áo').
+    Chỉ xét từ đứng đầu: 'khăn lụa cài túi áo vest' mở đầu bằng 'khăn' nên 'túi' (túi áo) không được coi là danh từ chính."""
+    q_norm = _mask_protected(q_low)
+    toks = [(m.start(), m.group()) for m in re.finditer(r"\w+", q_norm)]
+    first = next((st for st, tok in toks if tok not in _LEAD_FILLERS), None)
+    if first is None:
+        return None
+    for pat, dom, grp, art, _len, kw_acc in QUERY_TAXONOMY_KEYWORDS:  # dài trước
+        for m in pat.finditer(q_norm):
+            if m.start() == first and span_compatible(q_low[m.start():m.end()], kw_acc):
+                return (m.start(), dom, grp, art)
+    return None
+
+
 def match_query_taxonomy(query_text: str, parsed_attributes: Optional[Dict[str, Any]] = None,
                          allow_context: bool = True) -> Dict[str, Any]:
     """
@@ -353,10 +372,26 @@ def match_query_taxonomy(query_text: str, parsed_attributes: Optional[Dict[str, 
         "explicit_type": bool
       }
     """
+    q_low = normalize_query(query_text)
+    # Danh từ sản phẩm đứng đầu câu là danh từ chính trong tiếng Việt ('áo in hình đồng hồ' là áo,
+    # 'túi đựng giày' là túi): khi các từ sản phẩm thuộc nhiều lĩnh vực, lĩnh vực của từ đứng đầu thắng.
+    head = _head_keyword(q_low)
+
     # 1. If parsed_attributes already extracted a specific articleType:
     if parsed_attributes and parsed_attributes.get("articleType"):
-        art = parsed_attributes["articleType"][0]
-        if art in ARTICLE_TO_TAXONOMY:
+        types = [a for a in parsed_attributes["articleType"] if a in ARTICLE_TO_TAXONOMY]
+        if types:
+            art = types[0]
+            if head is not None:
+                if head[3] in types:
+                    art = head[3]
+                elif ARTICLE_TO_TAXONOMY[art][0] != head[1]:
+                    same_dom = [a for a in types if ARTICLE_TO_TAXONOMY[a][0] == head[1]]
+                    if same_dom:
+                        art = same_dom[0]
+                    else:
+                        return {"domain": head[1], "group": head[2], "articleType": head[3],
+                                "explicit_type": head[3] is not None}
             dom, grp, _ = ARTICLE_TO_TAXONOMY[art]
             return {
                 "domain": dom,
@@ -366,7 +401,6 @@ def match_query_taxonomy(query_text: str, parsed_attributes: Optional[Dict[str, 
             }
 
     # 2. Match against broad taxonomy keywords (e.g. "áo", "giày", "túi", "quần")
-    q_low = normalize_query(query_text)
     q_norm = _mask_protected(q_low)
     # Khớp chặt trước trên mọi từ khóa; chỉ khi không có gì mới khớp nới theo ngữ cảnh
     # ('áo chống nắng vì da' là áo, không phải 'ví da').
@@ -374,6 +408,8 @@ def match_query_taxonomy(query_text: str, parsed_attributes: Optional[Dict[str, 
         for pat, dom, grp, art, _, kw_acc in QUERY_TAXONOMY_KEYWORDS:
             if any(span_compatible(q_low[m.start():m.end()], kw_acc, allow_context=relax)
                    for m in pat.finditer(q_norm)):
+                if head is not None and head[1] != dom:  # lĩnh vực mâu thuẫn: danh từ đứng đầu câu thắng
+                    dom, grp, art = head[1], head[2], head[3]
                 return {
                     "domain": dom,
                     "group": grp,

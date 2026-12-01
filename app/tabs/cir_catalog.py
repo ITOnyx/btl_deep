@@ -4,12 +4,12 @@ Fuses a known catalog reference product vector with a text modifier.
 """
 from __future__ import annotations
 
-from pathlib import Path
 from typing import Any, Dict
 import streamlit as st
 
-from app.components.errors import load_sample_image, show_search_error
+from app.components.errors import show_search_error
 from app.components.product_card import render_result_grid
+from app.components.supply_notice import show_supply_notice
 
 
 def _apply_chip(pid: str, mod: str) -> None:
@@ -99,13 +99,14 @@ def render_tab_cir_catalog(service: Any, config: Dict[str, Any]) -> None:
     if should_run:
         with st.spinner("Đang tìm kiếm..."):
             try:
-                results, _, elapsed_ms = service.search_cir_catalog(
+                results, parsed, elapsed_ms = service.search_cir_catalog(
                     product_id=st.session_state["cir_cat_pid"],
                     modifier_text=st.session_state["cir_cat_mod"],
                     config_id=config["cir_config_id"],
                     top_k=config["top_k"],
                 )
                 st.session_state["cir_cat_results"] = results
+                st.session_state["cir_cat_supply"] = (parsed or {}).get("colour_supply")
                 st.session_state["cir_cat_elapsed_s"] = elapsed_ms / 1000.0
             except Exception as e:
                 show_search_error(e)
@@ -116,6 +117,7 @@ def render_tab_cir_catalog(service: Any, config: Dict[str, Any]) -> None:
     if saved_results is not None:
         elapsed_s = st.session_state.get("cir_cat_elapsed_s", 0.0)
         st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s:.2f} giây")
-        if len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07"):
+        show_supply_notice(st.session_state.get("cir_cat_supply"), config.get("top_k", 10), config["cir_config_id"])
+        if len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07", "cir_v1_08"):
             st.caption(f"Chỉ có {len(saved_results)} sản phẩm cùng lĩnh vực phù hợp.")
         render_result_grid(saved_results, num_cols=5)

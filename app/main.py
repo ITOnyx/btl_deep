@@ -24,7 +24,8 @@ from app.tabs.cir_catalog import render_tab_cir_catalog
 from app.tabs.cir_upload import render_tab_cir_upload
 
 logger = logging.getLogger(__name__)
-DEFAULT_GALLERY = "test_gallery"
+DEFAULT_GALLERY = "reference_plus_crawl_v4_s100k_gallery"  # kho lớn ~110.700 sản phẩm (mọi nguồn trừ crawl_v3), chỉ để demo
+FALLBACK_GALLERY = "test_gallery"
 
 # Configure page without icons
 st.set_page_config(
@@ -207,10 +208,12 @@ def get_cached_search_service(gallery_name: str) -> AppSearchService:
 def _offer_gallery_fallback(failed_gallery: str) -> None:
     """Khi nạp gallery lỗi, trang dừng trước khi vẽ sidebar -> người dùng bị kẹt ở gallery hỏng.
     Cho nút quay về gallery mặc định (và xoá cache để lần sau nạp lại từ đầu)."""
-    if failed_gallery != DEFAULT_GALLERY:
-        if st.button(f"Quay lại bộ sưu tập {DEFAULT_GALLERY}", type="primary"):
-            st.session_state["active_gallery"] = DEFAULT_GALLERY
-            st.session_state.pop("sidebar_gallery", None)  # selectbox quay về mặc định (test_gallery)
+    # Gallery mặc định hỏng thì lùi về test_gallery (nhỏ, nạp nhanh), ngược lại quay về mặc định.
+    target = FALLBACK_GALLERY if failed_gallery == DEFAULT_GALLERY else DEFAULT_GALLERY
+    if failed_gallery != target:
+        if st.button(f"Chuyển sang bộ sưu tập {target}", type="primary"):
+            st.session_state["active_gallery"] = target
+            st.session_state["sidebar_gallery"] = target  # selectbox giữ đúng gallery vừa chuyển
             st.rerun()
     if st.button("Thử nạp lại"):
         get_cached_search_service.clear()

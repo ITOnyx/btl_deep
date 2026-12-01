@@ -4,7 +4,6 @@ Minimalist layout for image-based product discovery.
 """
 from __future__ import annotations
 
-from pathlib import Path
 from typing import Any, Dict
 from PIL import Image
 import streamlit as st

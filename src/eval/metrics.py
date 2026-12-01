@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-from typing import Any, Dict, List, Optional, Sequence, Tuple
+from typing import Any, Dict, List, Optional, Sequence
 
 import numpy as np
 
@@ -98,8 +98,9 @@ def compute_average_precision(relevances: Sequence[int], total_relevant: Optiona
             sum_precisions += hits / rank_idx
     if hits == 0:
         return 0.0
+    # Có tổng số liên quan (>0): chia cho nó (AP trên danh sách cắt cụt là cận dưới); không có: chia cho số lần trúng.
     denom = total_relevant if (total_relevant is not None and total_relevant > 0) else hits
-    return sum_precisions / min(denom, len(relevances)) if total_relevant is None else sum_precisions / denom
+    return sum_precisions / denom
 
 
 def compute_retrieval_summary(
@@ -188,7 +189,7 @@ def compute_hubness_stats(
     else:
         skewness = 0.0
 
-    # Hub threshold: > 2 * expected uniform appearances (n_queries * top_k / gallery_size) or >= 5% of queries
+    # Hub threshold: >= max(5, ceil(3 * số lần xuất hiện kỳ vọng nếu phân bố đều = n_queries * top_k / gallery_size))
     expected = (n_queries * top_k / gallery_size) if gallery_size > 0 else 0.0
     hub_threshold = max(5, int(np.ceil(expected * 3)))
     n_hubs = int(np.sum(counts >= hub_threshold))

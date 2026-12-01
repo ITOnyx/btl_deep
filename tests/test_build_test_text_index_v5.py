@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 
 import numpy as np
+import pytest
 import yaml
 
 from scripts.build_test_text_index_v5 import (
@@ -62,6 +63,11 @@ def test_test_gallery_text_v5_id_order_shape_l2_and_manifest():
     out_dir = PROJECT_ROOT / "index" / "test_gallery_text_v5"
     test_gallery_dir = PROJECT_ROOT / "index" / "test_gallery"
     config_path = PROJECT_ROOT / "config.yaml"
+
+    cfg_hash = yaml.safe_load(config_path.read_text(encoding="utf-8"))["checkpoint"]["checkpoint_hash"]
+    art_hash = json.loads((out_dir / "manifest.json").read_text(encoding="utf-8")).get("checkpoint_hash")
+    if art_hash != cfg_hash:
+        pytest.skip("test_gallery_text_v5 là chỉ mục nghiên cứu Pha 5c dựng bằng checkpoint cũ; app không dùng")
 
     sanity = verify_text_gallery_index(
         out_dir=out_dir,

@@ -7,7 +7,7 @@ import re
 import unicodedata
 from typing import Dict, List, Set, Tuple
 
-from src.serve.parser_v2_conf import VietnameseQueryParserV2Conf
+from src.serve.parser_v2_conf import VietnameseQueryParserV2Conf, _damerau_levenshtein_le1
 from src.serve.parser_v2 import (
     ARTICLE_TYPE_LEXICON_V2,
     HOMOGRAPH_COLOUR_TOKENS,
@@ -54,7 +54,17 @@ _PLACE_NAM = [(re.compile(rf"(?<!\w){re.escape(strip_keep_len(ph))}(?!\w)"), ph)
               for ph in ("việt nam", "miền nam", "phương nam")]
 # 'xanh' đứng riêng (các cụm 'xanh lá', 'xanh navy'... đã được v2 khớp trước nên không tới bước này)
 _XANH_RE = re.compile(r"(?<!\w)xanh(?!\w)")
+_MAU_XANH_RE = re.compile(r"(?<!\w)mau xanh(?!\w)")
+# Từ chức năng tiếng Việt (dạng bỏ dấu, >= 4 ký tự) không bao giờ được coi là lỗi gõ của từ khóa sản phẩm
+_FUZZY_STOPWORDS_RE = re.compile(
+    r"(?<!\w)(khong|nhung|phai|duoc|trong|ngoai|giong|nhieu|nguoi|sang|thanh|nhat|hoac|cung|nhu|theo|voi|minh|muon|can|tim)(?!\w)")
 _MEN_EVIDENCE_RE = re.compile(r"(?<!\w)(nam|dan ong|phai manh|con trai)(?!\w)")
+# Từ phủ định đứng ngay trước màu (cho phép xen 'phải', 'là', 'màu'): 'không phải màu đen', 'trừ đỏ'.
+# Không dùng 'dung' (đừng/dùng trùng nhau khi gõ không dấu).
+_NEG_CUE_RE = re.compile(r"(?<!\w)(khong|ngoai tru|tru)(?: phai)?(?: la)?(?: mau)? $")
+_NEG_CUE_FORMS = {"khong": "không", "ngoai tru": "ngoại trừ", "tru": "trừ"}
+# Phủ định giới tính: 'không phải cho nam', 'không dành cho nữ', 'trừ nam'
+_NEG_GENDER_CUE_RE = re.compile(r"(?<!\w)(khong|ngoai tru|tru)(?: phai)?(?: la)?(?: danh)?(?: cho)?(?: do)? $")
 
 # Cụm có chữ màu đơn âm nhưng không phải màu (v2 nhận màu khi chữ đứng sau danh từ sản phẩm)
 _NON_COLOUR_PHRASES = [(re.compile(rf"(?<!\w){re.escape(strip_keep_len(ph))}(?!\w)"), ph)
@@ -281,8 +291,112 @@ class VietnameseQueryParserV3(VietnameseQueryParserV2Conf):
             cols = sorted(cols, key=lambda c: pos[c])  # sort ổn định: màu không định vị được giữ thứ tự cũ, xếp cuối
         res["baseColour"] = cols
 
+    def _add_paired_xanh(self, q_low: str, res: Dict) -> None:
+        """'xanh' đứng riêng ngay cạnh một màu khác ('áo sọc xanh trắng', 'trắng xanh', 'xanh và trắng') là Blue.
+        Các cụm 'xanh lá', 'xanh navy'... đã được v2 nhận thành màu riêng nên bị che trước khi xét."""
+        q_strip = strip_keep_len(q_low)
+        spans = []  # vị trí các từ màu đã nhận (tương thích dấu)
+        for pat, lab, kw_norm, _ in self.colour_unacc:  # dài trước
+            accs = self._colour_accented.get((lab, kw_norm), {kw_norm})
+            for m in pat.finditer(q_strip):
+                if any(span_compatible(q_low[m.start():m.end()], k) for k in accs):
+                    spans.append((m.start(), m.end()))
+                    q_strip = q_strip[:m.start()] + " " * (m.end() - m.start()) + q_strip[m.end():]
+        if not spans:
+            return
+        has_dia = _has_diacritics(q_low)
+        for m in _XANH_RE.finditer(q_strip):
+            if has_dia and q_low[m.start():m.end()] != "xanh":
+                continue
+            near = any(len(q_low[e:m.start()].split()) <= 1 for s, e in spans if e <= m.start()) or \
+                any(len(q_low[m.end():s].split()) <= 1 for s, e in spans if s >= m.end())
+            if near:
+                pos = {c: self._colour_pos(q_low, c) for c in res["baseColour"]}
+                pos["Blue"] = m.start()
+                res["baseColour"] = sorted(res["baseColour"] + ["Blue"], key=lambda c: pos[c])
+                return
+
+    def _negated_colours(self, q_low: str) -> Tuple[Set[str], Set[str]]:
+        """Màu đứng ngay sau từ phủ định ('không phải màu đen', 'không đen', 'trừ màu đỏ', 'ngoại trừ đỏ').
+        Trả về (màu bị phủ định, màu được nêu khẳng định ở chỗ khác trong câu)."""
+        q_strip = strip_keep_len(q_low)
+        neg, pos = set(), set()
+        cands = [(pat, lab, kw) for pat, lab, kw, _ in self.colour_unacc] + [(_XANH_RE, "Blue", "xanh")]
+        for pat, lab, kw in cands:
+            forms = self._colour_accented.get((lab, kw), set()) | ({kw} if kw == "xanh" else set())
+            for m in pat.finditer(q_strip):
+                if _has_diacritics(q_low) and not any(span_compatible(q_low[m.start():m.end()], f) for f in forms):
+                    continue
+                c = _NEG_CUE_RE.search(q_strip[:m.start()])
+                if c and span_compatible(q_low[c.start(1):c.end(1)], _NEG_CUE_FORMS[c.group(1)]):
+                    neg.add(lab)
+                else:
+                    pos.add(lab)
+        return neg, pos
+
+    @staticmethod
+    def _fuzzy_match_phrases(q_norm: str, kw_list: List[Tuple[str, str]]) -> List[str]:
+        """Như v2 nhưng token lệch phải giữ chữ cái đầu (hoặc chỉ đảo 2 chữ đầu: 'htun', 'igay').
+        Lỗi gõ thật hiếm khi sai chữ đầu; bỏ điều kiện này thì 'patches' thành 'watches',
+        'năng động' thành 'vàng đồng', 'dành' thành 'cánh'."""
+        def head_ok(a: str, b: str) -> bool:
+            return a[:1] == b[:1] or (len(a) > 1 and len(b) > 1 and a[0] == b[1] and a[1] == b[0])
+
+        tokens = re.findall(r"\w+", q_norm)
+        found: List[str] = []
+        for kwn, label in kw_list:
+            kw_toks = kwn.split()
+            n_kw = len(kw_toks)
+            if n_kw == 1:
+                if any(len(t) >= 7 and head_ok(t, kwn) and _damerau_levenshtein_le1(t, kwn) for t in tokens):
+                    if label not in found:
+                        found.append(label)
+            elif len(tokens) >= n_kw:
+                for i in range(len(tokens) - n_kw + 1):
+                    cand = tokens[i:i + n_kw]
+                    diff = [k for k in range(n_kw) if cand[k] != kw_toks[k]]
+                    if len(diff) == 1:
+                        dk = diff[0]
+                        if (len(cand[dk]) >= 4 and len(kw_toks[dk]) >= 4 and head_ok(cand[dk], kw_toks[dk])
+                                and _damerau_levenshtein_le1(cand[dk], kw_toks[dk])):
+                            if label not in found:
+                                found.append(label)
+                            break
+        return found
+
+    def _negated_gender(self, q_low: str) -> Tuple[Set[str], Set[str]]:
+        """Giới tính đứng sau từ phủ định ('không phải cho nam', 'không dành cho nữ', 'trừ nam')."""
+        q_strip = strip_keep_len(q_low)
+        neg, pos = set(), set()
+        for pat, lab, kw, _ in self.gender_unacc:
+            for m in pat.finditer(q_strip):
+                c = _NEG_GENDER_CUE_RE.search(q_strip[:m.start()])
+                if c and span_compatible(q_low[c.start(1):c.end(1)], _NEG_CUE_FORMS[c.group(1)]):
+                    neg.add(lab)
+                else:
+                    pos.add(lab)
+        return neg, pos
+
     def parse(self, query: str):
         res = VietnameseQueryParserV2.parse(self, query)
+        res = self._parse_v3(query, res)
+        q_low = normalize_query(query)
+        # Phủ định màu: màu chỉ xuất hiện sau từ phủ định không phải màu đích, ghi vào neg_baseColour để xếp hạng trừ điểm
+        neg, pos = self._negated_colours(q_low)
+        neg -= pos
+        if neg:
+            res["baseColour"] = [c for c in res["baseColour"] if c not in neg]
+            res["neg_baseColour"] = sorted(neg)
+        # Phủ định giới tính: tương tự, ghi vào neg_gender
+        gneg, gpos = self._negated_gender(q_low)
+        gneg -= gpos
+        if gneg:
+            if res.get("gender") in gneg:
+                res["gender"] = next(iter(gpos), None)
+            res["neg_gender"] = sorted(gneg)
+        return res
+
+    def _parse_v3(self, query: str, res: Dict):
         q_low = normalize_query(query)
         masked = self._post_fix(q_low, res)
         if not res["articleType"]:
@@ -307,6 +421,16 @@ class VietnameseQueryParserV3(VietnameseQueryParserV2Conf):
                     break
         if not res["baseColour"]:
             res["baseColour"] = self._standalone_colour(q_low, res)
+        if res["baseColour"] and "Blue" not in res["baseColour"]:
+            self._add_paired_xanh(q_low, res)
+        if not res["baseColour"]:
+            # 'màu xanh' không có danh từ sản phẩm phía trước ('nhưng màu xanh', 'cho nữ màu xanh'):
+            # chữ 'màu' đã đủ cho biết 'xanh' là màu (cùng quy ước 'xanh' đứng riêng = Blue như trên).
+            q_strip = strip_keep_len(q_low)
+            for m in _MAU_XANH_RE.finditer(q_strip):
+                if not _has_diacritics(q_low) or span_compatible(q_low[m.start():m.end()], "màu xanh"):
+                    res["baseColour"] = ["Blue"]
+                    break
         if self.fuzzy:
             # Không để khớp mờ đọc "xanh dam" thành "vay dam" (Dresses) hay "tat ca" thành loại khác
             q_norm = _TAT_CA_RE.sub(" ", _DARK_BLUE_RE.sub(" ", res["normalized_query"]))
@@ -317,6 +441,8 @@ class VietnameseQueryParserV3(VietnameseQueryParserV2Conf):
                 for pat, *_ in self.colour_unacc + self.gender_unacc:
                     q_art = pat.sub(lambda m: " " * (m.end() - m.start()), q_art)
                 q_art = _XANH_RE.sub("    ", q_art)
+                # Từ chức năng thông dụng không phải lỗi gõ: 'áo không' cách 'áo phông' 1 ký tự nhưng không phải áo thun
+                q_art = _FUZZY_STOPWORDS_RE.sub(lambda m: " " * (m.end() - m.start()), q_art)
                 res["articleType"] = self._fuzzy_match_phrases(q_art, self._fuzzy_article_kws)
             if not res["baseColour"]:
                 res["baseColour"] = self._fuzzy_match_phrases(q_norm, self._fuzzy_colour_kws)

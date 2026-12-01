@@ -7,7 +7,7 @@ from __future__ import annotations
 from typing import Any, Dict
 import streamlit as st
 
-from app.components.errors import load_sample_image, show_search_error
+from app.components.errors import show_search_error
 from app.components.product_card import render_result_grid
 
 

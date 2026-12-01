@@ -87,7 +87,11 @@ for idx, line in enumerate(report_lines, 1):
 
 print(f"  (a) So sánh sinh cơ học từ bootstrap CI:                      {len(cat_a_mech_ci):3d} dòng")
 print(f"  (b) Mô tả thuần số / chuẩn đối chiếu / ngưỡng SLA:            {len(cat_b_pure_num):3d} dòng")
-print(f"  (c) Giải thích viết tay có gắn nhãn (giả thuyết/giải thích):  {len(cat_c_hypo_labeled):3d} dòng")
+print(f"  (c) Giải thích tự viết có gắn nhãn:                           {len(cat_c_hypo_labeled):3d} dòng")
+if cat_c_hypo_labeled:
+    print("      --- Danh sách các câu giải thích tự viết được gắn nhãn ---")
+    for idx, matched, line in cat_c_hypo_labeled:
+        print(f"      [Giải thích] Dòng {idx:3d}: {line.strip()[:100]}")
 print(f"  (c_ungrounded) Nhận định suy diễn KHÔNG có căn cứ:            {len(cat_c_ungrounded):3d} dòng")
 
 if cat_c_ungrounded:

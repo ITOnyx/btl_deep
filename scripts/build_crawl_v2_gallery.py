@@ -13,9 +13,11 @@ from __future__ import annotations
 import argparse
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime
 from pathlib import Path
 
@@ -30,13 +32,16 @@ from src.index.faiss_index import FaissHNSWIndex  # noqa: E402
 from src.model.siglip_model import load_siglip_model  # noqa: E402
 from src.preprocess.pipeline import SigLIPPreprocessor  # noqa: E402
 
-META = ROOT / "reports" / "crawl_v2" / "metadata.jsonl"
-OUT = ROOT / "index" / "crawl_v2_gallery"
+# EVAL_NAME=crawl_v3 dựng index/crawl_v3_gallery từ reports/crawl_v3/metadata.jsonl (mặc định crawl_v2 như cũ).
+NAME = os.environ.get("EVAL_NAME", "crawl_v2")
+META = ROOT / "reports" / NAME / "metadata.jsonl"
+OUT = ROOT / "index" / f"{NAME}_gallery"
 
 
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--batch", type=int, default=16)
+    ap.add_argument("--workers", type=int, default=6, help="số luồng đọc ảnh")
     args = ap.parse_args()
 
     torch.manual_seed(42)
@@ -56,15 +61,23 @@ def main() -> None:
 
     embs, id_map, bad = [], [], []
     t0 = time.time()
+
+    def _load(r):  # đọc ảnh song song (cùng một hàm tiền xử lý; chỉ khác là chạy nhiều luồng)
+        try:
+            return r, pre.load_image(ROOT / r["local_path"]), None
+        except Exception as e:  # ảnh hỏng: bỏ qua, ghi lại
+            return r, None, str(e)
+
+    pool = ThreadPoolExecutor(max(1, args.workers))
     for i in range(0, len(rows), args.batch):
         chunk = rows[i:i + args.batch]
         ok_rows, imgs = [], []
-        for r in chunk:
-            try:
-                imgs.append(pre.load_image(ROOT / r["local_path"]))
+        for r, im, err in pool.map(_load, chunk):
+            if err is not None:
+                bad.append((r["crawl_id"], err))
+            else:
+                imgs.append(im)
                 ok_rows.append(r)
-            except Exception as e:  # ảnh hỏng: bỏ qua, ghi lại
-                bad.append((r["crawl_id"], str(e)))
         if not imgs:
             continue
         with torch.no_grad():
@@ -76,7 +89,7 @@ def main() -> None:
                 "idx": len(id_map), "item_id": r["crawl_id"], "product_id": r["crawl_id"],
                 "path": r["local_path"], "articleType": r["articleType"], "gender": r["gender"],
                 "baseColour": r["baseColour"], "brand": r["brand"], "productDisplayName": r["product_name"],
-                "split": "external_crawl_v2", "in_scope": True,
+                "split": f"external_{NAME}", "in_scope": True,
             })
         if (i // args.batch) % 50 == 0:
             done = i + len(chunk)
@@ -95,7 +108,7 @@ def main() -> None:
     except Exception:
         commit = "unknown"
     manifest = {
-        "gallery_type": "external_out_of_domain_crawl_v2",
+        "gallery_type": f"external_out_of_domain_{NAME}",
         "checkpoint_hash": ckpt_hash,
         "source_metadata": str(META.relative_to(ROOT)).replace("\\", "/"),
         "source_metadata_sha256": hashlib.sha256(META.read_bytes()).hexdigest(),

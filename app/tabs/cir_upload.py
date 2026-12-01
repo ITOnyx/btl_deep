@@ -4,14 +4,15 @@ Fuses a user-uploaded image vector with a natural language modifier.
 """
 from __future__ import annotations
 
-from pathlib import Path
 from typing import Any, Dict
 from PIL import Image
 import streamlit as st
 
 from app.components.errors import load_sample_image, show_search_error
 from app.components.product_card import render_result_grid
+from app.components.supply_notice import show_supply_notice
 from app.engine_service import validate_and_load_image, ImageValidationError
+from app.i18n_vi import ARTICLE_VI, GENDER_VI
 
 
 def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
@@ -81,7 +82,7 @@ def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
     elif btn_search:
         with st.spinner("Đang tìm kiếm..."):
             try:
-                results, _, elapsed_ms = service.search_cir_upload(
+                results, parsed, elapsed_ms = service.search_cir_upload(
                     uploaded_image=img_to_search,
                     modifier_text=mod_text.strip(),
                     config_id=config["cir_config_id"],
@@ -89,6 +90,8 @@ def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
                 )
                 st.session_state["cir_upl_results"] = results
                 st.session_state["cir_upl_elapsed_s"] = elapsed_ms / 1000.0
+                st.session_state["cir_upl_inference"] = (parsed or {}).get("upload_inference")
+                st.session_state["cir_upl_supply"] = (parsed or {}).get("colour_supply")
             except Exception as e:
                 show_search_error(e)
                 st.session_state["cir_upl_results"] = None
@@ -97,12 +100,32 @@ def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
     if saved_results is not None:
         elapsed_s = st.session_state.get("cir_upl_elapsed_s", 0.0)
         st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s:.2f} giây")
+        _show_inference(st.session_state.get("cir_upl_inference"))
+        show_supply_notice(st.session_state.get("cir_upl_supply"), config.get("top_k", 10), config["cir_config_id"])
         if saved_results and saved_results[0].get("unrecognized_domain"):
             st.warning(
                 "Không nhận diện được loại sản phẩm trong ảnh (có thể không phải ảnh thời trang). "
                 "Kết quả chỉ dựa trên độ tương đồng, không lọc theo lĩnh vực."
             )
-        if (len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07")
+        if (len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07", "cir_v1_08")
                 and not (saved_results and saved_results[0].get("unrecognized_domain"))):
             st.caption(f"Chỉ có {len(saved_results)} sản phẩm cùng lĩnh vực phù hợp.")
         render_result_grid(saved_results, num_cols=5)
+
+
+def _show_inference(inf: Any) -> None:
+    """Cho người dùng biết ảnh tải lên được hiểu là gì; khi chưa chắc, gợi ý ghi rõ loại trong câu chỉnh sửa."""
+    if not inf or not inf.get("type"):
+        return
+    loai = ARTICLE_VI.get(inf["type"], inf["type"]).lower()
+    gioi = GENDER_VI.get(inf.get("gender") or "", "")
+    if inf.get("constraint") == "theo câu chỉnh sửa":
+        st.caption(f"Ảnh được nhận là: {loai} {gioi}. Loại sản phẩm lấy theo yêu cầu chỉnh sửa.")
+    elif inf.get("group_votes", 5) < 5:
+        st.info(
+            f"Ảnh được nhận là {loai} {gioi} nhưng chưa chắc chắn ({inf.get('group_votes', 0)}/5 ảnh gần nhất cùng nhóm, "
+            "thường gặp với ảnh người mẫu mặc cả áo lẫn quần/váy). Nếu sai loại, hãy ghi rõ trong yêu cầu, "
+            "ví dụ \"chân váy màu vàng\"."
+        )
+    else:
+        st.caption(f"Ảnh được nhận là: {loai} {gioi}.")
