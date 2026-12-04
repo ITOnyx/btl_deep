@@ -1,0 +1,61 @@
+# ==============================================================================
+# Pha 5.4 — Cấu hình ĐỀ XUẤT huấn luyện SigLIP2 trên Colab để giảm quên tổng quát
+# TRẠNG THÁI: ĐỀ XUẤT, CHƯA KIỂM CHỨNG — KHÔNG CHẠY TRÊN MÁY NÀY (LUẬT 1)
+# ==============================================================================
+status: "ĐỀ XUẤT, CHƯA KIỂM CHỨNG"
+base_script: "D:/Download/Hoc_sau_ver4/train.py"
+model_name: "google/siglip2-so400m-patch16-256"
+seed: 42
+
+preprocessing:
+  image_size: 256
+  resample: "BILINEAR"
+  max_text_length: 64           # Giữ cố định 64 token (khớp position_embedding gốc SigLIP2; Pha 5.1: 0,00% mẫu bị cắt)
+  padding: "max_length"
+  text_lowercase: true
+
+training:
+  batch_size: 256               # Giữ nguyên batch_size=256 theo yêu cầu dự án
+  precision: "bf16"             # BF16 trên A100/L4; FP16 + GradScaler trên T4
+  grad_checkpointing: true      # Pha 5.3: B=256 bf16+ckpt chỉ tốn ~8,21 GB (4 khối) — vừa cả T4 16 GB lẫn A100 40 GB
+  epochs: 15                    # Giảm từ 70 (thực chạy 43) xuống 15: Pha 5.2 cho thấy >=95% đỉnh Val R@10 đạt ở epoch 8 và >=95% đỉnh Val mAP ở epoch 9
+  warmup_steps: 400             # ~0,93 epoch (430 bước/epoch) thay vì 800 bước để phù hợp lịch 15 epoch
+  patience: 4                   # Dừng sớm chặt hơn (thay vì 10) để tránh chạy dài sau điểm bão hòa
+  select_by: "map"
+  lr: 5.0e-5                    # Giảm một nửa so với 1e-4 để giảm trôi biểu diễn zero-shot
+  backbone_lr_mult: 0.1         # Top backbone LR = 5e-6 (thay vì 2e-5 ở train.py)
+  llrd: 0.85
+  weight_decay: 0.01
+  dropout: 0.1
+
+capacity_control:
+  # Phương án A (mặc định đề xuất): mở 4 khối Transformer cuối mỗi nhánh (121,92 M tham số = 10,74% backbone, giảm 50% so với 8 khối)
+  unfreeze_last_blocks: 4
+  freeze_out_heads: true        # Giữ đóng băng lớp đầu ra như checkpoint hiện tại để bảo toàn hình học không gian chiếu gốc
+  freeze_cir_combiner: true     # Pha 1 & Pha 4: cir_combiner (9,84 M) không có nhãn giám sát trong vòng T2I -> đóng băng
+  # Phương án B (thay thế nếu muốn hạn chế quên mạnh hơn): bật LoRA r=16 trên q,k,v,o (7,96 M = 0,70% backbone)
+  use_lora: false
+  lora_rank: 16
+  lora_targets: ["q_proj", "k_proj", "v_proj", "out_proj"]
+
+data_policy:
+  primary_caption_model: "OpenGVLab/InternVL2-2B"   # Luật 5: giữ InternVL2-2B là nguồn caption tiếng Việt chính
+  train_jsonl: "data/merged_dataset/annotations/train_clean_v2.jsonl"
+  val_jsonl: "data/merged_dataset/annotations/val_clean.jsonl"
+  en_mix_prob: 0.25             # Trộn 25% mô tả ngắn tiếng Anh (tiêu đề/thuộc tính gốc) + 75% caption dày tiếng Việt InternVL2-2B để neo không gian EN–VI
+  # Tùy chọn mở rộng dữ liệu thương hiệu Việt: CHỈ dùng crawl_v4 (TUYỆT ĐỐI loại trừ bộ crawl đầu tiên cả dev+test và bộ crawl mới)
+  extra_crawl_enabled: false
+  extra_crawl_source: "crawl_v4"
+  strictly_excluded_sources:
+    - "crawl_v2_dev"
+    - "crawl_v2_test"
+    - "crawl_v3"
+  dedup_against_eval_crawls:
+    enabled: true
+    sha1_exact_filter: true
+    phash_dhash_bits: 64
+    phash_max_hamming_dist: 6   # Loại mọi ảnh crawl_v4 có khoảng cách Hamming <= 6 với bất kỳ ảnh nào thuộc bộ crawl đầu tiên hoặc bộ crawl mới
+
+post_hoc_anti_forgetting:
+  wise_ft_enabled: true
+  wise_ft_alphas: [0.3, 0.5, 0.7]  # Chọn alpha trên tập dev bộ crawl đầu tiên + tập con Fashion200K (KHÔNG chạm tập test/bộ crawl mới)
