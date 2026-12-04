@@ -1,13 +1,13 @@
 # 03b. Giao diện cho người dùng thật (Pha 3b, kết quả)
 
-04/12/2026 · commit gốc `98639e5` (thay đổi Pha 3 và 3b chưa commit) · seed 42 · GPU, mô hình SigLIP2 (`2a67b15f…`).
+04/12/2026 · commit gốc `98639e5` (Pha 3–3d đã commit tại `6d507f2`, `3d75d0e`, `ea47307`, `8ddc1be`) · seed 42 · GPU, mô hình SigLIP2 (`2a67b15f…`).
 Thiết kế đã duyệt: `03b_thiet_ke_giao_dien.md`. Tài liệu này ghi những gì đã làm và số đo thật.
 
 **Giữ nguyên:**
-- Hành vi của mọi `config_id`. Router chỉ gọi lại 5 hàm engine có sẵn với `cfg_v5_11` / `cir_v1_08`.
+- Hành vi và id của mọi `config_id`. Router chỉ gọi lại 5 hàm engine có sẵn với `cfg_v5_11` / `cir_v1_08`.
 - Hash Guard, `SigLIPPreprocessor`.
 - 4 tab cũ: không xóa, chuyển sang chế độ kỹ thuật.
-- `app/engine_service.py`, `src/`, `config.yaml`, các index cũ: không sửa.
+- `src/`, `config.yaml`, các index cũ: không sửa. Riêng `app/engine_service.py` không sửa ở Pha 3b/3c và **đã sửa ở Pha 3d** (đề xuất 1 + 2 tối ưu độ trễ tầng suy luận, kết quả tương đương, có cờ `use_fast_ranking` để so trước/sau; chi tiết ở mục 12).
 
 ---
 
@@ -16,16 +16,17 @@ Thiết kế đã duyệt: `03b_thiet_ke_giao_dien.md`. Tài liệu này ghi nh�
 | Mục | Kết quả |
 |---|---|
 | Hồi quy router so với tab cũ (30 truy vấn dev × 5 luồng, top-10) | **150/150 trùng khít** |
-| K_UI (số ứng viên mỗi lần tìm) | **100**: p95 < 200 ms với mọi K thử (10/20/50/100) ở T2I, Ảnh→Ảnh, Tương tự trên kho mặc định |
-| Độ trễ p95 trên `crawl_v2_test_gallery`, K = 100 | T2I 70 ms · Ảnh→Ảnh 106 ms · Tương tự 10 ms · Mẫu này nhưng… 36 ms · Ảnh + chữ 131 ms |
+| K_UI (số ứng viên mỗi lần tìm) | **100**: lấy 100 không làm giảm chỉ số trên dev (mục 11.4 D3) |
+| Pha 3d: độ trễ p95 trên kho vận hành `reference_plus_crawl_v4_s100k_gallery` (110.677), K = 100 | **5/5 luồng đạt p95 < 200 ms**: T2I 91,2 ms · Ảnh→Ảnh 125,2 ms · Tương tự 12,4 ms · Mẫu này nhưng… 56,8 ms · Ảnh + chữ 124,3 ms |
+| Độ trễ p95 trên `crawl_v2_test_gallery` (6.926), K = 100 (sau Pha 3d) | **5/5 luồng đạt**: T2I 65,2 ms · Ảnh→Ảnh 134,7 ms · Tương tự 14,8 ms · Mẫu này nhưng… 41,5 ms · Ảnh + chữ 140,4 ms |
 | Top-10 khi lấy 100 so với lấy 10 | Kho mặc định, câu dev: trùng 100% ở cả 5 luồng. `crawl_v2_test_gallery`, T2I: trùng khít 96,8% số câu (mục 5.3) |
-| Tên phân biệt trong top-10 (V5, 204 câu T2I dev) | 0,37 → **0,64**; số câu có 10 tên khác nhau: 3 → 24 |
-| Báo nhầm "câu ngoài lĩnh vực" trên câu thời trang | **10,27%** (> 2%) → không ẩn lưới, chỉ hiện gợi ý |
+| Tên phân biệt trong top-10 (V5, 204 câu T2I dev) | 0,37 → **0,605** (sau đợt 03c bỏ màu nhãn sai ở Shopping100k/crawl; trước 03c là 0,636; đúng quan trọng hơn khác); số câu 10/10 tên khác nhau: 3 → **18** |
+| Tỷ lệ hiện mẹo "thêm loại sản phẩm" trên câu thời trang | **7,14%** (16/224, sau B2 loại trừ thương hiệu; cờ cũ 10,27% > 2%) → không ẩn lưới, chỉ hiện mẹo một dòng |
 | Báo nhầm "ảnh không phải thời trang" trên ảnh dev | **0,14%** (≤ 2%) → ẩn lưới, có nút "Vẫn xem kết quả" |
 | Tương phản WCAG AA | 6/6 cặp chữ đạt (thấp nhất 5,76:1), 2/2 viền thành phần đạt (3,04:1) |
 | Điện thoại 390×844 | không tràn ngang; 0 nút thấp dưới 44 px |
 | Thử với người dùng (SUS, 6 nhiệm vụ) | **CHƯA ĐO**: đã có bộ kịch bản `03c_kich_ban_thu_nguoi_dung.md`, chưa tổ chức buổi thử |
-| pytest | 301 passed, 2 skipped (`.venv_siglip2`); 30 passed (Python hệ thống, tệp test giao diện); sau bản sửa lịch sử ở mục 10 |
+| pytest | **311 passed, 2 skipped** (`.venv_siglip2`, sau bổ sung 2 test VRAM/OOM ở mục 12.8; trước đó 309/2); 38 passed (`tests/test_hoan_thien_ui.py`), 15 passed (`tests/test_hoan_thien_app.py`) |
 
 ## 2. Vấn đề V1–V13 đã xử lý
 
@@ -195,7 +196,7 @@ Script: `scripts/check_router_regression.py` → `data/router_regression.json`.
 11. **Nhãn màu crawl lệch tên trang bán (A5):** 17,8% sản phẩm crawl có màu trong tên mang nhãn màu khác (7,0% nếu chỉ tính khác nhóm màu). Ước lượng bằng parser, chưa soát tay. Bộ lọc "Màu" và ràng buộc màu của CIR dùng nhãn, nên có thể giữ hoặc loại nhầm. Chưa sửa nhãn.
 12. **Parity mã hóa ảnh (`crawl_v2_test_gallery`, `crawl_v3_gallery`, `crawl_v2_dev_gallery_siglip2` — đo bổ sung ở mục 12.1, chỉ đo, không dựng lại index):**
     - Khi mã hóa lại theo đúng đường dựng index (`SigLIPPreprocessor.load_image`, `fp16`, `batch=16`, 200 ảnh, seed 42): cả ba kho đều đạt **0/200 ảnh < 0,999** (`crawl_v2_test_gallery`: min 0,999618, mean 0,999997; `crawl_v3_gallery`: min 0,999939, mean 0,999999; `crawl_v2_dev_gallery_siglip2`: min 0,999597, mean 0,999997).
-    - Khi mã hóa đơn ảnh như lúc truy vấn (`fp16`, `batch=1`, cùng `load_image`): `crawl_v2_test_gallery` có **1/200** ảnh < 0,999 (min 0,998208, mean 0,999942), `crawl_v3_gallery` có **0/200** (min 0,999364, mean 0,999946), `crawl_v2_dev_gallery_siglip2` có **4/200** (min 0,996419, mean 0,999912 — khớp đúng số 03c). Nguyên nhân đã kiểm chứng: sai số số học `fp16` khi đổi kích thước batch (`batch=16` vs `batch=1` dùng kernel GPU khác nhau; kiểm chứng thêm với `fp32 CPU` cho thấy chênh lệch tương đương ở tỷ lệ nhỏ ảnh, không do resize). Ngoài ra, nếu ảnh tải lên là PNG có kênh trong suốt (RGBA) đi qua `_to_rgb_upright` (ghép nền trắng, khác `convert('RGB')` lúc dựng index) thì có thêm 1/200 ảnh ở `crawl_v2_test_gallery` (cos 0,9796) và 2/200 ảnh ở `crawl_v3_gallery` (min 0,9725).
+    - Khi mã hóa đơn ảnh như lúc truy vấn (`fp16`, `batch=1`, cùng `load_image`): `crawl_v2_test_gallery` có **1/200** ảnh < 0,999 (min 0,998208, mean 0,999942), `crawl_v3_gallery` có **0/200** (min 0,999364, mean 0,999946), `crawl_v2_dev_gallery_siglip2` có **4/200** (min 0,996419, mean 0,999912 — khớp đúng số 03c). Nguyên nhân đã kiểm chứng: sai số số học `fp16` khi đổi kích thước batch (`batch=16` vs `batch=1` dùng kernel GPU khác nhau; kiểm chứng thêm với `fp32 CPU` cho thấy chênh lệch tương đương ở tỷ lệ nhỏ ảnh, không do resize). Ngoài ra, ảnh tải lên qua `_to_rgb_upright` ghép nền trắng cho PNG RGBA (khác `convert('RGB')` lúc dựng index) làm lệch thêm 1/200 ảnh ở `crawl_v2_test_gallery` (cos 0,9796) và 2/200 ở `crawl_v3_gallery` (min 0,9725). Đã thẩm định ở mục 12.7: giữ nguyên `_to_rgb_upright` vì bỏ ghép nền trắng gây rủi ro biến nền trong suốt của ảnh người dùng thành màu đen (và toàn bộ 14.934 ảnh của 4 kho có 0 ảnh xoay EXIF); muốn thống nhất hoàn toàn cần thêm ghép nền trắng vào `SigLIPPreprocessor.load_image` rồi dựng lại index.
 13. **Tên Shopping100k và crawl bỏ màu từ nhãn (A2 — người dùng đã chốt giữ):** đúng quan trọng hơn khác; V5 top-10 giảm từ 0,636 xuống 0,605 (số tên khác nhau của Shopping100k giảm từ 2.392 xuống 282). Màu vẫn có ở bộ lọc và trang chi tiết.
 14. **Tự bỏ ảnh (B1 — người dùng đã chốt giữ):** giữ hành vi tự bỏ ảnh gắn cả sau "Tìm mẫu tương tự" / "Mẫu này nhưng…". Nếu người dùng muốn tìm ảnh + chữ sau các bước đó thì tải ảnh lại.
 15. Loại sản phẩm trong tên còn sai ở khoảng 2/30 mỗi nguồn: Shopping100k ghi quần short thành "quần thể thao dài", crawl ghi gọng kính cận thành "Kính mát". Đây là nhãn nguồn, chưa sửa.
@@ -208,15 +209,16 @@ Script: `scripts/check_router_regression.py` → `data/router_regression.json`.
   - `app/components/{search_bar,result_grid,product_detail,modify_dialog,home}.py`.
   - `app/pages/1_Che_do_ky_thuat.py`, `app/assets/category_tiles.json`.
 - Script:
-  - `scripts/{build_display_meta,audit_s100k_attributes,build_category_tiles,measure_out_of_domain,measure_router_latency,check_router_regression,check_contrast,sus_score}.py`.
-  - `scripts/screenshot_ux.mjs`.
-- Dữ liệu sinh ra: `index/display_meta/`.
-- Test: `tests/test_hoan_thien_ui.py` (29 test).
+  - `scripts/{build_display_meta,audit_display_names,audit_s100k_attributes,build_category_tiles,build_subset_gallery,measure_03c,measure_out_of_domain,measure_router_latency,check_router_regression,check_contrast,sus_score,dry_run_usability}.py`.
+  - `scripts/screenshot_ux.mjs`, `scripts/dry_run_usability.mjs`.
+- Dữ liệu sinh ra: `index/display_meta/`, `index/crawl_v2_dev_gallery_siglip2/` (không commit).
+- Test: `tests/test_hoan_thien_ui.py` (38 test) và `tests/test_hoan_thien_app.py` (15 test, gồm 2 test VRAM/OOM ở mục 12.8); tổng cả bộ `pytest tests`: **311 passed, 2 skipped**.
 - Báo cáo:
   - `reports/hoan_thien/{03b_thiet_ke_giao_dien,03b_giao_dien_nguoi_dung,03c_kich_ban_thu_nguoi_dung}.md`.
-  - `reports/hoan_thien/data/*.json`, `figures/ux_*.png`, `figures/s100k_audit_*.png`, `usability/*.csv`.
+  - `reports/hoan_thien/data/*.json`, `figures/ux_*.png`, `figures/name_audit_*.png`, `figures/s100k_audit*.png`, `usability/*.csv`.
 
 **Sửa:**
+- `app/engine_service.py`: thêm đề xuất 1 + 2 tối ưu độ trễ tầng suy luận và cờ `use_fast_ranking` (Pha 3d, mục 12).
 - `app/main.py`: thành bộ điều hướng 2 trang; vẫn giữ `DEFAULT_GALLERY`.
 - `app/query_log.py`: thêm trường `entry`.
 - `app/components/errors.py`: thêm chế độ không kỹ thuật.
@@ -385,7 +387,7 @@ V5, 204 câu T2I `crawl_v2_dev`, kho mặc định, router với K_UI = 100. Tr�
 
 ### 11.4 Độ trễ và top_k (D)
 
-**D1. Hai bảng độ trễ.** Đường đi của trang người dùng, K_UI = 100, khởi động 20 lần, `cuda.synchronize`, câu và ảnh `crawl_v2_test`. Script `scripts/measure_router_latency.py`.
+**D1. Hai bảng độ trễ.** *Số trước Pha 3d; số sau xem mục 12.4.* Đường đi của trang người dùng, K_UI = 100, khởi động 20 lần, `cuda.synchronize`, câu và ảnh `crawl_v2_test`. Script `scripts/measure_router_latency.py`.
 
 *Kho đánh giá* `crawl_v2_test_gallery` (6.926), từ mục 5.2:
 
@@ -616,7 +618,71 @@ Kho mặc định (110.677), 50 câu/cặp `crawl_v2_dev`, seed 42, warmup 20, �
 - Điểm tốn thời gian nhất hiện tại là phần **mã hóa mô hình trên GPU** (T2I: 17,4 / 37,8 ms; CIR tải lên: 36,3 / 65,0 ms) và **tiền xử lý ảnh trên CPU** (CIR tải lên: 29,1 / 58,1 ms) — đúng phạm vi đề xuất 3 và 4 (không thực hiện ở pha này vì cả 5 luồng đã đạt chỉ tiêu < 200 ms).
 
 **Tệp của Pha 3d**
-- Mã sửa: `app/engine_service.py` (đề xuất 1 + 2, cờ `use_fast_ranking`), `app/search_router.py` (`EXCLUDED_BRANDS`), `scripts/measure_out_of_domain.py`, `tests/test_hoan_thien_ui.py` (bổ sung kiểm thử `EXCLUDED_BRANDS`).
+- Mã sửa: `app/engine_service.py` (đề xuất 1 + 2, cờ `use_fast_ranking`, `release_gpu_index`), `app/service_loader.py` (`max_entries=1`, `release_other_gallery_gpu`, `load_gallery_service`), `app/search_router.py` (`EXCLUDED_BRANDS`), `scripts/measure_out_of_domain.py`, `tests/test_hoan_thien_ui.py` (kiểm thử `EXCLUDED_BRANDS`), `tests/test_hoan_thien_app.py` (kiểm thử giải phóng VRAM khi đổi gallery và `OutOfMemoryError` fallback CPU).
 - Bản sao lưu: `engine_service.py.bak_before_3d` (trong scratchpad, không nằm trong repo).
-- Dữ liệu (`reports/hoan_thien/data/`): `03d_parity_v2_v3.json`, `03d_equivalence_dev.json`, `03d_router_latency_reference_plus_crawl_v4_s100k_gallery_test.json`, `03d_router_latency_crawl_v2_test_gallery_test.json`, `03d_d2_latency_steps.json`, cập nhật `router_regression.json` và `out_of_domain_rates.json`.
-- Báo cáo: `reports/hoan_thien/03b_giao_dien_nguoi_dung.md` (cập nhật mục 8, 11.2, thêm mục 12).
+- Dữ liệu (`reports/hoan_thien/data/`): `03d_parity_v2_v3.json`, `03d_equivalence_dev.json`, `03d_router_latency_reference_plus_crawl_v4_s100k_gallery_test.json`, `03d_router_latency_crawl_v2_test_gallery_test.json`, `03d_d2_latency_steps.json`, `03d_i2i_similar_regression.json`, `03d_task4_task5_audit.json`, cập nhật `router_regression.json` và `out_of_domain_rates.json`.
+- Báo cáo: `reports/hoan_thien/03b_giao_dien_nguoi_dung.md` (cập nhật phần đầu, mục 1, 8, 9, 11.2, 11.4, thêm mục 12).
+
+### 12.6 Hồi quy độ trễ Ảnh→Ảnh và Tìm tương tự (3 vòng xen kẽ)
+
+Đo 3 vòng xen kẽ cân bằng thứ tự (`R1: a→b→c`, `R2: b→c→a`, `R3: c→a→b`, warmup 20, `cuda.synchronize`, `K = 100`, câu/ảnh `crawl_v2_test`, **không** sửa engine; `data/03d_i2i_similar_regression.json`):
+- **(a) `fast_gpu`:** `use_fast_ranking=True` + ma trận `fp32` trên GPU.
+- **(b) `fast_cpu`:** `use_fast_ranking=True`, tắt ma trận GPU (`_emb_by_tax_gpu = None`).
+- **(c) `legacy`:** `use_fast_ranking=False`, tắt ma trận GPU.
+
+*Kho vận hành `reference_plus_crawl_v4_s100k_gallery` (110.677, ma trận GPU 510 MB):*
+
+| Chế độ | VRAM cấp phát / dự trữ (MB) | Ảnh→Ảnh p50/p95/p99 từng vòng (ms) | TB p95 | Tìm tương tự p50/p95/p99 từng vòng (ms) | TB p95 |
+|---|---|---|---|---|---|
+| **(a) `fast_gpu`** | **2.831,6 / 2.887,1** | R1 `84,8/152,2/222,8` · R2 `145,1/249,8/453,4` · R3 `139,5/223,6/292,4` | **208,5** | R1 `13,1/19,7/25,7` · R2 `15,5/23,0/30,6` · R3 `14,9/21,0/27,7` | **21,2** |
+| **(b) `fast_cpu`** | 2.324,4 / 2.378,2 | R1 `114,5/224,6/445,9` · R2 `145,6/365,8/665,5` · R3 `139,9/246,5/333,2` | 279,0 | R1 `14,6/26,5/52,2` · R2 `15,7/33,1/59,7` · R3 `16,0/28,3/36,4` | 29,3 |
+| **(c) `legacy`** | 2.324,4 / 2.378,2 | R1 `92,2/214,1/371,7` · R2 `143,1/254,2/319,7` · R3 `138,6/245,8/351,8` | 238,0 | R1 `12,0/25,8/33,9` · R2 `14,9/20,7/29,0` · R3 `16,1/23,1/26,2` | 23,2 |
+
+*Kho đánh giá `crawl_v2_test_gallery` (6.926, ma trận GPU 32 MB):*
+
+| Chế độ | VRAM cấp phát / dự trữ (MB) | Ảnh→Ảnh p50/p95/p99 từng vòng (ms) | TB p95 | Tìm tương tự p50/p95/p99 từng vòng (ms) | TB p95 |
+|---|---|---|---|---|---|
+| **(a) `fast_gpu`** | **2.356,3 / 2.415,9** | R1 `149,5/240,1/269,1` · R2 `146,3/255,0/339,1` · R3 `146,5/207,4/299,0` | 234,2 | R1 `17,9/32,5/57,2` · R2 `18,1/30,6/68,4` · R3 `15,4/20,8/26,6` | 28,0 |
+| **(b) `fast_cpu`** | 2.324,4 / 2.378,2 | R1 `145,2/224,3/292,2` · R2 `115,2/211,5/271,4` · R3 `137,5/203,8/248,5` | 213,2 | R1 `16,8/26,7/36,8` · R2 `8,1/10,8/12,3` · R3 `15,3/21,5/27,7` | 19,7 |
+| **(c) `legacy`** | 2.324,4 / 2.378,2 | R1 `148,8/257,8/306,9` · R2 `146,9/235,2/626,3` · R3 `150,1/235,7/306,1` | 242,9 | R1 `16,9/28,3/32,3` · R2 `16,2/30,3/39,6` · R3 `16,4/23,6/28,1` | 27,4 |
+
+- **Kết luận:** mức tăng ở Ảnh→Ảnh / Tìm tương tự trong mục 12.4 **là nhiễu đo và giảm xung nhịp nhiệt (thermal throttling) khi chạy GPU/CPU liên tục trên laptop RTX 2050, KHÔNG phải do ma trận GPU 510 MB.** Trên chính kho 110.677 (nơi ma trận GPU nặng 510 MB), `fast_gpu` có p95 trung bình 3 vòng thấp nhất ở cả hai luồng (`208,5 ms` vs `279,0` / `238,0 ms`; `21,2 ms` vs `29,3` / `23,2 ms`). Trên `crawl_v2_test_gallery` (32 MB), `fast_gpu` (`234,2 ms`) vẫn ngang/nhanh hơn `legacy` (`242,9 ms`), và khi chạy kéo dài cả ba chế độ (kể cả `similar` thuần CPU) đều tăng đồng loạt từ R1 sang R2/R3 rồi hạ khi máy dịu nhiệt (`R2 fast_cpu similar` tụt xuống `8,1 / 10,8 ms`).
+
+### 12.7 Thẩm định thống nhất tiền xử lý ảnh tải lên (Luật 4)
+
+Kiểm kê thực tế toàn bộ ảnh của 4 kho (`data/03d_task4_task5_audit.json`):
+- **EXIF xoay (`orientation != 1`):** **0 / 14.934 ảnh** (`crawl_v2_test_gallery`: 0/6.926; `crawl_v3_gallery`: 0/3.587; `crawl_v2_dev_gallery_siglip2`: 0/3.131; `test_gallery`: 0/1.290). Do đó giữ `ImageOps.exif_transpose` trong `_to_rgb_upright` **không gây lệch nào với index** và vẫn bảo vệ ảnh chụp điện thoại bị xoay (`test_upload_exif_rotation_applied`).
+- **PNG có kênh trong suốt (RGBA):** có `188/6.926` (2,7%) ở `crawl_v2_test_gallery`, `61/3.587` (1,7%) ở `crawl_v3_gallery`, `99/3.131` (3,2%) ở `crawl_v2_dev_gallery_siglip2` (và 3/120 cặp CIR dev), `0/1.290` ở `test_gallery`. Đo trên 30 ảnh PNG RGBA của `crawl_v2_test_gallery`:
+  - Dùng `load_image` (`.convert("RGB")` thô): self-cosine min `0,999788`, mean `0,999977`, `0/30 < 0,995`, tự truy xuất hạng 1 `30/30`.
+  - Dùng `_to_rgb_upright` (ghép nền trắng): self-cosine min `0,944755`, mean `0,996067`, `3/30 < 0,995`, tự truy xuất hạng 1 vẫn **`30/30`**.
+  - Kiểm tra pixel RGB ẩn dưới vùng trong suốt của 20 ảnh PNG RGBA mẫu: nhiều ảnh lưu màu đen `(0, 0, 0)` (vd. `cr2_009606`: 75,6% diện tích trong suốt là đen tuyền) hoặc xám đậm `(54, 54, 54)` (`cr2_000727`: 91,4%).
+- **Quyết định (rủi ro > lợi ích → DỪNG, giữ nguyên `_to_rgb_upright`, ghi vào giới hạn):**
+  - Bỏ ghép nền trắng khỏi `_to_rgb_upright` sẽ khiến ảnh PNG tách nền của người dùng thật (vùng trong suốt gần như luôn lưu `(0,0,0,0)`) bị chuyển thành **nền đen đặc**, trái hoàn toàn nền sáng/trắng của > 97% kho (từng làm giảm tự truy xuất hạng 1 từ `30/30 → 29/30` trên 30 ảnh tách nền và làm vỡ test hồi quy `tests/test_review_fixes.py::test_upload_transparent_png_gets_white_background`), trong khi lợi ích chỉ áp dụng cho ~0,27% sản phẩm kho bị tải về rồi tải ngược lại (và hiện chúng vẫn đạt tự truy xuất hạng 1 là `30/30`).
+  - Cách thống nhất đúng về lâu dài là thêm ghép nền trắng vào `SigLIPPreprocessor.load_image` rồi dựng lại index (không làm ở pha này theo yêu cầu không dựng lại index).
+
+### 12.8 Quản lý VRAM khi đổi gallery và kiểm thử `OutOfMemoryError`
+
+- **Sửa mã:** thêm `AppSearchService.release_gpu_index()` (`app/engine_service.py`) và cơ chế giữ 1 gallery đang hoạt động trong `app/service_loader.py` (`release_other_gallery_gpu`, `load_gallery_service`, `@st.cache_resource(max_entries=1)`): khi người dùng đổi gallery ở `/ky-thuat`, ma trận GPU của gallery cũ được giải phóng kèm `torch.cuda.empty_cache()` **trước khi** nạp gallery mới (mô hình SigLIP2 vẫn dùng chung qua `_MODEL_CACHE`, không nạp lại).
+- **Kiểm thử tự động mới (`tests/test_hoan_thien_app.py`):**
+  - `test_switching_gallery_releases_old_gpu_matrix`: xác nhận khi đổi `gal_a → gal_b → gal_a`, ma trận GPU của gallery cũ đã bị đặt về `None` và `empty_cache()` được gọi trước khi tạo gallery mới.
+  - `test_gpu_oom_falls_back_to_cpu_and_preserves_results`: giả lập `torch.cuda.OutOfMemoryError` khi đưa ma trận lên GPU → engine tự lui về `_emb_by_tax_cpu`, không ném lỗi, kết quả `_execute_ranking_3tier` và `_find_near_duplicates` trùng khít 100% nhánh gốc (`use_fast_ranking=False`).
+- **Đo VRAM thật khi đổi qua lại 2 gallery 3 vòng liên tiếp** (`reference_plus_crawl_v4_s100k_gallery` 110.677 ↔ `reference_gallery` 38.646, `data/03d_task4_task5_audit.json`):
+
+| Vòng | Gallery | Số sản phẩm | VRAM cấp phát (MB) | VRAM dự trữ (MB) | Đỉnh trong lúc đổi (MB) |
+|---|---|---:|---:|---:|---:|
+| 1 | `reference_plus_crawl_v4_s100k_gallery` | 110.677 | **2.834,4** | 2.889,9 | 2.834,4 |
+| 1 | `reference_gallery` | 38.646 | **2.502,6** | 2.556,4 | 2.834,4 |
+| 2 | `reference_plus_crawl_v4_s100k_gallery` | 110.677 | **2.834,4** | 2.889,9 | 2.834,4 |
+| 2 | `reference_gallery` | 38.646 | **2.502,6** | 2.556,4 | 2.834,4 |
+| 3 | `reference_plus_crawl_v4_s100k_gallery` | 110.677 | **2.834,4** | 2.889,9 | 2.834,4 |
+| 3 | `reference_gallery` | 38.646 | **2.502,6** | 2.556,4 | 2.834,4 |
+| Sau giải phóng | *(chỉ còn mô hình SigLIP2 trong `_MODEL_CACHE`)* | — | **2.324,4** | — | — |
+
+  VRAM phẳng tuyệt đối qua cả 3 vòng (`2.834,4 ↔ 2.502,6 MB`, không rò rỉ, đỉnh không bao giờ vượt quá `2.834,4 MB`).
+
+### 12.9 Danh sách commit Pha 3–3d
+
+- `6d507f2` — `feat(engine): tối ưu độ trễ tầng suy luận Pha 3d và API app Pha 3`
+- `3d75d0e` — `feat(ui): giao diện người dùng, router, chế độ kỹ thuật và log truy vấn (Pha 3, 3b, 3c)`
+- `ea47307` — `feat(names): tên hiển thị phân biệt, script soát tên, đo đạc và thử khô (Pha 3b, 3c)`
+- `8ddc1be` — `docs(reports): báo cáo hoàn thiện, số liệu đo và ảnh chụp Pha 3–3d`

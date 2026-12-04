@@ -170,3 +170,93 @@ def test_out_of_domain_hint():
     q = "thời tiết hôm nay thế nào"
     assert _out_of_domain(q, p.parse(q), "cfg_v5_11") is True
     assert _out_of_domain(q, p.parse(q), "model_only") is False  # baseline không hiện gợi ý
+
+
+# ----------------------------------------------------------------------------- Pha 3d: VRAM giải phóng & OOM fallback
+def test_switching_gallery_releases_old_gpu_matrix(monkeypatch):
+    """Đổi gallery ở trang kỹ thuật phải giải phóng ma trận GPU của gallery cũ TRƯỚC khi nạp gallery mới."""
+    import torch
+    from app import service_loader
+
+    service_loader._ACTIVE_GALLERY_SERVICES.clear()
+    empty_calls = []
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: True)
+    monkeypatch.setattr(torch.cuda, "empty_cache", lambda: empty_calls.append(1))
+
+    created = {}
+    events = []
+
+    def make_fake(gname: str):
+        # Khi tạo gallery mới, mọi gallery cũ đã phải được giải phóng ma trận GPU trước đó
+        for prev_name, prev_svc in created.items():
+            if prev_name != gname:
+                assert prev_svc._emb_by_tax_gpu is None, f"{prev_name} chưa được giải phóng trước khi nạp {gname}"
+        svc = object.__new__(AppSearchService)
+        svc._emb_by_tax_gpu = object()  # đại diện tensor GPU đang chiếm VRAM
+        created[gname] = svc
+        events.append(("created", gname))
+        return svc
+
+    try:
+        svc_a = service_loader.load_gallery_service("gal_a", factory=make_fake)
+        assert svc_a._emb_by_tax_gpu is not None
+        svc_b = service_loader.load_gallery_service("gal_b", factory=make_fake)
+        assert svc_a._emb_by_tax_gpu is None and svc_b._emb_by_tax_gpu is not None
+        assert len(empty_calls) == 1
+        svc_a2 = service_loader.load_gallery_service("gal_a", factory=make_fake)
+        assert svc_b._emb_by_tax_gpu is None and svc_a2._emb_by_tax_gpu is not None
+        assert len(empty_calls) == 2
+        assert events == [("created", "gal_a"), ("created", "gal_b"), ("created", "gal_a")]
+    finally:
+        service_loader.release_other_gallery_gpu(keep_gallery=None)
+
+
+def test_gpu_oom_falls_back_to_cpu_and_preserves_results(fake_service, monkeypatch):
+    """Giả lập OutOfMemoryError khi đưa ma trận lên GPU -> engine lui về CPU liên tiếp và giữ nguyên kết quả."""
+    import torch
+
+    fake_service.cfg = {}
+    fake_service.colour_profile = None
+    fake_service.device = "cuda"
+    fake_service.use_fast_ranking = True
+    fake_service._fast_index_ready = False
+    fake_service._emb_normed = None
+    # Thêm đa dạng giới/màu/loại để kiểm đủ nhánh inject_type + colour_priority + near_dup
+    for i, m in enumerate(fake_service.id_map):
+        m["articleType"] = "Shirts" if i < 5 else "Tshirts"
+        m["gender"] = "Men" if i % 2 == 0 else "Women"
+        m["baseColour"] = "Blue" if i % 3 != 0 else "Red"
+
+    empty_calls = []
+    monkeypatch.setattr(torch.cuda, "is_available", lambda: True)
+    monkeypatch.setattr(torch.cuda, "empty_cache", lambda: empty_calls.append(1))
+    orig_to = torch.Tensor.to
+
+    def oom_to(self, *args, **kwargs):
+        if args and "cuda" in str(args[0]):
+            raise torch.cuda.OutOfMemoryError("Simulated CUDA OOM")
+        return orig_to(self, *args, **kwargs)
+
+    monkeypatch.setattr(torch.Tensor, "to", oom_to)
+
+    fake_service._ensure_fast_index()
+    assert fake_service._emb_by_tax_gpu is None
+    assert fake_service._emb_by_tax_cpu is not None
+    assert len(empty_calls) == 1
+
+    qv = fake_service.embeddings[0:1]
+    kw = dict(
+        query_vec=qv, top_k=6, target_domain="Quần áo", target_group="Áo", target_type="Shirts",
+        target_gender="Men", target_color="Blue", inject_type=True, inject_attr_match=True, colour_priority=2.0,
+    )
+    fake_service.use_fast_ranking = True
+    res_cpu_fast = fake_service._execute_ranking_3tier(**kw)
+    near_fast, _ = fake_service._find_near_duplicates(torch.from_numpy(qv[0]))
+
+    fake_service.use_fast_ranking = False
+    res_legacy = fake_service._execute_ranking_3tier(**kw)
+    near_legacy, _ = fake_service._find_near_duplicates(torch.from_numpy(qv[0]))
+
+    assert [r["item_id"] for r in res_cpu_fast] == [r["item_id"] for r in res_legacy]
+    assert np.allclose([r["final_score"] for r in res_cpu_fast], [r["final_score"] for r in res_legacy], atol=1e-6)
+    assert near_fast == near_legacy and 0 in near_fast

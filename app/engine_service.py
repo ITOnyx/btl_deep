@@ -627,6 +627,14 @@ class AppSearchService:
 
         self._fast_index_ready = True
 
+    def release_gpu_index(self) -> None:
+        """Giải phóng ma trận embedding trên GPU của gallery này (giữ nguyên mô hình dùng chung _MODEL_CACHE
+        và bản CPU liên tiếp _emb_by_tax_cpu để dịch vụ vẫn an toàn nếu được gọi lại)."""
+        if getattr(self, "_emb_by_tax_gpu", None) is not None:
+            self._emb_by_tax_gpu = None
+            if torch.cuda.is_available():
+                torch.cuda.empty_cache()
+
     def _dot_tax_slice(
         self,
         span: Optional[Tuple[int, int]],

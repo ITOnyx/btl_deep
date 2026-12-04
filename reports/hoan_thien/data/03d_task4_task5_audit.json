@@ -1,0 +1,50 @@
+{
+ "created": "2026-12-04T15:08:05",
+ "commit": "8ddc1be",
+ "seed": 42,
+ "task4_rgba_audit": {
+  "exif_and_alpha_by_gallery": {
+   "crawl_v2_test_gallery": {"n": 6926, "n_exif_rotated": 0, "n_alpha": 188},
+   "crawl_v3_gallery": {"n": 3587, "n_exif_rotated": 0, "n_alpha": 61},
+   "crawl_v2_dev_gallery_siglip2": {"n": 3131, "n_exif_rotated": 0, "n_alpha": 99},
+   "test_gallery": {"n": 1290, "n_exif_rotated": 0, "n_alpha": 0}
+  },
+  "cir_dev_pairs_with_rgba_ref": 3,
+  "cir_dev_rgba_samples": [
+   ["cv2d_c003", "cr2_002759", "PNG", "RGBA"],
+   ["cv2d_c023", "cr2_003780", "PNG", "RGBA"],
+   ["cv2d_c085", "cr2_008189", "PNG", "RGBA"]
+  ],
+  "test_gallery_total_rgba": 188,
+  "rgba_hidden_bg_sample8": [
+   {"item_id": "cr2_000711", "pct_transparent": 63.1, "mean_hidden_rgb": [79.0, 106.5, 106.5]},
+   {"item_id": "cr2_000727", "pct_transparent": 91.4, "mean_hidden_rgb": [54.1, 54.1, 54.1]},
+   {"item_id": "cr2_001063", "pct_transparent": 51.5, "mean_hidden_rgb": [171.0, 171.0, 170.9]},
+   {"item_id": "cr2_005538", "pct_transparent": 68.4, "mean_hidden_rgb": [89.5, 91.1, 91.7]},
+   {"item_id": "cr2_009599", "pct_transparent": 69.1, "mean_hidden_rgb": [255.0, 255.0, 255.0]},
+   {"item_id": "cr2_009606", "pct_transparent": 75.6, "mean_hidden_rgb": [0.0, 0.0, 0.0]},
+   {"item_id": "cr2_009642", "pct_transparent": 16.7, "mean_hidden_rgb": [6.6, 6.5, 6.3]},
+   {"item_id": "cr2_009681", "pct_transparent": 0.6, "mean_hidden_rgb": [140.6, 141.9, 143.7]}
+  ],
+  "test_gallery_rgba_sample30": {
+   "n": 30,
+   "load_image_raw_rgb": {"min_self_cos": 0.999788, "mean_self_cos": 0.999977, "n_below_0_995": 0, "self_rank1": 30},
+   "to_rgb_upright_white_bg": {"min_self_cos": 0.944755, "mean_self_cos": 0.996067, "n_below_0_995": 3, "self_rank1": 30}
+  },
+  "decision": "keep_to_rgb_upright_and_document_limitation",
+  "reason": "0/14,934 index images have EXIF rotation != 1 (so EXIF transpose is zero-risk). Removing white-bg compositing from _to_rgb_upright would turn transparent user PNG cutouts (0,0,0,0) into solid black backgrounds, break regression test test_upload_transparent_png_gets_white_background, and harm real user uploads while only affecting ~0.27% of catalog re-uploads (self_rank1 is already 30/30)."
+ },
+ "task5_vram_switch": {
+  "galleries": ["reference_plus_crawl_v4_s100k_gallery", "reference_gallery"],
+  "cycles": 3,
+  "steps": [
+   {"cycle": 1, "gallery": "reference_plus_crawl_v4_s100k_gallery", "n_items": 110677, "emb_on_gpu": true, "vram_allocated_mb": 2834.4, "vram_reserved_mb": 2889.9, "vram_peak_during_switch_mb": 2834.4},
+   {"cycle": 1, "gallery": "reference_gallery", "n_items": 38646, "emb_on_gpu": true, "vram_allocated_mb": 2502.6, "vram_reserved_mb": 2556.4, "vram_peak_during_switch_mb": 2834.4},
+   {"cycle": 2, "gallery": "reference_plus_crawl_v4_s100k_gallery", "n_items": 110677, "emb_on_gpu": true, "vram_allocated_mb": 2834.4, "vram_reserved_mb": 2889.9, "vram_peak_during_switch_mb": 2834.4},
+   {"cycle": 2, "gallery": "reference_gallery", "n_items": 38646, "emb_on_gpu": true, "vram_allocated_mb": 2502.6, "vram_reserved_mb": 2556.4, "vram_peak_during_switch_mb": 2834.4},
+   {"cycle": 3, "gallery": "reference_plus_crawl_v4_s100k_gallery", "n_items": 110677, "emb_on_gpu": true, "vram_allocated_mb": 2834.4, "vram_reserved_mb": 2889.9, "vram_peak_during_switch_mb": 2834.4},
+   {"cycle": 3, "gallery": "reference_gallery", "n_items": 38646, "emb_on_gpu": true, "vram_allocated_mb": 2502.6, "vram_reserved_mb": 2556.4, "vram_peak_during_switch_mb": 2834.4}
+  ],
+  "vram_after_release_model_only_mb": 2324.4
+ }
+}

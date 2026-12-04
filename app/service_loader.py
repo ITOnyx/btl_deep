@@ -7,7 +7,7 @@ from __future__ import annotations
 
 import logging
 from pathlib import Path
-from typing import Any, Dict
+from typing import Any, Callable, Dict, List, Optional
 
 import streamlit as st
 
@@ -16,12 +16,38 @@ from app.engine_service import AppSearchService, HashGuardError, IndexLoadError
 
 logger = logging.getLogger(__name__)
 FALLBACK_GALLERY = "test_gallery"
+_ACTIVE_GALLERY_SERVICES: Dict[str, Any] = {}
 
 
-@st.cache_resource(show_spinner="Đang khởi động hệ thống tìm kiếm…")
+def release_other_gallery_gpu(keep_gallery: Optional[str] = None) -> List[str]:
+    """Giải phóng ma trận embedding trên GPU của mọi gallery khác trước khi chuyển/nạp gallery mới (Pha 3d)."""
+    released: List[str] = []
+    for gname, svc in list(_ACTIVE_GALLERY_SERVICES.items()):
+        if gname != keep_gallery:
+            rel = getattr(svc, "release_gpu_index", None)
+            if callable(rel):
+                rel()
+            released.append(gname)
+            _ACTIVE_GALLERY_SERVICES.pop(gname, None)
+    return released
+
+
+def load_gallery_service(
+    gallery_name: str,
+    factory: Optional[Callable[[str], AppSearchService]] = None,
+) -> AppSearchService:
+    """Giải phóng ma trận GPU của gallery cũ rồi nạp gallery mới (mô hình SigLIP2 vẫn dùng chung qua _MODEL_CACHE)."""
+    release_other_gallery_gpu(keep_gallery=gallery_name)
+    build = factory or (lambda g: AppSearchService(index_dir=f"index/{g}", config_path="config.yaml"))
+    svc = build(gallery_name)
+    _ACTIVE_GALLERY_SERVICES[gallery_name] = svc
+    return svc
+
+
+@st.cache_resource(max_entries=1, show_spinner="Đang khởi động hệ thống tìm kiếm…")
 def get_cached_search_service(gallery_name: str) -> AppSearchService:
-    """Loads and caches the search service instance for the selected gallery."""
-    return AppSearchService(index_dir=f"index/{gallery_name}", config_path="config.yaml")
+    """Loads and caches the active search service (max_entries=1 so switching gallery frees old GPU matrix)."""
+    return load_gallery_service(gallery_name)
 
 
 @st.cache_resource(show_spinner=False)

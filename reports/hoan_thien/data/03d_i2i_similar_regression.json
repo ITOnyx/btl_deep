@@ -1,0 +1,171 @@
+{
+ "created": "2026-12-04T14:51:04",
+ "commit": "8ddc1be",
+ "seed": 42,
+ "warmup": 20,
+ "k": 100,
+ "device": "NVIDIA GeForce RTX 2050",
+ "round_orders": [
+  ["fast_gpu", "fast_cpu", "legacy"],
+  ["fast_cpu", "legacy", "fast_gpu"],
+  ["legacy", "fast_gpu", "fast_cpu"]
+ ],
+ "galleries": {
+  "reference_plus_crawl_v4_s100k_gallery": {
+   "n_gallery": 110677,
+   "modes": {
+    "fast_gpu": {
+     "image_to_image": [
+      {"round": 1, "n": 119, "mean": 93.9, "p50": 84.8, "p95": 152.2, "p99": 222.8},
+      {"round": 2, "n": 119, "mean": 160.2, "p50": 145.1, "p95": 249.8, "p99": 453.4},
+      {"round": 3, "n": 119, "mean": 151.9, "p50": 139.5, "p95": 223.6, "p99": 292.4}
+     ],
+     "similar": [
+      {"round": 1, "n": 119, "mean": 12.7, "p50": 13.1, "p95": 19.7, "p99": 25.7},
+      {"round": 2, "n": 119, "mean": 16.3, "p50": 15.5, "p95": 23.0, "p99": 30.6},
+      {"round": 3, "n": 119, "mean": 16.4, "p50": 14.9, "p95": 21.0, "p99": 27.7}
+     ]
+    },
+    "fast_cpu": {
+     "image_to_image": [
+      {"round": 1, "n": 119, "mean": 130.9, "p50": 114.5, "p95": 224.6, "p99": 445.9},
+      {"round": 2, "n": 119, "mean": 180.7, "p50": 145.6, "p95": 365.8, "p99": 665.5},
+      {"round": 3, "n": 119, "mean": 148.5, "p50": 139.9, "p95": 246.5, "p99": 333.2}
+     ],
+     "similar": [
+      {"round": 1, "n": 119, "mean": 16.8, "p50": 14.6, "p95": 26.5, "p99": 52.2},
+      {"round": 2, "n": 119, "mean": 18.5, "p50": 15.7, "p95": 33.1, "p99": 59.7},
+      {"round": 3, "n": 119, "mean": 17.4, "p50": 16.0, "p95": 28.3, "p99": 36.4}
+     ]
+    },
+    "legacy": {
+     "image_to_image": [
+      {"round": 1, "n": 119, "mean": 111.6, "p50": 92.2, "p95": 214.1, "p99": 371.7},
+      {"round": 2, "n": 119, "mean": 160.8, "p50": 143.1, "p95": 254.2, "p99": 319.7},
+      {"round": 3, "n": 119, "mean": 151.7, "p50": 138.6, "p95": 245.8, "p99": 351.8}
+     ],
+     "similar": [
+      {"round": 1, "n": 119, "mean": 13.6, "p50": 12.0, "p95": 25.8, "p99": 33.9},
+      {"round": 2, "n": 119, "mean": 15.8, "p50": 14.9, "p95": 20.7, "p99": 29.0},
+      {"round": 3, "n": 119, "mean": 16.5, "p50": 16.1, "p95": 23.1, "p99": 26.2}
+     ]
+    }
+   },
+   "vram_mb": {
+    "fast_gpu": [
+     {"round": 1, "allocated_mb": 2825.9, "reserved_mb": 2868.9},
+     {"round": 2, "allocated_mb": 2834.4, "reserved_mb": 2896.2},
+     {"round": 3, "allocated_mb": 2834.4, "reserved_mb": 2896.2}
+    ],
+    "fast_cpu": [
+     {"round": 1, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 2, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 3, "allocated_mb": 2324.4, "reserved_mb": 2378.2}
+    ],
+    "legacy": [
+     {"round": 1, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 2, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 3, "allocated_mb": 2324.4, "reserved_mb": 2378.2}
+    ]
+   },
+   "summary_3round_mean": {
+    "fast_gpu": {
+     "vram_allocated_mb": 2831.6,
+     "vram_reserved_mb": 2887.1,
+     "image_to_image": {"p50_mean": 123.1, "p95_mean": 208.5, "p99_mean": 322.9, "p95_range": [152.2, 249.8]},
+     "similar": {"p50_mean": 14.5, "p95_mean": 21.2, "p99_mean": 28.0, "p95_range": [19.7, 23.0]}
+    },
+    "fast_cpu": {
+     "vram_allocated_mb": 2324.4,
+     "vram_reserved_mb": 2378.2,
+     "image_to_image": {"p50_mean": 133.3, "p95_mean": 279.0, "p99_mean": 481.5, "p95_range": [224.6, 365.8]},
+     "similar": {"p50_mean": 15.4, "p95_mean": 29.3, "p99_mean": 49.4, "p95_range": [26.5, 33.1]}
+    },
+    "legacy": {
+     "vram_allocated_mb": 2324.4,
+     "vram_reserved_mb": 2378.2,
+     "image_to_image": {"p50_mean": 124.6, "p95_mean": 238.0, "p99_mean": 347.7, "p95_range": [214.1, 254.2]},
+     "similar": {"p50_mean": 14.3, "p95_mean": 23.2, "p99_mean": 29.7, "p95_range": [20.7, 25.8]}
+    }
+   }
+  },
+  "crawl_v2_test_gallery": {
+   "n_gallery": 6926,
+   "modes": {
+    "fast_gpu": {
+     "image_to_image": [
+      {"round": 1, "n": 120, "mean": 157.2, "p50": 149.5, "p95": 240.1, "p99": 269.1},
+      {"round": 2, "n": 120, "mean": 159.6, "p50": 146.3, "p95": 255.0, "p99": 339.1},
+      {"round": 3, "n": 120, "mean": 154.0, "p50": 146.5, "p95": 207.4, "p99": 299.0}
+     ],
+     "similar": [
+      {"round": 1, "n": 120, "mean": 21.0, "p50": 17.9, "p95": 32.5, "p99": 57.2},
+      {"round": 2, "n": 120, "mean": 20.5, "p50": 18.1, "p95": 30.6, "p99": 68.4},
+      {"round": 3, "n": 120, "mean": 16.4, "p50": 15.4, "p95": 20.8, "p99": 26.6}
+     ]
+    },
+    "fast_cpu": {
+     "image_to_image": [
+      {"round": 1, "n": 120, "mean": 155.8, "p50": 145.2, "p95": 224.3, "p99": 292.2},
+      {"round": 2, "n": 120, "mean": 122.1, "p50": 115.2, "p95": 211.5, "p99": 271.4},
+      {"round": 3, "n": 120, "mean": 148.7, "p50": 137.5, "p95": 203.8, "p99": 248.5}
+     ],
+     "similar": [
+      {"round": 1, "n": 120, "mean": 18.4, "p50": 16.8, "p95": 26.7, "p99": 36.8},
+      {"round": 2, "n": 120, "mean": 8.1, "p50": 8.1, "p95": 10.8, "p99": 12.3},
+      {"round": 3, "n": 120, "mean": 16.1, "p50": 15.3, "p95": 21.5, "p99": 27.7}
+     ]
+    },
+    "legacy": {
+     "image_to_image": [
+      {"round": 1, "n": 120, "mean": 165.1, "p50": 148.8, "p95": 257.8, "p99": 306.9},
+      {"round": 2, "n": 120, "mean": 167.3, "p50": 146.9, "p95": 235.2, "p99": 626.3},
+      {"round": 3, "n": 120, "mean": 160.2, "p50": 150.1, "p95": 235.7, "p99": 306.1}
+     ],
+     "similar": [
+      {"round": 1, "n": 120, "mean": 18.2, "p50": 16.9, "p95": 28.3, "p99": 32.3},
+      {"round": 2, "n": 120, "mean": 18.4, "p50": 16.2, "p95": 30.3, "p99": 39.6},
+      {"round": 3, "n": 120, "mean": 17.2, "p50": 16.4, "p95": 23.6, "p99": 28.1}
+     ]
+    }
+   },
+   "vram_mb": {
+    "fast_gpu": [
+     {"round": 1, "allocated_mb": 2356.3, "reserved_mb": 2411.7},
+     {"round": 2, "allocated_mb": 2356.3, "reserved_mb": 2418.0},
+     {"round": 3, "allocated_mb": 2356.3, "reserved_mb": 2418.0}
+    ],
+    "fast_cpu": [
+     {"round": 1, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 2, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 3, "allocated_mb": 2324.4, "reserved_mb": 2378.2}
+    ],
+    "legacy": [
+     {"round": 1, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 2, "allocated_mb": 2324.4, "reserved_mb": 2378.2},
+     {"round": 3, "allocated_mb": 2324.4, "reserved_mb": 2378.2}
+    ]
+   },
+   "summary_3round_mean": {
+    "fast_gpu": {
+     "vram_allocated_mb": 2356.3,
+     "vram_reserved_mb": 2415.9,
+     "image_to_image": {"p50_mean": 147.4, "p95_mean": 234.2, "p99_mean": 302.4, "p95_range": [207.4, 255.0]},
+     "similar": {"p50_mean": 17.1, "p95_mean": 28.0, "p99_mean": 50.7, "p95_range": [20.8, 32.5]}
+    },
+    "fast_cpu": {
+     "vram_allocated_mb": 2324.4,
+     "vram_reserved_mb": 2378.2,
+     "image_to_image": {"p50_mean": 132.6, "p95_mean": 213.2, "p99_mean": 270.7, "p95_range": [203.8, 224.3]},
+     "similar": {"p50_mean": 13.4, "p95_mean": 19.7, "p99_mean": 25.6, "p95_range": [10.8, 26.7]}
+    },
+    "legacy": {
+     "vram_allocated_mb": 2324.4,
+     "vram_reserved_mb": 2378.2,
+     "image_to_image": {"p50_mean": 148.6, "p95_mean": 242.9, "p99_mean": 413.1, "p95_range": [235.2, 257.8]},
+     "similar": {"p50_mean": 16.5, "p95_mean": 27.4, "p99_mean": 33.3, "p95_range": [23.6, 30.3]}
+    }
+   }
+  }
+ }
+}
