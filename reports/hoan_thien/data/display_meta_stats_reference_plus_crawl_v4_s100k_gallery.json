@@ -1,0 +1,32 @@
+{
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "n_items": 110677,
+ "commit": "98639e5",
+ "drop_by_source": {
+  "myntra": [],
+  "shopping100k": [
+   "colour"
+  ],
+  "crawl": [
+   "colour"
+  ]
+ },
+ "stats": {
+  "myntra_with_feature_in_name": 19917,
+  "myntra_pattern_from_name": 2262,
+  "myntra_sleeve_attr": 11955,
+  "myntra_sleeve_dropped_conflict": 289,
+  "myntra_with_desc": 3155,
+  "myntra": 38266,
+  "myntra_with_feature": 19917,
+  "crawl": 8501,
+  "crawl_fallback_name": 1120,
+  "crawl_vi_name": 7381,
+  "s100k_with_feature_in_name": 42032,
+  "s100k": 63910,
+  "s100k_with_feature": 42032,
+  "distinct_names": 10376,
+  "with_brand": 46767,
+  "with_url": 8501
+ }
+}

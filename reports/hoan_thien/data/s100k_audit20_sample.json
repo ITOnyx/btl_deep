@@ -1,0 +1,1111 @@
+{
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "seed": 42,
+ "per_value": 20,
+ "samples": {
+  "pattern": {
+   "14": [
+    {
+     "no": 1,
+     "path": "Male/6_Jumpers/0011612_12.jpg",
+     "item_id": "s100k_089698",
+     "articleType": "Sweatshirts"
+    },
+    {
+     "no": 2,
+     "path": "Female/16_Dresses/0064566_12.jpg",
+     "item_id": "s100k_021197",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 3,
+     "path": "Female/10_Swimming/0051193_10.jpg",
+     "item_id": "s100k_003114",
+     "articleType": "Swimwear"
+    },
+    {
+     "no": 4,
+     "path": "Female/5_T_shirts_tops/0058859_12.jpg",
+     "item_id": "s100k_046906",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 5,
+     "path": "Female/5_T_shirts_tops/0045048_10.jpg",
+     "item_id": "s100k_044188",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 6,
+     "path": "Female/5_T_shirts_tops/0028765_12.jpg",
+     "item_id": "s100k_042034",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 7,
+     "path": "Female/4_Shirts_blouses/0028444_12.jpg",
+     "item_id": "s100k_031794",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 8,
+     "path": "Female/16_Dresses/0050865_12.jpg",
+     "item_id": "s100k_018515",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 9,
+     "path": "Male/6_Jumpers/0037523_12.jpg",
+     "item_id": "s100k_093125",
+     "articleType": "Sweatshirts"
+    },
+    {
+     "no": 10,
+     "path": "Male/5_T_shirts/0024610_10.jpg",
+     "item_id": "s100k_083986",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 11,
+     "path": "Female/16_Dresses/0017514_10.jpg",
+     "item_id": "s100k_013314",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 12,
+     "path": "Male/5_T_shirts/0033378_10.jpg",
+     "item_id": "s100k_086176",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 13,
+     "path": "Male/4_Shirts/0022908_12.jpg",
+     "item_id": "s100k_075730",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/10_Swimming/0071647_10.jpg",
+     "item_id": "s100k_004016",
+     "articleType": "Swimwear"
+    },
+    {
+     "no": 15,
+     "path": "Female/10_Swimming/0068300_12.jpg",
+     "item_id": "s100k_003790",
+     "articleType": "Swimwear"
+    },
+    {
+     "no": 16,
+     "path": "Female/16_Dresses/0033752_12.jpg",
+     "item_id": "s100k_015568",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 17,
+     "path": "Female/5_T_shirts_tops/0026864_10.jpg",
+     "item_id": "s100k_041697",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 18,
+     "path": "Female/5_T_shirts_tops/0034742_10.jpg",
+     "item_id": "s100k_042883",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 19,
+     "path": "Male/5_T_shirts/0014491_10.jpg",
+     "item_id": "s100k_081988",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 20,
+     "path": "Male/5_T_shirts/0035067_10.jpg",
+     "item_id": "s100k_086735",
+     "articleType": "Tshirts"
+    }
+   ],
+   "15": [
+    {
+     "no": 1,
+     "path": "Female/10_Swimming/0040444_4.jpg",
+     "item_id": "s100k_002396",
+     "articleType": "Swimwear"
+    },
+    {
+     "no": 2,
+     "path": "Female/6_Jumpers/0036752_12.jpg",
+     "item_id": "s100k_053607",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 3,
+     "path": "Female/16_Dresses/0063053_12.jpg",
+     "item_id": "s100k_020899",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 4,
+     "path": "Male/5_T_shirts/0004402_10.jpg",
+     "item_id": "s100k_079704",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 5,
+     "path": "Male/4_Shirts/0008748_12.jpg",
+     "item_id": "s100k_073314",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 6,
+     "path": "Male/4_Shirts/0035757_14.jpg",
+     "item_id": "s100k_077910",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 7,
+     "path": "Female/6_Jumpers/0018658_12.jpg",
+     "item_id": "s100k_051979",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 8,
+     "path": "Female/5_T_shirts_tops/0019944_9.jpg",
+     "item_id": "s100k_040794",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 9,
+     "path": "Female/16_Dresses/0070543_14.jpg",
+     "item_id": "s100k_022684",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 10,
+     "path": "Female/5_T_shirts_tops/0036817_10.jpg",
+     "item_id": "s100k_043142",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 11,
+     "path": "Female/7_Shorts/0071132_12.jpg",
+     "item_id": "s100k_058113",
+     "articleType": "Shorts"
+    },
+    {
+     "no": 12,
+     "path": "Female/4_Shirts_blouses/0018554_12.jpg",
+     "item_id": "s100k_030948",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 13,
+     "path": "Male/6_Jumpers/0010993_10.jpg",
+     "item_id": "s100k_089586",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 14,
+     "path": "Female/10_Swimming/0013481_12.jpg",
+     "item_id": "s100k_000444",
+     "articleType": "Swimwear"
+    },
+    {
+     "no": 15,
+     "path": "Male/5_T_shirts/0025038_12.jpg",
+     "item_id": "s100k_084047",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 16,
+     "path": "Male/6_Jumpers/0009029_10.jpg",
+     "item_id": "s100k_089239",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 17,
+     "path": "Female/16_Dresses/0042957_14.jpg",
+     "item_id": "s100k_017255",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 18,
+     "path": "Male/4_Shirts/0034139_12.jpg",
+     "item_id": "s100k_077608",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 19,
+     "path": "Female/5_T_shirts_tops/0021580_12.jpg",
+     "item_id": "s100k_040990",
+     "articleType": "Tops"
+    },
+    {
+     "no": 20,
+     "path": "Female/4_Shirts_blouses/0063225_12.jpg",
+     "item_id": "s100k_035521",
+     "articleType": "Shirts"
+    }
+   ],
+   "6": [
+    {
+     "no": 1,
+     "path": "Female/16_Dresses/0059392_12.jpg",
+     "item_id": "s100k_020211",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 2,
+     "path": "Female/16_Dresses/0026605_10.jpg",
+     "item_id": "s100k_014906",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 3,
+     "path": "Female/16_Dresses/0044851_12.jpg",
+     "item_id": "s100k_017659",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 4,
+     "path": "Female/16_Dresses/0069852_12.jpg",
+     "item_id": "s100k_022463",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 5,
+     "path": "Female/16_Dresses/0004260_10.jpg",
+     "item_id": "s100k_011590",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 6,
+     "path": "Female/15_Skirts/0062893_9.jpg",
+     "item_id": "s100k_010868",
+     "articleType": "Skirts"
+    },
+    {
+     "no": 7,
+     "path": "Female/2_Jackets/0042552_10.jpg",
+     "item_id": "s100k_027023",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 8,
+     "path": "Female/15_Skirts/0070699_10.jpg",
+     "item_id": "s100k_011127",
+     "articleType": "Skirts"
+    },
+    {
+     "no": 9,
+     "path": "Female/16_Dresses/0072199_12.jpg",
+     "item_id": "s100k_023210",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 10,
+     "path": "Female/16_Dresses/0070552_10.jpg",
+     "item_id": "s100k_022687",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 11,
+     "path": "Female/7_Shorts/0049157_10.jpg",
+     "item_id": "s100k_057227",
+     "articleType": "Shorts"
+    },
+    {
+     "no": 12,
+     "path": "Female/16_Dresses/0055822_12.jpg",
+     "item_id": "s100k_019720",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 13,
+     "path": "Female/11_Jumpsuits/0055725_12.jpg",
+     "item_id": "s100k_004925",
+     "articleType": "Jumpsuit"
+    },
+    {
+     "no": 14,
+     "path": "Female/4_Shirts_blouses/0047621_10.jpg",
+     "item_id": "s100k_033667",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 15,
+     "path": "Female/5_T_shirts_tops/0041809_10.jpg",
+     "item_id": "s100k_043842",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 16,
+     "path": "Female/16_Dresses/0015815_10.jpg",
+     "item_id": "s100k_013050",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 17,
+     "path": "Female/2_Jackets/0036573_12.jpg",
+     "item_id": "s100k_026604",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 18,
+     "path": "Female/15_Skirts/0042162_10.jpg",
+     "item_id": "s100k_010031",
+     "articleType": "Skirts"
+    },
+    {
+     "no": 19,
+     "path": "Female/5_T_shirts_tops/0055261_10.jpg",
+     "item_id": "s100k_046164",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 20,
+     "path": "Female/16_Dresses/0062933_10.jpg",
+     "item_id": "s100k_020871",
+     "articleType": "Dresses"
+    }
+   ]
+  },
+  "collar": {
+   "8": [
+    {
+     "no": 1,
+     "path": "Male/4_Shirts/0028855_12.jpg",
+     "item_id": "s100k_076550",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 2,
+     "path": "Female/4_Shirts_blouses/0052834_12.jpg",
+     "item_id": "s100k_034246",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 3,
+     "path": "Female/16_Dresses/0062723_12.jpg",
+     "item_id": "s100k_020835",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 4,
+     "path": "Male/4_Shirts/0033584_2.jpg",
+     "item_id": "s100k_077493",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 5,
+     "path": "Male/4_Shirts/0005394_12.jpg",
+     "item_id": "s100k_072779",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 6,
+     "path": "Male/4_Shirts/0003478_10.jpg",
+     "item_id": "s100k_072477",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 7,
+     "path": "Male/4_Shirts/0002389_10.jpg",
+     "item_id": "s100k_072311",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 8,
+     "path": "Female/5_T_shirts_tops/0035770_12.jpg",
+     "item_id": "s100k_043022",
+     "articleType": "Tops"
+    },
+    {
+     "no": 9,
+     "path": "Male/4_Shirts/0033385_12.jpg",
+     "item_id": "s100k_077453",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 10,
+     "path": "Female/4_Shirts_blouses/0044568_1.jpg",
+     "item_id": "s100k_033361",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 11,
+     "path": "Male/4_Shirts/0030794_14.jpg",
+     "item_id": "s100k_076939",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 12,
+     "path": "Male/4_Shirts/0033541_10.jpg",
+     "item_id": "s100k_077484",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 13,
+     "path": "Male/4_Shirts/0022100_12.jpg",
+     "item_id": "s100k_075628",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/4_Shirts_blouses/0031197_12.jpg",
+     "item_id": "s100k_032093",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 15,
+     "path": "Male/4_Shirts/0026177_12.jpg",
+     "item_id": "s100k_076104",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 16,
+     "path": "Male/4_Shirts/0014992_14.jpg",
+     "item_id": "s100k_074337",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 17,
+     "path": "Female/4_Shirts_blouses/0002046_12.jpg",
+     "item_id": "s100k_028824",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 18,
+     "path": "Female/4_Shirts_blouses/0000788_12.jpg",
+     "item_id": "s100k_028670",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 19,
+     "path": "Female/4_Shirts_blouses/0033154_14.jpg",
+     "item_id": "s100k_032245",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 20,
+     "path": "Male/4_Shirts/0002158_10.jpg",
+     "item_id": "s100k_072283",
+     "articleType": "Tshirts"
+    }
+   ],
+   "11": [
+    {
+     "no": 1,
+     "path": "Female/2_Jackets/0020312_12.jpg",
+     "item_id": "s100k_025355",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 2,
+     "path": "Male/2_Jackets/0023654_12.jpg",
+     "item_id": "s100k_070422",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 3,
+     "path": "Female/16_Dresses/0002244_12.jpg",
+     "item_id": "s100k_011399",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 4,
+     "path": "Male/4_Shirts/0038794_1.jpg",
+     "item_id": "s100k_078455",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 5,
+     "path": "Female/1_Coats/0059173_2.jpg",
+     "item_id": "s100k_024269",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 6,
+     "path": "Male/2_Jackets/0038261_12.jpg",
+     "item_id": "s100k_071517",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 7,
+     "path": "Female/5_T_shirts_tops/0044784_14.jpg",
+     "item_id": "s100k_044157",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 8,
+     "path": "Female/2_Jackets/0010458_12.jpg",
+     "item_id": "s100k_024944",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 9,
+     "path": "Male/1_Coats/0012917_2.jpg",
+     "item_id": "s100k_067880",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 10,
+     "path": "Female/2_Jackets/0042839_12.jpg",
+     "item_id": "s100k_027043",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 11,
+     "path": "Female/11_Jumpsuits/0023062_12.jpg",
+     "item_id": "s100k_004388",
+     "articleType": "Jumpsuit"
+    },
+    {
+     "no": 12,
+     "path": "Female/16_Dresses/0068743_12.jpg",
+     "item_id": "s100k_022069",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 13,
+     "path": "Female/5_T_shirts_tops/0058689_15.jpg",
+     "item_id": "s100k_046857",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/2_Jackets/0072511_8.jpg",
+     "item_id": "s100k_028549",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 15,
+     "path": "Female/16_Dresses/0067761_14.jpg",
+     "item_id": "s100k_021795",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 16,
+     "path": "Female/2_Jackets/0007197_12.jpg",
+     "item_id": "s100k_024824",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 17,
+     "path": "Female/2_Jackets/0069043_13.jpg",
+     "item_id": "s100k_028385",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 18,
+     "path": "Female/16_Dresses/0037866_14.jpg",
+     "item_id": "s100k_016403",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 19,
+     "path": "Female/16_Dresses/0035150_14.jpg",
+     "item_id": "s100k_015851",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 20,
+     "path": "Female/4_Shirts_blouses/0037147_16.jpg",
+     "item_id": "s100k_032718",
+     "articleType": "Shirts"
+    }
+   ]
+  },
+  "sleevelen": {
+   "6": [
+    {
+     "no": 1,
+     "path": "Female/2_Jackets/0072162_10.jpg",
+     "item_id": "s100k_028523",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 2,
+     "path": "Female/16_Dresses/0043506_12.jpg",
+     "item_id": "s100k_017396",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 3,
+     "path": "Female/6_Jumpers/0072478_13.jpg",
+     "item_id": "s100k_055881",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 4,
+     "path": "Female/6_Jumpers/0035989_2.jpg",
+     "item_id": "s100k_053525",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 5,
+     "path": "Female/6_Jumpers/0018534_10.jpg",
+     "item_id": "s100k_051960",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 6,
+     "path": "Female/4_Shirts_blouses/0034247_12.jpg",
+     "item_id": "s100k_032384",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 7,
+     "path": "Female/2_Jackets/0059379_12.jpg",
+     "item_id": "s100k_027930",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 8,
+     "path": "Female/2_Jackets/0040515_2.jpg",
+     "item_id": "s100k_026923",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 9,
+     "path": "Male/5_T_shirts/0027137_10.jpg",
+     "item_id": "s100k_084394",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 10,
+     "path": "Female/16_Dresses/0060310_12.jpg",
+     "item_id": "s100k_020369",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 11,
+     "path": "Female/16_Dresses/0054702_10.jpg",
+     "item_id": "s100k_019439",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 12,
+     "path": "Female/2_Jackets/0046819_12.jpg",
+     "item_id": "s100k_027300",
+     "articleType": "Jackets"
+    },
+    {
+     "no": 13,
+     "path": "Female/6_Jumpers/0015776_15.jpg",
+     "item_id": "s100k_051575",
+     "articleType": "Sweatshirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/6_Jumpers/0024766_12.jpg",
+     "item_id": "s100k_052668",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 15,
+     "path": "Male/6_Jumpers/0028416_12.jpg",
+     "item_id": "s100k_092105",
+     "articleType": "Sweatshirts"
+    },
+    {
+     "no": 16,
+     "path": "Female/16_Dresses/0046265_10.jpg",
+     "item_id": "s100k_017795",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 17,
+     "path": "Female/6_Jumpers/0003506_12.jpg",
+     "item_id": "s100k_050068",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 18,
+     "path": "Male/5_T_shirts/0023107_12.jpg",
+     "item_id": "s100k_083754",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 19,
+     "path": "Female/6_Jumpers/0016956_10.jpg",
+     "item_id": "s100k_051735",
+     "articleType": "Sweaters"
+    },
+    {
+     "no": 20,
+     "path": "Male/6_Jumpers/0007882_12.jpg",
+     "item_id": "s100k_089049",
+     "articleType": "Sweaters"
+    }
+   ],
+   "7": [
+    {
+     "no": 1,
+     "path": "Male/5_T_shirts/0015718_12.jpg",
+     "item_id": "s100k_082255",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 2,
+     "path": "Female/5_T_shirts_tops/0056525_10.jpg",
+     "item_id": "s100k_046382",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 3,
+     "path": "Female/11_Jumpsuits/0071277_12.jpg",
+     "item_id": "s100k_005297",
+     "articleType": "Jumpsuit"
+    },
+    {
+     "no": 4,
+     "path": "Male/5_T_shirts/0037160_10.jpg",
+     "item_id": "s100k_087217",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 5,
+     "path": "Female/5_T_shirts_tops/0003458_10.jpg",
+     "item_id": "s100k_037680",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 6,
+     "path": "Male/5_T_shirts/0031610_10.jpg",
+     "item_id": "s100k_085483",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 7,
+     "path": "Male/4_Shirts/0028775_12.jpg",
+     "item_id": "s100k_076526",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 8,
+     "path": "Male/4_Shirts/0001853_12.jpg",
+     "item_id": "s100k_072234",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 9,
+     "path": "Female/5_T_shirts_tops/0056472_12.jpg",
+     "item_id": "s100k_046370",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 10,
+     "path": "Female/5_T_shirts_tops/0002791_10.jpg",
+     "item_id": "s100k_037467",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 11,
+     "path": "Female/5_T_shirts_tops/0023422_12.jpg",
+     "item_id": "s100k_041232",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 12,
+     "path": "Male/5_T_shirts/0037863_12.jpg",
+     "item_id": "s100k_087349",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 13,
+     "path": "Male/4_Shirts/0000353_10.jpg",
+     "item_id": "s100k_072027",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/4_Shirts_blouses/0026458_9.jpg",
+     "item_id": "s100k_031630",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 15,
+     "path": "Female/4_Shirts_blouses/0011052_12.jpg",
+     "item_id": "s100k_030000",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 16,
+     "path": "Male/4_Shirts/0015610_14.jpg",
+     "item_id": "s100k_074455",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 17,
+     "path": "Female/4_Shirts_blouses/0015557_10.jpg",
+     "item_id": "s100k_030603",
+     "articleType": "Tops"
+    },
+    {
+     "no": 18,
+     "path": "Male/4_Shirts/0008769_11.jpg",
+     "item_id": "s100k_073315",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 19,
+     "path": "Male/4_Shirts/0003126_17.jpg",
+     "item_id": "s100k_072414",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 20,
+     "path": "Male/5_T_shirts/0017729_10.jpg",
+     "item_id": "s100k_082680",
+     "articleType": "Tshirts"
+    }
+   ],
+   "5": [
+    {
+     "no": 1,
+     "path": "Female/4_Shirts_blouses/0044827_12.jpg",
+     "item_id": "s100k_033379",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 2,
+     "path": "Female/16_Dresses/0009828_12.jpg",
+     "item_id": "s100k_012206",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 3,
+     "path": "Female/5_T_shirts_tops/0049878_12.jpg",
+     "item_id": "s100k_045175",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 4,
+     "path": "Female/16_Dresses/0042573_2.jpg",
+     "item_id": "s100k_017182",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 5,
+     "path": "Female/5_T_shirts_tops/0012257_10.jpg",
+     "item_id": "s100k_039757",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 6,
+     "path": "Female/16_Dresses/0023550_10.jpg",
+     "item_id": "s100k_014354",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 7,
+     "path": "Female/4_Shirts_blouses/0065293_10.jpg",
+     "item_id": "s100k_035804",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 8,
+     "path": "Female/5_T_shirts_tops/0007310_10.jpg",
+     "item_id": "s100k_038804",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 9,
+     "path": "Female/16_Dresses/0067393_12.jpg",
+     "item_id": "s100k_021680",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 10,
+     "path": "Female/16_Dresses/0020270_2.jpg",
+     "item_id": "s100k_013788",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 11,
+     "path": "Female/16_Dresses/0010740_12.jpg",
+     "item_id": "s100k_012320",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 12,
+     "path": "Female/4_Shirts_blouses/0008591_12.jpg",
+     "item_id": "s100k_029654",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 13,
+     "path": "Female/4_Shirts_blouses/0063346_10.jpg",
+     "item_id": "s100k_035538",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 14,
+     "path": "Female/16_Dresses/0023855_10.jpg",
+     "item_id": "s100k_014409",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 15,
+     "path": "Female/4_Shirts_blouses/0012520_10.jpg",
+     "item_id": "s100k_030212",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 16,
+     "path": "Female/16_Dresses/0034269_14.jpg",
+     "item_id": "s100k_015681",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 17,
+     "path": "Female/5_T_shirts_tops/0013126_10.jpg",
+     "item_id": "s100k_039881",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 18,
+     "path": "Female/4_Shirts_blouses/0055050_12.jpg",
+     "item_id": "s100k_034462",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 19,
+     "path": "Female/5_T_shirts_tops/0048359_12.jpg",
+     "item_id": "s100k_044860",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 20,
+     "path": "Female/5_T_shirts_tops/0007903_10.jpg",
+     "item_id": "s100k_038950",
+     "articleType": "Tshirts"
+    }
+   ],
+   "2": [
+    {
+     "no": 1,
+     "path": "Female/16_Dresses/0043960_10.jpg",
+     "item_id": "s100k_017490",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 2,
+     "path": "Female/5_T_shirts_tops/0000411_12.jpg",
+     "item_id": "s100k_036783",
+     "articleType": "Tops"
+    },
+    {
+     "no": 3,
+     "path": "Female/4_Shirts_blouses/0064310_11.jpg",
+     "item_id": "s100k_035669",
+     "articleType": "Shirts"
+    },
+    {
+     "no": 4,
+     "path": "Female/16_Dresses/0055388_12.jpg",
+     "item_id": "s100k_019605",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 5,
+     "path": "Female/16_Dresses/0070067_7.jpg",
+     "item_id": "s100k_022557",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 6,
+     "path": "Male/5_T_shirts/0038900_10.jpg",
+     "item_id": "s100k_087643",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 7,
+     "path": "Female/16_Dresses/0015189_12.jpg",
+     "item_id": "s100k_012948",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 8,
+     "path": "Male/4_Shirts/0023966_12.jpg",
+     "item_id": "s100k_075846",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 9,
+     "path": "Male/5_T_shirts/0029435_10.jpg",
+     "item_id": "s100k_084994",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 10,
+     "path": "Female/16_Dresses/0047126_10.jpg",
+     "item_id": "s100k_017906",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 11,
+     "path": "Female/5_T_shirts_tops/0060512_10.jpg",
+     "item_id": "s100k_047364",
+     "articleType": "Tops"
+    },
+    {
+     "no": 12,
+     "path": "Female/16_Dresses/0065999_10.jpg",
+     "item_id": "s100k_021424",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 13,
+     "path": "Female/16_Dresses/0044091_12.jpg",
+     "item_id": "s100k_017520",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 14,
+     "path": "Female/5_T_shirts_tops/0033614_10.jpg",
+     "item_id": "s100k_042715",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 15,
+     "path": "Female/5_T_shirts_tops/0003532_10.jpg",
+     "item_id": "s100k_037707",
+     "articleType": "Tops"
+    },
+    {
+     "no": 16,
+     "path": "Female/16_Dresses/0070729_10.jpg",
+     "item_id": "s100k_022760",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 17,
+     "path": "Male/5_T_shirts/0035428_10.jpg",
+     "item_id": "s100k_086840",
+     "articleType": "Tshirts"
+    },
+    {
+     "no": 18,
+     "path": "Female/5_T_shirts_tops/0065781_12.jpg",
+     "item_id": "s100k_048582",
+     "articleType": "Tops"
+    },
+    {
+     "no": 19,
+     "path": "Female/16_Dresses/0059458_14.jpg",
+     "item_id": "s100k_020220",
+     "articleType": "Dresses"
+    },
+    {
+     "no": 20,
+     "path": "Female/4_Shirts_blouses/0030740_10.jpg",
+     "item_id": "s100k_032025",
+     "articleType": "Tops"
+    }
+   ]
+  }
+ }
+}

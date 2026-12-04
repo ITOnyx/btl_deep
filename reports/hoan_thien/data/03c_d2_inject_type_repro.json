@@ -1,0 +1,22 @@
+{
+ "note": "tái hiện khối inject_type của _execute_ranking_3tier (np.asarray(embeddings, float32)[tid], chuẩn hóa, nhân vector) trên CPU, 15 lần/loại",
+ "by_type": {
+  "Tshirts": {
+   "n_items": 22880,
+   "p50_ms": 157.3
+  },
+  "Shirts": {
+   "n_items": 10242,
+   "p50_ms": 68.0
+  },
+  "Tops": {
+   "n_items": 4487,
+   "p50_ms": 36.0
+  },
+  "Sandals": {
+   "n_items": 1295,
+   "p50_ms": 9.5
+  }
+ },
+ "emb_dtype": "float32"
+}

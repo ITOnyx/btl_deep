@@ -1,0 +1,321 @@
+{
+ "created": "2026-12-04T14:08:26",
+ "commit": "98639e5",
+ "seed": 42,
+ "n_sample": 200,
+ "device": "cuda",
+ "galleries": {
+  "crawl_v2_test_gallery": {
+   "n_gallery": 6926,
+   "fp16_batch16_load_image": {
+    "min_cos": 0.999618,
+    "mean_cos": 0.999997,
+    "n_below_0_999": 0,
+    "below_0_999": []
+   },
+   "fp16_batch1_load_image": {
+    "min_cos": 0.998208,
+    "mean_cos": 0.999942,
+    "n_below_0_999": 1,
+    "below_0_999": [
+     {
+      "item_id": "cr2_002770",
+      "path": "data/crawl_v2/images/watchstore/cr2_002770.jpg",
+      "cos": 0.998208,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1414,
+       2000
+      ],
+      "exif_orientation": 1
+     }
+    ]
+   },
+   "fp16_batch1_to_rgb_upright": {
+    "min_cos": 0.9796,
+    "mean_cos": 0.99984,
+    "n_below_0_999": 2,
+    "below_0_999": [
+     {
+      "item_id": "cr2_010335",
+      "path": "data/crawl_v2/images/watchstore/cr2_010335.png",
+      "cos": 0.9796,
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+       800,
+       800
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_002770",
+      "path": "data/crawl_v2/images/watchstore/cr2_002770.jpg",
+      "cos": 0.998208,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1414,
+       2000
+      ],
+      "exif_orientation": 1
+     }
+    ]
+   },
+   "fp16_batch16_vs_batch1_min": 0.99821,
+   "fp16_batch16_vs_batch1_mean": 0.999941
+  },
+  "crawl_v3_gallery": {
+   "n_gallery": 3587,
+   "fp16_batch16_load_image": {
+    "min_cos": 0.999939,
+    "mean_cos": 0.999999,
+    "n_below_0_999": 0,
+    "below_0_999": []
+   },
+   "fp16_batch1_load_image": {
+    "min_cos": 0.999364,
+    "mean_cos": 0.999946,
+    "n_below_0_999": 0,
+    "below_0_999": []
+   },
+   "fp16_batch1_to_rgb_upright": {
+    "min_cos": 0.972535,
+    "mean_cos": 0.999772,
+    "n_below_0_999": 2,
+    "below_0_999": [
+     {
+      "item_id": "cr3_002282",
+      "path": "data/crawl_v3/images/watchstore/cr3_002282.png",
+      "cos": 0.972535,
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+       2000,
+       2000
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr3_002665",
+      "path": "data/crawl_v3/images/watchstore/cr3_002665.png",
+      "cos": 0.992652,
+      "format": "PNG",
+      "mode": "RGBA",
+      "size": [
+       1667,
+       2000
+      ],
+      "exif_orientation": 1
+     }
+    ]
+   },
+   "fp16_batch16_vs_batch1_min": 0.999363,
+   "fp16_batch16_vs_batch1_mean": 0.999946
+  },
+  "crawl_v2_dev_gallery_siglip2": {
+   "n_gallery": 3131,
+   "fp16_batch16_load_image": {
+    "min_cos": 0.999597,
+    "mean_cos": 0.999997,
+    "n_below_0_999": 0,
+    "below_0_999": []
+   },
+   "fp16_batch1_load_image": {
+    "min_cos": 0.996419,
+    "mean_cos": 0.999912,
+    "n_below_0_999": 4,
+    "below_0_999": [
+     {
+      "item_id": "cr2_004342",
+      "path": "data/crawl_v2/images/juno/cr2_004342.webp",
+      "cos": 0.996419,
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+       1346,
+       1695
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_000958",
+      "path": "data/crawl_v2/images/ivymoda/cr2_000958.webp",
+      "cos": 0.997678,
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+       1400,
+       2100
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_009251",
+      "path": "data/crawl_v2/images/bitis/cr2_009251.jpg",
+      "cos": 0.998589,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1200,
+       1200
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_005173",
+      "path": "data/crawl_v2/images/aristino/cr2_005173.jpg",
+      "cos": 0.998956,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1500,
+       1500
+      ],
+      "exif_orientation": 1
+     }
+    ]
+   },
+   "fp16_batch1_to_rgb_upright": {
+    "min_cos": 0.996419,
+    "mean_cos": 0.999912,
+    "n_below_0_999": 4,
+    "below_0_999": [
+     {
+      "item_id": "cr2_004342",
+      "path": "data/crawl_v2/images/juno/cr2_004342.webp",
+      "cos": 0.996419,
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+       1346,
+       1695
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_000958",
+      "path": "data/crawl_v2/images/ivymoda/cr2_000958.webp",
+      "cos": 0.997678,
+      "format": "WEBP",
+      "mode": "RGB",
+      "size": [
+       1400,
+       2100
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_009251",
+      "path": "data/crawl_v2/images/bitis/cr2_009251.jpg",
+      "cos": 0.998589,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1200,
+       1200
+      ],
+      "exif_orientation": 1
+     },
+     {
+      "item_id": "cr2_005173",
+      "path": "data/crawl_v2/images/aristino/cr2_005173.jpg",
+      "cos": 0.998956,
+      "format": "JPEG",
+      "mode": "RGB",
+      "size": [
+       1500,
+       1500
+      ],
+      "exif_orientation": 1
+     }
+    ]
+   },
+   "fp16_batch16_vs_batch1_min": 0.996419,
+   "fp16_batch16_vs_batch1_mean": 0.999907
+  }
+ },
+ "fp32_cpu_vs_stored_sample10": [
+  {
+   "gallery": "crawl_v2_test_gallery",
+   "n": 10,
+   "min_cos_fp32_vs_stored": 0.996692,
+   "mean_cos_fp32_vs_stored": 0.999656,
+   "n_below_0_999": 1
+  },
+  {
+   "gallery": "crawl_v3_gallery",
+   "n": 10,
+   "min_cos_fp32_vs_stored": 0.999584,
+   "mean_cos_fp32_vs_stored": 0.999905,
+   "n_below_0_999": 0
+  }
+ ],
+ "low_items_fp32_check": [
+  {
+   "gallery": "crawl_v2_test_gallery",
+   "item_id": "cr2_002770",
+   "cos_fp16_b16": 1.0,
+   "cos_fp16_b1": 0.998208,
+   "cos_fp16_b1_upright": 0.998208,
+   "cos_fp32_cpu": 0.999697
+  },
+  {
+   "gallery": "crawl_v2_test_gallery",
+   "item_id": "cr2_010335",
+   "cos_fp16_b16": 1.0,
+   "cos_fp16_b1": 0.999942,
+   "cos_fp16_b1_upright": 0.9796,
+   "cos_fp32_cpu": 0.999977
+  },
+  {
+   "gallery": "crawl_v3_gallery",
+   "item_id": "cr3_002665",
+   "cos_fp16_b16": 0.999999,
+   "cos_fp16_b1": 0.999962,
+   "cos_fp16_b1_upright": 0.992652,
+   "cos_fp32_cpu": 0.999958
+  },
+  {
+   "gallery": "crawl_v3_gallery",
+   "item_id": "cr3_002282",
+   "cos_fp16_b16": 0.999999,
+   "cos_fp16_b1": 0.999994,
+   "cos_fp16_b1_upright": 0.972535,
+   "cos_fp32_cpu": 0.999957
+  },
+  {
+   "gallery": "crawl_v2_dev_gallery_siglip2",
+   "item_id": "cr2_005173",
+   "cos_fp16_b16": 1.0,
+   "cos_fp16_b1": 0.998956,
+   "cos_fp16_b1_upright": 0.998956,
+   "cos_fp32_cpu": 0.99988
+  },
+  {
+   "gallery": "crawl_v2_dev_gallery_siglip2",
+   "item_id": "cr2_004342",
+   "cos_fp16_b16": 0.999999,
+   "cos_fp16_b1": 0.996419,
+   "cos_fp16_b1_upright": 0.996419,
+   "cos_fp32_cpu": 0.999558
+  },
+  {
+   "gallery": "crawl_v2_dev_gallery_siglip2",
+   "item_id": "cr2_009251",
+   "cos_fp16_b16": 0.999999,
+   "cos_fp16_b1": 0.998589,
+   "cos_fp16_b1_upright": 0.998589,
+   "cos_fp32_cpu": 0.997784
+  },
+  {
+   "gallery": "crawl_v2_dev_gallery_siglip2",
+   "item_id": "cr2_000958",
+   "cos_fp16_b16": 0.999913,
+   "cos_fp16_b1": 0.997678,
+   "cos_fp16_b1_upright": 0.997678,
+   "cos_fp32_cpu": 0.999551
+  }
+ ]
+}

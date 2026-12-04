@@ -1,0 +1,148 @@
+{
+ "threshold_wrong": 0.1,
+ "note": "mẫu số = số tên có nêu thuộc tính và ảnh cho thấy được (bỏ khong_ro)",
+ "sources": {
+  "myntra": {
+   "chat_lieu": {
+    "ok": 0,
+    "sai": 0,
+    "khong_ro": 1,
+    "n_checked": 0,
+    "wrong_rate": null,
+    "drop_from_name": false
+   },
+   "co": {
+    "ok": 10,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 10,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "gioi": {
+    "ok": 15,
+    "sai": 0,
+    "khong_ro": 14,
+    "n_checked": 15,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "hoa_tiet": {
+    "ok": 9,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 9,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "loai": {
+    "ok": 30,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 30,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "mau": {
+    "ok": 28,
+    "sai": 2,
+    "khong_ro": 0,
+    "n_checked": 30,
+    "wrong_rate": 0.067,
+    "drop_from_name": false
+   },
+   "tay": {
+    "ok": 7,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 7,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   }
+  },
+  "shopping100k": {
+   "gioi": {
+    "ok": 15,
+    "sai": 0,
+    "khong_ro": 15,
+    "n_checked": 15,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "hoa_tiet": {
+    "ok": 9,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 9,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "loai": {
+    "ok": 28,
+    "sai": 2,
+    "khong_ro": 0,
+    "n_checked": 30,
+    "wrong_rate": 0.067,
+    "drop_from_name": false
+   },
+   "mau": {
+    "ok": 26,
+    "sai": 4,
+    "khong_ro": 0,
+    "n_checked": 30,
+    "wrong_rate": 0.133,
+    "drop_from_name": true
+   },
+   "tay": {
+    "ok": 11,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 11,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   }
+  },
+  "crawl": {
+   "gioi": {
+    "ok": 6,
+    "sai": 0,
+    "khong_ro": 8,
+    "n_checked": 6,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "hoa_tiet": {
+    "ok": 1,
+    "sai": 0,
+    "khong_ro": 1,
+    "n_checked": 1,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   },
+   "loai": {
+    "ok": 28,
+    "sai": 2,
+    "khong_ro": 0,
+    "n_checked": 30,
+    "wrong_rate": 0.067,
+    "drop_from_name": false
+   },
+   "mau_nhan": {
+    "ok": 17,
+    "sai": 6,
+    "khong_ro": 0,
+    "n_checked": 23,
+    "wrong_rate": 0.261,
+    "drop_from_name": true
+   },
+   "mau_ten_shop": {
+    "ok": 7,
+    "sai": 0,
+    "khong_ro": 0,
+    "n_checked": 7,
+    "wrong_rate": 0.0,
+    "drop_from_name": false
+   }
+  }
+ }
+}

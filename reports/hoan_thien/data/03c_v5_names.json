@@ -1,0 +1,48 @@
+{
+ "created": "2026-12-04T13:15:24",
+ "commit": "98639e5",
+ "seed": 42,
+ "script": "scripts/measure_03c.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "k_ui": 100,
+ "n_queries": 204,
+ "before_display_meta": "C:\\Users\\nguye\\AppData\\Local\\Temp\\claude\\s\\824908282223\\scratchpad\\display_meta_before_03c.json",
+ "after_display_meta": "index/display_meta/reference_plus_crawl_v4_s100k_gallery.json",
+ "top10": {
+  "before": {
+   "mean_distinct_ratio": 0.6363,
+   "n_queries_all_distinct": 24
+  },
+  "after": {
+   "mean_distinct_ratio": 0.6049,
+   "n_queries_all_distinct": 18
+  }
+ },
+ "top20": {
+  "before": {
+   "mean_distinct_ratio": 0.5645,
+   "n_queries_all_distinct": 5
+  },
+  "after": {
+   "mean_distinct_ratio": 0.5289,
+   "n_queries_all_distinct": 3
+  }
+ },
+ "distinct_names_by_source": {
+  "myntra": {
+   "n_items": 38266,
+   "before": 5317,
+   "after": 5817
+  },
+  "crawl": {
+   "n_items": 8501,
+   "before": 5596,
+   "after": 4280
+  },
+  "shopping100k": {
+   "n_items": 63910,
+   "before": 2392,
+   "after": 282
+  }
+ }
+}

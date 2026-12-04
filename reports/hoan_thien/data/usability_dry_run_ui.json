@@ -1,0 +1,88 @@
+{
+ "url": "http://127.0.0.1:8512/",
+ "steps": {
+  "start": {
+   "history_visible": false,
+   "tiles_visible": true
+  },
+  "NV1": {
+   "cards_shown": 20,
+   "names_with_so_mi_nam_xanh_in_20": 20,
+   "first_rank": 1,
+   "detail_opened": true,
+   "ok": true
+  },
+  "NV2": {
+   "tiles_visible_on_results_page": false,
+   "via_tile": true,
+   "brand_pills": [
+    "IVY moda (30)",
+    "Pantio (25)",
+    "Cardina (14)",
+    "Rabity (7)",
+    "French Connection (4)",
+    "Tonga (3)",
+    "AND (2)",
+    "Avirate (2)",
+    "Femella (2)",
+    "Elle (1)",
+    "Gini and Jony (1)",
+    "Latin Quarters (1)"
+   ],
+   "ivy_pill": "IVY moda (30)",
+   "cards_after_filter": 20,
+   "all_cards_ivy": true,
+   "ok": true
+  },
+  "NV3": {
+   "heads": [
+    "Sản phẩm giống ảnh của bạn · 99 sản phẩm",
+    "Sản phẩm này có trong kho"
+   ],
+   "block_in_store": true,
+   "ok": true
+  },
+  "NV4": {
+   "buttons": [
+    "Xanh dương",
+    "Đỏ",
+    "Trắng",
+    "Xanh lá",
+    "Đen",
+    "Tím",
+    "Xám",
+    "Nâu",
+    "Cho nữ"
+   ],
+   "has_den": true,
+   "heads": [
+    "“Áo sơ mi nam kẻ caro tay dài màu xanh navy”, nhưng màu đen · 100 sản phẩm",
+    "Sản phẩm bạn chọn"
+   ],
+   "names_with_den_in_10": 8,
+   "ok": true
+  },
+  "NV5": {
+   "typed_with_image_attached_became_image_plus_text": true,
+   "heads_when_image_attached": [
+    "Giống ảnh của bạn, “áo polo Aristino” · 100 sản phẩm",
+    "Sản phẩm này có trong kho"
+   ],
+   "aristino_pill": "Aristino (55)",
+   "first_aristino_card": 1,
+   "shop_href": "https://aristino.com/products/ao-polo-nam-aristino-milano-aps607az",
+   "ok": true
+  },
+  "NV6": {
+   "history_after_nv1_5": [
+    "áo polo Aristino",
+    "“Áo sơ mi nam kẻ caro tay dài màu xanh navy”, nhưng màu đen",
+    "váy đầm",
+    "áo sơ mi nam màu xanh"
+   ],
+   "nv1_present": true,
+   "history_visible_after_f5": false,
+   "ok": true
+  }
+ }
+}

@@ -1,0 +1,184 @@
+{
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "script": "scripts/dry_run_usability.py",
+ "NV1": {
+  "query": "áo sơ mi nam màu xanh",
+  "n_results": 100,
+  "out_of_domain_hint": false,
+  "match_in_first20": 20,
+  "first_match_rank": 1,
+  "colours_first20": {
+   "Blue": 20
+  },
+  "feasible": true
+ },
+ "NV2": {
+  "query": "váy đầm",
+  "tile_query": "váy đầm",
+  "tile_same_as_typed": true,
+  "brand_pills": [
+   [
+    "IVY moda",
+    30
+   ],
+   [
+    "Pantio",
+    25
+   ],
+   [
+    "Cardina",
+    14
+   ],
+   [
+    "Rabity",
+    7
+   ],
+   [
+    "French Connection",
+    4
+   ],
+   [
+    "Tonga",
+    3
+   ],
+   [
+    "AND",
+    2
+   ],
+   [
+    "Avirate",
+    2
+   ],
+   [
+    "Femella",
+    2
+   ],
+   [
+    "Elle",
+    1
+   ],
+   [
+    "Gini and Jony",
+    1
+   ],
+   [
+    "Latin Quarters",
+    1
+   ]
+  ],
+  "ivy_moda_count": 30,
+  "ivy_items_are_dresses": 30,
+  "feasible": true
+ },
+ "NV3": {
+  "image": "data\\fashion-dataset\\images\\15970.jpg",
+  "query_match": {
+   "item_id": "15970",
+   "display_name_vi": "Áo sơ mi nam kẻ caro tay dài màu xanh navy",
+   "brand": "Turtle",
+   "baseColour": "Navy Blue"
+  },
+  "image_not_fashion": false,
+  "n_results": 99,
+  "feasible": true
+ },
+ "NV4": {
+  "first_card": {
+   "item_id": "20159",
+   "item": "Áo sơ mi nam kẻ caro tay dài màu xanh navy",
+   "colour_buttons": [
+    "Xanh dương",
+    "Trắng",
+    "Đen",
+    "Xám",
+    "Đỏ",
+    "Xanh lá",
+    "Tím",
+    "Nâu"
+   ],
+   "has_den_button": true,
+   "black_in_top10": 10,
+   "black_same_type_gender_in_top10": 10,
+   "colours_top10": {
+    "Black": 10
+   }
+  },
+  "matched_item": {
+   "item_id": "15970",
+   "item": "Áo sơ mi nam kẻ caro tay dài màu xanh navy",
+   "colour_buttons": [
+    "Xanh dương",
+    "Trắng",
+    "Đen",
+    "Xám",
+    "Đỏ",
+    "Xanh lá",
+    "Tím",
+    "Nâu"
+   ],
+   "has_den_button": true,
+   "black_in_top10": 10,
+   "black_same_type_gender_in_top10": 10,
+   "colours_top10": {
+    "Black": 10
+   }
+  },
+  "store_has_black_men_shirts": 621,
+  "feasible": true
+ },
+ "NV5": {
+  "query": "áo polo Aristino",
+  "aristino_pill_count": 55,
+  "aristino_with_url": 55,
+  "aristino_polo_with_url": 55,
+  "first_aristino_rank": 1,
+  "sample_urls": [
+   "https://aristino.com/products/ao-polo-nam-aristino-milano-aps607az",
+   "https://aristino.com/products/ao-polo-nam-aristino-business-regular-1ps080as3",
+   "https://aristino.com/products/ao-polo-nam-modal-aristino-regular-aps031as2",
+   "https://aristino.com/products/ao-polo-nam-mercerized-aristino-regular-fit-aps057as3",
+   "https://aristino.com/products/ao-polo-nam-ke-jacquard-aristino-slim-aps020fah2"
+  ],
+  "feasible": true,
+  "url_checks": [
+   {
+    "url": "https://aristino.com/products/ao-polo-nam-aristino-milano-aps607az",
+    "status": 200,
+    "final_url": "https://aristino.com/products/ao-polo-nam-aristino-milano-aps607az"
+   },
+   {
+    "url": "https://aristino.com/products/ao-polo-nam-aristino-business-regular-1ps080as3",
+    "status": 200,
+    "final_url": "https://aristino.com/products/ao-polo-nam-aristino-business-regular-1ps080as3"
+   },
+   {
+    "url": "https://aristino.com/products/ao-polo-nam-modal-aristino-regular-aps031as2",
+    "status": 200,
+    "final_url": "https://aristino.com/products/ao-polo-nam-modal-aristino-regular-aps031as2"
+   },
+   {
+    "url": "https://aristino.com/products/ao-polo-nam-mercerized-aristino-regular-fit-aps057as3",
+    "status": 200,
+    "final_url": "https://aristino.com/products/ao-polo-nam-mercerized-aristino-regular-fit-aps057as3"
+   },
+   {
+    "url": "https://aristino.com/products/ao-polo-nam-ke-jacquard-aristino-slim-aps020fah2",
+    "status": 200,
+    "final_url": "https://aristino.com/products/ao-polo-nam-ke-jacquard-aristino-slim-aps020fah2"
+   }
+  ],
+  "urls_ok": 5
+ },
+ "NV6": {
+  "history_after_nv1_5": [
+   "áo polo Aristino",
+   "“Áo sơ mi …”, nhưng màu đen",
+   "váy đầm",
+   "áo sơ mi nam màu xanh"
+  ],
+  "nv1_present": true,
+  "slots_used": 4,
+  "extra_searches_before_nv1_drops": 2,
+  "feasible": true
+ }
+}

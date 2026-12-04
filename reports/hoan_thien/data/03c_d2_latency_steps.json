@@ -1,0 +1,183 @@
+{
+ "created": "2026-12-04T13:23:15",
+ "commit": "98639e5",
+ "seed": 42,
+ "script": "scripts/measure_03c.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "n_gallery": 110677,
+ "k_ui": 100,
+ "n_queries": 50,
+ "warmup": 20,
+ "device": "cuda",
+ "streams": {
+  "text_to_image": {
+   "total_ms": {
+    "p50": 73.2,
+    "p95": 189.0
+   },
+   "engine_ms": {
+    "p50": 71.1,
+    "p95": 186.9
+   },
+   "steps_ms": {
+    "xếp hạng lại 3 tầng (phần còn lại)": {
+     "p50": 31.21,
+     "p95": 141.48,
+     "mean": 49.46
+    },
+    "mã hóa chữ (GPU)": {
+     "p50": 27.68,
+     "p95": 53.73,
+     "mean": 33.53
+    },
+    "parser v3": {
+     "p50": 2.72,
+     "p95": 7.23,
+     "mean": 3.63
+    },
+    "hậu xử lý router + ghi log": {
+     "p50": 1.94,
+     "p95": 4.07,
+     "mean": 2.35
+    },
+    "tìm HNSW": {
+     "p50": 1.39,
+     "p95": 5.42,
+     "mean": 1.87
+    },
+    "tiền xử lý chữ": {
+     "p50": 1.19,
+     "p95": 2.54,
+     "mean": 1.38
+    },
+    "phần khác trong engine (kiểm tra đầu vào, dựng kết quả…)": {
+     "p50": 0.52,
+     "p95": 0.91,
+     "mean": 0.57
+    },
+    "khôi phục dấu": {
+     "p50": 0.03,
+     "p95": 0.43,
+     "mean": 0.1
+    }
+   },
+   "largest_step": "xếp hạng lại 3 tầng (phần còn lại)"
+  },
+  "cir_upload": {
+   "total_ms": {
+    "p50": 148.0,
+    "p95": 330.6
+   },
+   "engine_ms": {
+    "p50": 143.9,
+    "p95": 329.5
+   },
+   "steps_ms": {
+    "xếp hạng lại 3 tầng (phần còn lại)": {
+     "p50": 39.54,
+     "p95": 185.14,
+     "mean": 70.6
+    },
+    "mã hóa ảnh (GPU)": {
+     "p50": 45.06,
+     "p95": 78.07,
+     "mean": 50.98
+    },
+    "tiền xử lý ảnh": {
+     "p50": 27.25,
+     "p95": 55.44,
+     "mean": 29.62
+    },
+    "phần khác trong engine (kiểm tra đầu vào, dựng kết quả…)": {
+     "p50": 19.58,
+     "p95": 28.17,
+     "mean": 20.48
+    },
+    "parser v3": {
+     "p50": 2.61,
+     "p95": 5.18,
+     "mean": 3.05
+    },
+    "hậu xử lý router + ghi log": {
+     "p50": 0.94,
+     "p95": 2.09,
+     "mean": 2.37
+    },
+    "tìm HNSW": {
+     "p50": 1.95,
+     "p95": 4.67,
+     "mean": 2.31
+    },
+    "dự đoán thuộc tính ảnh": {
+     "p50": 1.13,
+     "p95": 2.39,
+     "mean": 1.29
+    },
+    "CIR tải lên: lọc ảnh gần trùng (cosine toàn kho)": {
+     "p50": 0.0,
+     "p95": 0.01,
+     "mean": 0.01
+    },
+    "đếm hàng theo màu": {
+     "p50": 0.01,
+     "p95": 0.02,
+     "mean": 0.01
+    }
+   },
+   "largest_step": "xếp hạng lại 3 tầng (phần còn lại)"
+  },
+  "cir_catalog": {
+   "total_ms": {
+    "p50": 46.3,
+    "p95": 204.7
+   },
+   "engine_ms": {
+    "p50": 45.0,
+    "p95": 202.6
+   },
+   "steps_ms": {
+    "xếp hạng lại 3 tầng (phần còn lại)": {
+     "p50": 40.31,
+     "p95": 195.88,
+     "mean": 65.07
+    },
+    "parser v3": {
+     "p50": 2.64,
+     "p95": 6.37,
+     "mean": 3.26
+    },
+    "hậu xử lý router + ghi log": {
+     "p50": 0.92,
+     "p95": 2.33,
+     "mean": 1.13
+    },
+    "tìm HNSW": {
+     "p50": 0.66,
+     "p95": 1.71,
+     "mean": 0.78
+    },
+    "phần khác trong engine (kiểm tra đầu vào, dựng kết quả…)": {
+     "p50": 0.23,
+     "p95": 0.51,
+     "mean": 0.28
+    },
+    "đếm hàng theo màu": {
+     "p50": 0.01,
+     "p95": 0.03,
+     "mean": 0.01
+    },
+    "CIR tải lên: lọc ảnh gần trùng (cosine toàn kho)": {
+     "p50": 0.0,
+     "p95": 0.01,
+     "mean": 0.0
+    }
+   },
+   "largest_step": "xếp hạng lại 3 tầng (phần còn lại)"
+  }
+ },
+ "cir_upload_near_dup_matmul_ms_reproduced": {
+  "p50": 16.52,
+  "p95": 27.98,
+  "note": "tái hiện phép nhân emb_normed @ vector ảnh (110.677 x 1152, CPU); nằm trong 'phần khác trong engine'"
+ }
+}

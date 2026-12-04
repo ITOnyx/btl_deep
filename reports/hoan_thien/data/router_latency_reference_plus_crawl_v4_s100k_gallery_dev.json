@@ -1,0 +1,283 @@
+{
+ "created": "2026-12-04T09:43:20",
+ "commit": "98639e5",
+ "script": "scripts/measure_router_latency.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "n_gallery": 110677,
+ "split_queries": "crawl_v2_dev",
+ "warmup": 20,
+ "budget_ms": 200.0,
+ "device": "NVIDIA GeForce RTX 2050",
+ "latency_ms": {
+  "text_to_image": {
+   "10": {
+    "n": 204,
+    "mean": 68.7,
+    "p50": 52.4,
+    "p95": 181.0,
+    "p99": 246.4
+   },
+   "20": {
+    "n": 204,
+    "mean": 62.2,
+    "p50": 46.7,
+    "p95": 184.4,
+    "p99": 208.4
+   },
+   "50": {
+    "n": 204,
+    "mean": 74.0,
+    "p50": 56.2,
+    "p95": 198.1,
+    "p99": 264.7
+   },
+   "100": {
+    "n": 204,
+    "mean": 70.9,
+    "p50": 51.3,
+    "p95": 193.3,
+    "p99": 244.1
+   }
+  },
+  "image_to_image": {
+   "10": {
+    "n": 119,
+    "mean": 82.6,
+    "p50": 75.8,
+    "p95": 110.7,
+    "p99": 302.7
+   },
+   "20": {
+    "n": 119,
+    "mean": 81.1,
+    "p50": 73.1,
+    "p95": 113.7,
+    "p99": 289.2
+   },
+   "50": {
+    "n": 119,
+    "mean": 83.5,
+    "p50": 77.0,
+    "p95": 119.2,
+    "p99": 298.0
+   },
+   "100": {
+    "n": 119,
+    "mean": 83.7,
+    "p50": 77.0,
+    "p95": 113.5,
+    "p99": 269.1
+   }
+  },
+  "similar": {
+   "10": {
+    "n": 119,
+    "mean": 2.4,
+    "p50": 2.4,
+    "p95": 4.0,
+    "p99": 4.2
+   },
+   "20": {
+    "n": 119,
+    "mean": 3.2,
+    "p50": 2.9,
+    "p95": 5.1,
+    "p99": 5.8
+   },
+   "50": {
+    "n": 119,
+    "mean": 3.6,
+    "p50": 3.5,
+    "p95": 5.0,
+    "p99": 5.4
+   },
+   "100": {
+    "n": 119,
+    "mean": 7.8,
+    "p50": 7.9,
+    "p95": 12.0,
+    "p99": 12.9
+   }
+  },
+  "cir_catalog": {
+   "10": {
+    "n": 119,
+    "mean": 78.6,
+    "p50": 51.2,
+    "p95": 220.7,
+    "p99": 236.7
+   },
+   "20": {
+    "n": 119,
+    "mean": 81.7,
+    "p50": 51.7,
+    "p95": 253.4,
+    "p99": 310.4
+   },
+   "50": {
+    "n": 119,
+    "mean": 76.6,
+    "p50": 49.2,
+    "p95": 186.8,
+    "p99": 253.9
+   },
+   "100": {
+    "n": 119,
+    "mean": 88.6,
+    "p50": 53.7,
+    "p95": 234.4,
+    "p99": 295.4
+   }
+  },
+  "cir_upload": {
+   "10": {
+    "n": 119,
+    "mean": 203.4,
+    "p50": 171.3,
+    "p95": 371.8,
+    "p99": 462.7
+   },
+   "20": {
+    "n": 119,
+    "mean": 190.6,
+    "p50": 171.2,
+    "p95": 349.8,
+    "p99": 394.2
+   },
+   "50": {
+    "n": 119,
+    "mean": 200.3,
+    "p50": 172.6,
+    "p95": 382.3,
+    "p99": 413.4
+   },
+   "100": {
+    "n": 119,
+    "mean": 193.2,
+    "p50": 162.8,
+    "p95": 343.6,
+    "p99": 469.8
+   }
+  }
+ },
+ "top10_stability_vs_k10": {
+  "text_to_image": {
+   "20": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "50": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "100": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   }
+  },
+  "image_to_image": {
+   "20": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "50": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "100": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   }
+  },
+  "similar": {
+   "20": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "50": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "100": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   }
+  },
+  "cir_catalog": {
+   "20": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "50": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "100": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   }
+  },
+  "cir_upload": {
+   "20": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "50": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   },
+   "100": {
+    "overlap_at_10": 1.0,
+    "jaccard_at_10": 1.0,
+    "identical_order_rate": 1.0,
+    "min_overlap_at_10": 1.0
+   }
+  }
+ },
+ "k_ui_choice": {
+  "criterion_streams": [
+   "text_to_image",
+   "image_to_image",
+   "similar"
+  ],
+  "slow_regardless_of_k": [
+   "cir_catalog",
+   "cir_upload"
+  ],
+  "k_passing": [
+   10,
+   20,
+   50,
+   100
+  ],
+  "chosen": 100
+ }
+}

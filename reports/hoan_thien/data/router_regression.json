@@ -1,0 +1,52 @@
+{
+ "created": "2026-12-04T14:20:15",
+ "commit": "98639e5",
+ "script": "scripts/check_router_regression.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "seed": 42,
+ "n_per_stream": 30,
+ "configs": {
+  "t2i": "cfg_v5_11",
+  "cir": "cir_v1_08"
+ },
+ "regression_top10": {
+  "text_to_image": {
+   "n": 30,
+   "identical": 30,
+   "mismatch": [],
+   "identical_rate": 1.0
+  },
+  "image_to_image": {
+   "n": 30,
+   "identical": 30,
+   "mismatch": [],
+   "identical_rate": 1.0
+  },
+  "similar": {
+   "n": 30,
+   "identical": 30,
+   "mismatch": [],
+   "identical_rate": 1.0
+  },
+  "cir_catalog": {
+   "n": 30,
+   "identical": 30,
+   "mismatch": [],
+   "identical_rate": 1.0
+  },
+  "cir_upload": {
+   "n": 30,
+   "identical": 30,
+   "mismatch": [],
+   "identical_rate": 1.0
+  }
+ },
+ "i2i_queries_with_gallery_duplicate_removed": 30,
+ "v5_distinct_names": {
+  "n_queries": 204,
+  "distinct_name_ratio_old": 0.3735,
+  "distinct_name_ratio_new": 0.6049,
+  "queries_all_10_names_distinct_old": 3,
+  "queries_all_10_names_distinct_new": 18
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "gallery": "crawl_v2_dev_gallery_siglip2",
+ "n": 200,
+ "seed": 42,
+ "min_cos": 0.9964186549186707,
+ "mean_cos": 0.9999117279052734,
+ "source_crawl_v2_gallery_same_items": {
+  "min_cos": 0.9964186549186707,
+  "n_below_0_999": 4
+ },
+ "n_below_0_999": 4
+}

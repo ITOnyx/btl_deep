@@ -1,0 +1,59 @@
+{
+ "created": "2026-12-04T13:24:01",
+ "commit": "98639e5",
+ "script": "scripts/measure_router_latency.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "n_gallery": 110677,
+ "split_queries": "crawl_v2_test",
+ "warmup": 20,
+ "budget_ms": 200.0,
+ "device": "NVIDIA GeForce RTX 2050",
+ "latency_ms": {
+  "text_to_image": {
+   "100": {
+    "n": 250,
+    "mean": 84.6,
+    "p50": 64.9,
+    "p95": 202.3,
+    "p99": 454.8
+   }
+  },
+  "image_to_image": {
+   "100": {
+    "n": 119,
+    "mean": 78.2,
+    "p50": 67.5,
+    "p95": 129.2,
+    "p99": 171.6
+   }
+  },
+  "similar": {
+   "100": {
+    "n": 119,
+    "mean": 4.6,
+    "p50": 4.3,
+    "p95": 6.1,
+    "p99": 8.1
+   }
+  },
+  "cir_catalog": {
+   "100": {
+    "n": 119,
+    "mean": 102.1,
+    "p50": 57.2,
+    "p95": 293.4,
+    "p99": 375.2
+   }
+  },
+  "cir_upload": {
+   "100": {
+    "n": 119,
+    "mean": 213.9,
+    "p50": 184.6,
+    "p95": 401.6,
+    "p99": 485.3
+   }
+  }
+ },
+ "top10_stability_vs_k10": {}
+}

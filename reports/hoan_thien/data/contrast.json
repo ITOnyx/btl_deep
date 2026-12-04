@@ -1,0 +1,87 @@
+{
+ "script": "scripts/check_contrast.py",
+ "standard": "WCAG 2.1 AA",
+ "pairs": [
+  {
+   "pair": "Chữ thân trên nền trắng",
+   "fg": "#1F2328",
+   "bg": "#FFFFFF",
+   "kind": "text",
+   "ratio": 15.8,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Chữ thân trong ô nhập (nền xám nhạt)",
+   "fg": "#1F2328",
+   "bg": "#F5F6F8",
+   "kind": "text",
+   "ratio": 14.61,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Chữ phụ (thương hiệu, ghi chú, chân trang) trên nền trắng",
+   "fg": "#57606A",
+   "bg": "#FFFFFF",
+   "kind": "text",
+   "ratio": 6.39,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Chữ gợi ý (placeholder) trong ô nhập, đặt bằng CSS = chữ phụ",
+   "fg": "#57606A",
+   "bg": "#F5F6F8",
+   "kind": "text",
+   "ratio": 5.91,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Chữ trắng trên nút chính (Tìm)",
+   "fg": "#FFFFFF",
+   "bg": "#0B5FD8",
+   "kind": "text",
+   "ratio": 5.76,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Liên kết / chip đang chọn (màu nhấn trên nền trắng)",
+   "fg": "#0B5FD8",
+   "bg": "#FFFFFF",
+   "kind": "text",
+   "ratio": 5.76,
+   "required": 4.5,
+   "pass_AA": true
+  },
+  {
+   "pair": "Viền ô nhập trên nền trắng (thành phần giao diện)",
+   "fg": "#8C959F",
+   "bg": "#FFFFFF",
+   "kind": "ui",
+   "ratio": 3.04,
+   "required": 3.0,
+   "pass_AA": true
+  },
+  {
+   "pair": "Viền khi rê chuột trên nền trắng (thành phần giao diện)",
+   "fg": "#8C959F",
+   "bg": "#FFFFFF",
+   "kind": "ui",
+   "ratio": 3.04,
+   "required": 3.0,
+   "pass_AA": true
+  },
+  {
+   "pair": "Viền thẻ/nút (trang trí; nút có nhãn chữ)",
+   "fg": "#D0D7DE",
+   "bg": "#FFFFFF",
+   "kind": "decor",
+   "ratio": 1.45,
+   "required": null,
+   "pass_AA": null
+  }
+ ]
+}

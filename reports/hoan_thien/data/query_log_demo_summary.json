@@ -1,0 +1,46 @@
+{
+  "log": "reports\\hoan_thien\\data\\query_log_demo.jsonl",
+  "n_rows": 11,
+  "streams": {
+    "cir_catalog": {
+      "n": 1,
+      "n_error": 1,
+      "p50_ms": 836.726,
+      "p95_ms": 836.726,
+      "p99_ms": 836.726,
+      "max_ms": 836.726
+    },
+    "cir_upload": {
+      "n": 1,
+      "n_error": 0,
+      "p50_ms": 1678.79,
+      "p95_ms": 1678.79,
+      "p99_ms": 1678.79,
+      "max_ms": 1678.79
+    },
+    "image_to_image": {
+      "n": 1,
+      "n_error": 0,
+      "p50_ms": 372.869,
+      "p95_ms": 372.869,
+      "p99_ms": 372.869,
+      "max_ms": 372.869
+    },
+    "similar": {
+      "n": 2,
+      "n_error": 0,
+      "p50_ms": 6.6834999999999996,
+      "p95_ms": 10.28665,
+      "p99_ms": 10.60693,
+      "max_ms": 10.687
+    },
+    "text_to_image": {
+      "n": 5,
+      "n_error": 0,
+      "p50_ms": 415.937,
+      "p95_ms": 585.4698,
+      "p99_ms": 611.85636,
+      "max_ms": 618.453
+    }
+  }
+}

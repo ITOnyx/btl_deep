@@ -1,0 +1,33 @@
+flowchart LR
+    classDef store fill:#f3f3f3,stroke:#666666,color:#191919
+    classDef proc fill:#eaf2fc,stroke:#257de0,color:#191919
+    classDef guard fill:#e6f7f2,stroke:#00b894,color:#191919
+    classDef io fill:#ffffff,stroke:#191919,color:#191919
+
+    subgraph OFF["Ngoại tuyến (dựng dữ liệu và chỉ mục)"]
+        direction TB
+        D1[("Ảnh + nhãn<br/>Kaggle, Shopping100k,<br/>crawl thương hiệu Việt")]:::store
+        P1["Lọc chất lượng,<br/>khử trùng pHash"]:::proc
+        P2["Dense caption tiếng Việt<br/>InternVL2-2B<br/>(+ Vintern-1B bổ trợ)"]:::proc
+        P3["Tiền xử lý chung<br/>SigLIPPreprocessor<br/>256×256, chữ thường, 64 token"]:::proc
+        P4["Mã hóa ảnh<br/>SigLIP2 fine-tune<br/>vector 1152 chiều, L2"]:::proc
+        D2[("FAISS HNSW<br/>M=32, efC=200<br/>+ id_map + manifest.json")]:::store
+        D1 --> P1 --> P2 --> P3 --> P4 --> D2
+    end
+
+    subgraph ON["Trực tuyến (mỗi truy vấn)"]
+        direction TB
+        Q["Truy vấn: câu tiếng Việt,<br/>ảnh, hoặc ảnh + câu chỉnh sửa"]:::io
+        G{"Hash Guard<br/>SHA-256 checkpoint<br/>= manifest?"}:::guard
+        E["Khôi phục dấu, parser v3<br/>(loại, màu, giới, phủ định)"]:::proc
+        F["Mã hóa truy vấn<br/>SigLIP2"]:::proc
+        H["Tìm láng giềng<br/>HNSW efSearch=128"]:::proc
+        R["Xếp hạng lại<br/>luật loại / màu / giới,<br/>màu đo trên ảnh"]:::proc
+        O["Top-K + độ tương đồng<br/>(giao diện Streamlit)"]:::io
+        Q --> E --> F --> H --> R --> O
+        G -- "khớp: nạp index;<br/>lệch: từ chối" --> H
+    end
+
+    D2 --> G
+    style OFF fill:#fafafa,stroke:#999999
+    style ON fill:#fafafa,stroke:#999999

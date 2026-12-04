@@ -1,0 +1,825 @@
+{
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "seed": 42,
+ "n_per_source": 30,
+ "display_meta": "index\\display_meta\\reference_plus_crawl_v4_s100k_gallery.json",
+ "display_meta_created": "2026-12-04T13:06:30",
+ "samples": {
+  "myntra": [
+   {
+    "no": 1,
+    "item_id": "19386",
+    "name": "Khăn quàng cổ len nam kẻ caro màu đỏ",
+    "parts": {},
+    "articleType": "Mufflers",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   {
+    "no": 2,
+    "item_id": "12168",
+    "name": "Khăn choàng dupatta nữ màu đỏ đô",
+    "parts": {},
+    "articleType": "Dupatta",
+    "gender": "Women",
+    "baseColour": "Maroon"
+   },
+   {
+    "no": 3,
+    "item_id": "3376",
+    "name": "Giày thể thao nữ màu đen",
+    "parts": {},
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 4,
+    "item_id": "30947",
+    "name": "Áo nữ cổ tim tay ngắn màu xanh lá",
+    "parts": {},
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   {
+    "no": 5,
+    "item_id": "28906",
+    "name": "Áo kurta nữ in họa tiết màu xanh dương",
+    "parts": {},
+    "articleType": "Kurtas",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 6,
+    "item_id": "21678",
+    "name": "Đồng hồ nam màu bạc",
+    "parts": {},
+    "articleType": "Watches",
+    "gender": "Men",
+    "baseColour": "Silver"
+   },
+   {
+    "no": 7,
+    "item_id": "18795",
+    "name": "Túi đựng laptop màu be",
+    "parts": {},
+    "articleType": "Laptop Bag",
+    "gender": "Unisex",
+    "baseColour": "Beige"
+   },
+   {
+    "no": 8,
+    "item_id": "6523",
+    "name": "Quần lửng capri nữ màu đen",
+    "parts": {},
+    "articleType": "Capris",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 9,
+    "item_id": "17512",
+    "name": "Áo thun nam kẻ sọc cổ polo màu xanh navy",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Navy Blue"
+   },
+   {
+    "no": 10,
+    "item_id": "4749",
+    "name": "Áo thun nam kẻ sọc cổ polo màu đỏ",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   {
+    "no": 11,
+    "item_id": "12760",
+    "name": "Quần jean nữ cotton màu xanh dương",
+    "parts": {},
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 12,
+    "item_id": "12610",
+    "name": "Áo nữ in họa tiết cổ tim màu tím",
+    "parts": {},
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   {
+    "no": 13,
+    "item_id": "18011",
+    "name": "Thắt lưng nữ màu xanh dương",
+    "parts": {},
+    "articleType": "Belts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 14,
+    "item_id": "2855",
+    "name": "Áo thun nam in họa tiết cổ tròn màu đen",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 15,
+    "item_id": "29862",
+    "name": "Kính mát nam màu đen",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 16,
+    "item_id": "56900",
+    "name": "Giày cao gót nữ màu nâu",
+    "parts": {},
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   {
+    "no": 17,
+    "item_id": "12298",
+    "name": "Áo sơ mi nam kẻ caro tay dài màu đen",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 18,
+    "item_id": "7782",
+    "name": "Quần thể thao dài nam màu đen",
+    "parts": {},
+    "articleType": "Track Pants",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 19,
+    "item_id": "26922",
+    "name": "Áo nữ cổ tròn tay ngắn màu tím",
+    "parts": {},
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   {
+    "no": 20,
+    "item_id": "6490",
+    "name": "Giày thường nam màu nâu",
+    "parts": {},
+    "articleType": "Casual Shoes",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   {
+    "no": 21,
+    "item_id": "47314",
+    "name": "Túi đựng điện thoại nữ màu xanh dương",
+    "parts": {},
+    "articleType": "Mobile Pouch",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 22,
+    "item_id": "28677",
+    "name": "Áo thun nam cổ tròn tay ngắn màu đỏ",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   {
+    "no": 23,
+    "item_id": "50337",
+    "name": "Áo kurti nữ cổ tròn tay ngắn màu xanh dương",
+    "parts": {},
+    "articleType": "Kurtis",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 24,
+    "item_id": "33995",
+    "name": "Áo nữ cổ tròn màu đen",
+    "parts": {},
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 25,
+    "item_id": "10580",
+    "name": "Đồng hồ nam màu đồng đỏ",
+    "parts": {},
+    "articleType": "Watches",
+    "gender": "Men",
+    "baseColour": "Copper"
+   },
+   {
+    "no": 26,
+    "item_id": "2329",
+    "name": "Áo thun nam in họa tiết cổ tròn màu xám",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 27,
+    "item_id": "47539",
+    "name": "Giày búp bê nữ màu trắng",
+    "parts": {},
+    "articleType": "Flats",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   {
+    "no": 28,
+    "item_id": "39658",
+    "name": "Giày thường nam màu đen",
+    "parts": {},
+    "articleType": "Casual Shoes",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 29,
+    "item_id": "33974",
+    "name": "Áo sơ mi nữ kẻ caro tay dài màu đen",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 30,
+    "item_id": "2294",
+    "name": "Áo nữ tay ngắn màu trắng",
+    "parts": {},
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "White"
+   }
+  ],
+  "shopping100k": [
+   {
+    "no": 1,
+    "item_id": "s100k_066837",
+    "name": "Quần thể thao dài nam màu đen",
+    "parts": {},
+    "articleType": "Track Pants",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 2,
+    "item_id": "s100k_011084",
+    "name": "Chân váy nữ kẻ sọc màu trắng",
+    "parts": {},
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   {
+    "no": 3,
+    "item_id": "s100k_002780",
+    "name": "Đồ bơi nữ họa tiết hoa màu xanh navy",
+    "parts": {},
+    "articleType": "Swimwear",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   {
+    "no": 4,
+    "item_id": "s100k_077251",
+    "name": "Áo sơ mi nam tay dài màu trắng",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   {
+    "no": 5,
+    "item_id": "s100k_029013",
+    "name": "Áo sơ mi nữ màu tím",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   {
+    "no": 6,
+    "item_id": "s100k_025696",
+    "name": "Áo khoác nữ tay dài màu xanh dương",
+    "parts": {},
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 7,
+    "item_id": "s100k_023166",
+    "name": "Váy liền nữ màu đen",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 8,
+    "item_id": "s100k_014116",
+    "name": "Váy liền nữ in họa tiết màu đen",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 9,
+    "item_id": "s100k_076702",
+    "name": "Áo sơ mi nam in họa tiết tay ngắn màu trắng",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   {
+    "no": 10,
+    "item_id": "s100k_010112",
+    "name": "Chân váy nữ màu xám",
+    "parts": {},
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 11,
+    "item_id": "s100k_070727",
+    "name": "Áo khoác nam tay dài màu đen",
+    "parts": {},
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 12,
+    "item_id": "s100k_077155",
+    "name": "Áo sơ mi nam tay dài màu xanh dương",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 13,
+    "item_id": "s100k_091654",
+    "name": "Áo nỉ chui đầu nam in họa tiết tay dài màu đen",
+    "parts": {},
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 14,
+    "item_id": "s100k_057008",
+    "name": "Quần short nữ màu đen",
+    "parts": {},
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 15,
+    "item_id": "s100k_008577",
+    "name": "Quần thể thao dài nữ màu vàng",
+    "parts": {},
+    "articleType": "Track Pants",
+    "gender": "Women",
+    "baseColour": "Yellow"
+   },
+   {
+    "no": 16,
+    "item_id": "s100k_061804",
+    "name": "Quần jean nữ màu xanh dương",
+    "parts": {},
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 17,
+    "item_id": "s100k_044042",
+    "name": "Áo thun nữ họa tiết hoa màu đen",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 18,
+    "item_id": "s100k_003514",
+    "name": "Đồ bơi nữ màu đen",
+    "parts": {},
+    "articleType": "Swimwear",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 19,
+    "item_id": "s100k_003298",
+    "name": "Đồ bơi nữ màu đen",
+    "parts": {},
+    "articleType": "Swimwear",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 20,
+    "item_id": "s100k_009216",
+    "name": "Chân váy nữ màu xám",
+    "parts": {},
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 21,
+    "item_id": "s100k_022688",
+    "name": "Váy liền nữ kẻ sọc tay ngắn màu đen",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 22,
+    "item_id": "s100k_024319",
+    "name": "Áo khoác nữ màu xám",
+    "parts": {},
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 23,
+    "item_id": "s100k_052795",
+    "name": "Áo len nữ tay dài màu xám",
+    "parts": {},
+    "articleType": "Sweaters",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 24,
+    "item_id": "s100k_063016",
+    "name": "Quần jean nữ màu đen",
+    "parts": {},
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 25,
+    "item_id": "s100k_002927",
+    "name": "Đồ bơi nữ màu đen",
+    "parts": {},
+    "articleType": "Swimwear",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 26,
+    "item_id": "s100k_058634",
+    "name": "Quần dài nữ in họa tiết màu trắng",
+    "parts": {},
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   {
+    "no": 27,
+    "item_id": "s100k_020502",
+    "name": "Váy liền nữ màu đỏ đô",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Maroon"
+   },
+   {
+    "no": 28,
+    "item_id": "s100k_074720",
+    "name": "Áo sơ mi nam in họa tiết tay ngắn màu xanh dương",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 29,
+    "item_id": "s100k_067732",
+    "name": "Bộ đồ thể thao nam tay dài màu xanh dương",
+    "parts": {},
+    "articleType": "Tracksuits",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 30,
+    "item_id": "s100k_073289",
+    "name": "Áo sơ mi nam tay dài màu xanh navy",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Navy Blue"
+   }
+  ],
+  "crawl": [
+   {
+    "no": 1,
+    "item_id": "cr2_003210",
+    "name": "Mắt kính Oval Cat Eye, màu đen",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 2,
+    "item_id": "cr2_000681",
+    "name": "Giày Thể Thao Biti's Hunter Running Nam Màu Xanh Lá Cây",
+    "parts": {},
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   {
+    "no": 3,
+    "item_id": "cr2_007878",
+    "name": "Áo Sơ Mi Nam Kẻ Xanh Aristino Regular Fit",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   {
+    "no": 4,
+    "item_id": "cr2_007009",
+    "name": "Gọng Kính Em Bé OUTDO Eyewear - Glasses, màu đen",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Unisex",
+    "baseColour": "Black"
+   },
+   {
+    "no": 5,
+    "item_id": "cr2_006374",
+    "name": "Kính Mát Trẻ Em, màu đen",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Unisex",
+    "baseColour": "Black"
+   },
+   {
+    "no": 6,
+    "item_id": "cr2_004054",
+    "name": "Kính mát nữ màu hồng",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   {
+    "no": 7,
+    "item_id": "cr2_002944",
+    "name": "Áo khoác thun phối viền, màu trắng",
+    "parts": {},
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   {
+    "no": 8,
+    "item_id": "cr2_002484",
+    "name": "Áo Elite Polo Nam Aristino Đan Lát, màu xanh dương",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 9,
+    "item_id": "cr4_000151",
+    "name": "Áo Thun Nam Arizona Old Sailor - ATBE, màu be",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   {
+    "no": 10,
+    "item_id": "cr2_000857",
+    "name": "Ví Da Hayden RFID, màu màu da",
+    "parts": {},
+    "articleType": "Wallets",
+    "gender": "Men",
+    "baseColour": "Skin"
+   },
+   {
+    "no": 11,
+    "item_id": "cr2_000811",
+    "name": "Disney Balo Lotso B26103-T4 S Maroon, màu đỏ đô",
+    "parts": {},
+    "articleType": "Backpacks",
+    "gender": "Unisex",
+    "baseColour": "Maroon"
+   },
+   {
+    "no": 12,
+    "item_id": "cr2_002685",
+    "name": "Kính Mát, màu xanh lá",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   {
+    "no": 13,
+    "item_id": "cr2_006261",
+    "name": "Dép Biti's Nữ Màu Xanh Lá Cây",
+    "parts": {},
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   {
+    "no": 14,
+    "item_id": "cr2_006641",
+    "name": "Gọng Kính Em Bé Oakley Eyewear - Glasses, màu xám",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Unisex",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 15,
+    "item_id": "cr4_001880",
+    "name": "Túi Đeo Chéo Cross Bag Trượt Nước NB 034 Màu Đen",
+    "parts": {},
+    "articleType": "Messenger Bag",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 16,
+    "item_id": "cr2_000724",
+    "name": "Balo màu hồng",
+    "parts": {},
+    "articleType": "Backpacks",
+    "gender": "Unisex",
+    "baseColour": "Pink"
+   },
+   {
+    "no": 17,
+    "item_id": "cr2_005769",
+    "name": "Kính mát màu bạc",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Unisex",
+    "baseColour": "Silver"
+   },
+   {
+    "no": 18,
+    "item_id": "cr4_000110",
+    "name": "Quần Short Đi BIển Old Sailor - SHDE, màu đen",
+    "parts": {},
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 19,
+    "item_id": "cr2_006304",
+    "name": "Quần Short âu Nam Aristino Regular Fit, màu xám",
+    "parts": {},
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   {
+    "no": 20,
+    "item_id": "cr4_000718",
+    "name": "Đầm công sở dáng ôm cổ lệch phối khoa tạo kiểu, màu hồng",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   {
+    "no": 21,
+    "item_id": "cr2_007990",
+    "name": "Balo Bé Gái Biti's Vương Quốc Giày Màu Xanh Dương",
+    "parts": {},
+    "articleType": "Backpacks",
+    "gender": "Girls",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 22,
+    "item_id": "cr2_000131",
+    "name": "Kính mát nam màu đen",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 23,
+    "item_id": "cr2_004649",
+    "name": "Giày Sandal Gót Vuông Quai Xé Dán, màu xanh dương",
+    "parts": {},
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 24,
+    "item_id": "cr4_000163",
+    "name": "Áo dài cách tân cao cấp vải tơ dáng suông, màu xanh dương",
+    "parts": {},
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 25,
+    "item_id": "cr2_009511",
+    "name": "Áo Sơ Mi Nam Aristino Slim Fit, màu trắng",
+    "parts": {},
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   {
+    "no": 26,
+    "item_id": "cr2_007981",
+    "name": "Giày Sandal Bé Gái Biti's Lovely Màu Kem",
+    "parts": {},
+    "articleType": "Sandals",
+    "gender": "Girls",
+    "baseColour": "Cream"
+   },
+   {
+    "no": 27,
+    "item_id": "cr2_004534",
+    "name": "Túi Tote Chần Bông, màu đen",
+    "parts": {},
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   {
+    "no": 28,
+    "item_id": "cr2_006178",
+    "name": "Quần Short Âu Đen Kẻ Nam Aristino Golf",
+    "parts": {},
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   {
+    "no": 29,
+    "item_id": "cr2_009448",
+    "name": "Áo Polo Nam Aristino Regular Fit, màu xanh dương",
+    "parts": {},
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   {
+    "no": 30,
+    "item_id": "cr2_002936",
+    "name": "Kính mát nam màu xanh lá",
+    "parts": {},
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Green"
+   }
+  ]
+ }
+}

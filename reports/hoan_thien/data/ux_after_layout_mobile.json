@@ -1,0 +1,27 @@
+{
+ "t2i": {
+  "viewport_h": 844,
+  "cards_fully_visible": 4,
+  "full_rows": 2,
+  "cols_first_row": 2,
+  "first_card_top": 322,
+  "card_h": 242,
+  "scroll_w": 390
+ },
+ "ood_tip": true,
+ "brand_tip": false,
+ "empty_filter": {
+  "brand": "IVY moda (30)",
+  "colour": "Xám (3)"
+ },
+ "after_more_cards": 40,
+ "i2i": {
+  "heads": [
+   "Sản phẩm này có trong kho",
+   "Sản phẩm giống ảnh của bạn · 99"
+  ],
+  "tag": "📷 Đang tìm kèm ảnh\n\nexpand_more\n\n✕",
+  "placeholder": "Gõ điều muốn đổi, ví dụ: nhưng màu đen",
+  "chips_visible": false
+ }
+}

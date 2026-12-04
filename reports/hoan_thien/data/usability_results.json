@@ -1,0 +1,19 @@
+{
+ "script": "scripts/sus_score.py",
+ "bootstrap": 1000,
+ "seed": 42,
+ "n_participants": 0,
+ "note": "Chỉ số chính: tỷ lệ hoàn thành và SUS. Thời gian chỉ để tham khảo (người thử nói to khi làm).",
+ "sus": "CHƯA ĐO: chưa có phiếu SUS nào",
+ "tasks": "CHƯA ĐO: chưa có dòng ghi nhiệm vụ nào",
+ "by_it_background": {
+  "it_background_1": {
+   "sus": "CHƯA ĐO",
+   "tasks": "CHƯA ĐO"
+  },
+  "it_background_0": {
+   "sus": "CHƯA ĐO",
+   "tasks": "CHƯA ĐO"
+  }
+ }
+}

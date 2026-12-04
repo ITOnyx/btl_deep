@@ -1,0 +1,104 @@
+{
+ "nguoi_soat": "Claude (agent), 04/12/2026, xem figures/s100k_audit20_<thuộc_tính>.png và ảnh phóng to",
+ "quy_tac": "sai = ảnh không có đặc điểm tên nêu; khong_ro không tính vào mẫu số; giá trị sai > 10% thì không dùng",
+ "seed": 42,
+ "per_value": 20,
+ "values": {
+  "pattern=14 (Print, 'in họa tiết')": {
+   "sai": [
+    8,
+    20
+   ],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.1,
+   "dung": true,
+   "ghi_chu": "8 váy tennis phối màu trơn, 20 áo ba lỗ trơn có túi đính hạt; logo cỡ lớn tính là in"
+  },
+  "pattern=15 (Striped, 'kẻ sọc')": {
+   "sai": [
+    2,
+    9,
+    12
+   ],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.15,
+   "dung": false,
+   "ghi_chu": "2 áo len đỏ trơn chỉ có lớp lót kẻ ở gấu, 9 váy trắng hàng họa tiết thêu dọc, 12 áo sơ mi xanh nhạt trơn"
+  },
+  "pattern=6 (Floral, 'họa tiết hoa')": {
+   "sai": [
+    2
+   ],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.05,
+   "dung": true,
+   "ghi_chu": "2 họa tiết hình học"
+  },
+  "collar=8 (Polo, 'cổ polo')": {
+   "sai": [
+    8
+   ],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.05,
+   "dung": true,
+   "ghi_chu": "8 áo kiểu cổ sơ mi, không phải polo"
+  },
+  "collar=11 (Turndown, 'cổ bẻ')": {
+   "sai": [
+    7,
+    13,
+    19
+   ],
+   "khong_ro": [
+    1,
+    11,
+    15
+   ],
+   "n_checked": 17,
+   "wrong_rate": 0.176,
+   "dung": false,
+   "ghi_chu": "7 áo ren cổ tròn, 13 áo thun cổ tròn, 19 váy không cổ; 1, 11, 15 ảnh nhỏ không rõ cổ"
+  },
+  "sleevelen=6 (Long, 'tay dài')": {
+   "sai": [],
+   "khong_ro": [
+    1
+   ],
+   "n_checked": 19,
+   "wrong_rate": 0.0,
+   "dung": true,
+   "ghi_chu": ""
+  },
+  "sleevelen=7 (Short, 'tay ngắn')": {
+   "sai": [],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.0,
+   "dung": true,
+   "ghi_chu": ""
+  },
+  "sleevelen=5 (Extra Short, 'tay ngắn')": {
+   "sai": [
+    11
+   ],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.05,
+   "dung": true,
+   "ghi_chu": "11 váy dây"
+  },
+  "sleevelen=2 (Sleeveless, 'sát nách')": {
+   "sai": [],
+   "khong_ro": [],
+   "n_checked": 20,
+   "wrong_rate": 0.0,
+   "dung": true,
+   "ghi_chu": ""
+  }
+ },
+ "khong_doi": "neckline và fabric vẫn không dùng (lệch Readme từ lần soát 4 ảnh; không có trong tên nên không soát lại)"
+}

@@ -1,0 +1,139 @@
+{
+ "created": "2026-12-04T14:02:10",
+ "commit": "98639e5",
+ "seed": 42,
+ "script": "scripts/measure_out_of_domain.py",
+ "rule_threshold_pct": 2.0,
+ "text": {
+  "crawl_v2_dev_template": {
+   "n": 104,
+   "n_flagged": 1,
+   "false_positive_pct": 0.96,
+   "flagged": [
+    "vali kéo màu đen"
+   ],
+   "n_tip_shown": 1,
+   "tip_shown_pct": 0.96,
+   "tip_shown": [
+    "vali kéo màu đen"
+   ]
+  },
+  "crawl_v2_dev_title": {
+   "n": 100,
+   "n_flagged": 4,
+   "false_positive_pct": 4.0,
+   "flagged": [
+    "Set 6 charm Hero năng lượng bé trai - Space Hero Rabity 388.003",
+    "Saga Nữ 71979-RGSVBL-2",
+    "Mia Travelon Luggage Tag_Quả bơ S Đa Màu",
+    "Bộ thun dài tay bé gái Rabity 961.010"
+   ],
+   "n_tip_shown": 2,
+   "tip_shown_pct": 2.0,
+   "tip_shown": [
+    "Saga Nữ 71979-RGSVBL-2",
+    "Mia Travelon Luggage Tag_Quả bơ S Đa Màu"
+   ]
+  },
+  "self_written_fashion_no_type": {
+   "n": 20,
+   "n_flagged": 18,
+   "false_positive_pct": 90.0,
+   "flagged": [
+    "Aristino",
+    "Biti's",
+    "Juno",
+    "YaMe",
+    "IVY moda",
+    "đồ đi biển",
+    "outfit đi chơi",
+    "đồ công sở nữ",
+    "đồ đi tiệc",
+    "đồ tập gym nam",
+    "trang phục dạo phố",
+    "đồ mặc nhà",
+    "phong cách vintage",
+    "đồ thể thao nữ",
+    "đồ cho bé trai",
+    "outfit mùa hè",
+    "đồ len mùa đông",
+    "do di lam cho nam"
+   ],
+   "n_tip_shown": 13,
+   "tip_shown_pct": 65.0,
+   "tip_shown": [
+    "đồ đi biển",
+    "outfit đi chơi",
+    "đồ công sở nữ",
+    "đồ đi tiệc",
+    "đồ tập gym nam",
+    "trang phục dạo phố",
+    "đồ mặc nhà",
+    "phong cách vintage",
+    "đồ thể thao nữ",
+    "đồ cho bé trai",
+    "outfit mùa hè",
+    "đồ len mùa đông",
+    "do di lam cho nam"
+   ]
+  },
+  "all_fashion": {
+   "n": 224,
+   "n_flagged": 23,
+   "false_positive_pct": 10.27,
+   "n_tip_shown": 16,
+   "tip_shown_pct": 7.14
+  },
+  "self_written_non_fashion_reference": {
+   "n": 10,
+   "n_flagged": 9,
+   "flagged_pct": 90.0,
+   "not_flagged": [
+    "lịch thi đấu bóng đá"
+   ],
+   "n_tip_shown": 9,
+   "tip_shown_pct": 90.0,
+   "tip_not_shown": [
+    "lịch thi đấu bóng đá"
+   ]
+  },
+  "q5_brand_set": {
+   "found": false,
+   "searched": [
+    "eval/ (66 tệp; eval/test_queries_heldout_v2.json có 151 câu, secondary.kind chỉ gồm season/usage/None, không có câu thương hiệu)",
+    "reports/phase3/phase3e/ (thư mục rỗng), reports/phase3/phase3g/ (rỗng), reports/_archive/ (rỗng)",
+    "reports/phase5c/heldout_v2_worksheet.{csv,md}, results/domain_eval_heldout.csv, scripts/*heldout*.py",
+    "toàn repo trừ data/ và .venv*: không có tệp tên chứa brand/q5/thuong_hieu ngoài src/brands_v2.json"
+   ]
+  },
+  "brand_sources": {
+   "brands_v2_json": "src/brands_v2.json (236 tên sau lọc)",
+   "gallery_brands": "thương hiệu thật trong display_meta của reference_plus_crawl_v4_s100k_gallery: 350 tên",
+   "excluded_brands": [
+    "cat",
+    "do u",
+    "gas",
+    "shopping100k",
+    "test"
+   ]
+  }
+ },
+ "image": {
+  "gallery": "reference_plus_crawl_v4_s100k_gallery",
+  "threshold": 0.65,
+  "n_images": 2134,
+  "n_flagged": 3,
+  "false_positive_pct": 0.14,
+  "top1_cosine_quantiles": {
+   "0.01": 0.7163,
+   "0.05": 0.7893,
+   "0.5": 0.9316
+  },
+  "note": "ảnh crawl_v2_dev (thời trang thật) có trong kho mặc định; bỏ chính nó khỏi kho khi tìm top-1"
+ },
+ "decision": {
+  "text_hide_grid": false,
+  "text_tip_only_never_hide": true,
+  "image_hide_grid": true
+ }
+}

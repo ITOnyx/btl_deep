@@ -1,0 +1,498 @@
+{
+ "_rules": {
+  "nguoi_soat": "Claude (agent), xem ảnh trong figures/name_audit_<nguồn>.png và ảnh gốc phóng to; 04/12/2026",
+  "pham_vi": "chỉ chấm thuộc tính mà tên đang nêu (tên lúc soát: display_meta sau A1/A3, trước khi bỏ thuộc tính theo A2)",
+  "mau": "sai = ảnh thuộc nhóm màu khác (vd. hồng ghi tím, trắng ghi xám, đỏ ghi đen); sắc gần kề tính đúng (xám than ↔ đen, xanh ngọc ↔ xanh dương). Kính: màu gọng/tròng chính",
+  "gioi": "chỉ chấm khi ảnh có người mẫu hoặc món đồ chỉ dành cho một giới (váy, đồ bơi nữ, đồ bầu); còn lại khong_ro",
+  "crawl_mau": "tách mau_ten_shop (màu có sẵn trong tên trang bán) và mau_nhan (', màu X' ghép thêm từ nhãn tự động, hoặc tên ghép hoàn toàn từ nhãn)",
+  "loai": "loại theo tên; quần short ghi 'quần thể thao dài', gọng kính cận ghi 'kính mát' là sai"
+ },
+ "myntra": {
+  "1": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "2": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "3": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "4": {
+   "loai": "ok",
+   "gioi": "ok",
+   "co": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "5": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "6": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "7": {
+   "loai": "ok",
+   "mau": "ok"
+  },
+  "8": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "9": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "10": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "11": {
+   "loai": "ok",
+   "gioi": "ok",
+   "chat_lieu": "khong_ro",
+   "mau": "ok"
+  },
+  "12": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "13": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "14": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "15": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "16": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "17": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "sai"
+  },
+  "18": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "19": {
+   "loai": "ok",
+   "gioi": "ok",
+   "co": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "20": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "21": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "22": {
+   "loai": "ok",
+   "gioi": "ok",
+   "co": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "23": {
+   "loai": "ok",
+   "gioi": "ok",
+   "co": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "24": {
+   "loai": "ok",
+   "gioi": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "25": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "26": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "co": "ok",
+   "mau": "ok"
+  },
+  "27": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "28": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "29": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "30": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "sai"
+  }
+ },
+ "shopping100k": {
+  "1": {
+   "loai": "sai",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "2": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "3": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "4": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "5": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "sai"
+  },
+  "6": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "7": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "8": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "9": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "10": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "11": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "12": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "13": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "sai"
+  },
+  "14": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "15": {
+   "loai": "sai",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "16": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "ok"
+  },
+  "17": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "18": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "19": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "20": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "sai"
+  },
+  "21": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "22": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau": "sai"
+  },
+  "23": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "24": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "25": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "26": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "ok",
+   "mau": "ok"
+  },
+  "27": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau": "ok"
+  },
+  "28": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "ok",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "29": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  },
+  "30": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "tay": "ok",
+   "mau": "ok"
+  }
+ },
+ "crawl": {
+  "1": {
+   "loai": "ok",
+   "mau_nhan": "sai"
+  },
+  "2": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_ten_shop": "ok"
+  },
+  "3": {
+   "loai": "ok",
+   "gioi": "ok",
+   "hoa_tiet": "ok",
+   "mau_ten_shop": "ok"
+  },
+  "4": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "5": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "6": {
+   "loai": "sai",
+   "gioi": "khong_ro",
+   "mau_nhan": "sai"
+  },
+  "7": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "8": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau_nhan": "ok"
+  },
+  "9": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_nhan": "ok"
+  },
+  "10": {
+   "loai": "ok",
+   "mau_nhan": "sai"
+  },
+  "11": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "12": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "13": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_ten_shop": "ok"
+  },
+  "14": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "15": {
+   "loai": "ok",
+   "mau_ten_shop": "ok"
+  },
+  "16": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "17": {
+   "loai": "sai",
+   "mau_nhan": "ok"
+  },
+  "18": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "19": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau_nhan": "ok"
+  },
+  "20": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "21": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau_ten_shop": "ok"
+  },
+  "22": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_nhan": "sai"
+  },
+  "23": {
+   "loai": "ok",
+   "mau_nhan": "sai"
+  },
+  "24": {
+   "loai": "ok",
+   "mau_nhan": "ok"
+  },
+  "25": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau_nhan": "ok"
+  },
+  "26": {
+   "loai": "ok",
+   "gioi": "ok",
+   "mau_ten_shop": "ok"
+  },
+  "27": {
+   "loai": "ok",
+   "mau_nhan": "sai"
+  },
+  "28": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "hoa_tiet": "khong_ro",
+   "mau_ten_shop": "ok"
+  },
+  "29": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_nhan": "ok"
+  },
+  "30": {
+   "loai": "ok",
+   "gioi": "khong_ro",
+   "mau_nhan": "ok"
+  }
+ }
+}

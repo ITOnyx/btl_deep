@@ -1,0 +1,41 @@
+flowchart LR
+    classDef actor fill:#ffffff,stroke:#191919,stroke-width:1.5px,color:#191919
+    classDef uc fill:#eaf2fc,stroke:#257de0,stroke-width:1.2px,color:#191919
+    classDef ucNew fill:#fff4ec,stroke:#f47230,stroke-width:1.2px,stroke-dasharray:4 3,color:#191919
+
+    B(["Người mua"]):::actor
+    S(["Shop / người bán"]):::actor
+    A(["Quản trị hệ thống"]):::actor
+
+    subgraph SYS["Hệ thống tra cứu sản phẩm thời trang"]
+        direction TB
+        U1(["Tìm bằng mô tả tiếng Việt<br/>(có dấu / không dấu)"]):::uc
+        U2(["Tìm bằng ảnh sản phẩm"]):::uc
+        U3(["Tìm theo sản phẩm có sẵn<br/>+ câu chỉnh sửa (CIR Catalog)"]):::uc
+        U4(["Tải ảnh lên + câu chỉnh sửa<br/>(CIR Upload)"]):::uc
+        U5(["Xem Top-K kèm độ tương đồng"]):::uc
+        U6(["Xem chi tiết + tìm tương tự"]):::ucNew
+        U7(["Lọc thuộc tính, phân trang"]):::ucNew
+        U8(["Gợi ý sản phẩm tương tự<br/>cho trang sản phẩm"]):::ucNew
+        U9(["Phát hiện sản phẩm trùng"]):::ucNew
+        U10(["Gắn thuộc tính tự động<br/>từ caption"]):::ucNew
+        U11(["Thêm sản phẩm mới vào index"]):::ucNew
+        U12(["Chọn gallery / cấu hình,<br/>xem Hash Guard, thiết bị"]):::uc
+        U13(["Xem log độ trễ truy vấn"]):::ucNew
+    end
+
+    B --- U1
+    B --- U2
+    B --- U3
+    B --- U4
+    B --- U5
+    B --- U6
+    B --- U7
+    S --- U8
+    S --- U9
+    S --- U10
+    S --- U11
+    A --- U11
+    A --- U12
+    A --- U13
+    style SYS fill:#fafafa,stroke:#999999

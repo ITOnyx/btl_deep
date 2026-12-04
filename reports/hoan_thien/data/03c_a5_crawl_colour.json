@@ -1,0 +1,210 @@
+{
+ "created": "2026-12-04T13:14:15",
+ "commit": "98639e5",
+ "seed": 42,
+ "script": "scripts/measure_03c.py",
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "n_crawl": 8501,
+ "n_name_has_colour": 2902,
+ "n_label_differs": 517,
+ "pct_label_differs_of_named": 17.82,
+ "pct_label_differs_of_all": 6.08,
+ "n_label_differs_family": 202,
+ "pct_label_differs_family_of_named": 6.96,
+ "pct_label_differs_family_of_all": 2.38,
+ "by_brand": {
+  "Biti's": {
+   "n_named": 1192,
+   "n_differs": 210,
+   "pct": 17.6
+  },
+  "YaMe": {
+   "n_named": 842,
+   "n_differs": 114,
+   "pct": 13.5
+  },
+  "Aristino": {
+   "n_named": 352,
+   "n_differs": 104,
+   "pct": 29.5
+  },
+  "IVY moda": {
+   "n_named": 219,
+   "n_differs": 3,
+   "pct": 1.4
+  },
+  "MIA.vn": {
+   "n_named": 185,
+   "n_differs": 2,
+   "pct": 1.1
+  },
+  "Rabity": {
+   "n_named": 53,
+   "n_differs": 51,
+   "pct": 96.2
+  },
+  "Old Sailor": {
+   "n_named": 18,
+   "n_differs": 5,
+   "pct": 27.8
+  },
+  "Juno": {
+   "n_named": 11,
+   "n_differs": 11,
+   "pct": 100.0
+  },
+  "Pantio": {
+   "n_named": 10,
+   "n_differs": 10,
+   "pct": 100.0
+  },
+  "Coolmate": {
+   "n_named": 9,
+   "n_differs": 0,
+   "pct": 0.0
+  },
+  "Cardina": {
+   "n_named": 6,
+   "n_differs": 6,
+   "pct": 100.0
+  },
+  "Mắt Kính Shady": {
+   "n_named": 2,
+   "n_differs": 0,
+   "pct": 0.0
+  },
+  "WatchStore": {
+   "n_named": 2,
+   "n_differs": 0,
+   "pct": 0.0
+  },
+  "Leonardo": {
+   "n_named": 1,
+   "n_differs": 1,
+   "pct": 100.0
+  }
+ },
+ "examples": [
+  {
+   "item_id": "cr2_000319",
+   "name": "Giày Thể Thao Nam Biti's Hunter Street Màu Nâu Đậm HSM008602NAD",
+   "label": "Brown",
+   "name_colours": [
+    "Coffee Brown"
+   ]
+  },
+  {
+   "item_id": "cr2_000603",
+   "name": "Áo Thun Cổ Tròn FlexFit™ Vải Single Co Giãn In Typography Phom Vừa F3 - The Weekend 097 Nâu Đậm",
+   "label": "Brown",
+   "name_colours": [
+    "Coffee Brown"
+   ]
+  },
+  {
+   "item_id": "cr2_000617",
+   "name": "Giày Sandal Phối Quai Tự Do",
+   "label": "Black",
+   "name_colours": [
+    "Red"
+   ]
+  },
+  {
+   "item_id": "cr2_000901",
+   "name": "Áo Khoác Nỉ Chân Cua CloudTouch™ Wash Loang Độc Bản Tay Xếp Ly Phom Hộp Rộng F5 - The No Style 247 Xám Đậm",
+   "label": "Grey",
+   "name_colours": [
+    "Charcoal"
+   ]
+  },
+  {
+   "item_id": "cr2_001088",
+   "name": "Áo Sơ Mi Nam Kẻ Vàng Aristino Regular Fit ALS090F0H2",
+   "label": "Blue",
+   "name_colours": [
+    "Yellow"
+   ]
+  },
+  {
+   "item_id": "cr2_001142",
+   "name": "The Travel Star CB_04 Prime Cosmetic Bag S Khaki",
+   "label": "Grey",
+   "name_colours": [
+    "Khaki"
+   ]
+  },
+  {
+   "item_id": "cr2_001173",
+   "name": "Áo Sơ Mi Nam Kẻ Đen Aristino Regular Fit ASS607EDP01",
+   "label": "Blue",
+   "name_colours": [
+    "Black"
+   ]
+  },
+  {
+   "item_id": "cr2_001220",
+   "name": "Áo Sơ Mi Nam Kẻ Be Aristino Regular Fit ASS564SAH2",
+   "label": "Brown",
+   "name_colours": [
+    "Beige"
+   ]
+  },
+  {
+   "item_id": "cr2_001335",
+   "name": "Giày Sandal Nam Biti's Hunter City Màu Xám Đậm HEM002500XAD",
+   "label": "Grey",
+   "name_colours": [
+    "Charcoal"
+   ]
+  },
+  {
+   "item_id": "cr2_001392",
+   "name": "Áo Thun Cổ Tròn In Chữ Typography Cotton Compact Đứng Phom Mềm Mát Phom Rộng F4 - The No Style 265 Nâu Đậm",
+   "label": "Brown",
+   "name_colours": [
+    "Coffee Brown"
+   ]
+  },
+  {
+   "item_id": "cr2_001565",
+   "name": "Áo Sơ Mi Nam Kẻ Vàng Bamboo Aristino Regular Fit ALS610EDP01",
+   "label": "Blue",
+   "name_colours": [
+    "Yellow"
+   ]
+  },
+  {
+   "item_id": "cr2_001643",
+   "name": "Ví Nam Dáng Ngang Da Bò Ngăn Bí Mật Kèm Ví Card - #Y2010 265 Xám 90",
+   "label": "Blue",
+   "name_colours": [
+    "Grey"
+   ]
+  },
+  {
+   "item_id": "cr2_001653",
+   "name": "Giày Thể Thao Biti's Hunter Nữ Màu Kem Lợt HSW010101KEL",
+   "label": "Cream",
+   "name_colours": [
+    "Off White"
+   ]
+  },
+  {
+   "item_id": "cr2_001731",
+   "name": "Áo Sơ Mi Nam Kẻ Be Aristino Regular Fit ALS098F0H2",
+   "label": "Blue",
+   "name_colours": [
+    "Beige"
+   ]
+  },
+  {
+   "item_id": "cr2_001742",
+   "name": "Áo Sơ Mi Nam Kẻ Trắng Aristino Regular Fit ASS565SAH2",
+   "label": "Blue",
+   "name_colours": [
+    "White"
+   ]
+  }
+ ],
+ "note": "màu trong tên đọc bằng parser v3; tên có nhiều màu (vd. 'Kẻ Xanh Trắng') tính khớp nếu nhãn là một trong các màu đó. *_family: chỉ tính lệch khi khác nhóm màu (COLOUR_FAMILY). Parser có thể đọc nhầm chữ thường thành màu (vd. 'Tự Do' -> đỏ), nên đây là ước lượng, chưa soát tay"
+}

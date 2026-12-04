@@ -1,0 +1,110 @@
+{
+ "url": "http://127.0.0.1:8501/",
+ "steps": {
+  "start": {
+   "history_visible": false,
+   "tiles_visible": true
+  },
+  "NV1": {
+   "cards_shown": 20,
+   "names_with_so_mi_nam_xanh_in_20": 18,
+   "first_rank": 1,
+   "detail_opened": true,
+   "ok": true
+  },
+  "NV2": {
+   "tiles_visible_on_results_page": false,
+   "via_tile": true,
+   "brand_pills": [
+    "IVY moda (30)",
+    "Pantio (25)",
+    "Cardina (14)",
+    "Rabity (7)",
+    "French Connection (4)",
+    "Tonga (3)",
+    "AND (2)",
+    "Avirate (2)",
+    "Femella (2)",
+    "Elle (1)",
+    "Gini and Jony (1)",
+    "Latin Quarters (1)"
+   ],
+   "ivy_pill": "IVY moda (30)",
+   "cards_after_filter": 20,
+   "all_cards_ivy": true,
+   "ok": true
+  },
+  "NV3": {
+   "heads": [
+    "Sản phẩm này có trong kho",
+    "Sản phẩm giống ảnh của bạn · 99"
+   ],
+   "block_in_store": true,
+   "block_before_title": true,
+   "image_tag": "📷 Đang tìm kèm ảnh\n\nexpand_more\n\n✕",
+   "ok": true
+  },
+  "NV4": {
+   "buttons": [
+    "Xanh dương",
+    "Trắng",
+    "Đen",
+    "Xám",
+    "Đỏ",
+    "Xanh lá",
+    "Tím",
+    "Nâu",
+    "Cho nữ",
+    "Hủy",
+    "Tìm"
+   ],
+   "has_den": true,
+   "selected_after_click": [
+    "Đen"
+   ],
+   "heads": [
+    "Sản phẩm bạn chọn",
+    "“Áo sơ mi nam kẻ caro tay dài màu xanh navy”, nhưng màu đen · 100"
+   ],
+   "names_with_den_in_10": 6,
+   "image_tag_after": "photo_camera\n\nTìm bằng ảnh\n\nexpand_more",
+   "ok": true
+  },
+  "NV5": {
+   "typed_with_image_attached_became_image_plus_text": false,
+   "heads_when_image_attached": [
+    "Kết quả cho “áo polo Aristino” · 100"
+   ],
+   "type_tip_shown": false,
+   "aristino_pill": "Aristino (55)",
+   "first_aristino_card": 1,
+   "shop_href": "https://aristino.com/products/ao-polo-nam-aristino-milano-aps607az",
+   "ok": true
+  },
+  "NV6": {
+   "history_after_nv1_5": [
+    "áo polo Aristino",
+    "“Áo sơ mi nam kẻ caro tay dài màu xanh navy”, nhưng màu đen",
+    "váy đầm",
+    "áo sơ mi nam màu xanh"
+   ],
+   "nv1_present": true,
+   "history_visible_after_f5": false,
+   "ok": true
+  },
+  "NV3_NV5_go_chu_khi_con_anh": {
+   "image_tag_visible": true,
+   "placeholder_with_image": "Gõ điều muốn đổi, ví dụ: nhưng màu đen",
+   "heads_typed_with_image": [
+    "Sản phẩm này có trong kho",
+    "Giống ảnh của bạn, “áo polo Aristino” · 100"
+   ],
+   "became_image_plus_text": true,
+   "tag_gone_after_x": true,
+   "heads_after_x": [
+    "Kết quả cho “áo polo Aristino” · 100"
+   ],
+   "ok": true
+  }
+ }
+}

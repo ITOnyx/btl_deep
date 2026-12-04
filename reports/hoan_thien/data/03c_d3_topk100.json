@@ -1,0 +1,57 @@
+{
+ "created": "2026-12-04T13:21:59",
+ "commit": "98639e5",
+ "seed": 42,
+ "script": "scripts/measure_03c.py",
+ "gallery": "crawl_v2_dev_gallery_siglip2",
+ "n_gallery": 3131,
+ "config_id": "cfg_v5_11",
+ "n_queries": 204,
+ "n_identical_top10": 196,
+ "metrics": {
+  "r1": {
+   "top_k_10": 0.848,
+   "top_k_100_cut_10": 0.848,
+   "diff_100_minus_10": {
+    "mean_a": 0.8480392156862745,
+    "mean_b": 0.8480392156862745,
+    "diff_b_minus_a": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   }
+  },
+  "r5": {
+   "top_k_10": 0.8824,
+   "top_k_100_cut_10": 0.8775,
+   "diff_100_minus_10": {
+    "mean_a": 0.8823529411764706,
+    "mean_b": 0.8774509803921569,
+    "diff_b_minus_a": -0.004901960784313725,
+    "ci_low": -0.014705882352941176,
+    "ci_high": 0.0
+   }
+  },
+  "r10": {
+   "top_k_10": 0.9167,
+   "top_k_100_cut_10": 0.9167,
+   "diff_100_minus_10": {
+    "mean_a": 0.9166666666666666,
+    "mean_b": 0.9166666666666666,
+    "diff_b_minus_a": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   }
+  },
+  "ap10": {
+   "top_k_10": 0.7926,
+   "top_k_100_cut_10": 0.7957,
+   "diff_100_minus_10": {
+    "mean_a": 0.7925590575736466,
+    "mean_b": 0.7957394964158503,
+    "diff_b_minus_a": 0.003180438842203548,
+    "ci_low": 0.0004901960784313724,
+    "ci_high": 0.006743113912231555
+   }
+  }
+ }
+}
