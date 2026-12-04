@@ -216,25 +216,26 @@ Nguồn: `reports/hoan_thien/data/bench_ram_4a.json` (dùng `psutil` trên Pytho
 
 ## Kết quả đánh giá trên benchmark công khai (4.C)
 
-Nguồn số liệu: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`. Seed 42; FAISS `IndexHNSWFlat` (M=32, efC=200, efS=128, cosine).
+Nguồn số liệu: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_f200k_vi_v2_comparison.json` (bản dịch VI chính thức v2 cho Fashion200K), `bench_fashioniq_{B0..B3}.json`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`. Seed 42; FAISS `IndexHNSWFlat` (M=32, efC=200, efS=128, cosine).
 
 ### 1. Fashion200K — Text→Ảnh (giao thức của dự án, không so trực tiếp với bài báo)
 
 - Gallery: 29.786 ảnh test tải được; truy vấn: **9.853** mô tả duy nhất (gộp mô tả trùng khít chữ thường).
+- Bản dịch tiếng Việt chính thức của Fashion200K là **v2** (`bench_translations_fashion200k_v2.json`, sau chuẩn hóa 27 quy tắc thuật ngữ thời trang; bản gốc v1 và đối chiếu trước/sau đặt ở phần Phụ lục).
 - Chỉ số dự án (`src/eval/metrics.py`): `R@K` = binary hit@K; `mAP@10` = AP@10 chia cho `min(số ảnh đúng, 10)` (cột `mAP@10 không cắt` chia cho tổng số ảnh đúng để đối chứng — chênh lệch ≤ 0,0009).
 
 | Cấu hình | Ngôn ngữ | R@1 | R@5 | R@10 | R@50 | mAP@10 (dự án) | mAP@10 (không cắt) | Số truy vấn |
 |---|---|---:|---:|---:|---:|---:|---:|---:|
 | B0 SigLIP2 gốc (zero-shot) | EN | 0,3167 | 0,5042 | **0,5993** | 0,7865 | **0,3227** | 0,3218 | 9.853 |
-| B0 SigLIP2 gốc (zero-shot) | VI | 0,1199 | 0,2361 | **0,2982** | 0,4841 | **0,1231** | 0,1229 | 9.853 |
+| B0 SigLIP2 gốc (zero-shot) | VI (v2) | 0,1370 | 0,2662 | **0,3350** | 0,5348 | **0,1420** | 0,1418 | 9.853 |
 | B1 SigLIP2 fine-tune | EN | 0,0574 | 0,1509 | **0,2144** | 0,4072 | **0,0622** | 0,0619 | 9.853 |
-| B1 SigLIP2 fine-tune | VI | 0,0245 | 0,0672 | **0,0962** | 0,2212 | **0,0241** | 0,0240 | 9.853 |
+| B1 SigLIP2 fine-tune | VI (v2) | 0,0281 | 0,0742 | **0,1062** | 0,2420 | **0,0276** | 0,0274 | 9.853 |
 | B2 SigLIP fine-tune | EN | 0,0001 | 0,0006 | **0,0016** | 0,0077 | **0,0001** | 0,0001 | 9.853 |
-| B2 SigLIP fine-tune | VI (gốc v1) | 0,0012 | 0,0048 | **0,0082** | 0,0324 | **0,0014** | 0,0014 | 9.853 |
+| B2 SigLIP fine-tune | VI (v2) | 0,0015 | 0,0060 | **0,0105** | 0,0371 | **0,0019** | 0,0019 | 9.853 |
 | B3 SigLIP gốc (zero-shot) | EN | 0,3156 | 0,5051 | **0,6005** | 0,7853 | **0,3173** | 0,3165 | 9.853 |
-| B3 SigLIP gốc (zero-shot) | VI | 0,0183 | 0,0432 | **0,0611** | 0,1393 | **0,0181** | 0,0181 | 9.853 |
+| B3 SigLIP gốc (zero-shot) | VI (v2) | 0,0188 | 0,0449 | **0,0618** | 0,1438 | **0,0187** | 0,0186 | 9.853 |
 
-- Bản `dedup` (loại 6 ảnh trùng pHash với train): R@10 và mAP@10 chênh ≤ 0,0001 ở cả B0–B3 (vd. B1 EN `0,2144 → 0,2145`, B1 VI `0,0962 → 0,0962`).
+- Bản `dedup` (loại 6 ảnh trùng pHash với train): R@10 và mAP@10 chênh ≤ 0,0001 ở cả B0–B3 (vd. B1 EN `0,2144 → 0,2145`, B1 VI v2 `0,1062 → 0,1062`).
 
 ### 2. Fashion200K — Ảnh→Ảnh cùng sản phẩm (dự phòng cho DeepFashion, giao thức dự án)
 
@@ -251,7 +252,7 @@ Nguồn số liệu: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, 
 
 ### 2b. Kiểm tra chẩn đoán nhánh văn bản của B2 (SigLIP fine-tune)
 
-Do B2 đạt kết quả rất thấp trên Fashion200K T2I (EN `0,0016`, VI gốc `0,0082`) trong khi Ảnh→Ảnh đạt `0,7310`, đã kiểm tra toàn diện pipeline văn bản và đối chứng trực tiếp trên bộ crawl đầu tiên (nguồn: `reports/hoan_thien/data/bench_b2_diagnosis.json`, script `scripts/p4_diagnose_b2.py`):
+Do B2 đạt kết quả rất thấp trên Fashion200K T2I (EN `0,0016`, VI v2 `0,0105`) trong khi Ảnh→Ảnh đạt `0,7310`, đã kiểm tra toàn diện pipeline văn bản và đối chứng trực tiếp trên bộ crawl đầu tiên (nguồn: `reports/hoan_thien/data/bench_b2_diagnosis.json`, script `scripts/p4_diagnose_b2.py`):
 
 | Hạng mục kiểm tra | Kết quả đo thực tế | Kết luận |
 |---|---|---|
@@ -260,50 +261,24 @@ Do B2 đạt kết quả rất thấp trên Fashion200K T2I (EN `0,0016`, VI g�
 | Chuẩn hóa L2 & giá trị vector cache | Không có NaN/inf; chuẩn L2 `0,9995–1,0005` trên cả EN và VI | Hợp lệ |
 | Đường nạp ít RAM vs `load_siglip_model` cũ | Sai khác tuyệt đối lớn nhất trên 5 câu thử `max_abs_diff = 0,0` (cosine min `0,999591`) | Trùng khít từng bit |
 | **Đối chứng 250 truy vấn bộ crawl đầu tiên** (đường `p4_encode_queries.py` trên `index/_backup_vit2/crawl_v2_test_gallery`) | **R@1 = 0,2400, R@5 = 0,4360, R@10 = 0,5560**, mAP@10 = 0,1727 (số đã lưu `reports/crawl_v2_test_eval/vit2_app/summary.json`: R@1 0,2400, R@5 0,4360, R@10 0,5560, mAP@10 0,1725) | **Không có lỗi pipeline** |
-| Phân bố cosine nội bộ của vector chữ B2 (500 câu đầu Fashion200K) | **EN**: `text-text cos TB = 0,6524` (độ lệch `0,0999`), `text-img cos max = 0,6584`; **VI**: `text-text cos TB = 0,3798` (`0,1917`), `text-img cos max = 0,8330` | Vector EN bị co cụm mạnh |
+| Dấu hiệu quan sát về phân bố cosine vector chữ B2 (500 câu đầu Fashion200K) | **EN**: `text-text cos TB = 0,6524` (độ lệch `0,0999`), `text-img cos max = 0,6584`; **VI**: `text-text cos TB = 0,3798` (`0,1917`), `text-img cos max = 0,8330` | Dấu hiệu quan sát: vector EN có độ tương đồng chéo nội bộ cao hơn VI |
 
-- Kết luận kiểm tra: pipeline văn bản của B2 hoạt động chính xác (tái lập trùng khít bộ crawl đầu tiên); điểm thấp trên Fashion200K EN/VI không phải do lỗi mã nguồn mà đi kèm hiện tượng co cụm biểu diễn văn bản tiếng Anh (`text-text cos TB = 0,6524` khi mở rộng `position_embedding` 16 → 128 và fine-tune thuần tiếng Việt).
+- Kết luận kiểm tra: **không có lỗi pipeline văn bản** ở B2 (tái lập trùng khít 250 truy vấn bộ crawl đầu tiên). Hiện tượng độ tương đồng chéo cao giữa các vector EN (`0,6524` so với VI `0,3798`) chỉ ghi nhận là dấu hiệu quan sát, chưa khẳng định nguyên nhân nhân quả.
 
-### 3. Fashion200K T2I — Tách kết quả theo nhóm số ảnh đúng, lỗi dịch `"top"` → `"đầu"` và đánh giá lại sau sửa thuật ngữ VI
+### 3. Fashion200K T2I — Tách kết quả theo nhóm số ảnh đúng (EN và VI chính thức v2)
 
 Phân bố số ảnh đúng trên 9.853 truy vấn: `1`: 2.858 (29,0%), `2`: 1.862 (18,9%), `3–5`: 4.536 (46,0%), `6–10`: 508 (5,2%), `>10`: 89 (0,9%); trung bình 3,023, lớn nhất 141.
 
 | Cấu hình | Ngôn ngữ | 1 ảnh (n=2.858) R@10 / mAP@10 | 2 ảnh (n=1.862) R@10 / mAP@10 | 3–5 ảnh (n=4.536) R@10 / mAP@10 | 6–10 ảnh (n=508) R@10 / mAP@10 | >10 ảnh (n=89) R@10 / mAP@10 |
 |---|---|---:|---:|---:|---:|---:|
 | B0 | EN | 0,5584 / 0,3525 | 0,6042 / 0,3355 | 0,6193 / 0,3095 | 0,6043 / 0,2384 | 0,7640 / 0,2530 |
-| B0 | VI (v1) | 0,2299 / 0,1294 | 0,2556 / 0,1121 | 0,3474 / 0,1271 | 0,3799 / 0,0993 | 0,4045 / 0,0893 |
+| B0 | VI (v2) | 0,2740 / 0,1537 | 0,2911 / 0,1334 | 0,3829 / 0,1432 | 0,3996 / 0,1064 | 0,4045 / 0,0883 |
 | B1 | EN | 0,1641 / 0,0729 | 0,2137 / 0,0648 | 0,2330 / 0,0559 | 0,2835 / 0,0463 | 0,4944 / 0,0733 |
-| B1 | VI (v1) | 0,0626 / 0,0259 | 0,0832 / 0,0205 | 0,1138 / 0,0251 | 0,1437 / 0,0184 | 0,2809 / 0,0249 |
+| B1 | VI (v2) | 0,0700 / 0,0287 | 0,0999 / 0,0268 | 0,1228 / 0,0276 | 0,1496 / 0,0213 | 0,3034 / 0,0376 |
 | B2 | EN | 0,0007 / 0,0001 | 0,0005 / 0,0000 | 0,0022 / 0,0001 | 0,0020 / 0,0001 | 0,0225 / 0,0012 |
-| B2 | VI (v1) | 0,0059 / 0,0014 | 0,0075 / 0,0017 | 0,0093 / 0,0014 | 0,0039 / 0,0001 | 0,0674 / 0,0034 |
+| B2 | VI (v2) | 0,0084 / 0,0020 | 0,0113 / 0,0026 | 0,0106 / 0,0016 | 0,0079 / 0,0008 | 0,0674 / 0,0040 |
 | B3 | EN | 0,5689 / 0,3670 | 0,6176 / 0,3378 | 0,6135 / 0,2918 | 0,5807 / 0,2101 | 0,7079 / 0,2006 |
-| B3 | VI (v1) | 0,0343 / 0,0168 | 0,0564 / 0,0190 | 0,0721 / 0,0181 | 0,1181 / 0,0216 | 0,1348 / 0,0251 |
-
-Giải thích cặp số **`0,1221` vs `0,0608`** trên bản dịch VI gốc (v1):
-- Cả hai giá trị đều là **Recall@10** của cấu hình **B1 (SigLIP2 fine-tune)** trên **tập con 1.085 truy vấn Fashion200K mà câu EN gốc chứa từ `"top"`**:
-  - `0,1221` (mAP@10 `0,0391`) là R@10 trên **213** truy vấn có `"top"` mà `vinai-translate-en2vi-v2` **không** dịch sai thành `"đầu"`.
-  - `0,0608` (mAP@10 `0,0111`) là R@10 trên **872** truy vấn có `"top"` bị dịch sai thành `"đầu"` (80,4% số câu có `"top"`).
-
-Sửa bản dịch VI Fashion200K bằng bộ **27 quy tắc thuật ngữ thời trang** có điều kiện trên cả EN nguồn và VI dịch (`scripts/p4_fix_f200k_vi.py` → `bench_translations_fashion200k_v2.json`, giữ nguyên bản gốc `bench_translations_fashion200k.json`; chi tiết tại `bench_f200k_vi_fix_audit.json`), làm thay đổi **2.597/9.853 câu (26,36%)**:
-- Các nhóm sửa lớn nhất: `top → đầu` → `áo kiểu` (862 câu), `crop top` → `áo crop top` (3), `tank top` → `áo tank top` (7), `gown → áo choàng` → `đầm dạ hội` (285), `legging → xà cạp` → `quần legging` (272), `cropped → cắt` → `dáng lửng` (254), `skinny → gầy` → `skinny ôm` (137), `slim → mỏng` → `dáng ôm` (116), `tank → bể/xe tăng` → `áo ba lỗ` (112), `plus size → cộng với kích thước` → `cỡ lớn` (109), `sheath → vỏ` → `dáng ôm` (84), `bomber → máy bay ném bom` → `áo khoác bomber` (78), `shift → thay đổi` → `dáng suông` (61), `cold/off-shoulder → vai lạnh/tắt vai` → `trễ vai` (84), `crop → cây trồng` → `dáng lửng` (37), `navy → hải quân` → `xanh navy` (36), `wrap → bọc` → `quấn eo` (34), `cargo → hàng hóa` → `túi hộp` (32), `flare → pháo sáng` → `dáng xòe` (29), `dress → ăn mặc` → `đầm` (29), `shell → vỏ` → `áo kiểu` (27), `skater → trượt băng` → `skater dáng xòe` (26), `slip → trượt` → `hai dây` (23), `track → theo dõi` → `thể thao` (21), `distressed → đau khổ` → `mài rách` (17), `trench → rãnh/chiến hào` → `măng tô` (3).
-
-Chỉ mã hóa lại 2.597 câu đã đổi (`scripts/p4_encode_f200k_vi_v2.py`) và đánh giá từ cache (`scripts/p4_eval_f200k_vi_v2.py`, nguồn: `reports/hoan_thien/data/bench_f200k_vi_v2_comparison.json`):
-
-| Cấu hình | Tập đánh giá | R@10 trước (v1) → sau (v2) | Δ R@10 [CI 95%] | mAP@10 trước (v1) → sau (v2) | Δ mAP@10 [CI 95%] |
-|---|---|---:|---:|---:|---:|
-| **B0** | Toàn bộ (n=9.853) | 0,2982 → **0,3350** | **+0,0368** [+0,0326; +0,0414] | 0,1231 → **0,1420** | **+0,0189** [+0,0166; +0,0211] |
-| **B0** | 2.597 câu đã sửa | 0,2226 → **0,3623** | **+0,1398** [+0,1251; +0,1560] | 0,0921 → **0,1638** | **+0,0717** [+0,0638; +0,0801] |
-| **B0** | 872 câu `"top" → "đầu"` | 0,2122 → **0,3096** | **+0,0975** [+0,0734; +0,1204] | 0,0926 → **0,1406** | **+0,0480** [+0,0367; +0,0593] |
-| **B1** | Toàn bộ (n=9.853) | 0,0962 → **0,1062** | **+0,0099** [+0,0072; +0,0126] | 0,0241 → **0,0276** | **+0,0034** [+0,0025; +0,0044] |
-| **B1** | 2.597 câu đã sửa | 0,0647 → **0,1024** | **+0,0377** [+0,0277; +0,0493] | 0,0169 → **0,0300** | **+0,0130** [+0,0095; +0,0167] |
-| **B1** | 872 câu `"top" → "đầu"` | 0,0608 → **0,0826** | **+0,0218** [+0,0069; +0,0390] | 0,0111 → **0,0238** | **+0,0126** [+0,0071; +0,0186] |
-| **B2** | Toàn bộ (n=9.853) | 0,0082 → **0,0105** | **+0,0022** [+0,0012; +0,0033] | 0,0014 → **0,0019** | **+0,0005** [+0,0003; +0,0008] |
-| **B2** | 2.597 câu đã sửa | 0,0023 → **0,0108** | **+0,0085** [+0,0046; +0,0127] | 0,0001 → **0,0020** | **+0,0018** [+0,0009; +0,0028] |
-| **B2** | 872 câu `"top" → "đầu"` | 0,0023 → **0,0115** | **+0,0092** [+0,0023; +0,0172] | 0,0001 → **0,0027** | **+0,0026** [+0,0007; +0,0048] |
-| **B3** | Toàn bộ (n=9.853) | 0,0611 → 0,0618 | +0,0007 [−0,0008; +0,0021] | 0,0181 → 0,0187 | +0,0006 [−0,0000; +0,0012] |
-| **B3** | 872 câu `"top" → "đầu"` | 0,0562 → **0,0677** | **+0,0115** [+0,0034; +0,0195] | 0,0151 → **0,0198** | **+0,0047** [+0,0015; +0,0087] |
-
-- Trên bản VI sau sửa (v2), thứ hạng giữa các cấu hình không đổi: B1 vẫn thấp hơn B0 (`Δ R@10 = −0,2289` [−0,2390; −0,2194]) và cao hơn B2 (`Δ R@10 = +0,0957` [+0,0892; +0,1018]). Bản `dedup` của v2 chênh ≤ 0,0001 so với `full`.
+| B3 | VI (v2) | 0,0336 / 0,0167 | 0,0559 / 0,0181 | 0,0739 / 0,0195 | 0,1220 / 0,0230 | 0,1348 / 0,0251 |
 
 ### 4. FashionIQ CIR val (dress / shirt / toptee + trung bình)
 
@@ -345,11 +320,9 @@ Nguồn: `reports/hoan_thien/data/bench_bootstrap.json` và `bench_f200k_vi_v2_c
 |---|---:|---:|---:|---|
 | Fashion200K T2I EN: **B1 vs B0** | 9.853 | **−0,3850** [−0,3959; −0,3746] | mAP −0,2605 [−0,2680; −0,2536] | Có (B1 thấp hơn) |
 | Fashion200K T2I EN: **B1 vs B2** | 9.853 | **+0,2127** [+0,2050; +0,2214] | mAP +0,0621 [+0,0586; +0,0657] | Có (B1 cao hơn) |
-| Fashion200K T2I VI gốc (v1): **B1 vs B0** | 9.853 | **−0,2020** [−0,2118; −0,1923] | mAP −0,0990 [−0,1044; −0,0935] | Có (B1 thấp hơn) |
-| Fashion200K T2I VI gốc (v1): **B1 vs B2** | 9.853 | **+0,0880** [+0,0819; +0,0942] | mAP +0,0227 [+0,0206; +0,0249] | Có (B1 cao hơn) |
-| Fashion200K T2I VI sau sửa (v2): **B1 vs B0** | 9.853 | **−0,2289** [−0,2390; −0,2194] | mAP −0,1145 [−0,1202; −0,1090] | Có (B1 thấp hơn) |
-| Fashion200K T2I VI sau sửa (v2): **B1 vs B2** | 9.853 | **+0,0957** [+0,0892; +0,1018] | mAP +0,0256 [+0,0232; +0,0280] | Có (B1 cao hơn) |
-| Fashion200K T2I B1: **VI (v1) vs EN** | 9.853 | **−0,1181** [−0,1262; −0,1105] | mAP −0,0380 [−0,0414; −0,0350] | Có (VI thấp hơn EN) |
+| Fashion200K T2I VI (v2): **B1 vs B0** | 9.853 | **−0,2289** [−0,2390; −0,2194] | mAP −0,1145 [−0,1202; −0,1090] | Có (B1 thấp hơn) |
+| Fashion200K T2I VI (v2): **B1 vs B2** | 9.853 | **+0,0957** [+0,0892; +0,1018] | mAP +0,0256 [+0,0232; +0,0280] | Có (B1 cao hơn) |
+| Fashion200K T2I B1: **VI (v2) vs EN** | 9.853 | **−0,1082** [−0,1163; −0,1008] | mAP −0,0346 [−0,0381; −0,0315] | Có (VI thấp hơn EN) |
 | Fashion200K I2I: **B1 vs B0** | 26.741 | **−0,1818** [−0,1873; −0,1767] | mAP −0,2731 [−0,2775; −0,2688] | Có (B1 thấp hơn) |
 | Fashion200K I2I: **B1 vs B2** | 26.741 | **+0,0202** [+0,0149; +0,0252] | mAP +0,0075 [+0,0035; +0,0112] | Có (B1 cao hơn) |
 | FashionIQ `sum` EN: **B1 vs B0** | 5.669 | **−0,1856** [−0,1979; −0,1734] | R@50 −0,2358 [−0,2500; −0,2208] | Có (B1 thấp hơn) |
@@ -366,8 +339,7 @@ Nguồn: `reports/hoan_thien/data/bench_bootstrap.json` và `bench_f200k_vi_v2_c
 | Bộ & tác vụ | Ngôn ngữ | B0 (SigLIP2 gốc) | B1 (SigLIP2 fine-tune) | B2 (SigLIP fine-tune) | B3 (SigLIP gốc) |
 |---|---|---|---|---|---|
 | Fashion200K T2I | EN | Không đạt (0,599 / 0,323) | Không đạt (0,214 / 0,062) | Không đạt (0,002 / 0,000) | Không đạt (0,601 / 0,317) |
-| Fashion200K T2I | VI gốc (v1) | Không đạt (0,298 / 0,123) | Không đạt (0,096 / 0,024) | Không đạt (0,008 / 0,001) | Không đạt (0,061 / 0,018) |
-| Fashion200K T2I | VI sau sửa (v2) | Không đạt (0,335 / 0,142) | Không đạt (0,106 / 0,028) | Không đạt (0,011 / 0,002) | Không đạt (0,062 / 0,019) |
+| Fashion200K T2I | VI (v2) | Không đạt (0,335 / 0,142) | Không đạt (0,106 / 0,028) | Không đạt (0,011 / 0,002) | Không đạt (0,062 / 0,019) |
 | Fashion200K I2I | — | **Chỉ đạt R@10 (0,933)**; **mAP@10 (0,680) KHÔNG đạt ≥ 0,75** | Không đạt (0,751 / 0,407) | Không đạt (0,731 / 0,399) | **Chỉ đạt R@10 (0,921)**; **mAP@10 (0,664) KHÔNG đạt ≥ 0,75** |
 | FashionIQ CIR (`sum`) | EN | Không đạt (0,278) | Không đạt (0,093) | Không đạt (0,027) | Không đạt (0,260) |
 | FashionIQ CIR (`sum`) | VI | Không đạt (0,234) | Không đạt (0,076) | Không đạt (0,045) | Không đạt (0,140) |
@@ -375,7 +347,7 @@ Nguồn: `reports/hoan_thien/data/bench_bootstrap.json` và `bench_f200k_vi_v2_c
 - **Kết luận chỉ tiêu**: không có cấu hình Model thuần nào đạt đồng thời cả hai chỉ tiêu (`R@10 ≥ 0,85` và `mAP ≥ 0,75`) trên các benchmark công khai; ngay cả B0 và B3 trên Fashion200K Ảnh→Ảnh cũng chỉ đạt R@10 (`0,9329` / `0,9212`), còn mAP@10 (`0,6797` / `0,6637`) vẫn không đạt ngưỡng `0,75`.
 
 Giả thuyết và các nguyên nhân khả dĩ giải thích mức điểm thấp của các bản fine-tune (B1, B2) trên benchmark công khai:
-- **Giả thuyết lệch miền và quên tổng quát sau fine-tune sâu**: B1 và B2 đều mở 8 khối Transformer cuối mỗi nhánh (21,47% tham số SigLIP2, 27,79% tham số SigLIP) và huấn luyện dài (SigLIP2 giữ epoch 33) thuần trên **caption dày tiếng Việt** ghép với ảnh studio thương mại điện tử. Sự khác biệt lớn giữa phong cách văn bản lúc huấn luyện (caption dày tiếng Việt giàu thuộc tính) với phong cách truy vấn benchmark (tiêu đề ngắn 5 từ tiếng Anh kèm tên thương hiệu phương Tây, hoặc câu chỉnh sửa so sánh trong FashionIQ) là nguyên nhân khả dĩ khiến điểm T2I và I2I của B1, B2 giảm so với bản gốc B0, B3. Các yếu tố đi kèm phù hợp với giả thuyết này: (1) trên Ảnh→Ảnh thuần thị giác, B1/B2 giảm từ ~0,93 xuống 0,73–0,75, gợi ý không gian ảnh có thể bị co cụm theo thuộc tính thô thay vì giữ phân biệt chi tiết cấp từng sản phẩm; (2) riêng B2 (SigLIP cũ) còn mở rộng `position_embedding` 16 → 128 và học hoàn toàn trên tiếng Việt, đi kèm hiện tượng co cụm vector EN (`text-text cos TB = 0,6524` vs VI `0,3798`); (3) chưa có thí nghiệm kiểm soát tách riêng từng yếu tố (số khối mở, số epoch, tỉ lệ trộn EN/VI), nên đây là giả thuyết cần kiểm chứng thêm chứ chưa khẳng định nhân quả tuyệt đối.
+- **Giả thuyết lệch miền và quên tổng quát sau fine-tune sâu**: B1 và B2 đều mở 8 khối Transformer cuối mỗi nhánh (21,47% tham số SigLIP2, 27,79% tham số SigLIP) và huấn luyện dài (SigLIP2 giữ epoch 33) thuần trên **caption dày tiếng Việt** ghép với ảnh studio thương mại điện tử. Sự khác biệt lớn giữa phong cách văn bản lúc huấn luyện (caption dày tiếng Việt giàu thuộc tính) với phong cách truy vấn benchmark (tiêu đề ngắn 5 từ tiếng Anh kèm tên thương hiệu phương Tây, hoặc câu chỉnh sửa so sánh trong FashionIQ) là nguyên nhân khả dĩ khiến điểm T2I và I2I của B1, B2 giảm so với bản gốc B0, B3. Các dấu hiệu quan sát đi kèm: (1) trên Ảnh→Ảnh thuần thị giác, B1/B2 giảm từ ~0,93 xuống 0,73–0,75, gợi ý không gian ảnh có thể thiên về thuộc tính thô thay vì phân biệt chi tiết cấp từng sản phẩm; (2) ở B2 (SigLIP), độ tương đồng chéo nội bộ giữa các vector EN cao (`0,6524`) hơn VI (`0,3798`) — ghi nhận là dấu hiệu quan sát, chưa khẳng định quan hệ nhân quả; (3) chưa có thí nghiệm kiểm soát tách riêng từng yếu tố (số khối mở, số epoch, tỉ lệ trộn EN/VI), nên đây là giả thuyết cần kiểm chứng thêm.
 - **Khác biệt giao thức đánh giá (tìm đúng sản phẩm vs tìm đúng thuộc tính)**: Fashion200K có 29% câu chỉ có 1 ảnh đúng (trung bình 3,02 ảnh đúng / 29.786 ảnh), FashionIQ chỉ có đúng 1 ảnh đích duy nhất trong 3.653–6.182 ảnh cùng loại — nghiêm ngặt hơn nhiều so với đánh giá khớp thuộc tính trên các bộ dữ liệu thương hiệu Việt.
 - **Nhiễu dịch máy EN→VI**: 48% câu mẫu Fashion200K và 40% câu mẫu FashionIQ sai thuộc tính ở bản dịch gốc; sau khi sửa 27 quy tắc thuật ngữ thời trang cho Fashion200K, R@10 tăng có ý nghĩa ở B0 (+0,0368), B1 (+0,0099) và B2 (+0,0022), cho thấy dịch máy là một phần nguyên nhân nhưng không phải nguyên nhân chính.
 - **Thiếu tầng Hệ thống**: không áp dụng được parser/lexicon/rerank vì gallery benchmark không có nhãn thuộc tính có cấu trúc.
@@ -384,6 +356,28 @@ Giả thuyết và các nguyên nhân khả dĩ giải thích mức điểm th�
 
 - Trong checkpoint B1 (SigLIP2 fine-tune) và B2 (SigLIP fine-tune) có mô-đun `UpgradedAttentionCIRCombiner` (9,84 triệu tham số), nhưng trọng số bộ kết hợp này **chưa được huấn luyện hiệu quả** với câu chỉnh sửa CIR (ứng dụng chính thức `cir_v1_07`/`cir_v1_08` không dùng bộ kết hợp này).
 - Số đo ghi nhận chỉ để hoàn chỉnh kiểm kê kỹ thuật, **không dùng để so sánh giữa các cấu hình**: trên FashionIQ val (bỏ ảnh tham chiếu), B1 `combiner` đạt TB R@10 / R@50 `0,0184 / 0,0677` (EN) và `0,0153 / 0,0641` (VI); B2 `combiner` đạt `0,0058 / 0,0274` (EN) và `0,0113 / 0,0438` (VI) — thấp hơn cả phương án chỉ dùng ảnh tham chiếu (`img`: B1 `0,0305`, B2 `0,0294`).
+
+### 6c. Phụ lục — Bản dịch VI gốc Fashion200K (v1) và đối chiếu trước/sau sửa thuật ngữ thời trang (v1 → v2)
+
+- Bản dịch VI gốc v1 (`bench_translations_fashion200k.json`, đầu ra trực tiếp của `vinai/vinai-translate-en2vi-v2`) có nhiều lỗi dịch thuật ngữ thời trang theo nghĩa đen. Trên tập con **1.085 truy vấn** có từ `"top"` trong tiếng Anh gốc của bản v1, Recall@10 của B1 đạt `0,1221` (mAP@10 `0,0391`) trên **213 câu** không bị dịch thành `"đầu"`, và giảm còn `0,0608` (mAP@10 `0,0111`) trên **872 câu** bị dịch sai thành `"đầu"`.
+- Bộ **27 quy tắc thuật ngữ thời trang** có điều kiện trên cả EN nguồn và VI dịch (`scripts/p4_fix_f200k_vi.py` → `bench_translations_fashion200k_v2.json`, chi tiết kiểm kê tại `bench_f200k_vi_fix_audit.json`) sửa **2.597/9.853 câu (26,36%)**: `top → đầu` → `áo kiểu` (862), `crop top` → `áo crop top` (3), `tank top` → `áo tank top` (7), `gown → áo choàng` → `đầm dạ hội` (285), `legging → xà cạp` → `quần legging` (272), `cropped → cắt` → `dáng lửng` (254), `skinny → gầy` → `skinny ôm` (137), `slim → mỏng` → `dáng ôm` (116), `tank → bể/xe tăng` → `áo ba lỗ` (112), `plus size → cộng với kích thước` → `cỡ lớn` (109), `sheath → vỏ` → `dáng ôm` (84), `bomber → máy bay ném bom` → `áo khoác bomber` (78), `cold/off-shoulder` → `trễ vai` (84), `shift → thay đổi` → `dáng suông` (61), `crop → cây trồng` → `dáng lửng` (37), `navy → hải quân` → `xanh navy` (36), `wrap → bọc` → `quấn eo` (34), `cargo → hàng hóa` → `túi hộp` (32), `flare → pháo sáng` → `dáng xòe` (29), `dress → ăn mặc` → `đầm` (29), `shell → vỏ` → `áo kiểu` (27), `skater → trượt băng` → `skater dáng xòe` (26), `slip → trượt` → `hai dây` (23), `track → theo dõi` → `thể thao` (21), `distressed → đau khổ` → `mài rách` (17), `trench → rãnh/chiến hào` → `măng tô` (3).
+- Chỉ mã hóa lại 2.597 câu thay đổi (`scripts/p4_encode_f200k_vi_v2.py`) và đánh giá thuần CPU (`scripts/p4_eval_f200k_vi_v2.py`, nguồn: `bench_f200k_vi_v2_comparison.json`):
+
+| Cấu hình | Tập đánh giá | R@10 v1 → v2 | Δ R@10 [CI 95%] | mAP@10 v1 → v2 | Δ mAP@10 [CI 95%] |
+|---|---|---:|---:|---:|---:|
+| **B0** | Toàn bộ (n=9.853) | 0,2982 → **0,3350** | **+0,0368** [+0,0326; +0,0414] | 0,1231 → **0,1420** | **+0,0189** [+0,0166; +0,0211] |
+| **B0** | 2.597 câu đã sửa | 0,2226 → **0,3623** | **+0,1398** [+0,1251; +0,1560] | 0,0921 → **0,1638** | **+0,0717** [+0,0638; +0,0801] |
+| **B0** | 872 câu `"top" → "đầu"` | 0,2122 → **0,3096** | **+0,0975** [+0,0734; +0,1204] | 0,0926 → **0,1406** | **+0,0480** [+0,0367; +0,0593] |
+| **B1** | Toàn bộ (n=9.853) | 0,0962 → **0,1062** | **+0,0099** [+0,0072; +0,0126] | 0,0241 → **0,0276** | **+0,0034** [+0,0025; +0,0044] |
+| **B1** | 2.597 câu đã sửa | 0,0647 → **0,1024** | **+0,0377** [+0,0277; +0,0493] | 0,0169 → **0,0300** | **+0,0130** [+0,0095; +0,0167] |
+| **B1** | 872 câu `"top" → "đầu"` | 0,0608 → **0,0826** | **+0,0218** [+0,0069; +0,0390] | 0,0111 → **0,0238** | **+0,0126** [+0,0071; +0,0186] |
+| **B2** | Toàn bộ (n=9.853) | 0,0082 → **0,0105** | **+0,0022** [+0,0012; +0,0033] | 0,0014 → **0,0019** | **+0,0005** [+0,0003; +0,0008] |
+| **B2** | 2.597 câu đã sửa | 0,0023 → **0,0108** | **+0,0085** [+0,0046; +0,0127] | 0,0001 → **0,0020** | **+0,0018** [+0,0009; +0,0028] |
+| **B2** | 872 câu `"top" → "đầu"` | 0,0023 → **0,0115** | **+0,0092** [+0,0023; +0,0172] | 0,0001 → **0,0027** | **+0,0026** [+0,0007; +0,0048] |
+| **B3** | Toàn bộ (n=9.853) | 0,0611 → 0,0618 | +0,0007 [−0,0008; +0,0021] | 0,0181 → 0,0187 | +0,0006 [−0,0000; +0,0012] |
+| **B3** | 872 câu `"top" → "đầu"` | 0,0562 → **0,0677** | **+0,0115** [+0,0034; +0,0195] | 0,0151 → **0,0198** | **+0,0047** [+0,0015; +0,0087] |
+
+- Bootstrap v1 tham khảo (`bench_bootstrap.json`): `B1 vs B0` Δ R@10 `−0,2020 [−0,2118; −0,1923]`; `B1 vs B2` Δ R@10 `+0,0880 [+0,0819; +0,0942]`; `B1: VI v1 vs EN` Δ R@10 `−0,1181 [−0,1262; −0,1105]`.
 
 ### 7. So sánh tương đối với số công bố trên FashionIQ val (chỉ tham khảo)
 
@@ -434,8 +428,7 @@ Tách rõ **Model thuần** và **Hệ thống**; số của **bộ crawl đầu
 | Bộ crawl mới (3.587 ảnh, lần 2 cho SigLIP2) | CIR Catalog | Hệ thống | SigLIP2 (`cir_v1_07` / `cir_v1_08`) | VI | 120 | 0,9333 / 0,9417 | **0,9500** / **0,9500** | **0,9129** / **0,9180** | `reports/crawl_v3_eval/siglip2/summary.json` (02/12/2026) |
 | Bộ crawl mới (3.587 ảnh) | CIR Catalog | Hệ thống | SigLIP (`cir_v1_07` / `cir_v1_08`) | VI | 120 | 0,9333 / 0,9333 | 0,9583 / 0,9583 | 0,9076 / 0,9115 | `reports/crawl_v3_eval/summary.json` (26/11), `bo_sung_v08/summary.json` (27/11/2026) |
 | Fashion200K test (29.786 ảnh, giao thức dự án) | Text→Ảnh | Model thuần | B0 / **B1** / B2 / B3 | EN | 9.853 | 0,317 / **0,057** / 0,000 / 0,316 | 0,599 / **0,214** / 0,002 / 0,601 | 0,323 / **0,062** / 0,000 / 0,317 | `reports/hoan_thien/data/bench_fashion200k_*.json` (04/12/2026) |
-| Fashion200K test (29.786 ảnh, giao thức dự án) | Text→Ảnh | Model thuần | B0 / **B1** / B2 / B3 | VI gốc (v1) | 9.853 | 0,120 / **0,025** / 0,001 / 0,018 | 0,298 / **0,096** / 0,008 / 0,061 | 0,123 / **0,024** / 0,001 / 0,018 | `reports/hoan_thien/data/bench_fashion200k_*.json` (04/12/2026) |
-| Fashion200K test (29.786 ảnh, giao thức dự án) | Text→Ảnh | Model thuần | B0 / **B1** / B2 / B3 | VI sau sửa (v2) | 9.853 | 0,137 / **0,028** / 0,002 / 0,019 | 0,335 / **0,106** / 0,011 / 0,062 | 0,142 / **0,028** / 0,002 / 0,019 | `reports/hoan_thien/data/bench_f200k_vi_v2_comparison.json` (05/12/2026) |
+| Fashion200K test (29.786 ảnh, giao thức dự án) | Text→Ảnh | Model thuần | B0 / **B1** / B2 / B3 | VI (v2) | 9.853 | 0,137 / **0,028** / 0,002 / 0,019 | 0,335 / **0,106** / 0,011 / 0,062 | 0,142 / **0,028** / 0,002 / 0,019 | `reports/hoan_thien/data/bench_f200k_vi_v2_comparison.json` (05/12/2026) |
 | Fashion200K test (29.786 ảnh, thay DeepFashion) | Ảnh→Ảnh | Model thuần | B0 / **B1** / B2 / B3 | — | 26.741 | 0,806 / **0,555** / 0,556 / 0,799 | 0,933 / **0,751** / 0,731 / 0,921 | 0,680 / **0,407** / 0,399 / 0,664 | `reports/hoan_thien/data/bench_fashion200k_*.json` (04/12/2026) |
 | Fashion200K test | Text→Ảnh / CIR | Hệ thống (`cfg_v5_11`, `cir_v1_08`) | Không áp dụng: thiếu nhãn thuộc tính | — | — | — | — | — | Thiếu nhãn giới tính & màu có cấu trúc |
 | FashionIQ val (14.975 ảnh, bỏ tham chiếu) | CIR (`sum`) | Model thuần | B0 / **B1** / B2 / B3 | EN | 5.669 | — | 0,278 / **0,093** / 0,027 / 0,260 | — | `reports/hoan_thien/data/bench_fashioniq_*.json` (04/12/2026) |

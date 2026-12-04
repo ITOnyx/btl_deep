@@ -1,0 +1,1070 @@
+{
+  "siglip2": {
+    "model_name": "google/siglip2-so400m-patch16-256",
+    "vis_seq_len": 256,
+    "txt_seq_len": 64,
+    "phase1_verification": {
+      "phase1_file": "reports\\hoan_thien\\data\\checkpoint_check_siglip2.json",
+      "phase1_total_compared": 1135670962,
+      "phase1_changed_params": 243832064,
+      "matched": true,
+      "note": "Khớp chính xác tuyệt đối: 8 khối cuối = 243,832,064 / 1,135,670,962 (21.47%)."
+    },
+    "counts": {
+      "total_backbone_params": 1135670962,
+      "vision_params": 427888064,
+      "text_params": 707782896,
+      "cir_combiner_params": 9844097,
+      "total_with_cir_params": 1145515059,
+      "n_vision_layers": 27,
+      "n_text_layers": 27,
+      "variants": {
+        "full_backbone": {
+          "label": "Toàn bộ backbone (vision + text + logit_scale/bias)",
+          "trainable_no_cir": 1135670962,
+          "pct_no_cir": 100.0,
+          "trainable_with_cir": 1145515059,
+          "pct_with_cir": 100.0,
+          "note": ""
+        },
+        "vision_only": {
+          "label": "Chỉ nhánh ảnh (toàn bộ vision_model)",
+          "trainable_no_cir": 427888064,
+          "pct_no_cir": 37.68,
+          "trainable_with_cir": 437732161,
+          "pct_with_cir": 38.21,
+          "note": ""
+        },
+        "text_only": {
+          "label": "Chỉ nhánh chữ (toàn bộ text_model)",
+          "trainable_no_cir": 707782896,
+          "pct_no_cir": 62.32,
+          "trainable_with_cir": 717626993,
+          "pct_with_cir": 62.65,
+          "note": ""
+        },
+        "out_heads_only": {
+          "label": "Chỉ lớp đầu ra (vision head/post_layernorm + text head/final_layer_norm)",
+          "trainable_no_cir": 16571216,
+          "pct_no_cir": 1.46,
+          "trainable_with_cir": 26415313,
+          "pct_with_cir": 2.31,
+          "note": ""
+        },
+        "last_2_blocks": {
+          "label": "2 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 60958016,
+          "pct_no_cir": 5.37,
+          "trainable_with_cir": 70802113,
+          "pct_with_cir": 6.18,
+          "note": "vision 30,479,008 + text 30,479,008"
+        },
+        "last_2_blocks_plus_heads": {
+          "label": "2 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 77529232,
+          "pct_no_cir": 6.83,
+          "trainable_with_cir": 87373329,
+          "pct_with_cir": 7.63,
+          "note": ""
+        },
+        "last_4_blocks": {
+          "label": "4 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 121916032,
+          "pct_no_cir": 10.74,
+          "trainable_with_cir": 131760129,
+          "pct_with_cir": 11.5,
+          "note": "vision 60,958,016 + text 60,958,016"
+        },
+        "last_4_blocks_plus_heads": {
+          "label": "4 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 138487248,
+          "pct_no_cir": 12.19,
+          "trainable_with_cir": 148331345,
+          "pct_with_cir": 12.95,
+          "note": ""
+        },
+        "last_8_blocks": {
+          "label": "8 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 243832064,
+          "pct_no_cir": 21.47,
+          "trainable_with_cir": 253676161,
+          "pct_with_cir": 22.15,
+          "note": "vision 121,916,032 + text 121,916,032"
+        },
+        "last_8_blocks_plus_heads": {
+          "label": "8 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 260403280,
+          "pct_no_cir": 22.93,
+          "trainable_with_cir": 270247377,
+          "pct_with_cir": 23.59,
+          "note": ""
+        },
+        "last_12_blocks": {
+          "label": "12 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 365748096,
+          "pct_no_cir": 32.21,
+          "trainable_with_cir": 375592193,
+          "pct_with_cir": 32.79,
+          "note": "vision 182,874,048 + text 182,874,048"
+        },
+        "last_12_blocks_plus_heads": {
+          "label": "12 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 382319312,
+          "pct_no_cir": 33.66,
+          "trainable_with_cir": 392163409,
+          "pct_with_cir": 34.23,
+          "note": ""
+        },
+        "last_16_blocks": {
+          "label": "16 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 487664128,
+          "pct_no_cir": 42.94,
+          "trainable_with_cir": 497508225,
+          "pct_with_cir": 43.43,
+          "note": "vision 243,832,064 + text 243,832,064"
+        },
+        "last_16_blocks_plus_heads": {
+          "label": "16 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 504235344,
+          "pct_no_cir": 44.4,
+          "trainable_with_cir": 514079441,
+          "pct_with_cir": 44.88,
+          "note": ""
+        },
+        "lora_qv_r4": {
+          "label": "LoRA r=4 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 995328,
+          "pct_no_cir": 0.09,
+          "trainable_with_cir": 10839425,
+          "pct_with_cir": 0.95,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r8": {
+          "label": "LoRA r=8 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 1990656,
+          "pct_no_cir": 0.18,
+          "trainable_with_cir": 11834753,
+          "pct_with_cir": 1.03,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r16": {
+          "label": "LoRA r=16 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 3981312,
+          "pct_no_cir": 0.35,
+          "trainable_with_cir": 13825409,
+          "pct_with_cir": 1.21,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r32": {
+          "label": "LoRA r=32 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 7962624,
+          "pct_no_cir": 0.7,
+          "trainable_with_cir": 17806721,
+          "pct_with_cir": 1.55,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qkvo_r4": {
+          "label": "LoRA r=4 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 1990656,
+          "pct_no_cir": 0.18,
+          "trainable_with_cir": 11834753,
+          "pct_with_cir": 1.03,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r8": {
+          "label": "LoRA r=8 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 3981312,
+          "pct_no_cir": 0.35,
+          "trainable_with_cir": 13825409,
+          "pct_with_cir": 1.21,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r16": {
+          "label": "LoRA r=16 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 7962624,
+          "pct_no_cir": 0.7,
+          "trainable_with_cir": 17806721,
+          "pct_with_cir": 1.55,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r32": {
+          "label": "LoRA r=32 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 15925248,
+          "pct_no_cir": 1.4,
+          "trainable_with_cir": 25769345,
+          "pct_with_cir": 2.25,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_mlp_r4": {
+          "label": "LoRA r=4 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 4347648,
+          "pct_no_cir": 0.38,
+          "trainable_with_cir": 14191745,
+          "pct_with_cir": 1.24,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r8": {
+          "label": "LoRA r=8 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 8695296,
+          "pct_no_cir": 0.77,
+          "trainable_with_cir": 18539393,
+          "pct_with_cir": 1.62,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r16": {
+          "label": "LoRA r=16 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 17390592,
+          "pct_no_cir": 1.53,
+          "trainable_with_cir": 27234689,
+          "pct_with_cir": 2.38,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r32": {
+          "label": "LoRA r=32 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 34781184,
+          "pct_no_cir": 3.06,
+          "trainable_with_cir": 44625281,
+          "pct_with_cir": 3.9,
+          "note": "sum(in+out)=1,086,912"
+        }
+      }
+    },
+    "vram_analytical": {
+      "full_backbone": {
+        "trainable_params": 1135670962,
+        "pct_backbone": 100.0,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 6.35,
+          "grad_gb": 4.23,
+          "optimizer_adamw_gb": 8.46,
+          "activations_gb": 7.82,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 27.36
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 6.35,
+          "grad_gb": 4.23,
+          "optimizer_adamw_gb": 8.46,
+          "activations_gb": 82.93,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 102.46
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 4.23,
+          "optimizer_adamw_gb": 8.46,
+          "activations_gb": 15.64,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 33.06
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 0,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_16_blocks": {
+        "trainable_params": 487664128,
+        "pct_backbone": 42.94,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 3.93,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 5.88,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 15.77
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 3.93,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 49.14,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 59.02
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 11.77,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 21.95
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 128,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_8_blocks": {
+        "trainable_params": 243832064,
+        "pct_backbone": 21.47,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 3.02,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 4.48,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 10.73
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 3.02,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 24.57,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 30.82
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 8.96,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 16.41
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_4_blocks": {
+        "trainable_params": 121916032,
+        "pct_backbone": 10.74,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.57,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 3.78,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 8.21
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.57,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 12.29,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 16.72
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 7.55,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 13.64
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_2_blocks": {
+        "trainable_params": 60958016,
+        "pct_backbone": 5.37,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.34,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 3.42,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 6.95
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.34,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 6.14,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 9.67
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 6.85,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 12.26
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 16,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "out_heads_only": {
+        "trainable_params": 16571216,
+        "pct_backbone": 1.46,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.18,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 2.86
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.18,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 2.86
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 4.92
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 512,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qv_r8": {
+        "trainable_params": 1990656,
+        "pct_backbone": 0.18,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.12,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 7.82,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 10.46
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.12,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 82.93,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 85.57
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 15.64,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 20.39
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qkvo_r16": {
+        "trainable_params": 7962624,
+        "pct_backbone": 0.7,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.15,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 7.82,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 10.55
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.15,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 82.93,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 85.66
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 15.64,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 20.46
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qkvo_mlp_r16": {
+        "trainable_params": 17390592,
+        "pct_backbone": 1.53,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.18,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 7.82,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 10.69
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.18,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 82.93,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 85.8
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 4.23,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 15.64,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 20.56
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 16,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      }
+    },
+    "commit": "53486902ccf81503cf0dae8072aa96f330ac4960",
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "generated_at": "2026-12-05T02:40:02"
+  },
+  "siglip": {
+    "model_name": "google/siglip-so400m-patch14-224",
+    "vis_seq_len": 256,
+    "txt_seq_len": 128,
+    "phase1_verification": {
+      "phase1_file": "reports\\hoan_thien\\data\\checkpoint_check_vit2.json",
+      "phase1_total_compared": 877360306,
+      "phase1_changed_params": 243850496,
+      "matched": true,
+      "note": "Khớp chính xác tuyệt đối: 8 khối cuối (243,832,064) + 16 hàng position_embedding gốc (18,432) = 243,850,496 / 877,360,306 (27.79%); ngoài ra checkpoint có thêm 112 hàng pos_emb mở rộng (129.024) + cir_combiner (9.844.097) = 9.973.121 tham số."
+    },
+    "counts": {
+      "total_backbone_params": 877360306,
+      "vision_params": 427680704,
+      "text_params": 449679600,
+      "cir_combiner_params": 9844097,
+      "total_with_cir_params": 887204403,
+      "n_vision_layers": 27,
+      "n_text_layers": 27,
+      "variants": {
+        "full_backbone": {
+          "label": "Toàn bộ backbone (vision + text + logit_scale/bias)",
+          "trainable_no_cir": 877360306,
+          "pct_no_cir": 100.0,
+          "trainable_with_cir": 887204403,
+          "pct_with_cir": 100.0,
+          "note": ""
+        },
+        "vision_only": {
+          "label": "Chỉ nhánh ảnh (toàn bộ vision_model)",
+          "trainable_no_cir": 427680704,
+          "pct_no_cir": 48.75,
+          "trainable_with_cir": 437524801,
+          "pct_with_cir": 49.31,
+          "note": ""
+        },
+        "text_only": {
+          "label": "Chỉ nhánh chữ (toàn bộ text_model)",
+          "trainable_no_cir": 449679600,
+          "pct_no_cir": 51.25,
+          "trainable_with_cir": 459523697,
+          "pct_with_cir": 51.79,
+          "note": ""
+        },
+        "out_heads_only": {
+          "label": "Chỉ lớp đầu ra (vision head/post_layernorm + text head/final_layer_norm)",
+          "trainable_no_cir": 16571216,
+          "pct_no_cir": 1.89,
+          "trainable_with_cir": 26415313,
+          "pct_with_cir": 2.98,
+          "note": ""
+        },
+        "last_2_blocks": {
+          "label": "2 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 60958016,
+          "pct_no_cir": 6.95,
+          "trainable_with_cir": 70802113,
+          "pct_with_cir": 7.98,
+          "note": "vision 30,479,008 + text 30,479,008"
+        },
+        "last_2_blocks_plus_heads": {
+          "label": "2 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 77529232,
+          "pct_no_cir": 8.84,
+          "trainable_with_cir": 87373329,
+          "pct_with_cir": 9.85,
+          "note": ""
+        },
+        "last_4_blocks": {
+          "label": "4 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 121916032,
+          "pct_no_cir": 13.9,
+          "trainable_with_cir": 131760129,
+          "pct_with_cir": 14.85,
+          "note": "vision 60,958,016 + text 60,958,016"
+        },
+        "last_4_blocks_plus_heads": {
+          "label": "4 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 138487248,
+          "pct_no_cir": 15.78,
+          "trainable_with_cir": 148331345,
+          "pct_with_cir": 16.72,
+          "note": ""
+        },
+        "last_8_blocks": {
+          "label": "8 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 243832064,
+          "pct_no_cir": 27.79,
+          "trainable_with_cir": 253676161,
+          "pct_with_cir": 28.59,
+          "note": "vision 121,916,032 + text 121,916,032"
+        },
+        "last_8_blocks_plus_heads": {
+          "label": "8 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 260403280,
+          "pct_no_cir": 29.68,
+          "trainable_with_cir": 270247377,
+          "pct_with_cir": 30.46,
+          "note": ""
+        },
+        "last_12_blocks": {
+          "label": "12 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 365748096,
+          "pct_no_cir": 41.69,
+          "trainable_with_cir": 375592193,
+          "pct_with_cir": 42.33,
+          "note": "vision 182,874,048 + text 182,874,048"
+        },
+        "last_12_blocks_plus_heads": {
+          "label": "12 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 382319312,
+          "pct_no_cir": 43.58,
+          "trainable_with_cir": 392163409,
+          "pct_with_cir": 44.2,
+          "note": ""
+        },
+        "last_16_blocks": {
+          "label": "16 khối Transformer cuối mỗi nhánh (không mở lớp đầu ra)",
+          "trainable_no_cir": 487664128,
+          "pct_no_cir": 55.58,
+          "trainable_with_cir": 497508225,
+          "pct_with_cir": 56.08,
+          "note": "vision 243,832,064 + text 243,832,064"
+        },
+        "last_16_blocks_plus_heads": {
+          "label": "16 khối cuối mỗi nhánh + lớp đầu ra",
+          "trainable_no_cir": 504235344,
+          "pct_no_cir": 57.47,
+          "trainable_with_cir": 514079441,
+          "pct_with_cir": 57.94,
+          "note": ""
+        },
+        "lora_qv_r4": {
+          "label": "LoRA r=4 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 995328,
+          "pct_no_cir": 0.11,
+          "trainable_with_cir": 10839425,
+          "pct_with_cir": 1.22,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r8": {
+          "label": "LoRA r=8 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 1990656,
+          "pct_no_cir": 0.23,
+          "trainable_with_cir": 11834753,
+          "pct_with_cir": 1.33,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r16": {
+          "label": "LoRA r=16 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 3981312,
+          "pct_no_cir": 0.45,
+          "trainable_with_cir": 13825409,
+          "pct_with_cir": 1.56,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qv_r32": {
+          "label": "LoRA r=32 trên qv (108 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 7962624,
+          "pct_no_cir": 0.91,
+          "trainable_with_cir": 17806721,
+          "pct_with_cir": 2.01,
+          "note": "sum(in+out)=248,832"
+        },
+        "lora_qkvo_r4": {
+          "label": "LoRA r=4 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 1990656,
+          "pct_no_cir": 0.23,
+          "trainable_with_cir": 11834753,
+          "pct_with_cir": 1.33,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r8": {
+          "label": "LoRA r=8 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 3981312,
+          "pct_no_cir": 0.45,
+          "trainable_with_cir": 13825409,
+          "pct_with_cir": 1.56,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r16": {
+          "label": "LoRA r=16 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 7962624,
+          "pct_no_cir": 0.91,
+          "trainable_with_cir": 17806721,
+          "pct_with_cir": 2.01,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_r32": {
+          "label": "LoRA r=32 trên qkvo (216 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 15925248,
+          "pct_no_cir": 1.82,
+          "trainable_with_cir": 25769345,
+          "pct_with_cir": 2.9,
+          "note": "sum(in+out)=497,664"
+        },
+        "lora_qkvo_mlp_r4": {
+          "label": "LoRA r=4 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 4347648,
+          "pct_no_cir": 0.5,
+          "trainable_with_cir": 14191745,
+          "pct_with_cir": 1.6,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r8": {
+          "label": "LoRA r=8 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 8695296,
+          "pct_no_cir": 0.99,
+          "trainable_with_cir": 18539393,
+          "pct_with_cir": 2.09,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r16": {
+          "label": "LoRA r=16 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 17390592,
+          "pct_no_cir": 1.98,
+          "trainable_with_cir": 27234689,
+          "pct_with_cir": 3.07,
+          "note": "sum(in+out)=1,086,912"
+        },
+        "lora_qkvo_mlp_r32": {
+          "label": "LoRA r=32 trên qkvo_mlp (324 lớp Linear, toàn bộ encoder)",
+          "trainable_no_cir": 34781184,
+          "pct_no_cir": 3.96,
+          "trainable_with_cir": 44625281,
+          "pct_with_cir": 5.03,
+          "note": "sum(in+out)=1,086,912"
+        }
+      }
+    },
+    "vram_analytical": {
+      "full_backbone": {
+        "trainable_params": 877360306,
+        "pct_backbone": 100.0,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 4.9,
+          "grad_gb": 3.27,
+          "optimizer_adamw_gb": 6.54,
+          "activations_gb": 9.38,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 24.59
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 4.9,
+          "grad_gb": 3.27,
+          "optimizer_adamw_gb": 6.54,
+          "activations_gb": 99.51,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 114.72
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 3.27,
+          "optimizer_adamw_gb": 6.54,
+          "activations_gb": 18.76,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 32.34
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 0,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_16_blocks": {
+        "trainable_params": 487664128,
+        "pct_backbone": 55.58,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 3.45,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 7.06,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 16.46
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 3.45,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 58.97,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 68.37
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 1.82,
+          "optimizer_adamw_gb": 3.63,
+          "activations_gb": 14.12,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 23.34
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 128,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_8_blocks": {
+        "trainable_params": 243832064,
+        "pct_backbone": 27.79,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.54,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 5.37,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 11.14
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.54,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 29.49,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 35.25
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.91,
+          "optimizer_adamw_gb": 1.82,
+          "activations_gb": 10.75,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 17.24
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_4_blocks": {
+        "trainable_params": 121916032,
+        "pct_backbone": 13.9,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 2.09,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 4.53,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 8.48
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 2.09,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 14.74,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 18.69
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.45,
+          "optimizer_adamw_gb": 0.91,
+          "activations_gb": 9.06,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 14.19
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 0,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "last_2_blocks": {
+        "trainable_params": 60958016,
+        "pct_backbone": 6.95,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 1.86,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 4.11,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 7.15
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 1.86,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 7.37,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 10.41
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.23,
+          "optimizer_adamw_gb": 0.45,
+          "activations_gb": 8.22,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 12.67
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "out_heads_only": {
+        "trainable_params": 16571216,
+        "pct_backbone": 1.89,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 1.7,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 2.38
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 1.7,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 2.38
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.12,
+          "activations_gb": 0.0,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 3.95
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 512,
+          "colab_t4_16gb": 512,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qv_r8": {
+        "trainable_params": 1990656,
+        "pct_backbone": 0.23,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 1.64,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 9.38,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 11.55
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 1.64,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 99.51,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 101.67
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.01,
+          "optimizer_adamw_gb": 0.01,
+          "activations_gb": 18.76,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 22.55
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qkvo_r16": {
+        "trainable_params": 7962624,
+        "pct_backbone": 0.91,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 1.66,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 9.38,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 11.63
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 1.66,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 99.51,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 101.76
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.03,
+          "optimizer_adamw_gb": 0.06,
+          "activations_gb": 18.76,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 22.62
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      },
+      "lora_qkvo_mlp_r16": {
+        "trainable_params": 17390592,
+        "pct_backbone": 1.98,
+        "batch256_bf16_ckpt_on": {
+          "weights_gb": 1.7,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 9.38,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 11.78
+        },
+        "batch256_bf16_ckpt_off": {
+          "weights_gb": 1.7,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 99.51,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 101.9
+        },
+        "batch256_fp32_ckpt_on": {
+          "weights_gb": 3.27,
+          "grad_gb": 0.06,
+          "optimizer_adamw_gb": 0.13,
+          "activations_gb": 18.76,
+          "cuda_overhead_gb": 0.5,
+          "total_estimated_gb": 22.73
+        },
+        "max_batch_bf16_ckpt_on": {
+          "rtx2050_4gb": 32,
+          "colab_t4_16gb": 256,
+          "colab_a100_40gb": 512
+        }
+      }
+    },
+    "commit": "53486902ccf81503cf0dae8072aa96f330ac4960",
+    "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "transformers": "4.46.3",
+    "generated_at": "2026-12-05T02:40:30"
+  }
+}
