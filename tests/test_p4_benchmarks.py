@@ -1,0 +1,213 @@
+"""Test Pha 4: giao thức benchmark, tra pHash Hamming <= 1, chỉ số và tìm kiếm có loại trừ (dữ liệu tổng hợp)."""
+import json
+import pathlib
+import sys
+
+import numpy as np
+
+ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / "scripts"))
+
+from src.eval.benchmarks import protocols as P  # noqa: E402
+from src.eval.benchmarks.leakage import _flips  # noqa: E402
+
+
+def _gal():
+    rows = [("p1", "black knit  midi Dress"), ("p1", "black knit midi dress"), ("p2", "red skirt"),
+            ("p3", "black knit midi dress"), ("p4", "blue top")]
+    return [{"idx": i, "product_id": p, "description": P.norm_desc(d), "leak": i == 4} for i, (p, d) in enumerate(rows)]
+
+
+def test_norm_desc_and_t2i_grouping():
+    qs = P.fashion200k_t2i(_gal())
+    by = {q["text_en"]: q["relevant"] for q in qs}
+    assert by["black knit midi dress"] == [0, 1, 3]  # gộp mô tả trùng, kể cả khác hoa/thường, khoảng trắng
+    assert len(qs) == 3
+    assert "blue top" not in {q["text_en"] for q in P.fashion200k_t2i(_gal(), drop_leak=True)}
+
+
+def test_i2i_excludes_self_and_needs_two_images():
+    qs = P.fashion200k_i2i(_gal())
+    assert {q["query_idx"] for q in qs} == {0, 1}  # chỉ p1 có >= 2 ảnh
+    for q in qs:
+        assert q["query_idx"] not in q["relevant"] and q["exclude"] == [q["query_idx"]]
+
+
+def test_clip4cir_join():
+    assert P.clip4cir_join("is shiny and silver.", "fit and flare?") == "Is shiny and silver and fit and flare"
+
+
+def test_fashioniq_drops_pairs_with_missing_images(tmp_path, monkeypatch):
+    cap = tmp_path / "fashioniq" / "captions"
+    cap.mkdir(parents=True)
+    pairs = [{"candidate": "A", "target": "B", "captions": ["x", "y"]},
+             {"candidate": "A", "target": "Z", "captions": ["x", "y"]},
+             {"candidate": "Z", "target": "B", "captions": ["x", "y"]}]
+    for c in P.FIQ_CATS:
+        (cap / f"cap.{c}.val.json").write_text(json.dumps(pairs), encoding="utf-8")
+    monkeypatch.setattr(P, "BENCH", tmp_path)
+    gal = {c: [{"idx": 0, "item_id": "A", "leak": False}, {"idx": 1, "item_id": "B", "leak": False}] for c in P.FIQ_CATS}
+    out = P.fashioniq_cir(gal)["dress"]
+    assert out["n_pairs_kept"] == 1 and out["dropped"] == {"thieu_dich": 1, "thieu_tham_chieu": 1}
+    assert out["queries"][0]["ref_idx"] == 0 and out["queries"][0]["target_idx"] == 1
+
+
+def test_phash_flips_cover_hamming_one():
+    h = "8f373714acfcf4d0"
+    f = _flips(h)
+    assert len(set(f)) == 65 and f[0] == h
+    v = int(h, 16)
+    assert all(bin(int(x, 16) ^ v).count("1") == 1 for x in f[1:])
+
+
+def test_metrics_and_exclusion_search():
+    import p4_eval_bench as E
+    from src.index.faiss_index import FaissHNSWIndex
+    rng = np.random.default_rng(42)
+    g = rng.normal(size=(50, 16)).astype(np.float32)
+    g /= np.linalg.norm(g, axis=1, keepdims=True)
+    hn = FaissHNSWIndex(dim=16)
+    hn.add(g.copy())
+    ranked = E.search(hn, g[:3], 5, [{0}, {1}, {2}], set())
+    assert all(q not in r for q, r in zip(range(3), ranked)) and all(len(r) == 5 for r in ranked)
+    ranked2 = E.search(hn, g[:3], 5, None, {0, 1, 2})
+    assert all(not ({0, 1, 2} & set(r)) for r in ranked2)
+    m = E.metrics_for([[5, 7, 9]], [[7]], ks=(1, 10))
+    assert m["r@1"][0] == 0 and m["r@10"][0] == 1 and abs(m["ap@10"][0] - 0.5) < 1e-9
+
+
+def test_query_cache_encode_once_and_reuse(tmp_path):
+    from src.eval.benchmarks import query_cache as QC
+
+    calls = {"factory": 0, "encode": 0, "close": 0}
+
+    class FakeEnc:
+        def close(self):
+            calls["close"] += 1
+
+    def factory():
+        calls["factory"] += 1
+        return FakeEnc()
+
+    tasks = [
+        {"key": "f200k_t2i_en", "dataset": "fashion200k", "lang": "en",
+         "qids": ["q0", "q1", "q2"], "texts": ["red dress", "blue top", "black skirt"]},
+        {"key": "f200k_t2i_vi", "dataset": "fashion200k", "lang": "vi",
+         "qids": ["q0", "q1", "q2"], "texts": ["đầm đỏ", "áo xanh", "chân váy đen"]},
+    ]
+
+    def encode_fn(enc, task):
+        calls["encode"] += 1
+        rng = np.random.default_rng(42 + len(task["key"]))
+        return rng.normal(size=(len(task["qids"]), 8)).astype(np.float32)
+
+    cache_dir = tmp_path / "B1"
+    r1 = QC.ensure_encoded_entries(
+        cache_dir,
+        code="B1",
+        checkpoint_hash="abc123",
+        encoder_factory=factory,
+        tasks=tasks,
+        encode_fn=encode_fn,
+        meta_builder=lambda enc: {"encoder": {"code": "B1"}},
+        seed=42,
+        dim=8,
+    )
+    assert r1["loaded_model"] is True
+    assert r1["encoded"] == ["f200k_t2i_en", "f200k_t2i_vi"]
+    assert r1["skipped"] == []
+    assert calls == {"factory": 1, "encode": 2, "close": 1}
+
+    # Lần gọi thứ hai: toàn bộ hợp lệ -> KHÔNG nạp mô hình, KHÔNG mã hóa lại
+    r2 = QC.ensure_encoded_entries(
+        cache_dir,
+        code="B1",
+        checkpoint_hash="abc123",
+        encoder_factory=factory,
+        tasks=tasks,
+        encode_fn=encode_fn,
+        meta_builder=lambda enc: {"encoder": {"code": "B1"}},
+        seed=42,
+        dim=8,
+    )
+    assert r2["loaded_model"] is False
+    assert r2["encoded"] == []
+    assert r2["skipped"] == ["f200k_t2i_en", "f200k_t2i_vi"]
+    assert calls == {"factory": 1, "encode": 2, "close": 1}
+
+    arr = QC.load_validated_entry(
+        cache_dir, "f200k_t2i_en",
+        expected_code="B1", expected_checkpoint_hash="abc123",
+        expected_qids=["q0", "q1", "q2"], expected_texts=["red dress", "blue top", "black skirt"],
+        expected_lang="en", expected_seed=42, expected_dim=8,
+    )
+    assert arr.shape == (3, 8) and arr.dtype == np.float32
+
+
+def test_query_cache_manifest_validation_rejects_mismatches(tmp_path):
+    from src.eval.benchmarks import query_cache as QC
+
+    cache_dir = tmp_path / "B1"
+    tasks = [
+        {"key": "fiq_dress_combiner_en", "dataset": "fashioniq", "lang": "en",
+         "qids": ["d0", "d1"], "texts": ["more red", "longer sleeves"],
+         "gallery_manifest_sha256": "galhash1"},
+    ]
+    QC.ensure_encoded_entries(
+        cache_dir,
+        code="B1",
+        checkpoint_hash="ckpt_hash_v1",
+        encoder_factory=lambda: object(),
+        tasks=tasks,
+        encode_fn=lambda enc, t: np.ones((2, 8), dtype=np.float32),
+        meta_builder=lambda enc: {},
+        seed=42,
+        dim=8,
+    )
+
+    base_kw = dict(
+        expected_code="B1",
+        expected_checkpoint_hash="ckpt_hash_v1",
+        expected_qids=["d0", "d1"],
+        expected_texts=["more red", "longer sleeves"],
+        expected_lang="en",
+        expected_seed=42,
+        expected_dim=8,
+        expected_gallery_manifest_sha256="galhash1",
+    )
+    ok, reason = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **base_kw)
+    assert ok and reason == "ok"
+
+    # Lệch checkpoint_hash (Hash Guard)
+    ok, _ = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **{**base_kw, "expected_checkpoint_hash": "other"})
+    assert not ok
+    # Lệch danh sách câu (texts_sha256)
+    ok, _ = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **{**base_kw, "expected_texts": ["more blue", "longer sleeves"]})
+    assert not ok
+    # Lệch qids
+    ok, _ = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **{**base_kw, "expected_qids": ["d0", "d9"]})
+    assert not ok
+    # Lệch gallery manifest hash (combiner)
+    ok, _ = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **{**base_kw, "expected_gallery_manifest_sha256": "galhash2"})
+    assert not ok
+    # Thiếu tệp .npy
+    (cache_dir / "fiq_dress_combiner_en.npy").unlink()
+    ok, _ = QC.validate_entry(cache_dir, "fiq_dress_combiner_en", **base_kw)
+    assert not ok
+
+
+def test_f200k_vi_glossary_fix_conditioned_on_en():
+    import p4_fix_f200k_vi as F
+
+    fixed, fired = F.fix_one("blue crop top", "đầu cây xanh")
+    assert fixed == "áo crop top xanh" and "crop_top" in fired
+    fixed2, fired2 = F.fix_one("blue mid top", "đầu giữa màu xanh")
+    assert fixed2 == "áo kiểu giữa màu xanh" and "top_to_ao_kieu" in fired2
+    fixed3, fired3 = F.fix_one("gray lace gown", "áo choàng ren màu xám")
+    assert fixed3 == "đầm dạ hội ren màu xám" and "gown_to_dam_da_hoi" in fired3
+    # Không thay nhầm khi tiếng Anh không chứa từ 'top'
+    unchanged, fired_none = F.fix_one("red headband", "băng đô đầu màu đỏ")
+    assert unchanged == "băng đô đầu màu đỏ" and fired_none == []
+
+
