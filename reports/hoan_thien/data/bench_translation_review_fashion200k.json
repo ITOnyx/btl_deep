@@ -1,0 +1,39 @@
+{
+  "dataset": "fashion200k",
+  "sample": "25 câu ngẫu nhiên, random.Random(42).sample(sorted(bản dịch), 25)",
+  "graded_by": "agent (Claude), người dùng nên soát lại",
+  "labels": {"D": "đúng nghĩa", "T": "sai thuộc tính (ít nhất một thuộc tính/loại dịch sai nghĩa)", "S": "sai hoàn toàn"},
+  "items": [
+    [1, "T", "plus size -> 'cộng với kích thước'; faux-fur-trim để nguyên"],
+    [2, "D", "giữ từ mượn shapewear/legging"],
+    [3, "T", "top -> 'đầu' (sai loại sản phẩm); macy's bị cắt"],
+    [4, "T", "skater dress -> 'trượt băng', mất chữ đầm"],
+    [5, "D", ""],
+    [6, "T", "power leggings -> 'xà cạp điện'"],
+    [7, "D", ""],
+    [8, "T", "action jersey -> 'hành động'"],
+    [9, "D", ""],
+    [10, "T", "top -> 'đầu'"],
+    [11, "T", "top -> 'đầu'; off-the-shoulder dịch dở dang"],
+    [12, "D", ""],
+    [13, "T", "gown -> 'áo choàng'; mất colorblock"],
+    [14, "D", ""],
+    [15, "D", ""],
+    [16, "T", "gown -> 'áo choàng'; cap sleeves -> 'nắp tay áo'"],
+    [17, "D", "tank dress để nguyên"],
+    [18, "T", "cropped trousers -> 'cắt quần'"],
+    [19, "T", "button up (áo sơ mi cài nút) -> 'nút ... lên', mất loại"],
+    [20, "D", ""],
+    [21, "D", "câu gốc có '?'"],
+    [22, "D", "tên thương hiệu 'nah know' dịch sát"],
+    [23, "T", "inserts -> 'chèn', halter dress -> 'dây đầm'"],
+    [24, "D", ""],
+    [25, "D", "trật tự từ gượng"]
+  ],
+  "counts": {"D": 13, "T": 12, "S": 0},
+  "systematic_errors_full_set": {
+    "top_to_dau": {"en_queries_with_top": 1085, "translated_with_dau": 872, "rate": 0.804, "share_of_all_queries": 0.0885},
+    "gown_to_ao_choang": {"en_queries_with_gown": 318, "translated_ao_choang": 285}
+  },
+  "decision": "Không sửa bản dịch (giữ nguyên đầu ra vinai theo phương án đã duyệt); báo cáo tách kết quả VI theo câu có/không có 'top'."
+}

@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "index": "index/bench_fashion200k_B2",
+  "n_gallery": 29786,
+  "n_leak": 6,
+  "t2i__en__full": {
+    "r@1": 0.0001,
+    "r@5": 0.0006,
+    "r@10": 0.0016,
+    "r@50": 0.0077,
+    "ap@10": 0.0001,
+    "ap@10_full_rel": 0.0001,
+    "n_queries": 9853
+  },
+  "t2i__vi__full": {
+    "r@1": 0.0012,
+    "r@5": 0.0048,
+    "r@10": 0.0082,
+    "r@50": 0.0324,
+    "ap@10": 0.0014,
+    "ap@10_full_rel": 0.0014,
+    "n_queries": 9853
+  },
+  "i2i__full": {
+    "r@1": 0.5564,
+    "r@5": 0.6839,
+    "r@10": 0.731,
+    "r@20": 0.7765,
+    "r@50": 0.8301,
+    "ap@10": 0.3991,
+    "ap@10_full_rel": 0.396,
+    "n_queries": 26741,
+    "n_products": 7620
+  },
+  "t2i__en__dedup": {
+    "r@1": 0.0001,
+    "r@5": 0.0006,
+    "r@10": 0.0016,
+    "r@50": 0.0077,
+    "ap@10": 0.0001,
+    "ap@10_full_rel": 0.0001,
+    "n_queries": 9853
+  },
+  "t2i__vi__dedup": {
+    "r@1": 0.0012,
+    "r@5": 0.0048,
+    "r@10": 0.0082,
+    "r@50": 0.0324,
+    "ap@10": 0.0014,
+    "ap@10_full_rel": 0.0014,
+    "n_queries": 9853
+  },
+  "i2i__dedup": {
+    "r@1": 0.5564,
+    "r@5": 0.6838,
+    "r@10": 0.7309,
+    "r@20": 0.7764,
+    "r@50": 0.8301,
+    "ap@10": 0.3991,
+    "ap@10_full_rel": 0.396,
+    "n_queries": 26734,
+    "n_products": 7619
+  },
+  "encoder": {
+    "code": "B2",
+    "label": "SigLIP (vit-2) fine-tune",
+    "model_name": "google/siglip-so400m-patch14-224",
+    "checkpoint": "data/checkpoints_siglip-vit-2/best_model.pt",
+    "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+    "config": "config.yaml.bak_vit2",
+    "max_text_length": 128,
+    "text_lowercase": false,
+    "image_size": {
+      "height": 224,
+      "width": 224
+    },
+    "loader": "low_mem (mmap, fp16 trên GPU, chép từng tensor)",
+    "precision": "fp16"
+  },
+  "eval_mode": "decoupled_from_cache (không nạp mô hình)",
+  "query_cache_dir": "index/bench_query_cache/B2",
+  "commit": "4ae697ecc27ad3aeac2b39adbc6643bb9376744e",
+  "seed": 42,
+  "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+  "run_at": "2026-12-04T21:29:42",
+  "seconds_last_run": 14.8
+}

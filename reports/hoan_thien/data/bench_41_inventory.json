@@ -1,0 +1,52 @@
+{
+  "phase": "4.1",
+  "date": "2026-12-04",
+  "commit": "4ae697e",
+  "seed": 42,
+  "disk_free_gb": {"D": 72, "C": 27},
+  "found_on_machine": {"deepfashion_inshop": false, "fashion200k": false, "fashioniq": false},
+  "hf_cache_translators": {
+    "vinai/vinai-translate-en2vi-v2": "full weights (pytorch_model.bin), 1.6 GB, revision 82f8c91bd22e82085186b45a8a76373f5a79f667",
+    "facebook/nllb-200-distilled-600M": "tokenizer only, NO weights"
+  },
+  "fashion200k": {
+    "license": "Apache-2.0 (github.com/xthan/fashion-200k LICENSE, Copyright 2017 Xintong Han)",
+    "official_drive_contents": ["detection/", "labels/ (5 x *_train_detect_all.txt, 5 x *_test_detect_all.txt)", "image_urls.txt"],
+    "women_tar_gz_on_drive": false,
+    "image_urls_lines": 338372,
+    "image_urls_size_bytes": 50267637,
+    "test_images_per_file": {"dress": 6114, "jacket": 4462, "pants": 5343, "skirt": 5706, "top": 8164},
+    "test_images_total": 29789,
+    "test_products": 10665,
+    "test_unique_descriptions_lowercase": 9853,
+    "test_descriptions_with_ge2_images": 6995,
+    "test_descriptions_spanning_ge2_products": 261,
+    "description_words_median": 5,
+    "lyst_url_probe_alive": "30/30 (seed 42)",
+    "mean_image_kb_probe_n40": 28.4,
+    "estimated_test_download_gb": 0.86,
+    "tirg_test_queries_txt": "AccessDenied (storage.googleapis.com/image_retrieval_css/test_queries.txt) on 2026-12-04",
+    "marqo_mirror": {"repo": "Marqo/fashion200k", "images": 201624, "download_gb": 3.47, "has_split": false}
+  },
+  "fashioniq": {
+    "license": "CDLA (version not stated in README)",
+    "captions_splits_source": "github.com/XiaoxiaoGuo/fashion-iq",
+    "images_source": "github.com/hongwang600/fashion-iq-metadata image_url/asin2url.{dress,shirt,toptee}.txt (Amazon CDN URLs)",
+    "asin2url_lines": {"dress": 19087, "shirt": 31728, "toptee": 26868},
+    "val_split_images": {"dress": 3817, "shirt": 6346, "toptee": 5373, "total": 15536},
+    "val_pairs": {"dress": 2017, "shirt": 2038, "toptee": 1961, "total": 6016},
+    "val_images_without_url": 0,
+    "url_probe_alive": "59/60 (20 per category, seed 42)",
+    "mean_image_kb_probe_n44": 13.4,
+    "estimated_val_download_gb": 0.21,
+    "test_captions_have_target": false
+  },
+  "deepfashion_inshop": {
+    "license": "non-commercial research only; encrypted images; password after signed Release Agreement emailed from institutional address",
+    "drive_folder_inshop": ["Anno/", "Eval/", "Img/", "README.txt"],
+    "items": 7982,
+    "images": 52712,
+    "query_gallery_counts": "CHUA XAC MINH (to read from Eval/list_eval_partition.txt)",
+    "img_zip_size": "CHUA XAC MINH"
+  }
+}

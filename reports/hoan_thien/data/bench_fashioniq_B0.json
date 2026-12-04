@@ -1,0 +1,725 @@
+{
+  "complete": true,
+  "index": "index/bench_fashioniq_B0/<loại>",
+  "pairs__full": {
+    "dress": {
+      "n_pairs_total": 2017,
+      "n_pairs_kept": 1861,
+      "dropped": {
+        "thieu_tham_chieu": 57,
+        "thieu_dich": 86,
+        "thieu_ca_hai": 13
+      }
+    },
+    "shirt": {
+      "n_pairs_total": 2038,
+      "n_pairs_kept": 1941,
+      "dropped": {
+        "thieu_tham_chieu": 55,
+        "thieu_dich": 39,
+        "thieu_ca_hai": 3
+      }
+    },
+    "toptee": {
+      "n_pairs_total": 1961,
+      "n_pairs_kept": 1867,
+      "dropped": {
+        "thieu_dich": 36,
+        "thieu_ca_hai": 2,
+        "thieu_tham_chieu": 56
+      }
+    }
+  },
+  "cir__img__na__bo_tham_chieu__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0167,
+        "r@10": 0.0849,
+        "r@50": 0.1945,
+        "ap@10": 0.034,
+        "ap@10_full_rel": 0.034,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0289,
+        "r@10": 0.1628,
+        "r@50": 0.3035,
+        "ap@10": 0.0618,
+        "ap@10_full_rel": 0.0618,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0209,
+        "r@10": 0.1146,
+        "r@50": 0.2501,
+        "ap@10": 0.0461,
+        "ap@10_full_rel": 0.0461,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.1208,
+      "r@50": 0.2494
+    }
+  },
+  "cir__img__na__clip4cir__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0011,
+        "r@10": 0.0795,
+        "r@50": 0.1924,
+        "ap@10": 0.0216,
+        "ap@10_full_rel": 0.0216,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.001,
+        "r@10": 0.1494,
+        "r@50": 0.3009,
+        "ap@10": 0.039,
+        "ap@10_full_rel": 0.039,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0005,
+        "r@10": 0.1119,
+        "r@50": 0.2501,
+        "ap@10": 0.0296,
+        "ap@10_full_rel": 0.0296,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.1136,
+      "r@50": 0.2478
+    }
+  },
+  "cir__text__en__bo_tham_chieu__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0854,
+        "r@10": 0.2692,
+        "r@50": 0.4664,
+        "ap@10": 0.1352,
+        "ap@10_full_rel": 0.1352,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.119,
+        "r@10": 0.2741,
+        "r@50": 0.4307,
+        "ap@10": 0.1627,
+        "ap@10_full_rel": 0.1627,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.1468,
+        "r@10": 0.3299,
+        "r@50": 0.534,
+        "ap@10": 0.2004,
+        "ap@10_full_rel": 0.2004,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2911,
+      "r@50": 0.477
+    }
+  },
+  "cir__text__en__clip4cir__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0854,
+        "r@10": 0.2692,
+        "r@50": 0.4664,
+        "ap@10": 0.1352,
+        "ap@10_full_rel": 0.1352,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.1185,
+        "r@10": 0.2741,
+        "r@50": 0.4307,
+        "ap@10": 0.1624,
+        "ap@10_full_rel": 0.1624,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.1468,
+        "r@10": 0.3294,
+        "r@50": 0.534,
+        "ap@10": 0.2002,
+        "ap@10_full_rel": 0.2002,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2909,
+      "r@50": 0.477
+    }
+  },
+  "cir__sum__en__bo_tham_chieu__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0704,
+        "r@10": 0.2294,
+        "r@50": 0.4121,
+        "ap@10": 0.1135,
+        "ap@10_full_rel": 0.1135,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0963,
+        "r@10": 0.306,
+        "r@50": 0.4699,
+        "ap@10": 0.1548,
+        "ap@10_full_rel": 0.1548,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0948,
+        "r@10": 0.2978,
+        "r@50": 0.4847,
+        "ap@10": 0.1529,
+        "ap@10_full_rel": 0.1529,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2777,
+      "r@50": 0.4556
+    }
+  },
+  "cir__sum__en__clip4cir__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0032,
+        "r@10": 0.2203,
+        "r@50": 0.4084,
+        "ap@10": 0.0684,
+        "ap@10_full_rel": 0.0684,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0026,
+        "r@10": 0.2973,
+        "r@50": 0.4688,
+        "ap@10": 0.0924,
+        "ap@10_full_rel": 0.0924,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0021,
+        "r@10": 0.286,
+        "r@50": 0.4831,
+        "ap@10": 0.0908,
+        "ap@10_full_rel": 0.0908,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2679,
+      "r@50": 0.4534
+    }
+  },
+  "cir__text__vi__bo_tham_chieu__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1488,
+        "r@50": 0.3176,
+        "ap@10": 0.0732,
+        "ap@10_full_rel": 0.0732,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0804,
+        "r@10": 0.202,
+        "r@50": 0.3318,
+        "ap@10": 0.1158,
+        "ap@10_full_rel": 0.1158,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0793,
+        "r@10": 0.203,
+        "r@50": 0.368,
+        "ap@10": 0.1139,
+        "ap@10_full_rel": 0.1139,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.1846,
+      "r@50": 0.3391
+    }
+  },
+  "cir__text__vi__clip4cir__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1483,
+        "r@50": 0.3176,
+        "ap@10": 0.0732,
+        "ap@10_full_rel": 0.0732,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0793,
+        "r@10": 0.202,
+        "r@50": 0.3318,
+        "ap@10": 0.1152,
+        "ap@10_full_rel": 0.1152,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0793,
+        "r@10": 0.203,
+        "r@50": 0.368,
+        "ap@10": 0.1139,
+        "ap@10_full_rel": 0.1139,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.1844,
+      "r@50": 0.3391
+    }
+  },
+  "cir__sum__vi__bo_tham_chieu__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1773,
+        "r@50": 0.345,
+        "ap@10": 0.0823,
+        "ap@10_full_rel": 0.0823,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0726,
+        "r@10": 0.2746,
+        "r@50": 0.4261,
+        "ap@10": 0.1281,
+        "ap@10_full_rel": 0.1281,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0739,
+        "r@10": 0.2496,
+        "r@50": 0.4183,
+        "ap@10": 0.1218,
+        "ap@10_full_rel": 0.1218,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2338,
+      "r@50": 0.3965
+    }
+  },
+  "cir__sum__vi__clip4cir__full": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0011,
+        "r@10": 0.1682,
+        "r@50": 0.3434,
+        "ap@10": 0.0496,
+        "ap@10_full_rel": 0.0496,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0015,
+        "r@10": 0.2643,
+        "r@50": 0.425,
+        "ap@10": 0.0777,
+        "ap@10_full_rel": 0.0777,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0005,
+        "r@10": 0.2384,
+        "r@50": 0.4167,
+        "ap@10": 0.0723,
+        "ap@10_full_rel": 0.0723,
+        "n_queries": 1867
+      }
+    },
+    "avg": {
+      "r@10": 0.2236,
+      "r@50": 0.395
+    }
+  },
+  "pairs__dedup": {
+    "dress": {
+      "n_pairs_total": 2017,
+      "n_pairs_kept": 1861,
+      "dropped": {
+        "thieu_tham_chieu": 57,
+        "thieu_dich": 86,
+        "thieu_ca_hai": 13
+      }
+    },
+    "shirt": {
+      "n_pairs_total": 2038,
+      "n_pairs_kept": 1941,
+      "dropped": {
+        "thieu_tham_chieu": 55,
+        "thieu_dich": 39,
+        "thieu_ca_hai": 3
+      }
+    },
+    "toptee": {
+      "n_pairs_total": 1961,
+      "n_pairs_kept": 1866,
+      "dropped": {
+        "thieu_dich": 37,
+        "thieu_ca_hai": 2,
+        "thieu_tham_chieu": 56
+      }
+    }
+  },
+  "cir__img__na__bo_tham_chieu__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0167,
+        "r@10": 0.0849,
+        "r@50": 0.1945,
+        "ap@10": 0.034,
+        "ap@10_full_rel": 0.034,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0289,
+        "r@10": 0.1628,
+        "r@50": 0.3035,
+        "ap@10": 0.0618,
+        "ap@10_full_rel": 0.0618,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0209,
+        "r@10": 0.1147,
+        "r@50": 0.2503,
+        "ap@10": 0.0461,
+        "ap@10_full_rel": 0.0461,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.1208,
+      "r@50": 0.2494
+    }
+  },
+  "cir__img__na__clip4cir__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0011,
+        "r@10": 0.0795,
+        "r@50": 0.1924,
+        "ap@10": 0.0216,
+        "ap@10_full_rel": 0.0216,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.001,
+        "r@10": 0.1494,
+        "r@50": 0.3009,
+        "ap@10": 0.039,
+        "ap@10_full_rel": 0.039,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0005,
+        "r@10": 0.112,
+        "r@50": 0.2503,
+        "ap@10": 0.0296,
+        "ap@10_full_rel": 0.0296,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.1136,
+      "r@50": 0.2479
+    }
+  },
+  "cir__text__en__bo_tham_chieu__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0854,
+        "r@10": 0.2692,
+        "r@50": 0.4664,
+        "ap@10": 0.1352,
+        "ap@10_full_rel": 0.1352,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.119,
+        "r@10": 0.2741,
+        "r@50": 0.4307,
+        "ap@10": 0.1627,
+        "ap@10_full_rel": 0.1627,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.1468,
+        "r@10": 0.3296,
+        "r@50": 0.5338,
+        "ap@10": 0.2004,
+        "ap@10_full_rel": 0.2004,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.291,
+      "r@50": 0.477
+    }
+  },
+  "cir__text__en__clip4cir__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0854,
+        "r@10": 0.2692,
+        "r@50": 0.4664,
+        "ap@10": 0.1352,
+        "ap@10_full_rel": 0.1352,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.1185,
+        "r@10": 0.2741,
+        "r@50": 0.4307,
+        "ap@10": 0.1624,
+        "ap@10_full_rel": 0.1624,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.1468,
+        "r@10": 0.329,
+        "r@50": 0.5338,
+        "ap@10": 0.2002,
+        "ap@10_full_rel": 0.2002,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.2908,
+      "r@50": 0.477
+    }
+  },
+  "cir__sum__en__bo_tham_chieu__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0704,
+        "r@10": 0.2294,
+        "r@50": 0.4121,
+        "ap@10": 0.1135,
+        "ap@10_full_rel": 0.1135,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0963,
+        "r@10": 0.306,
+        "r@50": 0.4699,
+        "ap@10": 0.1548,
+        "ap@10_full_rel": 0.1548,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0949,
+        "r@10": 0.2974,
+        "r@50": 0.4845,
+        "ap@10": 0.1529,
+        "ap@10_full_rel": 0.1529,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.2776,
+      "r@50": 0.4555
+    }
+  },
+  "cir__sum__en__clip4cir__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0032,
+        "r@10": 0.2203,
+        "r@50": 0.4084,
+        "ap@10": 0.0684,
+        "ap@10_full_rel": 0.0684,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0026,
+        "r@10": 0.2973,
+        "r@50": 0.4688,
+        "ap@10": 0.0924,
+        "ap@10_full_rel": 0.0924,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0021,
+        "r@10": 0.2856,
+        "r@50": 0.4829,
+        "ap@10": 0.0907,
+        "ap@10_full_rel": 0.0907,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.2677,
+      "r@50": 0.4534
+    }
+  },
+  "cir__text__vi__bo_tham_chieu__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1488,
+        "r@50": 0.3176,
+        "ap@10": 0.0732,
+        "ap@10_full_rel": 0.0732,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0804,
+        "r@10": 0.202,
+        "r@50": 0.3318,
+        "ap@10": 0.1158,
+        "ap@10_full_rel": 0.1158,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0793,
+        "r@10": 0.2026,
+        "r@50": 0.3676,
+        "ap@10": 0.1139,
+        "ap@10_full_rel": 0.1139,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.1845,
+      "r@50": 0.339
+    }
+  },
+  "cir__text__vi__clip4cir__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1483,
+        "r@50": 0.3176,
+        "ap@10": 0.0732,
+        "ap@10_full_rel": 0.0732,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0793,
+        "r@10": 0.202,
+        "r@50": 0.3318,
+        "ap@10": 0.1152,
+        "ap@10_full_rel": 0.1152,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0793,
+        "r@10": 0.2026,
+        "r@50": 0.3676,
+        "ap@10": 0.1139,
+        "ap@10_full_rel": 0.1139,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.1843,
+      "r@50": 0.339
+    }
+  },
+  "cir__sum__vi__bo_tham_chieu__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0478,
+        "r@10": 0.1773,
+        "r@50": 0.345,
+        "ap@10": 0.0823,
+        "ap@10_full_rel": 0.0823,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0726,
+        "r@10": 0.2746,
+        "r@50": 0.4261,
+        "ap@10": 0.1281,
+        "ap@10_full_rel": 0.1281,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.074,
+        "r@10": 0.2492,
+        "r@50": 0.418,
+        "ap@10": 0.1218,
+        "ap@10_full_rel": 0.1218,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.2337,
+      "r@50": 0.3964
+    }
+  },
+  "cir__sum__vi__clip4cir__dedup": {
+    "per_category": {
+      "dress": {
+        "r@1": 0.0011,
+        "r@10": 0.1682,
+        "r@50": 0.3434,
+        "ap@10": 0.0496,
+        "ap@10_full_rel": 0.0496,
+        "n_queries": 1861
+      },
+      "shirt": {
+        "r@1": 0.0015,
+        "r@10": 0.2643,
+        "r@50": 0.425,
+        "ap@10": 0.0777,
+        "ap@10_full_rel": 0.0777,
+        "n_queries": 1941
+      },
+      "toptee": {
+        "r@1": 0.0005,
+        "r@10": 0.2385,
+        "r@50": 0.4164,
+        "ap@10": 0.0724,
+        "ap@10_full_rel": 0.0724,
+        "n_queries": 1866
+      }
+    },
+    "avg": {
+      "r@10": 0.2237,
+      "r@50": 0.3949
+    }
+  },
+  "encoder": {
+    "code": "B0",
+    "label": "SigLIP2 gốc (zero-shot)",
+    "model_name": "google/siglip2-so400m-patch16-256",
+    "checkpoint": null,
+    "checkpoint_hash": null,
+    "config": null,
+    "max_text_length": 64,
+    "text_lowercase": true,
+    "image_size": {
+      "height": 256,
+      "width": 256
+    },
+    "loader": "low_mem (mmap, fp16 trên GPU, chép từng tensor)",
+    "precision": "fp16"
+  },
+  "eval_mode": "decoupled_from_cache (không nạp mô hình)",
+  "query_cache_dir": "index/bench_query_cache/B0",
+  "commit": "4ae697ecc27ad3aeac2b39adbc6643bb9376744e",
+  "seed": 42,
+  "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+  "run_at": "2026-12-04T21:28:50",
+  "seconds_last_run": 17.1
+}

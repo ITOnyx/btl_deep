@@ -1,0 +1,684 @@
+{
+  "base_file": "reports/hoan_thien/data/bench_translations_fashion200k.json",
+  "output_file": "reports/hoan_thien/data/bench_translations_fashion200k_v2.json",
+  "n_total": 9853,
+  "n_changed": 2597,
+  "pct_changed": 26.36,
+  "rules": [
+    {
+      "rule_id": "crop_top",
+      "en_regex": "\\bcrop[\\s-]+top\\b",
+      "vi_regex": "(?:đầu\\s+cây\\s+trồng|đầu\\s+cây|cắt\\s+đầu)",
+      "replacement": "áo crop top",
+      "note": "giữ thuật ngữ crop top + áo",
+      "n_fired": 3,
+      "examples": [
+        {
+          "en": "blue crop top",
+          "before": "đầu cây xanh",
+          "after": "áo crop top xanh"
+        },
+        {
+          "en": "blue scoop-neck crop top",
+          "before": "đầu cây trồng cổ muỗng màu xanh",
+          "after": "áo crop top cổ muỗng màu xanh"
+        },
+        {
+          "en": "blue maternity dress 3d floral embellished crop top",
+          "before": "váy thai sản màu xanh 3d hoa tô điểm đầu cây trồng",
+          "after": "váy thai sản màu xanh 3d hoa tô điểm áo crop top"
+        }
+      ]
+    },
+    {
+      "rule_id": "tank_top",
+      "en_regex": "\\btank[\\s-]+top\\b",
+      "vi_regex": "(?:đầu\\s+xe\\s+tăng|đầu\\s+bể|xe\\s+tăng\\s+đầu|bể\\s+đầu)",
+      "replacement": "áo tank top",
+      "note": "giữ thuật ngữ tank top + áo",
+      "n_fired": 7,
+      "examples": [
+        {
+          "en": "blue tank top",
+          "before": "đầu bể màu xanh",
+          "after": "áo tank top màu xanh"
+        },
+        {
+          "en": "gray tank top",
+          "before": "đầu bể màu xám",
+          "after": "áo tank top màu xám"
+        },
+        {
+          "en": "pink tank top",
+          "before": "đầu xe tăng màu hồng",
+          "after": "áo tank top màu hồng"
+        }
+      ]
+    },
+    {
+      "rule_id": "cold_shoulder",
+      "en_regex": "\\bcold[\\s-]+shoulder\\b",
+      "vi_regex": "vai\\s+lạnh",
+      "replacement": "trễ vai",
+      "note": "kiểu vai hở / trễ vai",
+      "n_fired": 57,
+      "examples": [
+        {
+          "en": "blue cold-shoulder top",
+          "before": "đầu vai lạnh màu xanh",
+          "after": "áo kiểu trễ vai màu xanh"
+        },
+        {
+          "en": "black cold shoulder tee",
+          "before": "đen vai lạnh tee",
+          "after": "đen trễ vai tee"
+        },
+        {
+          "en": "black cold shoulder top",
+          "before": "đầu vai lạnh màu đen",
+          "after": "áo kiểu trễ vai màu đen"
+        }
+      ]
+    },
+    {
+      "rule_id": "off_shoulder",
+      "en_regex": "\\boff(?:[\\s-]+the)?[\\s-]+shoulder\\b",
+      "vi_regex": "(?:tắt\\s+vai|ngoài\\s+vai)",
+      "replacement": "trễ vai",
+      "note": "kiểu trễ vai",
+      "n_fired": 27,
+      "examples": [
+        {
+          "en": "black off shoulder top",
+          "before": "đen tắt vai đầu",
+          "after": "đen trễ vai áo kiểu"
+        },
+        {
+          "en": "blue off shoulder dress navy",
+          "before": "màu xanh tắt vai váy hải quân",
+          "after": "màu xanh trễ vai váy xanh navy"
+        },
+        {
+          "en": "blue off shoulder shirtdress",
+          "before": "màu xanh tắt vai áo sơ mi",
+          "after": "màu xanh trễ vai áo sơ mi"
+        }
+      ]
+    },
+    {
+      "rule_id": "plus_size",
+      "en_regex": "\\bplus[\\s-]+size\\b",
+      "vi_regex": "cộng(?:\\s+với)?\\s+kích\\s+thước",
+      "replacement": "cỡ lớn",
+      "note": "kích cỡ big size / cỡ lớn",
+      "n_fired": 109,
+      "examples": [
+        {
+          "en": "black plus size dress",
+          "before": "màu đen cộng với kích thước váy",
+          "after": "màu đen cỡ lớn váy"
+        },
+        {
+          "en": "red plus size self-tie tee",
+          "before": "màu đỏ cộng với kích thước tự buộc tee",
+          "after": "màu đỏ cỡ lớn tự buộc tee"
+        },
+        {
+          "en": "black plus size knit jacket",
+          "before": "màu đen cộng với kích thước đan áo khoác",
+          "after": "màu đen cỡ lớn đan áo khoác"
+        }
+      ]
+    },
+    {
+      "rule_id": "bomber",
+      "en_regex": "\\bbomber\\b",
+      "vi_regex": "máy\\s+bay\\s+ném\\s+bom",
+      "replacement": "áo khoác bomber",
+      "note": "giữ thuật ngữ bomber",
+      "n_fired": 78,
+      "examples": [
+        {
+          "en": "black khloe ma1 bomber",
+          "before": "đen khloe ma1 máy bay ném bom",
+          "after": "đen khloe ma1 áo khoác bomber"
+        },
+        {
+          "en": "blue gene puffy bomber",
+          "before": "máy bay ném bom puffy gen màu xanh",
+          "after": "áo khoác bomber puffy gen màu xanh"
+        },
+        {
+          "en": "blue poppy bomber jacket",
+          "before": "áo khoác máy bay ném bom anh túc màu xanh",
+          "after": "áo khoác áo khoác bomber anh túc màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "top_to_ao_kieu",
+      "en_regex": "\\btop\\b",
+      "vi_regex": "(?<!\\w)đầu(?!\\w)",
+      "replacement": "áo kiểu",
+      "note": "lỗi dịch 'top' → 'đầu' (872 câu)",
+      "n_fired": 862,
+      "examples": [
+        {
+          "en": "blue mid top",
+          "before": "đầu giữa màu xanh",
+          "after": "áo kiểu giữa màu xanh"
+        },
+        {
+          "en": "blue tie top",
+          "before": "đầu cà vạt màu xanh",
+          "after": "áo kiểu cà vạt màu xanh"
+        },
+        {
+          "en": "red fp x top",
+          "before": "màu đỏ fp x đầu",
+          "after": "màu đỏ fp x áo kiểu"
+        }
+      ]
+    },
+    {
+      "rule_id": "tank_to_ao_ba_lo",
+      "en_regex": "\\btank\\b",
+      "vi_regex": "(?:xe\\s+tăng|(?<!\\w)bể(?!\\w))",
+      "replacement": "áo ba lỗ",
+      "note": "tank dress / tank gown / tank",
+      "n_fired": 112,
+      "examples": [
+        {
+          "en": "blue seam tank",
+          "before": "bể đường may màu xanh",
+          "after": "áo ba lỗ đường may màu xanh"
+        },
+        {
+          "en": "blue tank gown",
+          "before": "áo choàng bể màu xanh",
+          "after": "đầm dạ hội áo ba lỗ màu xanh"
+        },
+        {
+          "en": "blue twin tank",
+          "before": "bể đôi màu xanh",
+          "after": "áo ba lỗ đôi màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "gown_to_dam_da_hoi",
+      "en_regex": "\\bgown\\b",
+      "vi_regex": "áo\\s+choàng",
+      "replacement": "đầm dạ hội",
+      "note": "lỗi dịch 'gown' → 'áo choàng'",
+      "n_fired": 285,
+      "examples": [
+        {
+          "en": "blue tank gown",
+          "before": "áo choàng bể màu xanh",
+          "after": "đầm dạ hội áo ba lỗ màu xanh"
+        },
+        {
+          "en": "gray lace gown",
+          "before": "áo choàng ren màu xám",
+          "after": "đầm dạ hội ren màu xám"
+        },
+        {
+          "en": "pink silk gown",
+          "before": "áo choàng lụa hồng",
+          "after": "đầm dạ hội lụa hồng"
+        }
+      ]
+    },
+    {
+      "rule_id": "leggings",
+      "en_regex": "\\bleggings?\\b",
+      "vi_regex": "xà\\s+cạp",
+      "replacement": "quần legging",
+      "note": "giữ thuật ngữ legging",
+      "n_fired": 272,
+      "examples": [
+        {
+          "en": "red live crop leggings",
+          "before": "xà cạp sống màu đỏ",
+          "after": "quần legging sống màu đỏ"
+        },
+        {
+          "en": "red x i capri leggings",
+          "before": "màu đỏ x i capri xà cạp",
+          "after": "màu đỏ x i capri quần legging"
+        },
+        {
+          "en": "black evo grid leggings",
+          "before": "đen evo lưới xà cạp",
+          "after": "đen evo lưới quần legging"
+        }
+      ]
+    },
+    {
+      "rule_id": "sheath",
+      "en_regex": "\\bsheath\\b",
+      "vi_regex": "(?<!\\w)vỏ(?!\\w)",
+      "replacement": "dáng ôm",
+      "note": "sheath dress → đầm dáng ôm",
+      "n_fired": 84,
+      "examples": [
+        {
+          "en": "blue sheath dress",
+          "before": "đầm vỏ màu xanh",
+          "after": "đầm dáng ôm màu xanh"
+        },
+        {
+          "en": "gray sheath dress",
+          "before": "váy vỏ màu xám",
+          "after": "váy dáng ôm màu xám"
+        },
+        {
+          "en": "pink sheath dress",
+          "before": "đầm vỏ màu hồng",
+          "after": "đầm dáng ôm màu hồng"
+        }
+      ]
+    },
+    {
+      "rule_id": "shell",
+      "en_regex": "\\bshell\\b",
+      "vi_regex": "(?<!\\w)vỏ(?!\\w)",
+      "replacement": "áo kiểu",
+      "note": "silk/lace shell → áo kiểu",
+      "n_fired": 27,
+      "examples": [
+        {
+          "en": "black silk shell",
+          "before": "vỏ lụa đen",
+          "after": "áo kiểu lụa đen"
+        },
+        {
+          "en": "red print lace shell",
+          "before": "vỏ ren in màu đỏ",
+          "after": "áo kiểu ren in màu đỏ"
+        },
+        {
+          "en": "blue milano knit shell",
+          "before": "màu xanh milano đan vỏ",
+          "after": "màu xanh milano đan áo kiểu"
+        }
+      ]
+    },
+    {
+      "rule_id": "flare",
+      "en_regex": "\\bflare\\b",
+      "vi_regex": "(?:pháo\\s+sáng|bùng\\s+phát)",
+      "replacement": "dáng xòe",
+      "note": "fit & flare / flare pants",
+      "n_fired": 29,
+      "examples": [
+        {
+          "en": "blue flare gown",
+          "before": "áo choàng pháo sáng màu xanh",
+          "after": "đầm dạ hội dáng xòe màu xanh"
+        },
+        {
+          "en": "blue fit flare dress",
+          "before": "màu xanh phù hợp với đầm pháo sáng",
+          "after": "màu xanh phù hợp với đầm dáng xòe"
+        },
+        {
+          "en": "pink fit flare dress",
+          "before": "màu hồng phù hợp với đầm pháo sáng",
+          "after": "màu hồng phù hợp với đầm dáng xòe"
+        }
+      ]
+    },
+    {
+      "rule_id": "skater",
+      "en_regex": "\\bskater\\b",
+      "vi_regex": "trượt\\s+băng",
+      "replacement": "skater dáng xòe",
+      "note": "giữ thuật ngữ skater",
+      "n_fired": 26,
+      "examples": [
+        {
+          "en": "black ponte skater skirt",
+          "before": "váy trượt băng Ponte đen",
+          "after": "váy skater dáng xòe Ponte đen"
+        },
+        {
+          "en": "black print skater dress",
+          "before": "váy trượt băng màu đen",
+          "after": "váy skater dáng xòe màu đen"
+        },
+        {
+          "en": "blue lace-up skater dress",
+          "before": "váy trượt băng ren màu xanh",
+          "after": "váy skater dáng xòe ren màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "cargo",
+      "en_regex": "\\bcargo\\b",
+      "vi_regex": "hàng\\s+hóa",
+      "replacement": "túi hộp",
+      "note": "cargo pants → quần túi hộp",
+      "n_fired": 32,
+      "examples": [
+        {
+          "en": "brown wide leg cargo",
+          "before": "nâu rộng chân hàng hóa",
+          "after": "nâu rộng chân túi hộp"
+        },
+        {
+          "en": "beige canyon cargo pant",
+          "before": "quần hàng hóa hẻm núi màu be",
+          "after": "quần túi hộp hẻm núi màu be"
+        },
+        {
+          "en": "green cargo gaucho crop",
+          "before": "cây trồng gaucho hàng hóa xanh",
+          "after": "dáng lửng gaucho túi hộp xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "distressed",
+      "en_regex": "\\bdistressed\\b",
+      "vi_regex": "(?:đau\\s+khổ|phiền\\s+muộn|căng\\s+thẳng)",
+      "replacement": "mài rách",
+      "note": "distressed denim",
+      "n_fired": 17,
+      "examples": [
+        {
+          "en": "blue distressed denim jacket",
+          "before": "áo khoác denim đau khổ màu xanh",
+          "after": "áo khoác denim mài rách màu xanh"
+        },
+        {
+          "en": "black distressed biker jacket",
+          "before": "đen đau khổ biker áo khoác",
+          "after": "đen mài rách biker áo khoác"
+        },
+        {
+          "en": "blue distressed corduroy pants",
+          "before": "quần nhung đau khổ màu xanh",
+          "after": "quần nhung mài rách màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "skinny",
+      "en_regex": "\\bskinny\\b",
+      "vi_regex": "(?<!\\w)gầy(?!\\w)",
+      "replacement": "skinny ôm",
+      "note": "giữ thuật ngữ skinny",
+      "n_fired": 137,
+      "examples": [
+        {
+          "en": "white blue skinny leg",
+          "before": "trắng xanh gầy chân",
+          "after": "trắng xanh skinny ôm chân"
+        },
+        {
+          "en": "blue park skinny pants",
+          "before": "công viên xanh quần gầy",
+          "after": "công viên xanh quần skinny ôm"
+        },
+        {
+          "en": "black skinny ankle pant",
+          "before": "đen gầy mắt cá chân quần",
+          "after": "đen skinny ôm mắt cá chân quần"
+        }
+      ]
+    },
+    {
+      "rule_id": "slim",
+      "en_regex": "\\bslim\\b",
+      "vi_regex": "(?<!\\w)mỏng(?!\\w)",
+      "replacement": "dáng ôm",
+      "note": "slim leg / slim fit",
+      "n_fired": 116,
+      "examples": [
+        {
+          "en": "brown slim leg pant",
+          "before": "nâu mỏng chân quần",
+          "after": "nâu dáng ôm chân quần"
+        },
+        {
+          "en": "black slim boy shirt",
+          "before": "áo sơ mi nam mỏng màu đen",
+          "after": "áo sơ mi nam dáng ôm màu đen"
+        },
+        {
+          "en": "gray slim knit pants",
+          "before": "quần dệt kim mỏng màu xám",
+          "after": "quần dệt kim dáng ôm màu xám"
+        }
+      ]
+    },
+    {
+      "rule_id": "cropped",
+      "en_regex": "\\bcropped\\b",
+      "vi_regex": "(?<!\\w)cắt(?!\\w)",
+      "replacement": "dáng lửng",
+      "note": "cropped top / cropped trousers",
+      "n_fired": 254,
+      "examples": [
+        {
+          "en": "black cropped top",
+          "before": "đen cắt đầu",
+          "after": "đen dáng lửng áo kiểu"
+        },
+        {
+          "en": "white cropped top",
+          "before": "trắng cắt đầu",
+          "after": "trắng dáng lửng áo kiểu"
+        },
+        {
+          "en": "white cropped shirt",
+          "before": "trắng cắt áo sơ mi",
+          "after": "trắng dáng lửng áo sơ mi"
+        }
+      ]
+    },
+    {
+      "rule_id": "crop_non_top",
+      "en_regex": "\\bcrop\\b(?!\\s+top\\b)",
+      "vi_regex": "(?:cây\\s+trồng|(?<!\\w)cây(?!\\w))",
+      "replacement": "dáng lửng",
+      "note": "crop pant / crop jacket",
+      "n_fired": 37,
+      "examples": [
+        {
+          "en": "black ali crop pant",
+          "before": "đen ali cây trồng quần",
+          "after": "đen ali dáng lửng quần"
+        },
+        {
+          "en": "green cuffed crop pant",
+          "before": "màu xanh lá cây còng crop pant",
+          "after": "màu xanh lá dáng lửng còng crop pant"
+        },
+        {
+          "en": "blue refined crepe crop",
+          "before": "cây crepe tinh chế màu xanh",
+          "after": "dáng lửng crepe tinh chế màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "slip",
+      "en_regex": "\\bslip\\b",
+      "vi_regex": "(?<!\\w)trượt(?!\\w)",
+      "replacement": "hai dây",
+      "note": "slip dress / slip cami",
+      "n_fired": 23,
+      "examples": [
+        {
+          "en": "pink slip cami",
+          "before": "màu hồng trượt cami",
+          "after": "màu hồng hai dây cami"
+        },
+        {
+          "en": "pink silk bias slip",
+          "before": "trượt thiên vị lụa màu hồng",
+          "after": "hai dây thiên vị lụa màu hồng"
+        },
+        {
+          "en": "black over full slip",
+          "before": "đen hơn đầy đủ trượt",
+          "after": "đen hơn đầy đủ hai dây"
+        }
+      ]
+    },
+    {
+      "rule_id": "wrap",
+      "en_regex": "\\bwrap\\b",
+      "vi_regex": "(?<!\\w)bọc(?!\\w)",
+      "replacement": "quấn eo",
+      "note": "wrap dress / wrap top",
+      "n_fired": 34,
+      "examples": [
+        {
+          "en": "gray wrap t-shirt",
+          "before": "áo thun bọc màu xám",
+          "after": "áo thun quấn eo màu xám"
+        },
+        {
+          "en": "black denim wrap dress",
+          "before": "Đầm bọc denim màu đen",
+          "after": "Đầm quấn eo denim màu đen"
+        },
+        {
+          "en": "gray wrap leather jacket",
+          "before": "áo khoác da bọc màu xám",
+          "after": "áo khoác da quấn eo màu xám"
+        }
+      ]
+    },
+    {
+      "rule_id": "track",
+      "en_regex": "\\btrack\\b",
+      "vi_regex": "theo\\s+dõi",
+      "replacement": "thể thao",
+      "note": "track pants",
+      "n_fired": 21,
+      "examples": [
+        {
+          "en": "black w track pants",
+          "before": "đen w theo dõi quần",
+          "after": "đen w thể thao quần"
+        },
+        {
+          "en": "black track slit skirt",
+          "before": "đen theo dõi khe váy",
+          "after": "đen thể thao khe váy"
+        },
+        {
+          "en": "blue pixel track pants",
+          "before": "quần theo dõi pixel màu xanh",
+          "after": "quần thể thao pixel màu xanh"
+        }
+      ]
+    },
+    {
+      "rule_id": "shift",
+      "en_regex": "\\bshift\\b",
+      "vi_regex": "thay\\s+đổi",
+      "replacement": "dáng suông",
+      "note": "shift dress",
+      "n_fired": 61,
+      "examples": [
+        {
+          "en": "red shift dress",
+          "before": "đầm đỏ thay đổi",
+          "after": "đầm đỏ dáng suông"
+        },
+        {
+          "en": "blue shift dress",
+          "before": "đầm thay đổi màu xanh",
+          "after": "đầm dáng suông màu xanh"
+        },
+        {
+          "en": "green shift dress",
+          "before": "đầm thay đổi màu xanh lá cây",
+          "after": "đầm dáng suông màu xanh lá cây"
+        }
+      ]
+    },
+    {
+      "rule_id": "trench",
+      "en_regex": "\\btrench\\b",
+      "vi_regex": "(?:chiến\\s+hào|(?<!\\w)rãnh(?!\\w))",
+      "replacement": "măng tô",
+      "note": "trench coat / jacket",
+      "n_fired": 3,
+      "examples": [
+        {
+          "en": "blue chambray trench jacket",
+          "before": "màu xanh chambray rãnh áo khoác",
+          "after": "màu xanh chambray măng tô áo khoác"
+        },
+        {
+          "en": "white bianca eyelet trench vest",
+          "before": "trắng bianca dây giày rãnh vest",
+          "after": "trắng bianca dây giày măng tô vest"
+        },
+        {
+          "en": "multicolor belted jacquard trench dress",
+          "before": "nhiều màu belted jacquard rãnh đầm",
+          "after": "nhiều màu belted jacquard măng tô đầm"
+        }
+      ]
+    },
+    {
+      "rule_id": "dress_an_mac",
+      "en_regex": "\\bdress\\b",
+      "vi_regex": "ăn\\s+mặc",
+      "replacement": "đầm",
+      "note": "lỗi dịch 'dress' → 'ăn mặc'",
+      "n_fired": 29,
+      "examples": [
+        {
+          "en": "white it now dress",
+          "before": "trắng nó bây giờ ăn mặc",
+          "after": "trắng nó bây giờ đầm"
+        },
+        {
+          "en": "blue to dream dress",
+          "before": "màu xanh để giấc mơ ăn mặc",
+          "after": "màu xanh để giấc mơ đầm"
+        },
+        {
+          "en": "multicolor me dress",
+          "before": "nhiều màu tôi ăn mặc",
+          "after": "nhiều màu tôi đầm"
+        }
+      ]
+    },
+    {
+      "rule_id": "navy",
+      "en_regex": "\\bnavy\\b",
+      "vi_regex": "(?:màu\\s+xanh\\s+hải\\s+quân|xanh\\s+hải\\s+quân|hải\\s+quân)",
+      "replacement": "xanh navy",
+      "note": "màu xanh navy",
+      "n_fired": 36,
+      "examples": [
+        {
+          "en": "blue navy dress red",
+          "before": "màu xanh hải quân đầm đỏ",
+          "after": "xanh navy đầm đỏ"
+        },
+        {
+          "en": "blue girls navy pant",
+          "before": "cô gái màu xanh hải quân quần",
+          "after": "cô gái xanh navy quần"
+        },
+        {
+          "en": "blue navy down parka",
+          "before": "màu xanh hải quân xuống parka",
+          "after": "xanh navy xuống parka"
+        }
+      ]
+    }
+  ]
+}

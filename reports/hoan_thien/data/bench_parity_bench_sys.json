@@ -1,0 +1,63 @@
+{
+  "B2": {
+    "encoder": {
+      "code": "B2",
+      "label": "SigLIP (vit-2) fine-tune",
+      "model_name": "google/siglip-so400m-patch14-224",
+      "checkpoint": "data/checkpoints_siglip-vit-2/best_model.pt",
+      "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+      "config": "config.yaml.bak_vit2",
+      "max_text_length": 128,
+      "text_lowercase": false,
+      "image_size": {
+        "height": 224,
+        "width": 224
+      },
+      "precision": "fp16"
+    },
+    "vs_stored_index": {
+      "index": "index/_backup_vit2/crawl_v2_test_gallery",
+      "n": 200,
+      "min_cos": 0.999985,
+      "mean_cos": 1.0,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0,
+      "pass": true
+    },
+    "bench_batch16_vs_batch1": {
+      "source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt",
+      "n": 200,
+      "min_cos": 0.999725,
+      "mean_cos": 0.999984,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0
+    },
+    "seconds": 59.7
+  },
+  "B3": {
+    "encoder": {
+      "code": "B3",
+      "label": "SigLIP gốc (zero-shot)",
+      "model_name": "google/siglip-so400m-patch14-224",
+      "checkpoint": null,
+      "checkpoint_hash": null,
+      "config": null,
+      "max_text_length": 16,
+      "text_lowercase": false,
+      "image_size": {
+        "height": 224,
+        "width": 224
+      },
+      "precision": "fp16"
+    },
+    "bench_batch16_vs_batch1": {
+      "source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt",
+      "n": 200,
+      "min_cos": 0.999822,
+      "mean_cos": 0.999993,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0
+    },
+    "seconds": 24.0
+  }
+}

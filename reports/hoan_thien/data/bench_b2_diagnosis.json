@@ -1,0 +1,194 @@
+{
+  "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+  "transformers": "4.46.3",
+  "measured_at": "2026-12-05T01:45:20",
+  "cached_arrays": {
+    "f200k_t2i_en.npy": {
+      "shape": [
+        9853,
+        1152
+      ],
+      "dtype": "float32",
+      "has_nan_or_inf": false,
+      "norm_min": 0.999507,
+      "norm_max": 1.000505,
+      "text_text_cos_mean": 0.6524,
+      "text_text_cos_std": 0.0999,
+      "text_img_cos_mean": 0.1978,
+      "text_img_cos_max": 0.6584,
+      "text_img_cos_min": -0.3041
+    },
+    "f200k_t2i_vi.npy": {
+      "shape": [
+        9853,
+        1152
+      ],
+      "dtype": "float32",
+      "has_nan_or_inf": false,
+      "norm_min": 0.999499,
+      "norm_max": 1.000513,
+      "text_text_cos_mean": 0.3798,
+      "text_text_cos_std": 0.1917,
+      "text_img_cos_mean": 0.1858,
+      "text_img_cos_max": 0.833,
+      "text_img_cos_min": -0.3492
+    }
+  },
+  "tokenizer_check": {
+    "auto_tokenizer_class": "SiglipTokenizer",
+    "proc_tokenizer_class": "SiglipTokenizer",
+    "pad_token_id": 1,
+    "eos_token_id": 1,
+    "auto_eq_proc_tokenizer": true,
+    "auto_eq_proc_call": true,
+    "sample_ids_first12": {
+      "black knit midi dress": [
+        988,
+        11408,
+        1951,
+        302,
+        2791,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "red lace top": [
+        1226,
+        9479,
+        549,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "áo thun nam màu đen": [
+        262,
+        3845,
+        298,
+        262,
+        278,
+        10244,
+        262,
+        9451,
+        262,
+        317,
+        198,
+        163
+      ],
+      "váy đầm nữ màu đỏ": [
+        262,
+        484,
+        3845,
+        322,
+        262,
+        199,
+        148,
+        228,
+        189,
+        170,
+        317,
+        262
+      ]
+    },
+    "sample_ids_last4": {
+      "black knit midi dress": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "red lace top": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "áo thun nam màu đen": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "váy đầm nữ màu đỏ": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  },
+  "encoder_info": {
+    "code": "B2",
+    "label": "SigLIP (vit-2) fine-tune",
+    "model_name": "google/siglip-so400m-patch14-224",
+    "checkpoint": "data/checkpoints_siglip-vit-2/best_model.pt",
+    "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+    "config": "config.yaml.bak_vit2",
+    "max_text_length": 128,
+    "text_lowercase": false,
+    "image_size": {
+      "height": 224,
+      "width": 224
+    },
+    "loader": "low_mem (mmap, fp16 trên GPU, chép từng tensor)",
+    "precision": "fp16"
+  },
+  "pos_embedding_shape": [
+    128,
+    1152
+  ],
+  "pos_ids_shape": [
+    1,
+    128
+  ],
+  "crawl_v2_test_crosscheck": {
+    "gallery_manifest_ckpt_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+    "n_gallery": 6926,
+    "n_queries": 250,
+    "b2_p4_path": {
+      "r1": 0.24,
+      "r5": 0.436,
+      "r10": 0.556,
+      "ap10": 0.1727
+    },
+    "b2_p4_path_by_kind": {
+      "template": {
+        "r1": 0.2333,
+        "r5": 0.4333,
+        "r10": 0.5467,
+        "ap10": 0.162,
+        "n": 150
+      },
+      "title": {
+        "r1": 0.25,
+        "r5": 0.44,
+        "r10": 0.57,
+        "ap10": 0.1888,
+        "n": 100
+      }
+    },
+    "reference_vit2_app_model_only": {
+      "r1": 0.24,
+      "r5": 0.436,
+      "r10": 0.556,
+      "ap10": 0.1725,
+      "n": 250
+    },
+    "batch1_vs_batch64_cos_min": 0.99927,
+    "batch1_vs_batch64_cos_mean": 1.000027
+  },
+  "lowmem_vs_old_text_cos": {
+    "min": 0.999591,
+    "mean": 1.000066,
+    "max_abs_diff": 0.0
+  }
+}

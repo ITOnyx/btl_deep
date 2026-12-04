@@ -1,0 +1,536 @@
+{
+  "code": "B1",
+  "dataset": "fashioniq",
+  "gallery": "index/bench_fashioniq_B1/shirt",
+  "n_gallery": 6182,
+  "n_queries_per_run": 200,
+  "warmup_queries": 20,
+  "idle_temp_c": 58.0,
+  "idle_wait_s": 201.0,
+  "idle_rule": "nhiệt độ ổn định (dao động <= 1 °C trong 60 mẫu 1 giây), GPU không tải",
+  "cold_rule": "trước mỗi lượt chờ GPU <= nhiệt độ nghỉ + 5 °C (tối đa 120 s)",
+  "power": {
+    "scheme": "Power Scheme GUID: 39ddbec8-c9a6-4e54-ad44-e9cab7fd33de  (Acer)",
+    "ac_overlay": "961cc777-2547-4f9d-8174-7d86181b8a7a",
+    "battery_status": "2",
+    "on_ac": true
+  },
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "runs": {
+    "t2i": [
+      {
+        "run": 0,
+        "order": [
+          "cir_catalog",
+          "i2i_upload",
+          "cir_upload",
+          "t2i"
+        ],
+        "waited_cold_s": 3.0,
+        "temp_start": 81.7,
+        "p50": 17.3,
+        "p95": 27.0,
+        "p99": 30.2,
+        "n_samples": 4,
+        "temp_mean": 82.2,
+        "temp_max": 83.0,
+        "sm_clock_mean": 1629.0,
+        "sm_clock_min": 1590.0,
+        "power_mean_w": 34.3
+      },
+      {
+        "run": 1,
+        "order": [
+          "cir_upload",
+          "t2i",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 66.0,
+        "temp_start": 78.7,
+        "p50": 17.1,
+        "p95": 26.6,
+        "p99": 44.9,
+        "n_samples": 4,
+        "temp_mean": 79.2,
+        "temp_max": 80.0,
+        "sm_clock_mean": 1674.0,
+        "sm_clock_min": 1560.0,
+        "power_mean_w": 33.6
+      },
+      {
+        "run": 2,
+        "order": [
+          "t2i",
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 81.0,
+        "temp_start": 65.7,
+        "p50": 17.9,
+        "p95": 28.4,
+        "p99": 39.5,
+        "n_samples": 4,
+        "temp_mean": 72.8,
+        "temp_max": 74.0,
+        "sm_clock_mean": 1695.0,
+        "sm_clock_min": 1657.0,
+        "power_mean_w": 28.8
+      },
+      {
+        "run": 3,
+        "order": [
+          "t2i",
+          "cir_catalog",
+          "cir_upload",
+          "i2i_upload"
+        ],
+        "waited_cold_s": 105.0,
+        "temp_start": 65.3,
+        "p50": 16.0,
+        "p95": 26.9,
+        "p99": 37.8,
+        "n_samples": 4,
+        "temp_mean": 72.5,
+        "temp_max": 75.0,
+        "sm_clock_mean": 1708.0,
+        "sm_clock_min": 1657.0,
+        "power_mean_w": 29.0
+      },
+      {
+        "run": 4,
+        "order": [
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog",
+          "t2i"
+        ],
+        "waited_cold_s": 99.0,
+        "temp_start": 82.3,
+        "p50": 17.3,
+        "p95": 30.7,
+        "p99": 40.1,
+        "n_samples": 4,
+        "temp_mean": 83.0,
+        "temp_max": 84.0,
+        "sm_clock_mean": 1661.0,
+        "sm_clock_min": 1575.0,
+        "power_mean_w": 33.8
+      }
+    ],
+    "i2i_upload": [
+      {
+        "run": 0,
+        "order": [
+          "cir_catalog",
+          "i2i_upload",
+          "cir_upload",
+          "t2i"
+        ],
+        "waited_cold_s": 3.0,
+        "temp_start": 73.3,
+        "p50": 56.3,
+        "p95": 74.5,
+        "p99": 87.6,
+        "n_samples": 11,
+        "temp_mean": 75.5,
+        "temp_max": 77.0,
+        "sm_clock_mean": 1670.0,
+        "sm_clock_min": 1560.0,
+        "power_mean_w": 30.5
+      },
+      {
+        "run": 1,
+        "order": [
+          "cir_upload",
+          "t2i",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 66.0,
+        "temp_start": 80.0,
+        "p50": 44.3,
+        "p95": 50.7,
+        "p99": 60.4,
+        "n_samples": 9,
+        "temp_mean": 81.2,
+        "temp_max": 82.0,
+        "sm_clock_mean": 1556.0,
+        "sm_clock_min": 1507.0,
+        "power_mean_w": 34.1
+      },
+      {
+        "run": 2,
+        "order": [
+          "t2i",
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 81.0,
+        "temp_start": 80.3,
+        "p50": 44.3,
+        "p95": 57.3,
+        "p99": 67.1,
+        "n_samples": 9,
+        "temp_mean": 81.3,
+        "temp_max": 82.0,
+        "sm_clock_mean": 1566.0,
+        "sm_clock_min": 1500.0,
+        "power_mean_w": 34.0
+      },
+      {
+        "run": 3,
+        "order": [
+          "t2i",
+          "cir_catalog",
+          "cir_upload",
+          "i2i_upload"
+        ],
+        "waited_cold_s": 105.0,
+        "temp_start": 81.3,
+        "p50": 43.6,
+        "p95": 51.6,
+        "p99": 56.1,
+        "n_samples": 9,
+        "temp_mean": 82.8,
+        "temp_max": 84.0,
+        "sm_clock_mean": 1533.0,
+        "sm_clock_min": 1492.0,
+        "power_mean_w": 34.1
+      },
+      {
+        "run": 4,
+        "order": [
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog",
+          "t2i"
+        ],
+        "waited_cold_s": 99.0,
+        "temp_start": 78.3,
+        "p50": 43.6,
+        "p95": 52.8,
+        "p99": 69.2,
+        "n_samples": 9,
+        "temp_mean": 80.1,
+        "temp_max": 81.0,
+        "sm_clock_mean": 1603.0,
+        "sm_clock_min": 1515.0,
+        "power_mean_w": 33.9
+      }
+    ],
+    "cir_catalog": [
+      {
+        "run": 0,
+        "order": [
+          "cir_catalog",
+          "i2i_upload",
+          "cir_upload",
+          "t2i"
+        ],
+        "waited_cold_s": 3.0,
+        "temp_start": 65.0,
+        "p50": 18.0,
+        "p95": 37.3,
+        "p99": 53.6,
+        "n_samples": 4,
+        "temp_mean": 72.0,
+        "temp_max": 74.0,
+        "sm_clock_mean": 1730.0,
+        "sm_clock_min": 1702.0,
+        "power_mean_w": 28.6
+      },
+      {
+        "run": 1,
+        "order": [
+          "cir_upload",
+          "t2i",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 66.0,
+        "temp_start": 82.7,
+        "p50": 16.4,
+        "p95": 24.3,
+        "p99": 28.3,
+        "n_samples": 4,
+        "temp_mean": 83.5,
+        "temp_max": 84.0,
+        "sm_clock_mean": 1622.0,
+        "sm_clock_min": 1590.0,
+        "power_mean_w": 34.6
+      },
+      {
+        "run": 2,
+        "order": [
+          "t2i",
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 81.0,
+        "temp_start": 82.3,
+        "p50": 17.8,
+        "p95": 27.1,
+        "p99": 29.3,
+        "n_samples": 4,
+        "temp_mean": 83.0,
+        "temp_max": 84.0,
+        "sm_clock_mean": 1717.0,
+        "sm_clock_min": 1672.0,
+        "power_mean_w": 34.3
+      },
+      {
+        "run": 3,
+        "order": [
+          "t2i",
+          "cir_catalog",
+          "cir_upload",
+          "i2i_upload"
+        ],
+        "waited_cold_s": 105.0,
+        "temp_start": 74.3,
+        "p50": 17.3,
+        "p95": 26.2,
+        "p99": 32.2,
+        "n_samples": 3,
+        "temp_mean": 75.7,
+        "temp_max": 76.0,
+        "sm_clock_mean": 1712.0,
+        "sm_clock_min": 1672.0,
+        "power_mean_w": 33.8
+      },
+      {
+        "run": 4,
+        "order": [
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog",
+          "t2i"
+        ],
+        "waited_cold_s": 99.0,
+        "temp_start": 81.3,
+        "p50": 19.7,
+        "p95": 40.9,
+        "p99": 53.7,
+        "n_samples": 4,
+        "temp_mean": 81.8,
+        "temp_max": 82.0,
+        "sm_clock_mean": 1691.0,
+        "sm_clock_min": 1612.0,
+        "power_mean_w": 32.2
+      }
+    ],
+    "cir_upload": [
+      {
+        "run": 0,
+        "order": [
+          "cir_catalog",
+          "i2i_upload",
+          "cir_upload",
+          "t2i"
+        ],
+        "waited_cold_s": 3.0,
+        "temp_start": 77.7,
+        "p50": 63.1,
+        "p95": 75.1,
+        "p99": 103.2,
+        "n_samples": 13,
+        "temp_mean": 79.8,
+        "temp_max": 82.0,
+        "sm_clock_mean": 1625.0,
+        "sm_clock_min": 1522.0,
+        "power_mean_w": 33.6
+      },
+      {
+        "run": 1,
+        "order": [
+          "cir_upload",
+          "t2i",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 66.0,
+        "temp_start": 65.3,
+        "p50": 64.9,
+        "p95": 93.9,
+        "p99": 110.1,
+        "n_samples": 13,
+        "temp_mean": 75.2,
+        "temp_max": 78.0,
+        "sm_clock_mean": 1666.0,
+        "sm_clock_min": 1567.0,
+        "power_mean_w": 31.3
+      },
+      {
+        "run": 2,
+        "order": [
+          "t2i",
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog"
+        ],
+        "waited_cold_s": 81.0,
+        "temp_start": 74.0,
+        "p50": 62.2,
+        "p95": 73.4,
+        "p99": 80.3,
+        "n_samples": 12,
+        "temp_mean": 77.5,
+        "temp_max": 80.0,
+        "sm_clock_mean": 1586.0,
+        "sm_clock_min": 1522.0,
+        "power_mean_w": 34.0
+      },
+      {
+        "run": 3,
+        "order": [
+          "t2i",
+          "cir_catalog",
+          "cir_upload",
+          "i2i_upload"
+        ],
+        "waited_cold_s": 105.0,
+        "temp_start": 76.7,
+        "p50": 61.4,
+        "p95": 85.0,
+        "p99": 89.9,
+        "n_samples": 13,
+        "temp_mean": 79.2,
+        "temp_max": 81.0,
+        "sm_clock_mean": 1569.0,
+        "sm_clock_min": 1522.0,
+        "power_mean_w": 34.0
+      },
+      {
+        "run": 4,
+        "order": [
+          "cir_upload",
+          "i2i_upload",
+          "cir_catalog",
+          "t2i"
+        ],
+        "waited_cold_s": 99.0,
+        "temp_start": 65.7,
+        "p50": 63.6,
+        "p95": 97.2,
+        "p99": 117.1,
+        "n_samples": 14,
+        "temp_mean": 74.6,
+        "temp_max": 79.0,
+        "sm_clock_mean": 1537.0,
+        "sm_clock_min": 210.0,
+        "power_mean_w": 29.9
+      }
+    ]
+  },
+  "sessions": [
+    {
+      "from_run": 0,
+      "idle_temp_c": 58.0,
+      "power": {
+        "scheme": "Power Scheme GUID: 39ddbec8-c9a6-4e54-ad44-e9cab7fd33de  (Acer)",
+        "ac_overlay": "961cc777-2547-4f9d-8174-7d86181b8a7a",
+        "battery_status": "2",
+        "on_ac": true
+      },
+      "started": "2026-12-04T21:53:29"
+    }
+  ],
+  "complete": true,
+  "summary": {
+    "t2i": {
+      "p50": {
+        "mean": 17.1,
+        "min": 16.0,
+        "max": 17.9
+      },
+      "p95": {
+        "mean": 27.9,
+        "min": 26.6,
+        "max": 30.7
+      },
+      "p99": {
+        "mean": 38.5,
+        "min": 30.2,
+        "max": 44.9
+      },
+      "temp_mean": 77.9,
+      "temp_max": 84.0,
+      "sm_clock_mean": 1673.0,
+      "power_mean_w": 31.9,
+      "pass_p95_lt_200": true
+    },
+    "i2i_upload": {
+      "p50": {
+        "mean": 46.4,
+        "min": 43.6,
+        "max": 56.3
+      },
+      "p95": {
+        "mean": 57.4,
+        "min": 50.7,
+        "max": 74.5
+      },
+      "p99": {
+        "mean": 68.1,
+        "min": 56.1,
+        "max": 87.6
+      },
+      "temp_mean": 80.2,
+      "temp_max": 84.0,
+      "sm_clock_mean": 1586.0,
+      "power_mean_w": 33.3,
+      "pass_p95_lt_200": true
+    },
+    "cir_catalog": {
+      "p50": {
+        "mean": 17.8,
+        "min": 16.4,
+        "max": 19.7
+      },
+      "p95": {
+        "mean": 31.2,
+        "min": 24.3,
+        "max": 40.9
+      },
+      "p99": {
+        "mean": 39.4,
+        "min": 28.3,
+        "max": 53.7
+      },
+      "temp_mean": 79.2,
+      "temp_max": 84.0,
+      "sm_clock_mean": 1694.0,
+      "power_mean_w": 32.7,
+      "pass_p95_lt_200": true
+    },
+    "cir_upload": {
+      "p50": {
+        "mean": 63.0,
+        "min": 61.4,
+        "max": 64.9
+      },
+      "p95": {
+        "mean": 84.9,
+        "min": 73.4,
+        "max": 97.2
+      },
+      "p99": {
+        "mean": 100.1,
+        "min": 80.3,
+        "max": 117.1
+      },
+      "temp_mean": 77.3,
+      "temp_max": 82.0,
+      "sm_clock_mean": 1597.0,
+      "power_mean_w": 32.6,
+      "pass_p95_lt_200": true
+    }
+  },
+  "commit": "4ae697ecc27ad3aeac2b39adbc6643bb9376744e",
+  "seed": 42,
+  "run_at": "2026-12-04T22:01:56"
+}

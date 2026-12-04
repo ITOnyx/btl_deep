@@ -1,0 +1,63 @@
+{
+  "B0": {
+    "encoder": {
+      "code": "B0",
+      "label": "SigLIP2 gốc (zero-shot)",
+      "model_name": "google/siglip2-so400m-patch16-256",
+      "checkpoint": null,
+      "checkpoint_hash": null,
+      "config": null,
+      "max_text_length": 64,
+      "text_lowercase": true,
+      "image_size": {
+        "height": 256,
+        "width": 256
+      },
+      "precision": "fp16"
+    },
+    "bench_batch16_vs_batch1": {
+      "source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt",
+      "n": 200,
+      "min_cos": 0.999787,
+      "mean_cos": 0.999994,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0
+    },
+    "seconds": 43.0
+  },
+  "B1": {
+    "encoder": {
+      "code": "B1",
+      "label": "SigLIP2 fine-tune",
+      "model_name": "google/siglip2-so400m-patch16-256",
+      "checkpoint": "data/checkpoints_siglip2/best_model.pt",
+      "checkpoint_hash": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+      "config": "config.yaml",
+      "max_text_length": 64,
+      "text_lowercase": true,
+      "image_size": {
+        "height": 256,
+        "width": 256
+      },
+      "precision": "fp16"
+    },
+    "vs_stored_index": {
+      "index": "index/crawl_v2_test_gallery",
+      "n": 200,
+      "min_cos": 0.999951,
+      "mean_cos": 0.999999,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0,
+      "pass": true
+    },
+    "bench_batch16_vs_batch1": {
+      "source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt",
+      "n": 200,
+      "min_cos": 0.999603,
+      "mean_cos": 0.999978,
+      "n_below_0_999": 0,
+      "n_below_0_99": 0
+    },
+    "seconds": 80.3
+  }
+}

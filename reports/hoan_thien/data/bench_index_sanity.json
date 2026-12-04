@@ -1,0 +1,218 @@
+{
+  "index/bench_fashion200k_B0": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashion200k_B1": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashion200k_B2": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashion200k_B3": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B0/dress": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00ALSQQKY",
+        "rank1": "B00BDGE5DI",
+        "cos_rank1_vs_query": 0.999967,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B004HX2DYW",
+        "rank1": "B004HX0CP4",
+        "cos_rank1_vs_query": 0.999535,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B0/shirt": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00CKZ5RH4",
+        "rank1": "B00CKZ5XIW",
+        "cos_rank1_vs_query": 1.001059,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B006U228V6",
+        "rank1": "B006U228L6",
+        "cos_rank1_vs_query": 1.000019,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B0/toptee": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B1/dress": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00ALSQQKY",
+        "rank1": "B00CIQD2MW",
+        "cos_rank1_vs_query": 0.9997,
+        "query_in_tied_top": false
+      },
+      {
+        "query": "B004HX2DYW",
+        "rank1": "B004HX0CP4",
+        "cos_rank1_vs_query": 1.000385,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 1,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B1/shirt": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00CKZ5RH4",
+        "rank1": "B00CKZ5XIW",
+        "cos_rank1_vs_query": 0.999306,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B006U228V6",
+        "rank1": "B006U228L6",
+        "cos_rank1_vs_query": 1.000467,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B1/toptee": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B2/dress": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00ALSQQKY",
+        "rank1": "B00ANOMAUG",
+        "cos_rank1_vs_query": 1.000203,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B004HX2DYW",
+        "rank1": "B004HX0CP4",
+        "cos_rank1_vs_query": 0.999438,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B2/shirt": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00CKZ5RH4",
+        "rank1": "B00CKZ5XIW",
+        "cos_rank1_vs_query": 1.000061,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B006U228V6",
+        "rank1": "B006U228L6",
+        "cos_rank1_vs_query": 1.00046,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B2/toptee": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B3/dress": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00ALSQQKY",
+        "rank1": "B00CIQD2MW",
+        "cos_rank1_vs_query": 1.00065,
+        "query_in_tied_top": false
+      },
+      {
+        "query": "B004HX2DYW",
+        "rank1": "B004HX0CP4",
+        "cos_rank1_vs_query": 0.999612,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 1,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B3/shirt": {
+    "self_rank1": "98/100",
+    "not_rank1": [
+      {
+        "query": "B00CKZ5RH4",
+        "rank1": "B00CKZ5XIW",
+        "cos_rank1_vs_query": 0.999856,
+        "query_in_tied_top": true
+      },
+      {
+        "query": "B006U228V6",
+        "rank1": "B006U228L6",
+        "cos_rank1_vs_query": 0.999617,
+        "query_in_tied_top": true
+      }
+    ],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  },
+  "index/bench_fashioniq_B3/toptee": {
+    "self_rank1": "100/100",
+    "not_rank1": [],
+    "all_explained_by_identical_images": true,
+    "n_hnsw_missed_self": 0,
+    "pass_after_tie_rule": true
+  }
+}

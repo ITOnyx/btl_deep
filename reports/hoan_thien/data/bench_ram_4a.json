@@ -1,0 +1,210 @@
+{
+  "encode__B1": {
+    "step": "encode",
+    "code": "B1",
+    "loaded_model": true,
+    "encoded_keys": [
+      "f200k_t2i_en",
+      "f200k_t2i_vi",
+      "fiq_dress_en",
+      "fiq_dress_combiner_en",
+      "fiq_dress_vi",
+      "fiq_dress_combiner_vi",
+      "fiq_shirt_en",
+      "fiq_shirt_combiner_en",
+      "fiq_shirt_vi",
+      "fiq_shirt_combiner_vi",
+      "fiq_toptee_en",
+      "fiq_toptee_combiner_en",
+      "fiq_toptee_vi",
+      "fiq_toptee_combiner_vi"
+    ],
+    "skipped_keys": [],
+    "seconds": 274.3,
+    "vram_peak_allocated_gb": 2.266,
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "ram": {
+      "backend": "win32_K32GetProcessMemoryInfo",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 6.33,
+      "ram_avail_after_gb": 6.18,
+      "n_samples": 534,
+      "peak_sampled_gb": {
+        "working_set": 6.548,
+        "private": 11.44
+      },
+      "end_gb": {
+        "working_set": 1.252,
+        "private": 2.61
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 7.042,
+        "PeakPagefileUsage_private": 11.44
+      }
+    },
+    "measured_at": "2026-12-04T21:07:55"
+  },
+  "encode__B0": {
+    "step": "encode",
+    "code": "B0",
+    "loaded_model": true,
+    "encoded_keys": [
+      "f200k_t2i_en",
+      "f200k_t2i_vi",
+      "fiq_dress_en",
+      "fiq_dress_vi",
+      "fiq_shirt_en",
+      "fiq_shirt_vi",
+      "fiq_toptee_en",
+      "fiq_toptee_vi"
+    ],
+    "skipped_keys": [],
+    "seconds": 292.91,
+    "vram_peak_allocated_gb": 2.266,
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "ram": {
+      "backend": "win32_K32GetProcessMemoryInfo",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 6.96,
+      "ram_avail_after_gb": 6.27,
+      "n_samples": 571,
+      "peak_sampled_gb": {
+        "working_set": 3.389,
+        "private": 7.442
+      },
+      "end_gb": {
+        "working_set": 1.328,
+        "private": 2.71
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 3.402,
+        "PeakPagefileUsage_private": 7.463
+      }
+    },
+    "measured_at": "2026-12-04T21:14:59"
+  },
+  "encode__B2": {
+    "step": "encode",
+    "code": "B2",
+    "loaded_model": true,
+    "encoded_keys": [
+      "f200k_t2i_en",
+      "f200k_t2i_vi",
+      "fiq_dress_en",
+      "fiq_dress_combiner_en",
+      "fiq_dress_vi",
+      "fiq_dress_combiner_vi",
+      "fiq_shirt_en",
+      "fiq_shirt_combiner_en",
+      "fiq_shirt_vi",
+      "fiq_shirt_combiner_vi",
+      "fiq_toptee_en",
+      "fiq_toptee_combiner_en",
+      "fiq_toptee_vi",
+      "fiq_toptee_combiner_vi"
+    ],
+    "skipped_keys": [],
+    "seconds": 580.48,
+    "vram_peak_allocated_gb": 1.887,
+    "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "transformers": "4.46.3",
+    "ram": {
+      "backend": "psutil",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 7.02,
+      "ram_avail_after_gb": 6.47,
+      "n_samples": 1141,
+      "peak_sampled_gb": {
+        "working_set": 4.911,
+        "private": 13.58
+      },
+      "end_gb": {
+        "working_set": 1.13,
+        "private": 2.531
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 5.467,
+        "PeakPagefileUsage_private": 14.765
+      }
+    },
+    "measured_at": "2026-12-04T21:25:40"
+  },
+  "encode__B3": {
+    "step": "encode",
+    "code": "B3",
+    "loaded_model": true,
+    "encoded_keys": [
+      "f200k_t2i_en",
+      "f200k_t2i_vi",
+      "fiq_dress_en",
+      "fiq_dress_vi",
+      "fiq_shirt_en",
+      "fiq_shirt_vi",
+      "fiq_toptee_en",
+      "fiq_toptee_vi"
+    ],
+    "skipped_keys": [],
+    "seconds": 88.97,
+    "vram_peak_allocated_gb": 1.71,
+    "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "transformers": "4.46.3",
+    "ram": {
+      "backend": "psutil",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 7.02,
+      "ram_avail_after_gb": 6.65,
+      "n_samples": 177,
+      "peak_sampled_gb": {
+        "working_set": 5.071,
+        "private": 10.265
+      },
+      "end_gb": {
+        "working_set": 1.042,
+        "private": 2.411
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 5.466,
+        "PeakPagefileUsage_private": 11.446
+      }
+    },
+    "measured_at": "2026-12-04T21:27:49"
+  },
+  "eval__B0_B1_B2_B3": {
+    "step": "eval_from_cache",
+    "codes": [
+      "B0",
+      "B1",
+      "B2",
+      "B3"
+    ],
+    "datasets": [
+      "fashion200k",
+      "fashioniq"
+    ],
+    "loaded_model": false,
+    "seconds": 160.15,
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "ram": {
+      "backend": "win32_K32GetProcessMemoryInfo",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 7.64,
+      "ram_avail_after_gb": 7.56,
+      "n_samples": 310,
+      "peak_sampled_gb": {
+        "working_set": 0.762,
+        "private": 2.47
+      },
+      "end_gb": {
+        "working_set": 0.1,
+        "private": 1.807
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 0.762,
+        "PeakPagefileUsage_private": 2.47
+      }
+    },
+    "measured_at": "2026-12-04T21:30:43"
+  }
+}

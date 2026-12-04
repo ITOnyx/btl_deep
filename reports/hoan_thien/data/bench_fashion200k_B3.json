@@ -1,0 +1,87 @@
+{
+  "complete": true,
+  "index": "index/bench_fashion200k_B3",
+  "n_gallery": 29786,
+  "n_leak": 6,
+  "t2i__en__full": {
+    "r@1": 0.3156,
+    "r@5": 0.5051,
+    "r@10": 0.6005,
+    "r@50": 0.7853,
+    "ap@10": 0.3173,
+    "ap@10_full_rel": 0.3165,
+    "n_queries": 9853
+  },
+  "t2i__vi__full": {
+    "r@1": 0.0183,
+    "r@5": 0.0432,
+    "r@10": 0.0611,
+    "r@50": 0.1393,
+    "ap@10": 0.0181,
+    "ap@10_full_rel": 0.0181,
+    "n_queries": 9853
+  },
+  "i2i__full": {
+    "r@1": 0.7989,
+    "r@5": 0.8969,
+    "r@10": 0.9212,
+    "r@20": 0.94,
+    "r@50": 0.9591,
+    "ap@10": 0.6637,
+    "ap@10_full_rel": 0.659,
+    "n_queries": 26741,
+    "n_products": 7620
+  },
+  "t2i__en__dedup": {
+    "r@1": 0.3155,
+    "r@5": 0.5051,
+    "r@10": 0.6005,
+    "r@50": 0.7853,
+    "ap@10": 0.3172,
+    "ap@10_full_rel": 0.3165,
+    "n_queries": 9853
+  },
+  "t2i__vi__dedup": {
+    "r@1": 0.0183,
+    "r@5": 0.0432,
+    "r@10": 0.0612,
+    "r@50": 0.1393,
+    "ap@10": 0.0182,
+    "ap@10_full_rel": 0.0181,
+    "n_queries": 9853
+  },
+  "i2i__dedup": {
+    "r@1": 0.7989,
+    "r@5": 0.8969,
+    "r@10": 0.9212,
+    "r@20": 0.94,
+    "r@50": 0.9591,
+    "ap@10": 0.6636,
+    "ap@10_full_rel": 0.6589,
+    "n_queries": 26734,
+    "n_products": 7619
+  },
+  "encoder": {
+    "code": "B3",
+    "label": "SigLIP gốc (zero-shot)",
+    "model_name": "google/siglip-so400m-patch14-224",
+    "checkpoint": null,
+    "checkpoint_hash": null,
+    "config": null,
+    "max_text_length": 16,
+    "text_lowercase": false,
+    "image_size": {
+      "height": 224,
+      "width": 224
+    },
+    "loader": "low_mem (mmap, fp16 trên GPU, chép từng tensor)",
+    "precision": "fp16"
+  },
+  "eval_mode": "decoupled_from_cache (không nạp mô hình)",
+  "query_cache_dir": "index/bench_query_cache/B3",
+  "commit": "4ae697ecc27ad3aeac2b39adbc6643bb9376744e",
+  "seed": 42,
+  "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+  "run_at": "2026-12-04T21:30:27",
+  "seconds_last_run": 29.8
+}

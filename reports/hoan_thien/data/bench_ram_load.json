@@ -1,0 +1,126 @@
+{
+  "B1__new": {
+    "code": "B1",
+    "loader": "new",
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "torch": "2.6.0+cu124",
+    "ram_avail_before_gb": 9.6,
+    "load_seconds": 22.2,
+    "baseline_after_imports_gb": {
+      "working_set": 0.52,
+      "private": 1.45
+    },
+    "peak_sampled_0_5s_gb": {
+      "working_set": 6.51,
+      "private": 11.41,
+      "n_samples": 40
+    },
+    "peak_os_gb": {
+      "PeakWorkingSetSize": 6.98,
+      "PeakPagefileUsage(private)": 11.41
+    },
+    "after_load_gb": {
+      "working_set": 2.95,
+      "private": 6.73
+    },
+    "vram_allocated_gb": 2.16,
+    "n_state_dict_tensors": 908,
+    "n_checkpoint_tensors": 908,
+    "state_dict_digest_sha256": "94faa69d5eb90cb9d170d94513154d1df4c3edf3002512265e2a20b3cde59484",
+    "measured_at": "2026-12-04T19:24:30"
+  },
+  "B1__old": {
+    "code": "B1",
+    "loader": "old",
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "torch": "2.6.0+cu124",
+    "ram_avail_before_gb": 9.67,
+    "load_seconds": 21.9,
+    "baseline_after_imports_gb": {
+      "working_set": 0.52,
+      "private": 1.45
+    },
+    "peak_sampled_0_5s_gb": {
+      "working_set": 9.09,
+      "private": 10.83,
+      "n_samples": 39
+    },
+    "peak_os_gb": {
+      "PeakWorkingSetSize": 9.09,
+      "PeakPagefileUsage(private)": 15.0
+    },
+    "after_load_gb": {
+      "working_set": 3.42,
+      "private": 6.81
+    },
+    "vram_allocated_gb": 2.16,
+    "n_state_dict_tensors": 908,
+    "n_checkpoint_tensors": null,
+    "state_dict_digest_sha256": "94faa69d5eb90cb9d170d94513154d1df4c3edf3002512265e2a20b3cde59484",
+    "measured_at": "2026-12-04T19:21:43"
+  },
+  "B2__new": {
+    "code": "B2",
+    "loader": "new",
+    "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "transformers": "4.46.3",
+    "torch": "2.6.0+cu124",
+    "ram_avail_before_gb": 9.64,
+    "load_seconds": 13.4,
+    "baseline_after_imports_gb": {
+      "working_set": 0.47,
+      "private": 1.06
+    },
+    "peak_sampled_0_5s_gb": {
+      "working_set": 5.26,
+      "private": 13.56,
+      "n_samples": 27
+    },
+    "peak_os_gb": {
+      "PeakWorkingSetSize": 5.44,
+      "PeakPagefileUsage(private)": 14.74
+    },
+    "after_load_gb": {
+      "working_set": 1.36,
+      "private": 4.35
+    },
+    "vram_allocated_gb": 1.68,
+    "n_state_dict_tensors": 908,
+    "n_checkpoint_tensors": 908,
+    "state_dict_digest_sha256": "bcc6c48b902dc818b38d0d76f13dac9ac82bffa7a819741bee8aedaac2e1b7a8",
+    "measured_at": "2026-12-04T19:25:04"
+  },
+  "B2__old": {
+    "code": "B2",
+    "loader": "old",
+    "python": "C:\\Users\\nguye\\AppData\\Local\\Programs\\Python\\Python312\\python.exe",
+    "transformers": "4.46.3",
+    "torch": "2.6.0+cu124",
+    "ram_avail_before_gb": 9.57,
+    "load_seconds": 13.2,
+    "baseline_after_imports_gb": {
+      "working_set": 0.47,
+      "private": 1.06
+    },
+    "peak_sampled_0_5s_gb": {
+      "working_set": 7.3,
+      "private": 12.86,
+      "n_samples": 27
+    },
+    "peak_os_gb": {
+      "PeakWorkingSetSize": 7.38,
+      "PeakPagefileUsage(private)": 12.86
+    },
+    "after_load_gb": {
+      "working_set": 2.62,
+      "private": 5.53
+    },
+    "vram_allocated_gb": 1.68,
+    "n_state_dict_tensors": 908,
+    "n_checkpoint_tensors": null,
+    "state_dict_digest_sha256": "bcc6c48b902dc818b38d0d76f13dac9ac82bffa7a819741bee8aedaac2e1b7a8",
+    "measured_at": "2026-12-04T19:25:29"
+  }
+}
