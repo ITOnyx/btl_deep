@@ -24,7 +24,7 @@ from PIL import Image, ImageOps
 import torch
 import yaml
 
-from src.model.siglip_model import load_siglip_model
+from src.model.siglip_model import checkpoint_settings, load_siglip_model
 from src.preprocess.pipeline import SigLIPPreprocessor
 from src.index.faiss_index import FaissHNSWIndex
 from src.serve.parser import VietnameseQueryParser, compute_soft_attribute_match
@@ -78,6 +78,8 @@ DEFAULT_T2I_CONFIG = "cfg_v5_11"
 # đổi giới + màu 54,2% -> 74,5%; các dạng khác thay đổi < 1 điểm. Cần index/<gallery>/colour_profile.npy.
 DEFAULT_CIR_CONFIG = "cir_v1_08"
 MAX_TOP_K = 100
+# Trường id_map chỉ để hiển thị/lọc trên giao diện (không tham gia xếp hạng): (khóa id_map, khóa trong kết quả)
+DISPLAY_META_KEYS = (("brand", "brand"), ("productDisplayName", "display_name"), ("source_gallery", "source_gallery"))
 MAX_QUERY_CHARS = 500  # tokenizer cắt ở 128 token; câu dài hơn thế này gần như chắc chắn là dán nhầm
 
 
@@ -202,17 +204,29 @@ def validate_and_load_image(file_data: Union[bytes, io.BytesIO], filename: str =
 # Ảnh upload trùng (gần như) một sản phẩm gallery: cosine ảnh-ảnh >= ngưỡng này thì loại khỏi kết quả CIR Upload.
 # Hiệu chỉnh: ảnh upload đúng file catalog cho cosine ~1.0; hai sản phẩm KHÁC nhau đạt >= 0.995 ở 0.47% sản phẩm
 # của reference_gallery (đa số là ảnh trùng thật, cos >= 0.999), còn ở mức 0.99 là 1.73% -> chọn 0.995.
+# SigLIP2 tách ảnh tốt hơn: láng giềng gần nhất >= 0.995 ở 0.43% sản phẩm (vit2 đo cùng cách: 0.97%) -> giữ 0.995.
 NEAR_DUPLICATE_COSINE = 0.995
 
 # Ảnh upload có cosine top-1 tới gallery thấp hơn ngưỡng này -> coi là không nhận diện được lĩnh vực (ràng buộc mềm + cảnh báo).
-# Ngưỡng phụ thuộc mật độ gallery (gallery càng dày, ảnh lạ càng dễ có láng giềng gần):
+# Ngưỡng phụ thuộc mật độ gallery (gallery càng dày, ảnh lạ càng dễ có láng giềng gần) VÀ thang cosine của checkpoint.
+# vit2 (SigLIP so400m-224):
 # - test_gallery (1,290): 0.50 -> 7/31 ảnh không phải thời trang lọt qua, 9/300 ảnh thời trang thật bị chuyển sang ràng buộc mềm.
 # - reference_gallery (38,646): 0.70 -> 6/32 ảnh lạ lọt qua, 0/300 ảnh thật bị chặn (0.50 để lọt 18/32).
 # - reference_plus_crawl_gallery (~48,700): dùng lại 0.70 của reference_gallery (cùng cỡ mật độ lớn); chưa hiệu chỉnh riêng.
-FASHION_MIN_TOP1_COSINE_BY_GALLERY = {"reference_gallery": 0.70, "reference_plus_crawl_gallery": 0.70,
-                                      "reference_plus_crawl_v4_gallery": 0.70,
-                                      "reference_plus_crawl_v4_s100k_gallery": 0.70}
-FASHION_MIN_TOP1_COSINE = 0.50  # mặc định cho gallery khác (vd. test_gallery)
+# SigLIP2 (so400m-patch16-256): cosine ảnh-ảnh thấp hơn vit2 khoảng 0.03-0.13 (trung vị top-1 của 300 ảnh thật
+# crawl_v2_test: test_gallery 0.84 -> 0.71, reference_gallery 0.92 -> 0.83). Giữ nguyên 0.50/0.70 thì số ảnh thật bị
+# chặn tăng 2 -> 21 và 19 -> 75 trên 300. Ngưỡng dưới đây chọn để số ảnh thật bị chặn ngang vit2 ở ngưỡng cũ
+# (test 6/300, reference 19/300, gallery có crawl 0-1/300; ảnh có sẵn trong gallery thì bỏ chính nó).
+# Ảnh lạ dùng 82 banner trong _quarantine/banner của crawl_v2-v4: proxy yếu vì phần lớn banner có quần áo
+# (vit2 cũng để lọt 81/82 ở test_gallery), nên chỉ dùng để đối chiếu, không dùng để chọn ngưỡng.
+_FASHION_MIN_TOP1 = {
+    "vit2": ({"reference_gallery": 0.70, "reference_plus_crawl_gallery": 0.70,
+              "reference_plus_crawl_v4_gallery": 0.70, "reference_plus_crawl_v4_s100k_gallery": 0.70}, 0.50),
+    "siglip2": ({"reference_gallery": 0.60, "reference_plus_crawl_gallery": 0.65,
+                 "reference_plus_crawl_v4_gallery": 0.65, "reference_plus_crawl_v4_s100k_gallery": 0.65}, 0.45),
+}
+_THRESH_KEY = "siglip2" if "siglip2" in str(checkpoint_settings()["model_name"]).lower() else "vit2"
+FASHION_MIN_TOP1_COSINE_BY_GALLERY, FASHION_MIN_TOP1_COSINE = _FASHION_MIN_TOP1[_THRESH_KEY]
 
 
 _MODEL_CACHE: Dict[Tuple[str, str, str], Tuple[SigLIPPreprocessor, Any]] = {}
@@ -241,7 +255,8 @@ class AppSearchService:
         index_dir: str = "index/test_gallery",
         config_path: str = "config.yaml",
         device: Optional[str] = None,
-        ef_search: int = 128
+        ef_search: int = 128,
+        use_fast_ranking: bool = True,
     ) -> None:
         self.project_root = Path(__file__).resolve().parents[1]
         p_idx = Path(index_dir)
@@ -250,6 +265,14 @@ class AppSearchService:
         self.config_path = p_cfg if p_cfg.is_absolute() else (self.project_root / config_path)
         self.ef_search = ef_search
         self.device = device or ("cuda" if torch.cuda.is_available() else "cpu")
+        self.use_fast_ranking = bool(use_fast_ranking)
+        self._fast_index_ready = False
+        self._tax_perm = None
+        self._emb_by_tax_cpu = None
+        self._emb_by_tax_gpu = None
+        self._cprof_by_tax = None
+        self._type_cache = None
+        self._group_cache = None
 
         # 1. Load config
         if not self.config_path.exists():
@@ -361,6 +384,10 @@ class AppSearchService:
                             (w_typ_mis < w_grp, "|type_mismatch_penalty| phải < |group_mismatch_penalty|")):
                 if not ok:
                     raise IndexLoadError(f"Cấu hình domain_ranking.weights vi phạm: {msg}")
+
+        # 7. Pha 3d: chuẩn bị cấu trúc tra cứu nhanh (đề xuất 1 + 2) ngay lúc nạp để truy vấn đầu không bị trễ
+        if self.use_fast_ranking:
+            self._ensure_fast_index()
 
     @staticmethod
     def _require_file(path: Path, what: str = "tệp index") -> Path:
@@ -476,12 +503,19 @@ class AppSearchService:
 
         return self._attach_image_exists(results[:top_k])
 
-    @staticmethod
-    def _attach_image_exists(results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    def _attach_image_exists(self, results: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
         """Kiểm tra file ảnh chỉ cho các kết quả trả về, không cho cả pool ứng viên
-        (stat đĩa ~0.03 ms/ảnh khi nóng; cả 38.646 ảnh của reference_gallery mất ~3 s)."""
+        (stat đĩa ~0.03 ms/ảnh khi nóng; cả 38.646 ảnh của reference_gallery mất ~3 s).
+        Đồng thời gắn thông tin chỉ để hiển thị/lọc (thương hiệu, tên gốc, nguồn) — không ảnh hưởng thứ hạng."""
+        id_map = getattr(self, "id_map", None) or []
         for r in results:
             r["image_exists"] = Path(r["image_path"]).exists()
+            pos = r.get("index_pos")
+            if isinstance(pos, int) and 0 <= pos < len(id_map):
+                meta = id_map[pos]
+                for src_key, dst_key in DISPLAY_META_KEYS:
+                    if dst_key not in r and meta.get(src_key) not in (None, ""):
+                        r[dst_key] = meta.get(src_key)
         return results
 
     def item_image_path(self, item_id: str) -> Optional[Path]:
@@ -507,11 +541,316 @@ class AppSearchService:
             self._emb_normed = emb_n
         return emb_n
 
+    def _ensure_fast_index(self) -> None:
+        """Pha 3d (đề xuất 1 + 2): chuẩn bị cấu trúc tra cứu nhanh một lần cho gallery.
+        - Sắp ổn định embedding đã chuẩn hóa L2 theo (domain, group, type) để mỗi loại và mỗi nhóm là lát cắt liên tiếp.
+        - Lưu sẵn mảng (tid, gens, cols, cprof_sub) theo loại và nhóm (tránh dựng lại mỗi truy vấn).
+        - Giữ một bản fp32 liên tiếp trên GPU nếu đủ VRAM; thiếu VRAM tự lui về CPU liên tiếp.
+        """
+        if getattr(self, "_fast_index_ready", False):
+            return
+        id_map = self.id_map
+        n = len(id_map)
+        tax_list = [get_taxonomy(mm) for mm in id_map]
+        order = sorted(
+            range(n),
+            key=lambda i: (str(tax_list[i][0] or ""), str(tax_list[i][1] or ""), str(tax_list[i][2] or "")),
+        )
+        perm = np.asarray(order, dtype=np.int64)
+        self._tax_perm = perm
+
+        emb_n = self._normed_embeddings()
+        emb_by_tax = np.ascontiguousarray(emb_n[perm], dtype=np.float32)
+        self._emb_by_tax_cpu = emb_by_tax
+
+        self._emb_by_tax_gpu = None
+        dev = str(getattr(self, "device", "cpu"))
+        if torch.cuda.is_available() and "cuda" in dev:
+            try:
+                self._emb_by_tax_gpu = torch.from_numpy(emb_by_tax).to(dev)
+            except (torch.cuda.OutOfMemoryError, RuntimeError):
+                torch.cuda.empty_cache()
+                self._emb_by_tax_gpu = None
+
+        all_gens = np.asarray([id_map[int(i)].get("gender") for i in perm])
+        all_cols = np.asarray([id_map[int(i)].get("baseColour") for i in perm])
+        cprof = getattr(self, "colour_profile", None)
+        all_cprof = np.ascontiguousarray(cprof[perm], dtype=np.float32) if cprof is not None else None
+        self._cprof_by_tax = all_cprof
+
+        type_spans: Dict[Any, List[Tuple[int, int]]] = {}
+        group_spans: Dict[Tuple[Any, Any], Tuple[int, int]] = {}
+        i = 0
+        while i < n:
+            d0, g0, t0 = tax_list[int(perm[i])]
+            j = i + 1
+            while j < n and tax_list[int(perm[j])] == (d0, g0, t0):
+                j += 1
+            type_spans.setdefault(t0, []).append((i, j))
+            gk = (d0, g0)
+            if gk not in group_spans:
+                group_spans[gk] = (i, j)
+            else:
+                group_spans[gk] = (group_spans[gk][0], j)
+            i = j
+
+        self._type_cache: Dict[Any, Tuple[Optional[Tuple[int, int]], np.ndarray, np.ndarray, np.ndarray, Optional[np.ndarray]]] = {}
+        for t0, spans in type_spans.items():
+            if len(spans) == 1:
+                s, e = spans[0]
+                self._type_cache[t0] = (
+                    (s, e),
+                    perm[s:e],
+                    all_gens[s:e],
+                    all_cols[s:e],
+                    all_cprof[s:e] if all_cprof is not None else None,
+                )
+            else:
+                idxs = np.concatenate([np.arange(s, e, dtype=np.int64) for s, e in spans])
+                self._type_cache[t0] = (
+                    None,
+                    perm[idxs],
+                    all_gens[idxs],
+                    all_cols[idxs],
+                    all_cprof[idxs] if all_cprof is not None else None,
+                )
+
+        self._group_cache: Dict[Tuple[Any, Any], Tuple[Tuple[int, int], np.ndarray, np.ndarray, np.ndarray, Optional[np.ndarray]]] = {}
+        for gk, (s, e) in group_spans.items():
+            self._group_cache[gk] = (
+                (s, e),
+                perm[s:e],
+                all_gens[s:e],
+                all_cols[s:e],
+                all_cprof[s:e] if all_cprof is not None else None,
+            )
+
+        self._fast_index_ready = True
+
+    def _dot_tax_slice(
+        self,
+        span: Optional[Tuple[int, int]],
+        ids: np.ndarray,
+        qv_np: np.ndarray,
+        precomputed_sims_tax: Optional[Any] = None,
+    ) -> np.ndarray:
+        """Nhân vô hướng vector truy vấn (đã chuẩn hóa L2) với một lát cắt liên tiếp của gallery (GPU fp32 hoặc CPU)."""
+        if precomputed_sims_tax is not None and span is not None:
+            part = precomputed_sims_tax[span[0]:span[1]]
+            return part.cpu().numpy() if isinstance(part, torch.Tensor) else part
+        emb_gpu = getattr(self, "_emb_by_tax_gpu", None)
+        if span is not None and emb_gpu is not None:
+            with torch.no_grad():
+                qv_t = torch.from_numpy(qv_np).to(emb_gpu.device)
+                return (emb_gpu[span[0]:span[1]] @ qv_t).cpu().numpy()
+        if span is not None:
+            return self._emb_by_tax_cpu[span[0]:span[1]] @ qv_np
+        return self._normed_embeddings()[ids] @ qv_np
+
+    def _find_near_duplicates(self, ref_img_emb: torch.Tensor) -> Tuple[set, Optional[Any]]:
+        """Tìm các sản phẩm gallery gần trùng ảnh tải lên (cosine >= NEAR_DUPLICATE_COSINE).
+        Trả về (tập index_pos gần trùng, vector cosine toàn kho theo thứ tự _tax_perm nếu dùng nhánh nhanh)."""
+        if getattr(self, "use_fast_ranking", True):
+            self._ensure_fast_index()
+            emb_gpu = getattr(self, "_emb_by_tax_gpu", None)
+            if emb_gpu is not None:
+                with torch.no_grad():
+                    qv_t = ref_img_emb.detach().float().reshape(-1)
+                    if qv_t.device != emb_gpu.device:
+                        qv_t = qv_t.to(emb_gpu.device)
+                    qv_t = qv_t / torch.linalg.vector_norm(qv_t).clamp_min(1e-12)
+                    sims_t = emb_gpu @ qv_t
+                    hit = torch.nonzero(sims_t >= NEAR_DUPLICATE_COSINE, as_tuple=False).view(-1).cpu().numpy()
+                return set(self._tax_perm[hit].tolist()), sims_t
+            img_vec = ref_img_emb.detach().float().cpu().numpy().reshape(-1)
+            img_vec = img_vec / max(float(np.linalg.norm(img_vec)), 1e-12)
+            sims_tax = self._emb_by_tax_cpu @ img_vec
+            hit = np.flatnonzero(sims_tax >= NEAR_DUPLICATE_COSINE)
+            return set(self._tax_perm[hit].tolist()), sims_tax
+
+        img_vec = ref_img_emb.float().cpu().numpy().reshape(-1)
+        img_vec = img_vec / max(float(np.linalg.norm(img_vec)), 1e-12)
+        sims_all = self._normed_embeddings() @ img_vec
+        return set(np.flatnonzero(sims_all >= NEAR_DUPLICATE_COSINE).tolist()), None
+
+    def _inject_type_candidates(
+        self,
+        cand_indices: np.ndarray,
+        cand_scores: np.ndarray,
+        query_vec: np.ndarray,
+        target_type: str,
+        inject_attr_match: bool,
+        target_gender: Optional[str],
+        target_color: Optional[str],
+        cprof: Optional[np.ndarray],
+        precomputed_sims_tax: Optional[Any] = None,
+    ) -> Tuple[np.ndarray, np.ndarray]:
+        """Khối inject_type trong _execute_ranking_3tier (tách hàm để đo bước D2 và hỗ trợ cờ use_fast_ranking)."""
+        if getattr(self, "use_fast_ranking", True):
+            self._ensure_fast_index()
+            entry = self._type_cache.get(target_type)
+            if entry is None:
+                return cand_indices, cand_scores
+            span, tid, gens, cols, cprof_t = entry
+            if not len(tid):
+                return cand_indices, cand_scores
+            qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
+            qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+            cs = self._dot_tax_slice(span, tid, qv, precomputed_sims_tax)
+            top = list(np.argsort(-cs)[:30])
+            if inject_attr_match and (target_gender or target_color):
+                g_ok = ((gens == target_gender) | (gens == "Unisex")) if target_gender else np.ones(len(tid), bool)
+                c_ok = (cols == target_color) if target_color else np.ones(len(tid), bool)
+                masks = [g_ok, g_ok & c_ok]
+                if target_color and cprof is not None and cprof_t is not None:
+                    fam = label_family(target_color)
+                    if fam is not None:
+                        masks.append(g_ok & ~c_ok & (cprof_t[:, FAM_IDX[fam]] >= VISUAL_TAU))
+                for mask in masks:
+                    sub = np.flatnonzero(mask)
+                    if len(sub):
+                        top.extend(sub[np.argsort(-cs[sub])[:30]].tolist())
+            have = set(int(x) for x in cand_indices if x >= 0)
+            add_i, add_s = [], []
+            for j in top:
+                ii = int(tid[j])
+                if ii not in have:
+                    have.add(ii)
+                    add_i.append(ii)
+                    add_s.append(float(cs[j]))
+            if add_i:
+                cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray(add_i, dtype=np.int64)])
+                cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray(add_s, dtype=np.float32)])
+            return cand_indices, cand_scores
+
+        # Nhánh gốc trước Pha 3d (giữ nguyên để đối chiếu khi use_fast_ranking=False)
+        tmap = getattr(self, "_type_index_map", None)
+        if tmap is None:
+            tmap = {}
+            for ii, mm in enumerate(self.id_map):
+                tmap.setdefault(get_taxonomy(mm)[2], []).append(ii)
+            self._type_index_map = {k: np.asarray(v, dtype=np.int64) for k, v in tmap.items()}
+            tmap = self._type_index_map
+        tid = tmap.get(target_type)
+        if tid is not None and len(tid):
+            qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
+            qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+            emb = np.asarray(self.embeddings, dtype=np.float32)[tid]
+            en = emb / np.maximum(np.linalg.norm(emb, axis=1, keepdims=True), 1e-12)
+            cs = en @ qv
+            top = list(np.argsort(-cs)[:30])
+            if inject_attr_match and (target_gender or target_color):
+                gens = np.asarray([self.id_map[int(i)].get("gender") for i in tid])
+                cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in tid])
+                g_ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(tid), bool)
+                c_ok = (cols == target_color) if target_color else np.ones(len(tid), bool)
+                masks = [g_ok, g_ok & c_ok]
+                if target_color and cprof is not None:
+                    fam = label_family(target_color)
+                    if fam is not None:
+                        masks.append(g_ok & ~c_ok & (cprof[tid, FAM_IDX[fam]] >= VISUAL_TAU))
+                for mask in masks:
+                    sub = np.flatnonzero(mask)
+                    top.extend(sub[np.argsort(-cs[sub])[:30]].tolist())
+            have = set(int(x) for x in cand_indices if x >= 0)
+            add_i, add_s = [], []
+            for j in top:
+                ii = int(tid[j])
+                if ii not in have:
+                    have.add(ii)
+                    add_i.append(ii)
+                    add_s.append(float(cs[j]))
+            cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray(add_i, dtype=np.int64)])
+            cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray(add_s, dtype=np.float32)])
+        return cand_indices, cand_scores
+
+    def _inject_colour_priority_candidates(
+        self,
+        cand_indices: np.ndarray,
+        cand_scores: np.ndarray,
+        query_vec: np.ndarray,
+        target_domain: str,
+        target_group: str,
+        target_gender: Optional[str],
+        target_color: str,
+        cprof: Optional[np.ndarray],
+        precomputed_sims_tax: Optional[Any] = None,
+    ) -> Tuple[np.ndarray, np.ndarray]:
+        """Khối bổ sung cùng nhóm cho colour_priority (tách hàm để đo bước D2 và hỗ trợ cờ use_fast_ranking)."""
+        if getattr(self, "use_fast_ranking", True):
+            self._ensure_fast_index()
+            entry = self._group_cache.get((target_domain, target_group))
+            if entry is None:
+                return cand_indices, cand_scores
+            span, gid, gens, cols, cprof_g = entry
+            if not len(gid):
+                return cand_indices, cand_scores
+            ok = ((gens == target_gender) | (gens == "Unisex")) if target_gender else np.ones(len(gid), bool)
+            c_ok = cols == target_color
+            fam = label_family(target_color)
+            if cprof is not None and cprof_g is not None and fam is not None:
+                c_ok = c_ok | (cprof_g[:, FAM_IDX[fam]] >= VISUAL_TAU)
+            sub_local = np.flatnonzero(ok & c_ok)
+            if len(sub_local):
+                qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
+                qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+                if precomputed_sims_tax is not None or getattr(self, "_emb_by_tax_gpu", None) is not None:
+                    cs_all = self._dot_tax_slice(span, gid, qv, precomputed_sims_tax)
+                    cs = cs_all[sub_local]
+                else:
+                    cs = self._emb_by_tax_cpu[span[0] + sub_local] @ qv
+                sub = gid[sub_local]
+                have = set(int(x) for x in cand_indices if x >= 0)
+                pick = [(int(sub[j]), float(cs[j])) for j in np.argsort(-cs)[:30] if int(sub[j]) not in have]
+                if pick:
+                    cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray([p_[0] for p_ in pick], dtype=np.int64)])
+                    cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray([p_[1] for p_ in pick], dtype=np.float32)])
+            return cand_indices, cand_scores
+
+        # Nhánh gốc trước Pha 3d
+        gmap = getattr(self, "_group_index_map", None)
+        if gmap is None:
+            gmap = {}
+            for ii, mm in enumerate(self.id_map):
+                gmap.setdefault(get_taxonomy(mm)[:2], []).append(ii)
+            self._group_index_map = {k: np.asarray(v, dtype=np.int64) for k, v in gmap.items()}
+            gmap = self._group_index_map
+        gid = gmap.get((target_domain, target_group))
+        if gid is not None and len(gid):
+            gens = np.asarray([self.id_map[int(i)].get("gender") for i in gid])
+            cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in gid])
+            ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(gid), bool)
+            c_ok = cols == target_color
+            fam = label_family(target_color)
+            if cprof is not None and fam is not None:
+                c_ok = c_ok | (cprof[gid, FAM_IDX[fam]] >= VISUAL_TAU)
+            sub = gid[ok & c_ok]
+            if len(sub):
+                qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
+                qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+                cs = self._normed_embeddings()[sub] @ qv
+                have = set(int(x) for x in cand_indices if x >= 0)
+                pick = [(int(sub[j]), float(cs[j])) for j in np.argsort(-cs)[:30] if int(sub[j]) not in have]
+                if pick:
+                    cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray([p_[0] for p_ in pick], dtype=np.int64)])
+                    cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray([p_[1] for p_ in pick], dtype=np.float32)])
+        return cand_indices, cand_scores
+
     def _exact_search(self, query_vec: np.ndarray) -> Tuple[np.ndarray, np.ndarray]:
         """Cosine chính xác tới toàn bộ gallery, sắp giảm dần (cùng định dạng [1, N] với hnsw.search)."""
-        emb_n = self._normed_embeddings()
         qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
         qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
+        if getattr(self, "use_fast_ranking", True):
+            self._ensure_fast_index()
+            emb_gpu = getattr(self, "_emb_by_tax_gpu", None)
+            if emb_gpu is not None:
+                with torch.no_grad():
+                    qv_t = torch.from_numpy(qv).to(emb_gpu.device)
+                    sims_t = emb_gpu @ qv_t
+                    vals, ord_t = torch.sort(sims_t, descending=True)
+                    orig_ord = self._tax_perm[ord_t.cpu().numpy()]
+                    return vals.cpu().numpy()[None, :].astype(np.float32), orig_ord[None, :].astype(np.int64)
+        emb_n = self._normed_embeddings()
         sims = emb_n @ qv
         order = np.argsort(-sims)
         return sims[order][None, :].astype(np.float32), order[None, :].astype(np.int64)
@@ -534,6 +873,7 @@ class AppSearchService:
         avoid_genders: Optional[List[str]] = None,
         visual_colour: bool = False,
         colour_priority: float = 0.0,
+        precomputed_sims_tax: Optional[Any] = None,
     ) -> List[Dict[str, Any]]:
         """
         Executes 3-tier taxonomy ranking & cross-domain guard:
@@ -584,78 +924,19 @@ class AppSearchService:
 
             if inject_type and target_type:
                 # DEV SET: loại sản phẩm hiếm có cosine thấp có thể nằm ngoài pool -> bổ sung top-N cùng loại theo cosine
-                tmap = getattr(self, "_type_index_map", None)
-                if tmap is None:
-                    tmap = {}
-                    for ii, mm in enumerate(self.id_map):
-                        tmap.setdefault(get_taxonomy(mm)[2], []).append(ii)
-                    self._type_index_map = {k: np.asarray(v, dtype=np.int64) for k, v in tmap.items()}
-                    tmap = self._type_index_map
-                tid = tmap.get(target_type)
-                if tid is not None and len(tid):
-                    qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
-                    qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
-                    emb = np.asarray(self.embeddings, dtype=np.float32)[tid]
-                    en = emb / np.maximum(np.linalg.norm(emb, axis=1, keepdims=True), 1e-12)
-                    cs = en @ qv
-                    top = list(np.argsort(-cs)[:30])
-                    if inject_attr_match and (target_gender or target_color):
-                        # CIR: ứng viên cùng loại khớp giới tính/màu mục tiêu có thể nằm xa vector tham chiếu
-                        # (vd. áo thun nam xám -> "cho nữ màu hồng") -> bổ sung top-30 cùng loại khớp từng tổ hợp thuộc tính.
-                        gens = np.asarray([self.id_map[int(i)].get("gender") for i in tid])
-                        cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in tid])
-                        g_ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(tid), bool)
-                        c_ok = (cols == target_color) if target_color else np.ones(len(tid), bool)
-                        masks = [g_ok, g_ok & c_ok]
-                        if target_color and cprof is not None:
-                            # thêm một nhóm RIÊNG: sản phẩm trông đúng màu (>= VISUAL_TAU điểm ảnh) nhưng nhãn khác.
-                            # Không gộp vào c_ok: gộp lại thì 30 suất bị sản phẩm giống ảnh gốc chiếm hết
-                            # (áo trắng mặc với quần đen "trông đen") và sản phẩm đúng nhãn không còn được bổ sung.
-                            fam = label_family(target_color)
-                            if fam is not None:
-                                masks.append(g_ok & ~c_ok & (cprof[tid, FAM_IDX[fam]] >= VISUAL_TAU))
-                        for mask in masks:
-                            sub = np.flatnonzero(mask)
-                            top.extend(sub[np.argsort(-cs[sub])[:30]].tolist())
-                    have = set(int(x) for x in cand_indices if x >= 0)
-                    add_i, add_s = [], []
-                    for j in top:
-                        ii = int(tid[j])
-                        if ii not in have:
-                            have.add(ii)
-                            add_i.append(ii)
-                            add_s.append(float(cs[j]))
-                    cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray(add_i, dtype=np.int64)])
-                    cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray(add_s, dtype=np.float32)])
+                cand_indices, cand_scores = self._inject_type_candidates(
+                    cand_indices, cand_scores, query_vec, target_type,
+                    inject_attr_match, target_gender, target_color, cprof,
+                    precomputed_sims_tax=precomputed_sims_tax,
+                )
 
             if colour_priority and target_color and target_domain and target_group:
                 # bổ sung top-30 theo cosine trong CÙNG NHÓM (vd. Áo), đúng giới, đúng màu (nhãn hoặc ảnh)
-                gmap = getattr(self, "_group_index_map", None)
-                if gmap is None:
-                    gmap = {}
-                    for ii, mm in enumerate(self.id_map):
-                        gmap.setdefault(get_taxonomy(mm)[:2], []).append(ii)
-                    self._group_index_map = {k: np.asarray(v, dtype=np.int64) for k, v in gmap.items()}
-                    gmap = self._group_index_map
-                gid = gmap.get((target_domain, target_group))
-                if gid is not None and len(gid):
-                    gens = np.asarray([self.id_map[int(i)].get("gender") for i in gid])
-                    cols = np.asarray([self.id_map[int(i)].get("baseColour") for i in gid])
-                    ok = np.isin(gens, [target_gender, "Unisex"]) if target_gender else np.ones(len(gid), bool)
-                    c_ok = cols == target_color
-                    fam = label_family(target_color)
-                    if cprof is not None and fam is not None:
-                        c_ok = c_ok | (cprof[gid, FAM_IDX[fam]] >= VISUAL_TAU)
-                    sub = gid[ok & c_ok]
-                    if len(sub):
-                        qv = np.asarray(query_vec, dtype=np.float32).reshape(-1)
-                        qv = qv / max(float(np.linalg.norm(qv)), 1e-12)
-                        cs = self._normed_embeddings()[sub] @ qv
-                        have = set(int(x) for x in cand_indices if x >= 0)
-                        pick = [(int(sub[j]), float(cs[j])) for j in np.argsort(-cs)[:30] if int(sub[j]) not in have]
-                        if pick:
-                            cand_indices = np.concatenate([np.asarray(cand_indices), np.asarray([p_[0] for p_ in pick], dtype=np.int64)])
-                            cand_scores = np.concatenate([np.asarray(cand_scores, dtype=np.float32), np.asarray([p_[1] for p_ in pick], dtype=np.float32)])
+                cand_indices, cand_scores = self._inject_colour_priority_candidates(
+                    cand_indices, cand_scores, query_vec, target_domain, target_group,
+                    target_gender, target_color, cprof,
+                    precomputed_sims_tax=precomputed_sims_tax,
+                )
 
             results = []
             for idx, base_score in zip(cand_indices, cand_scores):
@@ -861,6 +1142,37 @@ class AppSearchService:
 
         return results, elapsed_ms
 
+    def search_similar_by_item(self, item_id: str, top_k: int = 10) -> Tuple[List[Dict[str, Any]], float]:
+        """"Tìm tương tự" từ một sản phẩm đã có trong gallery: cosine thuần (model_only) giữa vector ảnh đã lưu
+        của sản phẩm và gallery, bỏ chính nó. Không chạy lại encoder nên không cần GPU.
+        Returns: (results, elapsed_ms)"""
+        _check_request(None, top_k, "model_only", ("model_only",))
+        pid_clean = str(item_id if item_id is not None else "").strip()
+        if not pid_clean:
+            raise SearchInputError("Mã sản phẩm không được để trống.")
+        idx = self.item_id_to_idx.get(pid_clean)
+        if idx is None:
+            raise SearchInputError(f"Không tìm thấy mã sản phẩm '{pid_clean}' trong bộ sưu tập đang chọn.")
+        t0 = time.perf_counter()
+        q_vec = np.array(self.embeddings[idx : idx + 1], dtype=np.float32)
+        k = min(len(self.id_map), int(top_k) + 1)
+        results = self._execute_ranking(query_vec=q_vec, top_k=k, parsed_query=None, config_id="model_only")
+        results = [r for r in results if r.get("index_pos") != idx][: int(top_k)]
+        for r_i, r in enumerate(results, start=1):
+            r["rank"] = r_i
+        elapsed_ms = (time.perf_counter() - t0) * 1000.0
+        return results, elapsed_ms
+
+    def item_details(self, item_id: str) -> Optional[Dict[str, Any]]:
+        """Thông tin một sản phẩm trong gallery (cho trang chi tiết); None nếu không có."""
+        idx = self.item_id_to_idx.get(str(item_id).strip())
+        if idx is None:
+            return None
+        meta = dict(self.id_map[idx])
+        meta["image_path"] = str(self.project_root / meta.get("path", "")) if meta.get("path") else ""
+        meta["index_pos"] = idx
+        return meta
+
     @_gpu_guard
     def search_cir_catalog(
         self,
@@ -884,8 +1196,10 @@ class AppSearchService:
         if not pid_clean:
             raise SearchInputError("Mã sản phẩm không được để trống.")
         if pid_clean not in self.item_id_to_idx:
-            raise ValueError(
-                f"Không tìm thấy mã sản phẩm '{pid_clean}' trong gallery hiện tại ({self.index_dir.name})."
+            # SearchInputError là lớp con của ValueError: mã gọi cũ bắt ValueError vẫn chạy như trước
+            raise SearchInputError(
+                f"Không tìm thấy mã sản phẩm '{pid_clean}' trong bộ sưu tập đang chọn. "
+                "Kiểm tra lại mã, chọn một gợi ý tham chiếu, hoặc dùng tab \"Kết hợp (Tải lên)\" với ảnh của bạn."
             )
 
         cat_idx = self.item_id_to_idx[pid_clean]
@@ -1106,11 +1420,11 @@ class AppSearchService:
         # Đếm trước các sản phẩm gallery gần như trùng ảnh upload để lấy dư đúng số đó,
         # đảm bảo vẫn đủ top_k kết quả sau khi loại.
         near_dup_pos: set = set()
+        precomputed_sims_tax = None
         if exclude_near_duplicates:
-            img_vec = ref_img_emb.float().cpu().numpy().reshape(-1)
-            img_vec = img_vec / max(float(np.linalg.norm(img_vec)), 1e-12)
-            sims_all = self._normed_embeddings() @ img_vec
-            near_dup_pos = set(np.flatnonzero(sims_all >= NEAR_DUPLICATE_COSINE).tolist())
+            near_dup_pos, sims_tax = self._find_near_duplicates(ref_img_emb)
+            if config_id in V07_FAMILY:
+                precomputed_sims_tax = sims_tax
         fetch_k = top_k + len(near_dup_pos)
 
         if config_id == "cir_v1_06" or config_id in V07_FAMILY:
@@ -1175,6 +1489,7 @@ class AppSearchService:
                 avoid_genders=neg_gens,
                 visual_colour=(config_id in VISUAL_COLOUR_CONFIGS),
                 colour_priority=(COLOUR_PRIORITY_CONFIGS.get(config_id, 0.0) if parsed.get("baseColour") else 0.0),
+                precomputed_sims_tax=precomputed_sims_tax,
             )
         else:
             results = self._execute_ranking(

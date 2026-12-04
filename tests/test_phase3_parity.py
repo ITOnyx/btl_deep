@@ -25,16 +25,40 @@ from src.model.siglip_model import (
 )
 from src.preprocess.pipeline import SigLIPPreprocessor
 
-CHECKPOINT_PATH = "data/checkpoints_siglip-vit/best_model.pt"
-EXPECTED_HASH = "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d"
+import pathlib
+import yaml
+import transformers
+
+from src.model.siglip_model import checkpoint_settings
+
+# Checkpoint, hash và thông số tiền xử lý lấy từ config.yaml (Luật 4, 6) — không hard-code checkpoint cũ.
+_ROOT = pathlib.Path(__file__).resolve().parents[1]
+with open(_ROOT / "config.yaml", "r", encoding="utf-8") as _f:
+    _CFG = yaml.safe_load(_f)
+CHECKPOINT_PATH = str(_ROOT / _CFG["paths"]["checkpoint_file"])
+EXPECTED_HASH = _CFG["checkpoint"]["checkpoint_hash"]
+_SETTINGS = checkpoint_settings()
+TEXT_LEN = _SETTINGS["max_text_length"]
+IMAGE_SIZE = tuple(_CFG.get("preprocess", {}).get("image_resize", [224, 224]))
+# Gallery dựng bằng đúng checkpoint hiện tại (manifest khớp hash) làm đối chứng parity
+PARITY_GALLERY = _ROOT / "index" / "test_gallery"
+
+_NEEDS_SIGLIP2 = "siglip2" in _SETTINGS["model_name"].lower()
+requires_model_support = pytest.mark.skipif(
+    _NEEDS_SIGLIP2 and not hasattr(transformers, "Siglip2Model"),
+    reason=f"checkpoint SigLIP2 cần transformers >= 4.49 (đang có {transformers.__version__}); chạy bằng .venv_siglip2",
+)
+requires_checkpoint = pytest.mark.skipif(not os.path.exists(CHECKPOINT_PATH), reason="không có checkpoint trên máy")
 
 
+@requires_checkpoint
 def test_hash_guard_success():
     """Kiểm tra Hash Guard vượt qua khi cung cấp đúng SHA-256."""
     assert os.path.exists(CHECKPOINT_PATH), "Checkpoint không tồn tại"
     assert verify_checkpoint_hash(CHECKPOINT_PATH, EXPECTED_HASH) is True
 
 
+@requires_checkpoint
 def test_hash_guard_tamper_detection():
     """Kiểm tra Hash Guard phát hiện sai lệch hash và ném lỗi ValueError."""
     fake_hash = "0000000000000000000000000000000000000000000000000000000000000000"
@@ -61,6 +85,7 @@ def test_expand_siglip_position_embeddings():
     assert dummy_model.siglip.config.text_config.max_position_embeddings == 128
 
 
+@requires_model_support
 def test_preprocessor_image_and_text_shapes():
     """Kiểm tra SigLIPPreprocessor tạo đúng tensor shape cho ảnh và văn bản."""
     preprocessor = SigLIPPreprocessor(device="cpu")
@@ -68,26 +93,32 @@ def test_preprocessor_image_and_text_shapes():
     # Test Text
     text_inp = preprocessor.preprocess_texts(["áo thun nam màu trắng cotton"], device="cpu")
     assert "input_ids" in text_inp
-    assert text_inp["input_ids"].shape == (1, 128)
+    assert text_inp["input_ids"].shape == (1, TEXT_LEN)
     if "attention_mask" in text_inp:
-        assert text_inp["attention_mask"].shape == (1, 128)
+        assert text_inp["attention_mask"].shape == (1, TEXT_LEN)
     
     # Test Image
     dummy_pil = Image.new("RGB", (300, 400), color=(120, 150, 180))
     img_tensor = preprocessor.preprocess_images([dummy_pil], device="cpu", half_precision=False)
-    assert img_tensor.shape == (1, 3, 224, 224)
+    assert img_tensor.shape == (1, 3, IMAGE_SIZE[0], IMAGE_SIZE[1])
 
 
+@requires_checkpoint
+@requires_model_support
 def test_parity_cosine_on_sample_images():
     """
     Kiểm tra Parity Check trên 5 ảnh mẫu:
     Cosine similarity so với embedding đối chứng phải >= 0.999 (Luật 4).
     """
-    id_map_path = "data/_quarantine/legacy_rebuild_20261111/untouchable/index/id_map.json"
-    gt_embs_path = "data/_quarantine/legacy_rebuild_20261111/untouchable/index/image_embeddings.npy"
-    
-    if not os.path.exists(id_map_path) or not os.path.exists(gt_embs_path):
-        pytest.skip("Thiếu dữ liệu đối chứng index cũ để chạy parity test.")
+    id_map_path = PARITY_GALLERY / "id_map.json"
+    gt_embs_path = PARITY_GALLERY / "image_embeddings.npy"
+    manifest_path = PARITY_GALLERY / "manifest.json"
+
+    if not (id_map_path.exists() and gt_embs_path.exists() and manifest_path.exists()):
+        pytest.skip("Thiếu gallery đối chứng để chạy parity test.")
+    with open(manifest_path, "r", encoding="utf-8") as f:
+        if json.load(f).get("checkpoint_hash", "").lower() != EXPECTED_HASH.lower():
+            pytest.skip("Gallery đối chứng dựng bằng checkpoint khác (Hash Guard) — dựng lại index trước.")
         
     with open(id_map_path, "r", encoding="utf-8") as f:
         id_map = json.load(f)
@@ -104,7 +135,7 @@ def test_parity_cosine_on_sample_images():
     )
     
     n_test = 5
-    sample_paths = [id_map[i]["path"] for i in range(n_test)]
+    sample_paths = [str(_ROOT / id_map[i]["path"]) for i in range(n_test)]
     pixel_values = preprocessor.preprocess_images(sample_paths, device=device, half_precision=(device == "cuda"))
     
     with torch.no_grad():
