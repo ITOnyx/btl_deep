@@ -1,0 +1,189 @@
+"""Lưới kết quả của trang người dùng: chip lọc + 20 thẻ + "Xem thêm".
+
+Không hiện điểm, mã sản phẩm, tên gallery hay nguồn (V4, V6). Thứ hạng là thứ tự engine trả về (phương án A:
+không có nhãn độ phù hợp). Lọc và "Xem thêm" chỉ thao tác trên K_UI ứng viên đã lấy, không gọi lại engine.
+"""
+from __future__ import annotations
+
+import base64
+import html
+import logging
+from pathlib import Path
+from typing import Any, Callable, Dict, List, Optional, Sequence, Tuple
+
+import streamlit as st
+
+from app.components.results_view import apply_filters, filter_options
+from app.i18n_vi import product_name_vi, translate_article_type, translate_color, translate_gender
+from app.search_router import PAGE_STEP
+
+logger = logging.getLogger(__name__)
+
+# Giá trị trường "brand" là tên bộ dữ liệu chứ không phải thương hiệu thật -> không hiện, không lọc
+DATASET_BRANDS = frozenset({"Shopping100k", "Unknown", "unknown"})
+MAX_PILLS = 12  # số lựa chọn tối đa mỗi trường lọc (nhiều nhất trước)
+
+# (trường, nhãn, hàm hiển thị giá trị)
+USER_FILTERS: Tuple[Tuple[str, str, Callable[[str], str]], ...] = (
+    ("gender", "Giới tính", lambda v: translate_gender(v).capitalize()),
+    ("articleType", "Loại", lambda v: translate_article_type(v)),
+    ("baseColour", "Màu", lambda v: translate_color(v).capitalize()),
+    ("brand", "Thương hiệu", lambda v: str(v)),
+)
+
+
+# ----------------------------------------------------------------------------- hàm thuần (có test)
+def real_brand(item: Dict[str, Any]) -> Optional[str]:
+    b = str(item.get("brand") or "").strip()
+    return b if b and b not in DATASET_BRANDS and b not in ("N/A", "None", "nan") else None
+
+
+def display_name(item: Dict[str, Any]) -> str:
+    """Tên hiển thị của thẻ (Đợt 2 thay bằng tên phân biệt từ display_meta nếu có)."""
+    name = str(item.get("display_name_vi") or "").strip()
+    return name or product_name_vi(item)
+
+
+def user_filter_options(results: Sequence[Dict[str, Any]]) -> Dict[str, List[Tuple[str, int]]]:
+    """Như filter_options của Pha 3 nhưng bỏ tên bộ dữ liệu khỏi Thương hiệu và giữ tối đa MAX_PILLS giá trị."""
+    opts = filter_options(results)
+    opts["brand"] = [(v, n) for v, n in opts.get("brand", []) if v not in DATASET_BRANDS]
+    return {f: vals[:MAX_PILLS] for f, vals in opts.items()}
+
+
+def visible_filter_fields(opts: Dict[str, List[Tuple[str, int]]], selected: Dict[str, Sequence[str]]) -> List[str]:
+    """C8: nhóm lọc nào được hiện. Ẩn nhóm có < 2 giá trị trong danh sách kết quả (lọc không làm thay đổi gì),
+    TRỪ KHI nhóm đó đang có giá trị được chọn (để người dùng còn bỏ chọn được). Thứ tự theo USER_FILTERS."""
+    return [f for f, _, _ in USER_FILTERS if len(opts.get(f) or []) >= 2 or list(selected.get(f) or [])]
+
+
+def filter_button_label(label: str, n_selected: int) -> str:
+    return f"{label} ({n_selected})" if n_selected else label
+
+
+def visible_slice(items: Sequence[Any], n_shown: int) -> Tuple[List[Any], int]:
+    """(phần đang hiện, số còn lại) cho nút "Xem thêm"."""
+    n = max(0, int(n_shown))
+    return list(items[:n]), max(0, len(items) - n)
+
+
+# ----------------------------------------------------------------------------- giao diện
+def _img_b64(path: str) -> str:
+    p = Path(path or "")
+    if not p.is_file():
+        return ""
+    try:
+        ext = p.suffix.lower().lstrip(".") or "jpeg"
+        ext = "jpeg" if ext == "jpg" else ext
+        return f"data:image/{ext};base64,{base64.b64encode(p.read_bytes()).decode('ascii')}"
+    except OSError:
+        return ""
+
+
+def image_html(path: str, alt: str, rank: Optional[int] = None) -> str:
+    b64 = _img_b64(path)
+    badge = (f'<span style="position:absolute;top:6px;left:6px;background:rgba(255,255,255,.92);color:#1F2328;'
+             f'font-size:13px;font-weight:600;border-radius:10px;padding:1px 8px;border:1px solid #D0D7DE;">{rank}</span>'
+             if rank is not None else "")
+    if b64:
+        inner = f'<img src="{b64}" alt="{html.escape(alt, quote=True)}" class="product-img" loading="lazy" />'
+    else:
+        inner = '<span>Không có ảnh</span>'
+    cls = "product-img-container" + ("" if b64 else " product-img-placeholder")
+    return f'<div class="{cls}" style="position:relative">{badge}{inner}</div>'
+
+
+def open_detail(item_id: str) -> None:
+    st.session_state["u_detail_cur"] = str(item_id)
+    st.session_state["u_detail_open"] = True
+
+
+def open_modify(item_id: str) -> None:
+    """on_click của nút "Mẫu này nhưng…": trang chính mở hộp thoại đổi thuộc tính ở lần vẽ tới."""
+    st.session_state["u_modify_item"] = str(item_id)
+    st.session_state["u_modify_open"] = True
+
+
+def request_similar(item_id: str) -> None:
+    st.session_state["u_request"] = {"action": "similar", "item_id": str(item_id)}
+
+
+def render_card(item: Dict[str, Any], key: str, *, on_open: Callable[..., None] = open_detail) -> None:
+    """C3: thẻ gọn = ảnh (số thứ hạng nhỏ ở góc) + tên + thương hiệu. Bấm vào bất kỳ đâu trên thẻ = mở chi tiết
+    (nút trong suốt phủ cả thẻ, CSS st-key-uopen_). "Tìm mẫu tương tự" / "Mẫu này nhưng…" chỉ ở trang chi tiết."""
+    item_id = str(item.get("item_id", ""))
+    name = display_name(item)
+    brand = real_brand(item)
+    with st.container(key=f"ucard_{key}"):
+        st.markdown(image_html(item.get("image_path", ""), name, item.get("rank"))
+                    + f'<div class="u-card-name">{html.escape(name)}</div>'
+                    + (f'<div class="u-brand">{html.escape(brand)}</div>' if brand else ""),
+                    unsafe_allow_html=True)
+        st.button(f"Xem chi tiết: {name}", key=f"uopen_{key}", on_click=on_open, args=(item_id,))
+
+
+def render_grid(items: Sequence[Dict[str, Any]], key: str, num_cols: int = 5, **card_kw: Any) -> None:
+    for start in range(0, len(items), num_cols):
+        cols = st.columns(num_cols)
+        for j, item in enumerate(items[start:start + num_cols]):
+            with cols[j]:
+                try:
+                    render_card(item, key=f"{key}_{start + j}", **card_kw)
+                except Exception:  # noqa: BLE001 — một thẻ lỗi dữ liệu không làm mất cả lưới
+                    logger.exception("Không hiển thị được sản phẩm %s", item.get("item_id"))
+                    st.caption("Không hiển thị được sản phẩm này")
+
+
+def _render_filter_pills(results: Sequence[Dict[str, Any]], nonce: int) -> Dict[str, List[str]]:
+    """Bộ lọc gọn trên MỘT hàng: mỗi nhóm là một nút mở danh sách chip (giá trị kèm số lượng). Nút ghi số giá trị
+    đang chọn, vd. "Thương hiệu (1)". Nhóm ẩn theo visible_filter_fields (C8)."""
+    opts = user_filter_options(results)
+    state = {f: st.session_state.get(f"u_flt_{f}_{nonce}") or [] for f, _, _ in USER_FILTERS}
+    fields = visible_filter_fields(opts, state)
+    selected: Dict[str, List[str]] = {}
+    if not fields:
+        return selected
+    with st.container(key=f"u_filters_{nonce}", horizontal=True, gap="small"):
+        for field, label, fmt in USER_FILTERS:
+            if field not in fields:
+                continue
+            values = opts.get(field) or []
+            counts = dict(values)
+            with st.popover(filter_button_label(label, len(state[field])), type="primary" if state[field] else "secondary"):
+                selected[field] = st.pills(
+                    label, options=[v for v, _ in values], selection_mode="multi", key=f"u_flt_{field}_{nonce}",
+                    format_func=lambda v, fmt=fmt, counts=counts: f"{fmt(v)} ({counts.get(v, 0)})",
+                ) or []
+        if any(state.values()):
+            st.button("Bỏ lọc", key=f"u_flt_clear_{nonce}", type="tertiary", on_click=_reset_filters, args=(nonce,))
+    return selected
+
+
+def _reset_filters(nonce: int) -> None:
+    for field, _, _ in USER_FILTERS:
+        st.session_state[f"u_flt_{field}_{nonce}"] = []
+
+
+def render_results_area(results: List[Dict[str, Any]], nonce: int) -> None:
+    """Chip lọc + lưới 20 thẻ + "Xem thêm". nonce đổi mỗi lần tìm mới (bộ lọc và số thẻ về mặc định)."""
+    if not results:
+        st.info("Chưa có sản phẩm phù hợp. Thử mô tả khác hoặc bớt chi tiết.")
+        return
+    selected = _render_filter_pills(results, nonce)
+    shown = apply_filters(results, selected)
+    sig = (nonce, tuple((f, tuple(v)) for f, v in sorted(selected.items())))
+    if st.session_state.get("u_grid_sig") != sig:  # tìm mới hoặc đổi bộ lọc -> về 20 thẻ đầu
+        st.session_state["u_grid_sig"] = sig
+        st.session_state["u_n_shown"] = PAGE_STEP
+    if not shown:
+        st.info("Chưa có sản phẩm phù hợp — thử bỏ bớt bộ lọc.")
+        st.button("Bỏ tất cả bộ lọc", key=f"u_flt_reset_{nonce}", on_click=_reset_filters, args=(nonce,))
+        return
+    if len(shown) != len(results):
+        st.markdown(f'<div class="u-note">{len(shown)} sản phẩm khớp bộ lọc</div>', unsafe_allow_html=True)
+    page, rest = visible_slice(shown, st.session_state.get("u_n_shown", PAGE_STEP))
+    render_grid(page, key=f"g{nonce}")
+    if rest:
+        if st.button(f"Xem thêm (còn {rest})", key=f"u_more_{nonce}", use_container_width=True):
+            st.session_state["u_n_shown"] = st.session_state.get("u_n_shown", PAGE_STEP) + PAGE_STEP
+            st.rerun()

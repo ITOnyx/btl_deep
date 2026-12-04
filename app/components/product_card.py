@@ -9,7 +9,7 @@ import base64
 import html
 import logging
 from pathlib import Path
-from typing import Any, Dict, List
+from typing import Any, Dict, List, Optional
 import streamlit as st
 
 from app.i18n_vi import (
@@ -51,7 +51,7 @@ def _e(value: Any) -> str:
     return html.escape(str(value), quote=True)
 
 
-def render_result_card(item: Dict[str, Any]) -> None:
+def render_result_card(item: Dict[str, Any], key_prefix: Optional[str] = None) -> None:
     """Renders a single minimalist product card with uniform height and alignment."""
     rank = item.get("rank", 1)
     score = _num(item.get("final_score"))
@@ -142,12 +142,19 @@ def render_result_card(item: Dict[str, Any]) -> None:
         detail_lines.append(f'<div>Loại: <b>{_e(cat_vi)}</b></div>')
         detail_lines.append(f'<div>Màu: <b>{_e(color_vi.capitalize())}</b></div>')
         detail_lines.append(f'<div>Giới: <b>{_e(gender_vi.capitalize())}</b></div>')
+        if item.get("brand"):
+            detail_lines.append(f'<div>Thương hiệu: <b>{_e(item.get("brand"))}</b></div>')
         detail_lines.append('</div>')
 
         st.markdown("\n".join(detail_lines), unsafe_allow_html=True)
+        if key_prefix and pid != "N/A":
+            from app.components.results_view import open_detail
+            st.button("Xem chi tiết & tìm tương tự", key=f"{key_prefix}_detail_{rank}_{item.get('item_id', pid)}",
+                      on_click=open_detail, args=(key_prefix, str(item.get("item_id", pid))),
+                      use_container_width=True)
 
 
-def render_result_grid(results: List[Dict[str, Any]], num_cols: int = 5) -> None:
+def render_result_grid(results: List[Dict[str, Any]], num_cols: int = 5, key_prefix: Optional[str] = None) -> None:
     """Renders a responsive 5-column grid of products."""
     if not results:
         st.caption("Không tìm thấy sản phẩm phù hợp.")
@@ -159,7 +166,7 @@ def render_result_grid(results: List[Dict[str, Any]], num_cols: int = 5) -> None
         for col_idx, item in enumerate(row_items):
             with cols[col_idx]:
                 try:
-                    render_result_card(item)
+                    render_result_card(item, key_prefix=key_prefix)
                 except Exception:  # một thẻ lỗi dữ liệu không được làm mất cả trang kết quả
                     logger.exception("Không hiển thị được sản phẩm %s", item.get("item_id"))
                     st.caption(f"Không hiển thị được sản phẩm {_e(item.get('item_id', '?'))}")

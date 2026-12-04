@@ -4,13 +4,55 @@
 
 ---
 
+## 0. Cài đặt và kiểm tra bằng một lệnh
+
+```powershell
+# Tại thư mục gốc repo (cần Python 3.12 và checkpoint đã chép vào data/checkpoints_siglip2/):
+powershell -ExecutionPolicy Bypass -File scripts\setup_env.ps1 -Run
+```
+
+- Tạo `.venv_siglip2` nếu chưa có, cài torch 2.6.0 CUDA 12.4 + `requirements_siglip2.txt` (đóng băng 03/12/2026).
+- Kiểm tra: SHA-256 checkpoint khớp `config.yaml`, gallery mặc định có `manifest.json` khớp hash (Hash Guard), base model đã có trong cache HuggingFace. Thiếu gì thì in `[THIẾU]`/`[LỖI]` và dừng.
+- `-CheckOnly`: chỉ kiểm tra, không cài. Bỏ `-Run`: cài/kiểm tra xong không mở app.
+- Chạy test trong cùng môi trường SigLIP2: `.venv_siglip2\Scripts\python -m pytest`.
+
+- `-Lan`: kiểm tra rồi mở app cho máy khác cùng mạng (điện thoại cùng Wi-Fi) tại `http://<IPv4 LAN>:8501`.
+  Mọi máy trong mạng đều mở được (không có đăng nhập), chỉ dùng ở mạng tin cậy; tường lửa Windows có thể hỏi quyền lần đầu.
+
+### Giao diện người dùng (Pha 3b, 04/12/2026)
+
+- **Trang chính** (`/` hay `/tim-kiem`, `app/user_app.py`) dành cho người mua: một ô tìm kiếm + nút "📷 Tìm bằng ảnh",
+  8 ô danh mục, "Tìm gần đây" (5 mục, chỉ trong phiên), lưới 20 thẻ + "Xem thêm", chip lọc, hộp chi tiết,
+  "Tìm mẫu tương tự", "Mẫu này nhưng…". Không có thanh bên, điểm số, mã sản phẩm hay tên gallery.
+  Router (`app/search_router.py`) chọn luồng theo đầu vào và luôn dùng cấu hình mặc định (`cfg_v5_11`, `cir_v1_08`).
+- **Chế độ kỹ thuật** (`/ky-thuat`): thanh bên cũ, 4 tab cũ, bảng độ trễ, thông tin hệ thống. Liên kết chỉ hiện
+  khi mở trang chính với `?dev=1` (vd. `http://127.0.0.1:8501/?dev=1`). Trang này ẩn chứ không được bảo vệ.
+- Log của trang chính không lưu câu tìm và ảnh. Công tắc lưu câu chỉ có ở trang kỹ thuật (mặc định tắt).
+- Ô danh mục: `scripts/build_category_tiles.py` → `app/assets/category_tiles.json`; tên hiển thị:
+  `scripts/build_display_meta.py` → `index/display_meta/<gallery>.json`. Đổi gallery mặc định thì chạy lại cả hai
+  (lệch hash `id_map` thì app ẩn ô danh mục / dùng tên cũ).
+
+### Chức năng giao diện thêm ngày 03/12/2026 (nay nằm trong chế độ kỹ thuật)
+
+- **Bộ lọc** (giới tính / loại / màu / thương hiệu) và **phân trang** 10 sản phẩm/trang trên kết quả của cả 4 luồng. Lọc trên N kết quả đầu (N = "Số lượng kết quả", 1–100); không đổi thứ hạng hay cấu hình.
+- **Xem chi tiết & tìm tương tự**: nút trong ô "Chi tiết" của mỗi thẻ → hộp thoại ảnh lớn, tên gốc, thương hiệu, thuộc tính, và 10 sản phẩm tương tự theo cosine ảnh (`AppSearchService.search_similar_by_item`, dùng vector đã lưu, không encode lại).
+- **Log độ trễ từng truy vấn**: `%LOCALAPPDATA%\FashionSearch\logs\queries.jsonl` (đổi bằng biến `FASHIONSEARCH_QUERY_LOG`). Tổng hợp: `python scripts/summarize_query_log.py`. Công tắc ở thanh bên để không lưu nội dung câu; ảnh tải lên không bao giờ được lưu. Đây là độ trễ sử dụng thật, không thay phép đo chuẩn (warmup 20, đo riêng 4 luồng).
+
 ## 1. Lệnh Khởi chạy Nhanh
+
+> **Mô hình hiện dùng: SigLIP2** (`google/siglip2-so400m-patch16-256`, checkpoint `data/checkpoints_siglip2/best_model.pt`, từ 02/12/2026).
+> SigLIP2 cần `transformers` >= 4.49 nên app chạy bằng môi trường riêng **`.venv_siglip2`** (Python hệ thống giữ transformers 4.46 cho vit-2).
+> `Chay_ung_dung.bat` và shortcut (tạo lại bằng `scripts/create_desktop_shortcut.ps1`) tự dùng `.venv_siglip2` nếu có.
+> Index 5 gallery của app đã dựng lại bằng SigLIP2 (`scripts/rebuild_indexes_for_checkpoint.py --backup-tag vit2`); bản vit-2 ở `index/_backup_vit2/`.
+> Quay về vit-2: chép `config.yaml.bak_vit2` đè `config.yaml`, chép các gallery trong `index/_backup_vit2/` về `index/`, chạy bằng Python hệ thống.
+> Các gallery đánh giá khác (crawl_v2*, crawl_v3, val, merged_test…) vẫn là vector vit-2 -> Hash Guard sẽ từ chối nạp chúng với config SigLIP2.
+
 
 Khởi chạy ứng dụng Streamlit cục bộ tại máy chủ nội bộ:
 
 ```bash
 # Đứng tại thư mục gốc của dự án:
-streamlit run app/main.py --server.port 8501 --server.address 127.0.0.1
+.venv_siglip2\Scripts\python -m streamlit run app/main.py --server.port 8501 --server.address 127.0.0.1
 ```
 
 Mở trình duyệt: `http://127.0.0.1:8501`

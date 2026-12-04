@@ -13,7 +13,8 @@ from app.engine_service import ImageValidationError, SearchInputError, SearchRun
 logger = logging.getLogger(__name__)
 
 
-def show_search_error(exc: Exception) -> None:
+def show_search_error(exc: Exception, technical: bool = True) -> None:
+    """technical=False (trang người dùng): không hiện ô "Chi tiết kỹ thuật"."""
     if isinstance(exc, (SearchInputError, ImageValidationError)):
         st.warning(str(exc))
     elif isinstance(exc, SearchRuntimeError):
@@ -21,7 +22,12 @@ def show_search_error(exc: Exception) -> None:
     else:
         # Lỗi không lường trước: ghi traceback vào log server, chỉ hiện thông báo gọn cho người dùng
         logger.exception("Lỗi tìm kiếm không mong đợi")
-        st.error(f"Lỗi tìm kiếm: {type(exc).__name__}: {exc}")
+        st.error("Đã xảy ra lỗi khi tìm kiếm. Hãy thử lại; nếu lỗi lặp lại, khởi động lại ứng dụng."
+                 if not technical else
+                 "Đã xảy ra lỗi khi tìm kiếm. Hãy thử lại; nếu lỗi lặp lại, chọn bộ sưu tập khác hoặc khởi động lại ứng dụng.")
+        if technical:
+            with st.expander("Chi tiết kỹ thuật"):
+                st.code(f"{type(exc).__name__}: {exc}")
 
 
 def load_sample_image(path: Path) -> Optional[Image.Image]:

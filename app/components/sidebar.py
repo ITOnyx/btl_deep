@@ -9,6 +9,15 @@ import streamlit as st
 
 from app.engine_service import DEFAULT_CIR_CONFIG, DEFAULT_T2I_CONFIG
 
+# Cấu hình gốc = baseline trong báo cáo: cosine thuần của mô hình, không parser, không luật thuộc tính.
+BASELINE_T2I_CONFIG = "model_only"
+BASELINE_CIR_CONFIG = "cir_v1_01"
+# khóa -> (nhãn hiển thị, cấu hình Text→Ảnh, cấu hình CIR); phần tử đầu là mặc định
+CONFIG_MODES = {
+    "best": ("Tốt nhất (mặc định)", DEFAULT_T2I_CONFIG, DEFAULT_CIR_CONFIG),
+    "baseline": ("Gốc, không chỉnh sửa (baseline)", BASELINE_T2I_CONFIG, BASELINE_CIR_CONFIG),
+}
+
 
 def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
     with st.sidebar:
@@ -36,10 +45,22 @@ def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
             ),
         )
 
-        # 2-3. Cấu hình: giao diện chỉ dùng cấu hình tốt nhất.
-        # Các cấu hình cũ (T2I_CONFIGS, CIR_CONFIGS) vẫn còn trong engine_service để script đánh giá tái lập số liệu.
-        selected_t2i_cfg = DEFAULT_T2I_CONFIG
-        selected_cir_cfg = DEFAULT_CIR_CONFIG
+        # 2-3. Cấu hình: chọn giữa cấu hình tốt nhất và cấu hình gốc (baseline, chỉ dùng mô hình).
+        # Các cấu hình trung gian (T2I_CONFIGS, CIR_CONFIGS) vẫn còn trong engine_service để script đánh giá tái lập số liệu.
+        mode = st.radio(
+            "Cấu hình tìm kiếm",
+            options=list(CONFIG_MODES.keys()),
+            format_func=lambda k: CONFIG_MODES[k][0],
+            index=0,
+            key="sidebar_config_mode",
+            help=(
+                f"Tốt nhất: {DEFAULT_T2I_CONFIG} / {DEFAULT_CIR_CONFIG} — mô hình + bộ phân tích câu tiếng Việt "
+                "và luật loại/màu/giới tính.\n"
+                f"Gốc: {BASELINE_T2I_CONFIG} / {BASELINE_CIR_CONFIG} — chỉ dùng mô hình (cosine thuần), "
+                "không phân tích câu, không chỉnh sửa kết quả. Dùng để so sánh với baseline."
+            ),
+        )
+        selected_t2i_cfg, selected_cir_cfg = CONFIG_MODES[mode][1], CONFIG_MODES[mode][2]
         st.markdown(
             f"""
             <div class="system-info-box">
@@ -51,7 +72,8 @@ def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
         )
 
         # 4. Top-K Slider
-        top_k = st.slider("Số lượng kết quả", min_value=1, max_value=20, value=10, step=1)
+        top_k = st.slider("Số lượng kết quả", min_value=1, max_value=100, value=10, step=1,
+                          help="Hiển thị 10 sản phẩm mỗi trang. Bộ lọc thuộc tính lọc trên chừng này kết quả đầu.")
 
         # 5. Consolidated System Information Expander (collapsed by default)
         with st.expander("Thông tin hệ thống", expanded=False):
@@ -82,9 +104,16 @@ def render_sidebar(service_metadata: Dict[str, Any]) -> Dict[str, Any]:
                 unsafe_allow_html=True,
             )
 
+        log_query_text = st.toggle(
+            "Lưu câu truy vấn vào log độ trễ", value=False, key="sidebar_log_text",
+            help="Mỗi lần tìm kiếm ghi một dòng (luồng, cấu hình, số ms) vào %LOCALAPPDATA%\\FashionSearch\\logs\\queries.jsonl. "
+                 "Mặc định tắt (không lưu nội dung câu). Bật thì đầu trang hiện cảnh báo đang lưu. Ảnh tải lên không bao giờ được lưu.",
+        )
+
         return {
             "gallery_name": selected_gallery,
             "t2i_config_id": selected_t2i_cfg,
             "cir_config_id": selected_cir_cfg,
             "top_k": top_k,
+            "log_query_text": log_query_text,
         }

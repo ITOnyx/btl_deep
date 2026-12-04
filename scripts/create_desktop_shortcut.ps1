@@ -6,6 +6,9 @@ param(
 $ErrorActionPreference = "Stop"
 $root = Split-Path -Parent $PSScriptRoot
 
+# Mô hình SigLIP2 cần transformers >= 4.49: ưu tiên môi trường .venv_siglip2 của project nếu có.
+$venvPythonw = Join-Path $root ".venv_siglip2\Scripts\pythonw.exe"
+if (-not $Pythonw -and (Test-Path $venvPythonw)) { $Pythonw = $venvPythonw }
 if (-not $Pythonw) {
     $py = (Get-Command python -ErrorAction SilentlyContinue | Where-Object { $_.Source -notlike "*WindowsApps*" } | Select-Object -First 1).Source
     if (-not $py) { throw "Không tìm thấy python.exe (bản cài thật, không phải alias WindowsApps). Truyền -Pythonw <đường dẫn>." }

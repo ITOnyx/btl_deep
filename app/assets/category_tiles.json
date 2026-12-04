@@ -1,0 +1,64 @@
+{
+ "gallery": "reference_plus_crawl_v4_s100k_gallery",
+ "id_map_sha256": "c01f35da2e98cad90075dd913c3cc32fc048f97fecf97d3de8910592fca1db4d",
+ "created": "2026-12-04T09:23:04",
+ "script": "scripts/build_category_tiles.py",
+ "tiles": [
+  {
+   "label": "Áo",
+   "query": "áo",
+   "item_id": "5891",
+   "n_members": 54027,
+   "cosine_to_centre": 0.4583
+  },
+  {
+   "label": "Quần",
+   "query": "quần",
+   "item_id": "51368",
+   "n_members": 7744,
+   "cosine_to_centre": 0.6097
+  },
+  {
+   "label": "Váy đầm",
+   "query": "váy đầm",
+   "item_id": "59974",
+   "n_members": 8291,
+   "cosine_to_centre": 0.7043
+  },
+  {
+   "label": "Giày",
+   "query": "giày",
+   "item_id": "23911",
+   "n_members": 7343,
+   "cosine_to_centre": 0.685
+  },
+  {
+   "label": "Túi xách",
+   "query": "túi xách",
+   "item_id": "20461",
+   "n_members": 1976,
+   "cosine_to_centre": 0.8471
+  },
+  {
+   "label": "Đồng hồ",
+   "query": "đồng hồ",
+   "item_id": "46444",
+   "n_members": 2504,
+   "cosine_to_centre": 0.8287
+  },
+  {
+   "label": "Kính mắt",
+   "query": "kính mắt",
+   "item_id": "cr2_002908",
+   "n_members": 2094,
+   "cosine_to_centre": 0.8765
+  },
+  {
+   "label": "Thắt lưng",
+   "query": "thắt lưng",
+   "item_id": "28590",
+   "n_members": 876,
+   "cosine_to_centre": 0.8889
+  }
+ ]
+}

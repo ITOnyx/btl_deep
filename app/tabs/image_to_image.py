@@ -9,7 +9,8 @@ from PIL import Image
 import streamlit as st
 
 from app.components.errors import load_sample_image, show_search_error
-from app.components.product_card import render_result_grid
+from app.components.results_view import render_results
+from app.query_log import log_query
 from app.engine_service import validate_and_load_image, ImageValidationError
 
 
@@ -74,7 +75,11 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
                 )
                 st.session_state["i2i_results"] = results
                 st.session_state["i2i_elapsed_s"] = elapsed_ms / 1000.0
+                log_query("image_to_image", elapsed_ms, config_id="model_only", gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], n_results=len(results))
             except Exception as e:
+                log_query("image_to_image", None, config_id="model_only", gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], ok=False, error=type(e).__name__)
                 show_search_error(e)
                 st.session_state["i2i_results"] = None
 
@@ -82,4 +87,4 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
     if saved_results is not None:
         elapsed_s = st.session_state.get("i2i_elapsed_s", 0.0)
         st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s:.2f} giây")
-        render_result_grid(saved_results, num_cols=5)
+        render_results(service, config, saved_results, key="i2i")

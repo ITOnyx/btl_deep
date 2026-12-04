@@ -9,7 +9,8 @@ from PIL import Image
 import streamlit as st
 
 from app.components.errors import load_sample_image, show_search_error
-from app.components.product_card import render_result_grid
+from app.components.results_view import render_results
+from app.query_log import log_query
 from app.components.supply_notice import show_supply_notice
 from app.engine_service import validate_and_load_image, ImageValidationError
 from app.i18n_vi import ARTICLE_VI, GENDER_VI
@@ -92,7 +93,12 @@ def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
                 st.session_state["cir_upl_elapsed_s"] = elapsed_ms / 1000.0
                 st.session_state["cir_upl_inference"] = (parsed or {}).get("upload_inference")
                 st.session_state["cir_upl_supply"] = (parsed or {}).get("colour_supply")
+                log_query("cir_upload", elapsed_ms, config_id=config["cir_config_id"], gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], n_results=len(results),
+                          query_text=mod_text.strip(), log_text=config.get("log_query_text", True))
             except Exception as e:
+                log_query("cir_upload", None, config_id=config["cir_config_id"], gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], ok=False, error=type(e).__name__)
                 show_search_error(e)
                 st.session_state["cir_upl_results"] = None
 
@@ -110,7 +116,7 @@ def render_tab_cir_upload(service: Any, config: Dict[str, Any]) -> None:
         if (len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07", "cir_v1_08")
                 and not (saved_results and saved_results[0].get("unrecognized_domain"))):
             st.caption(f"Chỉ có {len(saved_results)} sản phẩm cùng lĩnh vực phù hợp.")
-        render_result_grid(saved_results, num_cols=5)
+        render_results(service, config, saved_results, key="cir_upl")
 
 
 def _show_inference(inf: Any) -> None:

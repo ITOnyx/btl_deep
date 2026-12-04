@@ -1,14 +1,16 @@
 [client]
 toolbarMode = "minimal"
 showErrorDetails = false
+showSidebarNavigation = false
 
 [theme]
-base = "dark"
-primaryColor = "#4C8BF5"
-backgroundColor = "#0F1117"
-secondaryBackgroundColor = "#181B22"
-textColor = "#E6E8EB"
+base = "light"
+primaryColor = "#0B5FD8"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F6F8"
+textColor = "#1F2328"
 font = "sans serif"
+baseFontSize = 16
 
 [browser]
 gatherUsageStats = false
@@ -17,3 +19,5 @@ gatherUsageStats = false
 headless = true
 address = "127.0.0.1"
 port = 8501
+# Engine từ chối ảnh > 10 MB (validate_and_load_image); đặt cùng giới hạn để ô tải ảnh hiện đúng "10MB"
+maxUploadSize = 10

@@ -8,7 +8,8 @@ from typing import Any, Dict
 import streamlit as st
 
 from app.components.errors import show_search_error
-from app.components.product_card import render_result_grid
+from app.components.results_view import render_results
+from app.query_log import log_query
 from app.components.supply_notice import show_supply_notice
 
 
@@ -108,7 +109,13 @@ def render_tab_cir_catalog(service: Any, config: Dict[str, Any]) -> None:
                 st.session_state["cir_cat_results"] = results
                 st.session_state["cir_cat_supply"] = (parsed or {}).get("colour_supply")
                 st.session_state["cir_cat_elapsed_s"] = elapsed_ms / 1000.0
+                log_query("cir_catalog", elapsed_ms, config_id=config["cir_config_id"], gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], n_results=len(results),
+                          query_text=f'{st.session_state["cir_cat_pid"]} | {st.session_state["cir_cat_mod"]}',
+                          log_text=config.get("log_query_text", True))
             except Exception as e:
+                log_query("cir_catalog", None, config_id=config["cir_config_id"], gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], ok=False, error=type(e).__name__)
                 show_search_error(e)
                 st.session_state["cir_cat_results"] = None
 
@@ -120,4 +127,4 @@ def render_tab_cir_catalog(service: Any, config: Dict[str, Any]) -> None:
         show_supply_notice(st.session_state.get("cir_cat_supply"), config.get("top_k", 10), config["cir_config_id"])
         if len(saved_results) < config.get("top_k", 10) and config["cir_config_id"] in ("cir_v1_06", "cir_v1_07", "cir_v1_08"):
             st.caption(f"Chỉ có {len(saved_results)} sản phẩm cùng lĩnh vực phù hợp.")
-        render_result_grid(saved_results, num_cols=5)
+        render_results(service, config, saved_results, key="cir_cat")

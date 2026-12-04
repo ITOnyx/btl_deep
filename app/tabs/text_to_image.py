@@ -8,7 +8,9 @@ from typing import Any, Dict
 import streamlit as st
 
 from app.components.errors import show_search_error
-from app.components.product_card import render_result_grid
+from app.components.results_view import render_results
+from app.query_log import log_query
+from src.serve.taxonomy import match_query_taxonomy
 
 
 def _apply_chip(text: str) -> None:
@@ -79,14 +81,21 @@ def render_tab_text_to_image(service: Any, config: Dict[str, Any]) -> None:
     if should_run:
         with st.spinner("Đang tìm kiếm..."):
             try:
-                results, _, elapsed_ms = service.search_text_to_image(
+                results, parsed, elapsed_ms = service.search_text_to_image(
                     query_text=active_query,
                     config_id=config["t2i_config_id"],
                     top_k=config["top_k"],
                 )
                 st.session_state["t2i_results"] = results
                 st.session_state["t2i_elapsed_s"] = elapsed_ms / 1000.0
+                st.session_state["t2i_out_of_domain"] = _out_of_domain(active_query, parsed, config["t2i_config_id"])
+                log_query("text_to_image", elapsed_ms, config_id=config["t2i_config_id"],
+                          gallery=config.get("gallery_name"), top_k=config["top_k"], n_results=len(results),
+                          query_text=active_query, log_text=config.get("log_query_text", True))
             except Exception as e:
+                log_query("text_to_image", None, config_id=config["t2i_config_id"], gallery=config.get("gallery_name"),
+                          top_k=config["top_k"], ok=False, error=type(e).__name__,
+                          query_text=active_query, log_text=config.get("log_query_text", True))
                 show_search_error(e)
                 st.session_state["t2i_results"] = None
 
@@ -97,4 +106,18 @@ def render_tab_text_to_image(service: Any, config: Dict[str, Any]) -> None:
         st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s:.2f} giây")
         if len(saved_results) < config.get("top_k", 10) and config["t2i_config_id"] in ("cfg_v5_10", "cfg_v5_11"):
             st.caption(f"Chỉ có {len(saved_results)} sản phẩm cùng lĩnh vực phù hợp.")
-        render_result_grid(saved_results, num_cols=5)
+        if saved_results and st.session_state.get("t2i_out_of_domain"):
+            st.info("Không nhận ra loại sản phẩm thời trang trong câu (ví dụ: áo, quần, váy, giày, túi, đồng hồ). "
+                    "Kết quả chỉ dựa trên độ tương đồng nên có thể không sát; hãy thêm loại sản phẩm vào câu.")
+        render_results(service, config, saved_results, key="t2i")
+
+
+def _out_of_domain(query: str, parsed, config_id: str) -> bool:
+    """Câu không chứa loại/nhóm/lĩnh vực thời trang nào mà parser nhận ra (chỉ để hiện gợi ý, không đổi kết quả)."""
+    if config_id == "model_only":
+        return False
+    try:
+        tax = match_query_taxonomy(query, parsed or {})
+    except Exception:
+        return False
+    return not (tax.get("domain") or tax.get("group") or tax.get("articleType"))
