@@ -1,0 +1,611 @@
+{
+  "note": "Kiểm kê và kiểm định toàn vẹn bộ benchmark tự xây (bộ crawl đầu tiên dev/test và bộ crawl mới). Ảnh→Ảnh chưa có bộ truy vấn định nghĩa sẵn trong repo (không áp dụng).",
+  "i2i_defined_in_repo": false,
+  "i2i_note": "Không áp dụng — repo chỉ có truy vấn Text→Ảnh và cặp CIR trên hai bộ crawl, không tự đặt định nghĩa I2I mới.",
+  "gt_definition": "Khớp thuộc tính theo is_item_relevant(spec, item, policy='hybrid', strict_categories) trong src/eval/metrics.py (eval/gender_gt_policy.json); CIR loại chính ảnh tham chiếu ref_product_id khỏi tập kết quả.",
+  "split_protocol_crawl_v2": {
+    "total_images": 10057,
+    "product_model_groups": 7585,
+    "stratification": "thương hiệu × loại sản phẩm (biến thể màu cùng mẫu nằm cùng phía)",
+    "seed": 42,
+    "dev_images": 3131,
+    "test_images": 6926
+  },
+  "eval_sha256_verification": {
+    "n_files": 8,
+    "n_matched": 8,
+    "all_matched": true,
+    "files": [
+      {
+        "manifest": "crawl_v2_dev_eval_set.sha256",
+        "file": "crawl_v2_dev_t2i_queries.json",
+        "exists": true,
+        "expected_sha256": "033fe575d93167b2a23fa6534cd87c90436f695eb0e876b402bd52db05840f2b",
+        "actual_sha256": "033fe575d93167b2a23fa6534cd87c90436f695eb0e876b402bd52db05840f2b",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v2_dev_eval_set.sha256",
+        "file": "crawl_v2_dev_cir_pairs.json",
+        "exists": true,
+        "expected_sha256": "7def787da3f4559b409813661ff31f04888b9894ac3f74f2a5334293b2919b40",
+        "actual_sha256": "7def787da3f4559b409813661ff31f04888b9894ac3f74f2a5334293b2919b40",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v2_test_eval_set.sha256",
+        "file": "crawl_v2_test_t2i_queries.json",
+        "exists": true,
+        "expected_sha256": "c521cd07a2b548b9edbc8b7d78cef0cff2dd0dc434134eccca057c5b77a2c36e",
+        "actual_sha256": "c521cd07a2b548b9edbc8b7d78cef0cff2dd0dc434134eccca057c5b77a2c36e",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v2_test_eval_set.sha256",
+        "file": "crawl_v2_test_cir_pairs.json",
+        "exists": true,
+        "expected_sha256": "65889f2d453c2e9dcd6a94af09ef4d57807b042949b13e653eb5671822f71a1b",
+        "actual_sha256": "65889f2d453c2e9dcd6a94af09ef4d57807b042949b13e653eb5671822f71a1b",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v3_eval_set.sha256",
+        "file": "crawl_v3_t2i_queries.json",
+        "exists": true,
+        "expected_sha256": "04c32f1cf7600dcedabcddd2c1dcb930b624268188988cdad1c59f8bcbae4fbf",
+        "actual_sha256": "04c32f1cf7600dcedabcddd2c1dcb930b624268188988cdad1c59f8bcbae4fbf",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v3_eval_set.sha256",
+        "file": "crawl_v3_cir_pairs.json",
+        "exists": true,
+        "expected_sha256": "cbf21a6348faaa650dbb2c2c913d5472fa79d3dc37de6949e02d6c4b539d50ad",
+        "actual_sha256": "cbf21a6348faaa650dbb2c2c913d5472fa79d3dc37de6949e02d6c4b539d50ad",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v2_split.sha256",
+        "file": "crawl_v2_dev_split.json",
+        "exists": true,
+        "expected_sha256": "613c9a5486a5afc156833c81e4cbbade102e8607c39bc8c70ab90366b80ce431",
+        "actual_sha256": "613c9a5486a5afc156833c81e4cbbade102e8607c39bc8c70ab90366b80ce431",
+        "matched": true
+      },
+      {
+        "manifest": "crawl_v2_split.sha256",
+        "file": "crawl_v2_test_split.json",
+        "exists": true,
+        "expected_sha256": "0c64eac034f6aaed1e5e7d82369533688fe0059e06a47bd84125a82f4bf8ebfe",
+        "actual_sha256": "0c64eac034f6aaed1e5e7d82369533688fe0059e06a47bd84125a82f4bf8ebfe",
+        "matched": true
+      }
+    ]
+  },
+  "b1_b2_test_gallery_alignment": {
+    "b1_dir": "index/crawl_v2_test_gallery",
+    "b2_dir": "index/_backup_vit2/crawl_v2_test_gallery",
+    "b2_checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+    "same_item_order_6926": true
+  },
+  "galleries": {
+    "crawl_v2_dev": {
+      "gallery": {
+        "name": "crawl_v2_dev",
+        "n_images": 3131,
+        "n_unique_product_ids": 3131,
+        "n_article_types": 49,
+        "n_brands": 11,
+        "brands": {
+          "IVY moda": 756,
+          "Aristino": 465,
+          "Biti's": 413,
+          "Mắt Kính Shady": 387,
+          "WatchStore": 293,
+          "Rabity": 270,
+          "YaMe": 221,
+          "Juno": 211,
+          "MIA.vn": 67,
+          "Leonardo": 32,
+          "Coolmate": 16
+        },
+        "genders": {
+          "Women": 1278,
+          "Men": 1105,
+          "Unisex": 382,
+          "Girls": 183,
+          "Boys": 169,
+          "needs_review": 14
+        },
+        "has_colour_count": 2171,
+        "has_colour_pct": 69.34,
+        "top_10_article_types": {
+          "Sunglasses": 393,
+          "Tshirts": 376,
+          "Shirts": 310,
+          "Watches": 293,
+          "Dresses": 259,
+          "Sandals": 155,
+          "Trousers": 154,
+          "Sports Shoes": 148,
+          "Jackets": 139,
+          "Skirts": 137
+        },
+        "manifest_checkpoint_hash": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+        "manifest_n_vectors": 3131,
+        "crawl_timestamp_utc": "2026-11-20T07:55:52+00:00",
+        "source_doc": "reports/crawl_v2/dataset_summary.md + reports/crawl_v2_split/report.md",
+        "missing_image_files_on_disk": 0
+      },
+      "t2i": {
+        "n_queries": 204,
+        "kind_counts": {
+          "template": 104,
+          "title": 100
+        },
+        "has_diacritics": {
+          "accented": 173,
+          "unaccented": 31
+        },
+        "spec_distribution": {
+          "combo:articleType": 101,
+          "combo:articleType+baseColour": 17,
+          "combo:articleType+gender": 23,
+          "combo:articleType+gender+baseColour": 63,
+          "has_articleType": 204,
+          "has_baseColour": 80,
+          "has_gender": 86
+        },
+        "relevant_count_dist": {
+          "n": 204,
+          "min": 1,
+          "p25": 7.0,
+          "p50": 15.0,
+          "mean": 52.12,
+          "p95": 286.2,
+          "max": 393,
+          "zero_count": 0
+        },
+        "all_have_at_least_one_relevant": true,
+        "title_query_examples": [
+          "Sandal Biti's Bé Gái Màu Đen BEG004000DEN",
+          "Áo Thun T-shirt Nam Aristino Regular Fit  ATS016AS0",
+          "Giày Tây Biti's Nam Màu Đen BVM002777DEN",
+          "Giày da bò Chelsea Boot Nam Aristino Leather ASH0900Z",
+          "Giày Thể Thao Bé Trai Biti's Basic Màu Đen Full BSB011500DEF"
+        ]
+      },
+      "cir": {
+        "n_pairs": 120,
+        "changed_attr_counts": {
+          "baseColour": 98,
+          "gender": 22
+        },
+        "unique_modifiers": 59,
+        "duplicate_modifiers": 61,
+        "top_modifiers": [
+          {
+            "modifier_vi": "đổi sang màu nâu",
+            "count": 6
+          },
+          {
+            "modifier_vi": "nhưng màu đen",
+            "count": 6
+          },
+          {
+            "modifier_vi": "phiên bản nữ",
+            "count": 6
+          },
+          {
+            "modifier_vi": "giống vậy nhưng màu hồng",
+            "count": 5
+          },
+          {
+            "modifier_vi": "đổi sang màu đen",
+            "count": 5
+          },
+          {
+            "modifier_vi": "đổi sang màu trắng",
+            "count": 4
+          },
+          {
+            "modifier_vi": "đổi sang màu hồng",
+            "count": 4
+          },
+          {
+            "modifier_vi": "nhưng màu xanh dương",
+            "count": 4
+          }
+        ],
+        "stored_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 4.0,
+          "p50": 7.0,
+          "mean": 11.78,
+          "p95": 49.0,
+          "max": 68,
+          "zero_count": 0
+        },
+        "recomputed_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 5.0,
+          "p50": 7.0,
+          "mean": 18.57,
+          "p95": 71.6,
+          "max": 149,
+          "zero_count": 0
+        },
+        "integrity": {
+          "ref_missing_in_gallery": 0,
+          "gt_missing_in_gallery": 0,
+          "ref_in_gt_count": 0,
+          "gt_attr_mismatch_count": 0,
+          "zero_stored_gt_count": 0,
+          "zero_recomputed_gt_count": 0,
+          "all_ok": true
+        }
+      }
+    },
+    "crawl_v2_test": {
+      "gallery": {
+        "name": "crawl_v2_test",
+        "n_images": 6926,
+        "n_unique_product_ids": 6926,
+        "n_article_types": 47,
+        "n_brands": 11,
+        "brands": {
+          "IVY moda": 1717,
+          "Aristino": 1036,
+          "Biti's": 924,
+          "Mắt Kính Shady": 900,
+          "WatchStore": 683,
+          "Rabity": 547,
+          "Juno": 448,
+          "YaMe": 442,
+          "MIA.vn": 153,
+          "Leonardo": 55,
+          "Coolmate": 21
+        },
+        "genders": {
+          "Women": 2993,
+          "Men": 2401,
+          "Unisex": 783,
+          "Girls": 419,
+          "Boys": 301,
+          "needs_review": 29
+        },
+        "has_colour_count": 4731,
+        "has_colour_pct": 68.31,
+        "top_10_article_types": {
+          "Sunglasses": 913,
+          "Tshirts": 843,
+          "Shirts": 717,
+          "Watches": 683,
+          "Dresses": 597,
+          "Trousers": 344,
+          "Sports Shoes": 343,
+          "Sandals": 343,
+          "Skirts": 311,
+          "Jackets": 307
+        },
+        "manifest_checkpoint_hash": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+        "manifest_n_vectors": 6926,
+        "crawl_timestamp_utc": "2026-11-20T07:55:52+00:00",
+        "source_doc": "reports/crawl_v2/dataset_summary.md + reports/crawl_v2_split/report.md",
+        "missing_image_files_on_disk": 0
+      },
+      "t2i": {
+        "n_queries": 250,
+        "kind_counts": {
+          "template": 150,
+          "title": 100
+        },
+        "has_diacritics": {
+          "accented": 202,
+          "unaccented": 48
+        },
+        "spec_distribution": {
+          "combo:articleType": 104,
+          "combo:articleType+baseColour": 22,
+          "combo:articleType+gender": 24,
+          "combo:articleType+gender+baseColour": 100,
+          "has_articleType": 250,
+          "has_baseColour": 122,
+          "has_gender": 124
+        },
+        "relevant_count_dist": {
+          "n": 250,
+          "min": 1,
+          "p25": 8.0,
+          "p50": 20.0,
+          "mean": 94.27,
+          "p95": 479.0,
+          "max": 913,
+          "zero_count": 0
+        },
+        "all_have_at_least_one_relevant": true,
+        "title_query_examples": [
+          "Mũ Lưỡi Trai Nam Aristino ACP0030H0",
+          "Ví Cầm Tay Zip Long Wallet",
+          "Găng Tay Nam Dệt Kim Ngắn Hở Ngón Chống Trượt - #Y2010 314 Xám Nhạt 19",
+          "Áo khoác Gile Nam Aristino Golf fit AJLG05W2",
+          "Áo Nỉ Sweatshirt Nam Trắng Aristino Regular Fit ASW024BS0"
+        ]
+      },
+      "cir": {
+        "n_pairs": 120,
+        "changed_attr_counts": {
+          "baseColour": 97,
+          "gender": 23
+        },
+        "unique_modifiers": 55,
+        "duplicate_modifiers": 65,
+        "top_modifiers": [
+          {
+            "modifier_vi": "nhưng cho nam",
+            "count": 6
+          },
+          {
+            "modifier_vi": "đổi sang màu xanh dương",
+            "count": 5
+          },
+          {
+            "modifier_vi": "nhưng màu xanh dương",
+            "count": 5
+          },
+          {
+            "modifier_vi": "nhưng màu trắng",
+            "count": 4
+          },
+          {
+            "modifier_vi": "đổi sang màu đen",
+            "count": 4
+          },
+          {
+            "modifier_vi": "giống vậy nhưng màu xanh lá",
+            "count": 4
+          },
+          {
+            "modifier_vi": "mẫu dành cho nữ",
+            "count": 4
+          },
+          {
+            "modifier_vi": "giống vậy nhưng màu nâu",
+            "count": 4
+          }
+        ],
+        "stored_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 5.8,
+          "p50": 8.0,
+          "mean": 20.95,
+          "p95": 82.1,
+          "max": 146,
+          "zero_count": 0
+        },
+        "recomputed_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 6.0,
+          "p50": 10.0,
+          "mean": 27.87,
+          "p95": 83.0,
+          "max": 291,
+          "zero_count": 0
+        },
+        "integrity": {
+          "ref_missing_in_gallery": 0,
+          "gt_missing_in_gallery": 0,
+          "ref_in_gt_count": 0,
+          "gt_attr_mismatch_count": 0,
+          "zero_stored_gt_count": 0,
+          "zero_recomputed_gt_count": 0,
+          "all_ok": true
+        }
+      }
+    },
+    "crawl_v3": {
+      "gallery": {
+        "name": "crawl_v3",
+        "n_images": 3587,
+        "n_unique_product_ids": 3587,
+        "n_article_types": 42,
+        "n_brands": 14,
+        "brands": {
+          "Pantio": 601,
+          "Cardina": 476,
+          "IVY moda": 476,
+          "Old Sailor": 410,
+          "Coolmate": 366,
+          "WatchStore": 298,
+          "YaMe": 261,
+          "Aristino": 202,
+          "Teelab": 151,
+          "Biti's": 147,
+          "Rabity": 72,
+          "Dottie": 67,
+          "Chautfifth": 53,
+          "Mắt Kính Shady": 7
+        },
+        "genders": {
+          "Men": 1746,
+          "Women": 1482,
+          "Unisex": 247,
+          "Girls": 77,
+          "Boys": 35
+        },
+        "has_colour_count": 2638,
+        "has_colour_pct": 73.54,
+        "top_10_article_types": {
+          "Tshirts": 754,
+          "Shirts": 456,
+          "Shorts": 304,
+          "Watches": 298,
+          "Dresses": 272,
+          "Trousers": 222,
+          "Jackets": 184,
+          "Tops": 150,
+          "Jeans": 146,
+          "Skirts": 144
+        },
+        "manifest_checkpoint_hash": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+        "manifest_n_vectors": 3587,
+        "crawl_timestamp_utc": "2026-11-26T05:51:30+00:00",
+        "source_doc": "reports/crawl_v3/dataset_summary.md",
+        "missing_image_files_on_disk": 0
+      },
+      "t2i": {
+        "n_queries": 209,
+        "kind_counts": {
+          "template": 109,
+          "title": 100
+        },
+        "has_diacritics": {
+          "accented": 176,
+          "unaccented": 33
+        },
+        "spec_distribution": {
+          "combo:articleType": 102,
+          "combo:articleType+baseColour": 27,
+          "combo:articleType+gender": 20,
+          "combo:articleType+gender+baseColour": 60,
+          "has_articleType": 209,
+          "has_baseColour": 87,
+          "has_gender": 80
+        },
+        "relevant_count_dist": {
+          "n": 209,
+          "min": 1,
+          "p25": 7.0,
+          "p50": 18.0,
+          "mean": 62.78,
+          "p95": 272.0,
+          "max": 754,
+          "zero_count": 0
+        },
+        "all_have_at_least_one_relevant": true,
+        "title_query_examples": [
+          "Giày cao gót 50mm MINMAX",
+          "Quần Jogger Nỉ French Terry",
+          "Combo 2 Vớ Biti's Nam ASMG00140",
+          "Set 2 quần Boxer Old Sailor PABX 18002",
+          "Giày Thể Thao Eva Biti's E-Flow Bé Trai BSB004000"
+        ]
+      },
+      "cir": {
+        "n_pairs": 120,
+        "changed_attr_counts": {
+          "baseColour": 84,
+          "gender": 36
+        },
+        "unique_modifiers": 51,
+        "duplicate_modifiers": 69,
+        "top_modifiers": [
+          {
+            "modifier_vi": "đổi sang màu đen",
+            "count": 7
+          },
+          {
+            "modifier_vi": "nhưng cho nữ",
+            "count": 7
+          },
+          {
+            "modifier_vi": "phiên bản nữ",
+            "count": 7
+          },
+          {
+            "modifier_vi": "nhưng màu xanh dương",
+            "count": 6
+          },
+          {
+            "modifier_vi": "đổi sang màu đỏ",
+            "count": 5
+          },
+          {
+            "modifier_vi": "giống vậy nhưng màu be",
+            "count": 5
+          },
+          {
+            "modifier_vi": "mẫu dành cho nữ",
+            "count": 5
+          },
+          {
+            "modifier_vi": "nhưng cho nam",
+            "count": 4
+          }
+        ],
+        "stored_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 5.0,
+          "p50": 10.0,
+          "mean": 15.75,
+          "p95": 48.0,
+          "max": 78,
+          "zero_count": 0
+        },
+        "recomputed_gt_dist": {
+          "n": 120,
+          "min": 3,
+          "p25": 5.0,
+          "p50": 10.0,
+          "mean": 16.15,
+          "p95": 53.0,
+          "max": 78,
+          "zero_count": 0
+        },
+        "integrity": {
+          "ref_missing_in_gallery": 0,
+          "gt_missing_in_gallery": 0,
+          "ref_in_gt_count": 0,
+          "gt_attr_mismatch_count": 0,
+          "zero_stored_gt_count": 0,
+          "zero_recomputed_gt_count": 0,
+          "all_ok": true
+        }
+      }
+    }
+  },
+  "dedup_verification": {
+    "local_train_image_counts": {
+      "fashion_dataset_images": 40913,
+      "shopping100k_images": 100586,
+      "total_local_train_images": 141499,
+      "unique_sha1_local_train": 139052
+    },
+    "limitation": "Ảnh nguồn Tiki dùng khi huấn luyện checkpoint không còn lưu trên máy này nên không thể đối chiếu SHA-1 trực tiếp.",
+    "gallery_internal_sha1_duplicates": {
+      "crawl_v2_dev": 0,
+      "crawl_v2_test": 0,
+      "crawl_v3": 0
+    },
+    "sha1_overlap_with_local_train": {
+      "crawl_v2_dev": 0,
+      "crawl_v2_test": 0,
+      "crawl_v3": 0
+    },
+    "sha1_overlap_between_galleries": {
+      "crawl_v2_dev_vs_crawl_v2_test": 0,
+      "crawl_v2_dev_vs_crawl_v3": 0,
+      "crawl_v2_test_vs_crawl_v3": 0
+    },
+    "product_id_overlap_dev_vs_test": 0,
+    "historical_dedup_reports": {
+      "crawl_v2_split_report": "reports/crawl_v2_split/report.md (10.057 ảnh -> 7.585 nhóm mẫu sản phẩm, phân tầng thương hiệu×loại, seed 42; 379 ảnh sửa nhãn bằng TaxonomyMapperV3)",
+      "crawl_v3_dataset_summary": "reports/crawl_v3/dataset_summary.md (4.374 pass -> 3.890 sạch -> 3.587 nhãn ok; loại dup_sha1=211, dup_phash=49, overlap_crawl_v2=179, overlap_catalog=45 theo chuẩn SHA-1 + pHash<=4)"
+    }
+  },
+  "known_limitations": [
+    "T2I mỗi bộ có đúng 100 câu kind='title' lấy từ tên sản phẩm (có chứa mã SKU/mã hàng), trong khi ground truth chấm theo khớp thuộc tính spec (loại/giới/màu).",
+    "Modifier CIR lặp nhiều do sinh theo mẫu cố định (61/65/69 câu trùng trên 120 cặp ở dev / test bộ crawl đầu tiên / bộ crawl mới).",
+    "Ảnh Tiki dùng khi huấn luyện không còn trên máy nên không kiểm tra được trùng SHA-1.",
+    "Nhãn của hai bộ crawl được suy tự động từ tên và danh mục trang bán (có sai nhãn nhất định, đã rà soát 379 ca bằng TaxonomyMapperV3 ở bộ crawl đầu tiên)."
+  ],
+  "commit": "33459e187b7e42783b4781b873fb581cce0059ec",
+  "seed": 42,
+  "elapsed_s": 187.3,
+  "generated_at": "2026-12-05T02:56:18"
+}

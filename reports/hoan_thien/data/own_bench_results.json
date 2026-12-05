@@ -1,0 +1,290 @@
+{
+  "dataset": "crawl_v2_test (bộ crawl đầu tiên — tập test 6.926 ảnh)",
+  "note": "Đánh giá Model thuần B0–B3 trên tập test bộ crawl đầu tiên (250 T2I + 120 CIR sum). Ảnh→Ảnh: không áp dụng. KHÔNG chạy bộ crawl mới cho B0/B3.",
+  "i2i": "không áp dụng",
+  "crosscheck_saved_model_only": {
+    "B1": {
+      "saved_file": "reports\\crawl_v2_test_eval\\siglip2_app\\summary.json",
+      "saved_r10": 0.888,
+      "got_r10": 0.888,
+      "saved_map10": 0.4421,
+      "got_map10": 0.4423
+    },
+    "B2": {
+      "saved_file": "reports\\crawl_v2_test_eval\\vit2_app\\summary.json",
+      "saved_r10": 0.556,
+      "got_r10": 0.556,
+      "saved_map10": 0.1725,
+      "got_map10": 0.1727
+    }
+  },
+  "by_code": {
+    "B0": {
+      "label": "SigLIP2 gốc (zero-shot)",
+      "gallery_dir": "index\\bench_own_crawl_v2_test_B0",
+      "checkpoint_hash": "base_zero_shot:google/siglip2-so400m-patch16-256",
+      "n_gallery": 6926,
+      "t2i": {
+        "all": {
+          "n": 250,
+          "r@1": 0.572,
+          "r@5": 0.824,
+          "r@10": 0.868,
+          "map@10": 0.3986
+        },
+        "kind:template": {
+          "n": 150,
+          "r@1": 0.48,
+          "r@5": 0.7867,
+          "r@10": 0.8467,
+          "map@10": 0.3326
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.71,
+          "r@5": 0.88,
+          "r@10": 0.9,
+          "map@10": 0.4976
+        },
+        "accented": {
+          "n": 202,
+          "r@1": 0.6139,
+          "r@5": 0.8416,
+          "r@10": 0.8861,
+          "map@10": 0.4263
+        },
+        "unaccented": {
+          "n": 48,
+          "r@1": 0.3958,
+          "r@5": 0.75,
+          "r@10": 0.7917,
+          "map@10": 0.2819
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.1167,
+          "r@5": 0.325,
+          "r@10": 0.4333,
+          "map@10": 0.0583
+        },
+        "attr:baseColour": {
+          "n": 97,
+          "r@1": 0.1443,
+          "r@5": 0.3711,
+          "r@10": 0.4948,
+          "map@10": 0.0706
+        },
+        "attr:gender": {
+          "n": 23,
+          "r@1": 0.0,
+          "r@5": 0.1304,
+          "r@10": 0.1739,
+          "map@10": 0.0068
+        }
+      }
+    },
+    "B1": {
+      "label": "SigLIP2 fine-tune",
+      "gallery_dir": "index\\crawl_v2_test_gallery",
+      "checkpoint_hash": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+      "n_gallery": 6926,
+      "t2i": {
+        "all": {
+          "n": 250,
+          "r@1": 0.616,
+          "r@5": 0.84,
+          "r@10": 0.888,
+          "map@10": 0.4423
+        },
+        "kind:template": {
+          "n": 150,
+          "r@1": 0.5267,
+          "r@5": 0.7867,
+          "r@10": 0.84,
+          "map@10": 0.3489
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.75,
+          "r@5": 0.92,
+          "r@10": 0.96,
+          "map@10": 0.5823
+        },
+        "accented": {
+          "n": 202,
+          "r@1": 0.6535,
+          "r@5": 0.8663,
+          "r@10": 0.9109,
+          "map@10": 0.4774
+        },
+        "unaccented": {
+          "n": 48,
+          "r@1": 0.4583,
+          "r@5": 0.7292,
+          "r@10": 0.7917,
+          "map@10": 0.2947
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.1667,
+          "r@5": 0.3833,
+          "r@10": 0.5417,
+          "map@10": 0.0746
+        },
+        "attr:baseColour": {
+          "n": 97,
+          "r@1": 0.1856,
+          "r@5": 0.4227,
+          "r@10": 0.5876,
+          "map@10": 0.0782
+        },
+        "attr:gender": {
+          "n": 23,
+          "r@1": 0.087,
+          "r@5": 0.2174,
+          "r@10": 0.3478,
+          "map@10": 0.0593
+        }
+      }
+    },
+    "B2": {
+      "label": "SigLIP fine-tune",
+      "gallery_dir": "index\\_backup_vit2\\crawl_v2_test_gallery",
+      "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+      "n_gallery": 6926,
+      "t2i": {
+        "all": {
+          "n": 250,
+          "r@1": 0.24,
+          "r@5": 0.436,
+          "r@10": 0.556,
+          "map@10": 0.1727
+        },
+        "kind:template": {
+          "n": 150,
+          "r@1": 0.2333,
+          "r@5": 0.4333,
+          "r@10": 0.5467,
+          "map@10": 0.162
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.25,
+          "r@5": 0.44,
+          "r@10": 0.57,
+          "map@10": 0.1888
+        },
+        "accented": {
+          "n": 202,
+          "r@1": 0.2673,
+          "r@5": 0.495,
+          "r@10": 0.6337,
+          "map@10": 0.2009
+        },
+        "unaccented": {
+          "n": 48,
+          "r@1": 0.125,
+          "r@5": 0.1875,
+          "r@10": 0.2292,
+          "map@10": 0.054
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.0833,
+          "r@5": 0.1917,
+          "r@10": 0.2833,
+          "map@10": 0.042
+        },
+        "attr:baseColour": {
+          "n": 97,
+          "r@1": 0.0619,
+          "r@5": 0.1959,
+          "r@10": 0.2887,
+          "map@10": 0.0298
+        },
+        "attr:gender": {
+          "n": 23,
+          "r@1": 0.1739,
+          "r@5": 0.1739,
+          "r@10": 0.2609,
+          "map@10": 0.0936
+        }
+      }
+    },
+    "B3": {
+      "label": "SigLIP gốc (zero-shot)",
+      "gallery_dir": "index\\bench_own_crawl_v2_test_B3",
+      "checkpoint_hash": "base_zero_shot:google/siglip-so400m-patch14-224",
+      "n_gallery": 6926,
+      "t2i": {
+        "all": {
+          "n": 250,
+          "r@1": 0.352,
+          "r@5": 0.54,
+          "r@10": 0.664,
+          "map@10": 0.259
+        },
+        "kind:template": {
+          "n": 150,
+          "r@1": 0.2133,
+          "r@5": 0.4133,
+          "r@10": 0.5533,
+          "map@10": 0.1529
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.56,
+          "r@5": 0.73,
+          "r@10": 0.83,
+          "map@10": 0.4181
+        },
+        "accented": {
+          "n": 202,
+          "r@1": 0.4109,
+          "r@5": 0.6139,
+          "r@10": 0.7376,
+          "map@10": 0.3018
+        },
+        "unaccented": {
+          "n": 48,
+          "r@1": 0.1042,
+          "r@5": 0.2292,
+          "r@10": 0.3542,
+          "map@10": 0.0787
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.0417,
+          "r@5": 0.2083,
+          "r@10": 0.3,
+          "map@10": 0.0301
+        },
+        "attr:baseColour": {
+          "n": 97,
+          "r@1": 0.0412,
+          "r@5": 0.2371,
+          "r@10": 0.3299,
+          "map@10": 0.0354
+        },
+        "attr:gender": {
+          "n": 23,
+          "r@1": 0.0435,
+          "r@5": 0.087,
+          "r@10": 0.1739,
+          "map@10": 0.0078
+        }
+      }
+    }
+  },
+  "commit": "33459e187b7e42783b4781b873fb581cce0059ec",
+  "seed": 42,
+  "evaluated_at": "2026-12-05T07:22:38"
+}

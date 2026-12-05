@@ -1,0 +1,109 @@
+{
+  "n_resamples": 1000,
+  "seed": 42,
+  "note": "Bootstrap ghép cặp mean(A) - mean(B), ký hiệu 'A_vs_B' = A trừ B (dương nghĩa là A cao hơn B).",
+  "comparisons": {
+    "t2i": {
+      "B1_vs_B0": {
+        "r@10": {
+          "mean_a": 0.868,
+          "mean_b": 0.888,
+          "diff_b_minus_a": 0.02,
+          "ci_low": -0.02,
+          "ci_high": 0.0601
+        },
+        "map@10": {
+          "mean_a": 0.3986,
+          "mean_b": 0.4423,
+          "diff_b_minus_a": 0.0437,
+          "ci_low": 0.0079,
+          "ci_high": 0.0747
+        }
+      },
+      "B2_vs_B3": {
+        "r@10": {
+          "mean_a": 0.664,
+          "mean_b": 0.556,
+          "diff_b_minus_a": -0.108,
+          "ci_low": -0.176,
+          "ci_high": -0.0359
+        },
+        "map@10": {
+          "mean_a": 0.259,
+          "mean_b": 0.1727,
+          "diff_b_minus_a": -0.0863,
+          "ci_low": -0.1293,
+          "ci_high": -0.0421
+        }
+      },
+      "B1_vs_B2": {
+        "r@10": {
+          "mean_a": 0.556,
+          "mean_b": 0.888,
+          "diff_b_minus_a": 0.332,
+          "ci_low": 0.268,
+          "ci_high": 0.388
+        },
+        "map@10": {
+          "mean_a": 0.1727,
+          "mean_b": 0.4423,
+          "diff_b_minus_a": 0.2696,
+          "ci_low": 0.2256,
+          "ci_high": 0.3133
+        }
+      }
+    },
+    "cir_sum": {
+      "B1_vs_B0": {
+        "r@10": {
+          "mean_a": 0.4333,
+          "mean_b": 0.5417,
+          "diff_b_minus_a": 0.1083,
+          "ci_low": 0.0,
+          "ci_high": 0.2
+        },
+        "map@10": {
+          "mean_a": 0.0583,
+          "mean_b": 0.0746,
+          "diff_b_minus_a": 0.0162,
+          "ci_low": -0.009,
+          "ci_high": 0.0412
+        }
+      },
+      "B2_vs_B3": {
+        "r@10": {
+          "mean_a": 0.3,
+          "mean_b": 0.2833,
+          "diff_b_minus_a": -0.0167,
+          "ci_low": -0.125,
+          "ci_high": 0.0833
+        },
+        "map@10": {
+          "mean_a": 0.0301,
+          "mean_b": 0.042,
+          "diff_b_minus_a": 0.0119,
+          "ci_low": -0.0153,
+          "ci_high": 0.0364
+        }
+      },
+      "B1_vs_B2": {
+        "r@10": {
+          "mean_a": 0.2833,
+          "mean_b": 0.5417,
+          "diff_b_minus_a": 0.2583,
+          "ci_low": 0.1583,
+          "ci_high": 0.3583
+        },
+        "map@10": {
+          "mean_a": 0.042,
+          "mean_b": 0.0746,
+          "diff_b_minus_a": 0.0325,
+          "ci_low": 0.0078,
+          "ci_high": 0.0575
+        }
+      }
+    }
+  },
+  "commit": "33459e187b7e42783b4781b873fb581cce0059ec",
+  "generated_at": "2026-12-05T07:22:37"
+}

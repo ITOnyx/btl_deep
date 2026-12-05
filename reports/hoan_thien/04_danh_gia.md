@@ -456,11 +456,99 @@ Tách rõ **Model thuần** và **Hệ thống**; số của **bộ crawl đầu
 
 ---
 
+## Đánh giá trên Bộ Benchmark Tự Xây (4.F)
+
+### 4.F.1 Mô tả, kiểm định toàn vẹn và khử trùng bộ benchmark tự xây
+
+Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_inventory.json`; script: `scripts/p4f_own_bench_inventory.py`; thư viện: `src/eval/own_bench.py`.
+
+| Bộ benchmark tự xây | Thời điểm crawl (UTC) | Ảnh gallery / `product_id` | Loại (`articleType`) | Thương hiệu | Có nhãn màu | Truy vấn T2I (template / title; có dấu / không dấu) | Số ảnh đúng T2I (min / p50 / max) | Cặp CIR (đổi màu / đổi giới; modifier duy nhất / lặp) | Số ảnh đúng CIR lưu sẵn (min / p50 / max) |
+|---|---|---:|---:|---:|---:|---|---:|---|---:|
+| **Bộ crawl đầu tiên — dev** | 2026-11-20 | 3.131 / 3.131 | 49 | 11 | 2.171 (69,34%) | 204 (104 / 100; 173 / 31) | 1 / 15,0 / 393 | 120 (98 / 22; 59 / 61) | 3 / 7,0 / 68 |
+| **Bộ crawl đầu tiên — test** | 2026-11-20 | 6.926 / 6.926 | 47 | 11 | 4.731 (68,31%) | 250 (150 / 100; 202 / 48) | 1 / 20,0 / 913 | 120 (97 / 23; 55 / 65) | 3 / 8,0 / 146 |
+| **Bộ crawl mới** | 2026-11-26 | 3.587 / 3.587 | 42 | 14 | 2.638 (73,54%) | 209 (109 / 100; 176 / 33) | 1 / 18,0 / 754 | 120 (84 / 36; 51 / 69) | 3 / 10,0 / 78 |
+
+- **Nguồn và cách chia**:
+  - Bộ crawl đầu tiên gồm 11 thương hiệu Việt (IVY moda, Aristino, Biti's, Mắt Kính Shady, WatchStore, Rabity, YaMe, Juno, MIA.vn, Leonardo, Coolmate; 10.057 ảnh nhãn `ok`), chia dev (3.131) / test (6.926) theo 7.585 nhóm mẫu sản phẩm (biến thể màu cùng mẫu ở cùng phía), phân tầng `thương hiệu × loại`, seed 42 (`reports/crawl_v2_split/report.md`; 379 ảnh sửa nhãn bằng `TaxonomyMapperV3`).
+  - Bộ crawl mới gồm 14 thương hiệu (bổ sung Pantio, Cardina, Old Sailor, Teelab, Dottie, Chautfifth; 3.587 ảnh nhãn `ok`, `reports/crawl_v3/dataset_summary.md`), chỉ gồm sản phẩm chưa xuất hiện theo URL ở bộ crawl đầu tiên.
+- **Định nghĩa ảnh đúng (GT)**:
+  - Text→Ảnh: ảnh trong gallery thỏa `is_item_relevant(spec, item, policy="hybrid", strict_categories)` theo `eval/gender_gt_policy.json` (bộ crawl đầu tiên test: 104 câu chỉ `articleType`, 22 câu `articleType+baseColour`, 24 câu `articleType+gender`, 100 câu đủ cả 3 thuộc tính).
+  - CIR: ảnh trong gallery (loại trừ chính `ref_product_id`) thỏa `target_attrs` theo cùng `is_item_relevant`; ví dụ modifier: *"giống vậy nhưng màu xanh dương"*, *"nhưng cho nam"*, *"đổi sang màu đen"*, *"phiên bản nữ"*.
+  - Ảnh→Ảnh: **không áp dụng** (không có bộ truy vấn I2I định nghĩa sẵn trên hai bộ crawl trong repo; không tự đặt định nghĩa mới).
+- **Khử trùng và toàn vẹn (tự kiểm lại trực tiếp)**:
+  - Hash `.sha256` (có xử lý CRLF): khớp **8/8** tệp eval đã đóng băng (`crawl_v2_dev_{t2i,cir}`, `crawl_v2_test_{t2i,cir}`, `crawl_v3_{t2i,cir}`, `crawl_v2_{dev,test}_split`).
+  - Trùng SHA-1 với ảnh huấn luyện trên máy (`141.499` tệp ảnh từ `data/fashion-dataset/images` và `data/Shopping100k/Images`, tương ứng `139.052` giá trị SHA-1 duy nhất): **0** ảnh trùng trên cả 3 gallery (dev / test bộ crawl đầu tiên / bộ crawl mới).
+  - Trùng nội bộ & chéo giữa 3 gallery: **0** trùng SHA-1 nội bộ, **0** trùng SHA-1 giữa các gallery, **0** trùng `product_id` giữa dev và test.
+  - Khử trùng lịch sử trên bộ crawl mới (`reports/crawl_v3/dataset_summary.md`, chuẩn `SHA-1 + pHash ≤ 4`): đã loại `211` `dup_sha1`, `49` `dup_phash`, `179` trùng bộ crawl đầu tiên, `45` trùng catalog train.
+  - Toàn vẹn GT: **0** truy vấn T2I có 0 ảnh đúng; **0** `ref_product_id` thiếu; **0** GT thiếu trong gallery; **0** ca `ref ∈ GT`; **0** ca GT sai thuộc tính `target_attrs`.
+- **Giới hạn đã ghi nhận của bộ benchmark tự xây**:
+  - Ảnh Tiki dùng lúc huấn luyện không còn lưu trên máy nên không thể đối chiếu SHA-1 trực tiếp.
+  - Mỗi bộ T2I có đúng **100 câu `kind="title"`** lấy từ tên sản phẩm (thường chứa mã SKU, vd. *"Mũ Lưỡi Trai Nam Aristino ACP0030H0"*), trong khi GT chấm theo khớp thuộc tính `spec`.
+  - Modifier CIR lặp nhiều do sinh theo mẫu cố định (**61 / 65 / 69** câu trùng trên 120 cặp ở dev / test bộ crawl đầu tiên / bộ crawl mới).
+  - Nhãn được ánh xạ tự động từ tên và danh mục trang bán nên còn một phần sai nhãn (đã rà soát định lượng trong `reports/crawl_v2/phase5_label_audit_report.md`).
+
+### 4.F.2 Đánh giá B0–B3 Model thuần trên tập test bộ crawl đầu tiên (6.926 ảnh)
+
+Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_results.json`, `reports/hoan_thien/data/own_bench_bootstrap.json`; script: `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py`.
+- Gallery & Hash Guard: B0 (`index/bench_own_crawl_v2_test_B0`) và B3 (`index/bench_own_crawl_v2_test_B3`) được dựng mới trên đúng 6.926 ảnh cùng thứ tự `id_map.json`; B1 (`index/crawl_v2_test_gallery`, `2a67b15f…`) và B2 (`index/_backup_vit2/crawl_v2_test_gallery`, `5ceac018…`) dùng lại vector đã có sau khi kiểm SHA trong `manifest.json`.
+- Tiền xử lý văn bản tiếng Việt: chữ thường + pad 64 cho B0/B1 (SigLIP2), giữ nguyên hoa/thường + pad 128 cho B2/B3 (SigLIP) theo `checkpoint_settings()`.
+- Đối chiếu chéo B1 & B2 T2I `model_only` với kết quả đã lưu trong `reports/crawl_v2_test_eval/`: B1 R@10 `0,8880` vs `0,8880` (mAP@10 `0,4423` vs `0,4421`); B2 R@10 `0,5560` vs `0,5560` (mAP@10 `0,1727` vs `0,1725`).
+
+#### Bảng 4.F.2a — Kết quả B0–B3 Model thuần trên tập test bộ crawl đầu tiên (6.926 ảnh)
+
+| Cấu hình (Model thuần) | T2I (250) R@1 | T2I (250) R@5 | **T2I (250) R@10** | **T2I (250) mAP@10** | T2I `template` (150) / `title` (100) R@10 | T2I có dấu (202) / không dấu (48) R@10 | CIR `sum` (120) R@1 | CIR `sum` (120) R@5 | **CIR `sum` (120) R@10** | **CIR `sum` (120) mAP@10** | CIR đổi màu (97) / đổi giới (23) R@10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **B0** SigLIP2 gốc (zero-shot) | 0,5720 | 0,8240 | 0,8680 | 0,3986 | 0,8467 / 0,9000 | 0,8861 / 0,7917 | 0,1167 | 0,3250 | 0,4333 | 0,0583 | 0,4948 / 0,1739 |
+| **B1** SigLIP2 fine-tune | **0,6160** | **0,8400** | **0,8880** | **0,4423** | 0,8400 / **0,9600** | **0,9109** / 0,7917 | **0,1667** | **0,3833** | **0,5417** | **0,0746** | **0,5876** / **0,3478** |
+| **B2** SigLIP fine-tune | 0,2400 | 0,4360 | 0,5560 | 0,1727 | 0,5467 / 0,5700 | 0,6337 / 0,2292 | 0,0833 | 0,1917 | 0,2833 | 0,0420 | 0,2887 / 0,2609 |
+| **B3** SigLIP gốc (zero-shot) | 0,3520 | 0,5400 | 0,6640 | 0,2590 | 0,5533 / 0,8300 | 0,7376 / 0,3542 | 0,0417 | 0,2083 | 0,3000 | 0,0301 | 0,3299 / 0,1739 |
+
+- Ảnh→Ảnh trên tập test bộ crawl đầu tiên: **không áp dụng**.
+
+#### Bảng 4.F.2b — Bootstrap 1.000 lần ghép cặp trên tập test bộ crawl đầu tiên (`seed=42`, hiệu `A − B`)
+
+| Tác vụ | So sánh (`A vs B`) | Δ R@10 [95% CI] | Ý nghĩa (95% CI) | Δ mAP@10 [95% CI] | Ý nghĩa (95% CI) |
+|---|---|---:|---|---:|---|
+| Text→Ảnh (250) | **B1 vs B0** (SigLIP2 FT − gốc) | `+0,0200 [-0,0200; +0,0601]` | Chưa rõ (CI chứa 0) | **`+0,0437 [+0,0079; +0,0747]`** | **Có ý nghĩa (B1 > B0)** |
+| Text→Ảnh (250) | **B2 vs B3** (SigLIP FT − gốc) | **`-0,1080 [-0,1760; -0,0359]`** | **Có ý nghĩa (B2 < B3)** | **`-0,0863 [-0,1293; -0,0421]`** | **Có ý nghĩa (B2 < B3)** |
+| Text→Ảnh (250) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,3320 [+0,2680; +0,3880]`** | **Có ý nghĩa (B1 > B2)** | **`+0,2696 [+0,2256; +0,3133]`** | **Có ý nghĩa (B1 > B2)** |
+| CIR `sum` (120) | **B1 vs B0** (SigLIP2 FT − gốc) | `+0,1083 [+0,0000; +0,2000]` | Sát biên 0 (B1 ≥ B0) | `+0,0162 [-0,0090; +0,0412]` | Chưa rõ (CI chứa 0) |
+| CIR `sum` (120) | **B2 vs B3** (SigLIP FT − gốc) | `-0,0167 [-0,1250; +0,0833]` | Chưa rõ (CI chứa 0) | `+0,0119 [-0,0153; +0,0364]` | Chưa rõ (CI chứa 0) |
+| CIR `sum` (120) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,2583 [+0,1583; +0,3583]`** | **Có ý nghĩa (B1 > B2)** | **`+0,0325 [+0,0078; +0,0575]`** | **Có ý nghĩa (B1 > B2)** |
+
+- **Cần quyết định**: **chưa chạy B0 và B3 trên bộ crawl mới** (3.587 ảnh, tập kiểm thử độc lập đã khóa SHA-256). Đề xuất người dùng duyệt có chạy bổ sung một lần B0/B3 trên bộ crawl mới hay giữ nguyên số hiện có của B1/B2.
+
+### 4.F.3 Bảng tổng hợp "Công khai vs Tự xây" (Model thuần B0–B3 & Hệ thống SigLIP2)
+
+Đơn vị trong mỗi ô: **R@10 / mAP@10** (riêng FashionIQ CIR là trung bình 3 loại **R@10 / R@50**, giao thức bỏ ảnh tham chiếu).
+
+| Nhóm & Bộ dữ liệu | Tác vụ & Ngôn ngữ | n | B0 (SigLIP2 gốc) | **B1 (SigLIP2 FT)** | B2 (SigLIP FT) | B3 (SigLIP gốc) | Hệ thống SigLIP2 (`cfg_v5_11` / `cir_v1_08`) |
+|---|---|---:|---:|---:|---:|---:|---:|
+| Công khai — Fashion200K (29.786 ảnh) | T2I EN | 9.853 | **0,5993 / 0,3227** | 0,2144 / 0,0622 | 0,0016 / 0,0001 | 0,6011 / 0,3170 | — (thiếu nhãn thuộc tính) |
+| Công khai — Fashion200K (29.786 ảnh) | T2I VI (v2) | 9.853 | **0,3350 / 0,1420** | 0,1062 / 0,0276 | 0,0105 / 0,0019 | 0,0618 / 0,0187 | — (thiếu nhãn thuộc tính) |
+| Công khai — Fashion200K (29.786 ảnh) | I2I (thay DeepFashion) | 26.741 | **0,9329 / 0,6797** | 0,7509 / 0,4073 | 0,7309 / 0,3987 | 0,9211 / 0,6643 | — (I2I chỉ dùng vector ảnh) |
+| Công khai — FashionIQ (14.975 ảnh) | CIR `sum` EN (R@10/R@50) | 5.669 | **0,2781 / 0,4683** | 0,0932 / 0,2315 | 0,0268 / 0,0891 | 0,2601 / 0,4354 | — (thiếu nhãn thuộc tính) |
+| Công khai — FashionIQ (14.975 ảnh) | CIR `sum` VI (R@10/R@50) | 5.669 | **0,2338 / 0,3965** | 0,0762 / 0,1975 | 0,0452 / 0,1279 | 0,1401 / 0,2678 | — (thiếu nhãn thuộc tính) |
+| **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **T2I VI** | 250 | 0,8680 / 0,3986 | **0,8880 / 0,4423** | 0,5560 / 0,1727 | 0,6640 / 0,2590 | **0,9000 / 0,7933** (`cfg_v5_11`) |
+| **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **CIR VI** (`sum` / hệ thống) | 120 | 0,4333 / 0,0583 | **0,5417 / 0,0746** | 0,2833 / 0,0420 | 0,3000 / 0,0301 | **0,9250 / 0,8807** (`cir_v1_08`) |
+| Tự xây — Bộ crawl mới (3.587 ảnh) | T2I VI | 209 | — (chưa chạy, chờ duyệt) | **0,9426 / 0,3959** | 0,6172 / 0,1699 | — (chưa chạy, chờ duyệt) | **0,9378 / 0,7735** (`cfg_v5_11`) |
+| Tự xây — Bộ crawl mới (3.587 ảnh) | CIR VI | 120 | — (chưa chạy, chờ duyệt) | — (chưa chạy `sum`) | — (chưa chạy `sum`) | — (chưa chạy, chờ duyệt) | **0,9500 / 0,9180** (`cir_v1_08`) |
+
+![So sánh Model thuần B0–B3 giữa benchmark công khai và benchmark tự xây](figures/bench_own_vs_public.png)
+
+- **Nhận xét định lượng (chỉ dựa trên số đo và khoảng tin cậy 95%)**:
+  - **Đảo chiều hiệu ứng `B1 − B0` giữa hai loại benchmark**: trên toàn bộ benchmark công khai (Fashion200K EN/VI v2, I2I, FashionIQ EN/VI), `B1 < B0` rõ rệt (vd. Fashion200K T2I VI v2 Δ R@10 `−0,2289 [−0,2390; −0,2194]`); ngược lại trên tập test bộ crawl đầu tiên, `B1 > B0` ở cả T2I (Δ mAP@10 `+0,0437 [+0,0079; +0,0747]` có ý nghĩa, Δ R@10 `+0,0200 [−0,0200; +0,0601]`) và CIR `sum` (Δ R@10 `+0,1083 [+0,0000; +0,2000]`).
+  - **Chiều hiệu ứng `B2 − B3` trên SigLIP**: trên tập test bộ crawl đầu tiên, `B2 < B3` có ý nghĩa ở T2I (Δ R@10 `−0,1080 [−0,1760; −0,0359]`, Δ mAP@10 `−0,0863 [−0,1293; −0,0421]`), chủ yếu do nhóm `kind="title"` (`0,5700` so với `0,8300`); ở CIR `sum` chênh lệch không có ý nghĩa (`−0,0167 [−0,1250; +0,0833]`).
+  - **Chênh lệch `B1 − B2`**: SigLIP2 fine-tune vượt SigLIP fine-tune có ý nghĩa trên cả T2I (Δ R@10 `+0,3320`, Δ mAP@10 `+0,2696`) lẫn CIR `sum` (Δ R@10 `+0,2583`, Δ mAP@10 `+0,0325`).
+  - **Đóng góp của tầng hệ thống**: trên tập test bộ crawl đầu tiên, chuyển từ Model thuần B1 sang Hệ thống SigLIP2 đẩy T2I mAP@10 từ `0,4423 → 0,7933` (`+0,3510`, đạt chuẩn `≥ 0,75`) và CIR R@10 / mAP@10 từ `0,5417 / 0,0746 → 0,9250 / 0,8807`.
+
+---
+
 ## Tệp và mã nguồn Pha 4
 
-- Mã thư viện: `src/eval/benchmarks/{download.py,encoders.py,leakage.py,protocols.py,translate.py,query_cache.py}`.
-- Script: `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_verify_decoupled.py`, `scripts/p4_diagnose_b2.py`, `scripts/p4_fix_f200k_vi.py`, `scripts/p4_encode_f200k_vi_v2.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_tables.py`, `scripts/p4_examples.py`, `scripts/p4_latency.py` (và các script 4.2 trước đó `scripts/p4_build_bench_index.py`, `p4_parity.py`, `p4_lowmem_parity.py`, `p4_ram_load.py`, `p4_sanity_recheck.py`).
-- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`.
-- Hình ảnh ví dụ: `reports/hoan_thien/figures/bench_{fashion200k_t2i,fashion200k_i2i,fashioniq_cir}_examples_{good,bad}.png`.
-- Cache vector truy vấn (có `manifest.json` Hash Guard): `index/bench_query_cache/{B0,B1,B2,B3}/`.
+- Mã thư viện: `src/eval/benchmarks/{download.py,encoders.py,leakage.py,protocols.py,translate.py,query_cache.py}`, `src/eval/own_bench.py`.
+- Script: `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_verify_decoupled.py`, `scripts/p4_diagnose_b2.py`, `scripts/p4_fix_f200k_vi.py`, `scripts/p4_encode_f200k_vi_v2.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_tables.py`, `scripts/p4_examples.py`, `scripts/p4_latency.py`, `scripts/p4f_own_bench_inventory.py`, `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py` (và các script 4.2 trước đó `scripts/p4_build_bench_index.py`, `p4_parity.py`, `p4_lowmem_parity.py`, `p4_ram_load.py`, `p4_sanity_recheck.py`).
+- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`, `own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json`.
+- Hình ảnh: `reports/hoan_thien/figures/bench_{fashion200k_t2i,fashion200k_i2i,fashioniq_cir}_examples_{good,bad}.png`, `reports/hoan_thien/figures/bench_own_vs_public.png`.
+- Cache vector truy vấn & gallery bổ sung (có `manifest.json` Hash Guard, nằm trong `.gitignore`): `index/bench_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_crawl_v2_test_{B0,B3}/`.
 - Test tự động: `tests/test_p4_benchmarks.py`.

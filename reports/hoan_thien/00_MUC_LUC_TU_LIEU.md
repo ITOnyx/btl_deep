@@ -20,18 +20,21 @@ Tệp tổng hợp toàn bộ bảng số liệu, hình ảnh, tệp JSON/CSV v�
 | **Chương 2 — Kiến trúc & Phương pháp** | Phân tích tham số mở khóa (2/4/8/12/16 khối, LoRA r=4..32), ước tính VRAM giải tích (4/16/40 GB) và đo VRAM thật RTX 2050 4 GB | `reports/hoan_thien/05_token_tham_so.md` | `reports/hoan_thien/data/p5_params_vram.json`, `p5_vram_probe.json` | `reports/hoan_thien/figures/p5_params_vram.png` | `scripts/p5_params_memory.py`, `scripts/p5_vram_probe.py` |
 | **Chương 2 / 3 — Hệ thống & Giao diện** | Kiểm thử chức năng ứng dụng, thiết kế giao diện Streamlit 4 luồng, kịch bản thử người dùng | `reports/hoan_thien/03_chuc_nang_app.md`, `03b_thiet_ke_giao_dien.md`, `03b_giao_dien_nguoi_dung.md`, `03c_kich_ban_thu_nguoi_dung.md` | `reports/hoan_thien/usability/` | Ảnh chụp giao diện trong `reports/hoan_thien/figures/` | `app/main.py`, `app/engine_service.py` |
 | **Chương 3 — Đánh giá thực nghiệm** | Benchmark công khai Fashion200K (I2I, T2I EN & VI bản dịch v2 chính thức) và FashionIQ (CIR EN & VI) cho B0–B3, kiểm định rò rỉ dữ liệu (`leak=0` ảnh hưởng), bootstrap 95% CI | `reports/hoan_thien/04_danh_gia.md` | `reports/hoan_thien/data/bench_results.json`, `bench_bootstrap.json`, `bench_f200k_vi_v2_comparison.json`, `bench_b2_t2i_diagnosis.json` | `bench_f200k_bars.png`, `bench_fiq_bars.png`, `bench_contact_f200k_t2i.png`, `bench_contact_fiq_cir.png`, `bench_contact_f200k_i2i.png` | `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_examples.py` |
+| **Chương 3 — Đánh giá thực nghiệm** | Benchmark tự xây (Pha 4.F): kiểm kê, kiểm toàn vẹn 8/8 hash, khử trùng SHA-1 với 139.052 ảnh train trên máy; đánh giá B0–B3 Model thuần trên tập test bộ crawl đầu tiên (250 T2I + 120 CIR `sum`), bootstrap 95% CI và bảng tổng hợp Công khai vs Tự xây | `reports/hoan_thien/04_danh_gia.md` | `reports/hoan_thien/data/own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json` | `reports/hoan_thien/figures/bench_own_vs_public.png` | `scripts/p4f_own_bench_inventory.py`, `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py` |
 | **Chương 3 — Đánh giá thực nghiệm** | Đo độ trễ máy nguội (p50/p95/p99) 5 luồng trên kho vận hành 110.677 sản phẩm (`5/5` luồng p95 < 200 ms) và so sánh B0–B3 | `reports/hoan_thien/04_danh_gia.md` | `reports/hoan_thien/data/bench_latency_cold.json` | — | `scripts/p4_latency_cold.py` |
 | **Chương 3 — Phân tích sâu (Ablation)** | Thí nghiệm cắt nội dung văn bản giữ nguyên độ dài đệm (`N_min = 16` cho SigLIP2, `N_min = 32` cho SigLIP; đối chiếu trùng khít tại `N = 64 / 128`) | `reports/hoan_thien/05_token_tham_so.md` | `reports/hoan_thien/data/p5_trunc_eval.json` | `reports/hoan_thien/figures/p5_trunc_curves.png` | `scripts/p5_encode_trunc.py`, `scripts/p5_eval_trunc.py` |
 | **Chương 3 — Phân tích quá trình học** | Lượng token huấn luyện tích lũy của SigLIP2 (43 epoch, giữ epoch 33; ≥ 95% đỉnh Val R@10 ở epoch 8 / 19,43 M token, Val mAP ở epoch 9 / 21,86 M token — tập val cùng nguồn chỉ tham khảo) | `reports/hoan_thien/05_token_tham_so.md` | `reports/hoan_thien/data/p5_train_tokens.json` | `reports/hoan_thien/figures/p5_train_curves_tokens.png` | `scripts/p5_train_tokens.py` |
-| **Kết luận & Hướng phát triển** | Đề xuất kịch bản Colab giảm quên tổng quát (4 khối hoặc LoRA `r=16`, 15 epoch, LR `5e-5`, trộn 25% EN + 75% InternVL2-2B VI, WiSE-FT, khử trùng SHA-1 + dHash chống rò rỉ — gắn nhãn *đề xuất, chưa kiểm chứng*) | `reports/hoan_thien/05_token_tham_so.md` | `scripts/proposals/finetune_siglip2_anti_forget.yaml` | — | `scripts/proposals/finetune_siglip2_anti_forget.py` |
+| **Kết luận & Hướng phát triển** | Đề xuất kịch bản Colab giảm quên tổng quát (4 khối hoặc LoRA `r=16`, 15 epoch, LR `5e-5`, trộn 25% EN + 75% InternVL2-2B VI, WiSE-FT, khử trùng SHA-1 + pHash ≤ 4 chống rò rỉ — gắn nhãn *đề xuất, chưa kiểm chứng*) | `reports/hoan_thien/05_token_tham_so.md` | `scripts/proposals/finetune_siglip2_anti_forget.yaml` | — | `scripts/proposals/finetune_siglip2_anti_forget.py` |
 
 ---
 
 ## 2. Bộ kiểm thử tự động & bảo toàn tái lập
 
-- Kiểm thử Pha 4 (benchmark công khai, cache, dịch thuật, rò rỉ): `tests/test_p4_benchmarks.py` (9 bài kiểm thử).
-- Kiểm thử Pha 5 (thống kê token, cắt nội dung giữ đệm, đếm tham số, ước tính VRAM, kiểm tra khớp Pha 1 & Pha 4): `tests/test_p5_token_params.py` (7 bài kiểm thử).
-- Thư mục cache nặng đã đưa vào `.gitignore` (không commit):
+- Kiểm thử Pha 4 & 4.F (benchmark công khai + tự xây, toàn vẹn, cache, dịch thuật, rò rỉ): `tests/test_p4_benchmarks.py`.
+- Kiểm thử Pha 5 (thống kê token, cắt nội dung giữ đệm, đếm tham số, ước tính VRAM, kiểm tra khớp Pha 1 & Pha 4): `tests/test_p5_token_params.py`.
+- Thư mục cache/gallery nặng đã đưa vào `.gitignore` (không commit):
   - `reports/hoan_thien/data/bench_perquery/`
   - `index/bench_query_cache/`
+  - `index/bench_own_query_cache/`
+  - `index/bench_own_crawl_v2_test_B0/`, `index/bench_own_crawl_v2_test_B3/`
   - `index/p5_trunc_cache/`
