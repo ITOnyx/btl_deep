@@ -574,13 +574,103 @@ Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_crawl_v3_results.json`, 
 | CIR `sum` (120) | **B2 vs B3** (SigLIP FT − gốc) | `+0,0083 [-0,0750; +0,0917]` | Chưa rõ (CI chứa 0) | `+0,0080 [-0,0088; +0,0264]` | Chưa rõ (CI chứa 0) |
 | CIR `sum` (120) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,1333 [+0,0417; +0,2167]`** | **Có ý nghĩa (B1 > B2)** | `+0,0086 [-0,0076; +0,0218]` | Chưa rõ (CI chứa 0) |
 
+### 4.F.5 Phân tích theo nhóm số ảnh đúng `g` và đối chiếu độ khó (thuần CPU)
+
+Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_by_ngt.json`; biểu đồ: `reports/hoan_thien/figures/bench_by_ngt_difficulty.png`; script: `scripts/p4f5_by_ngt.py`.
+- Ngưỡng phân nhóm cố định theo số ảnh đúng `g` mỗi truy vấn/cặp: `1–5`, `6–20`, `21–100`, `>100` (không đổi sau khi xem số).
+- Mốc tham chiếu xếp hạng ngẫu nhiên (không hoàn lại): `E[R@10_rand | N, g] = 1 − C(N − g, 10) / C(N, 10)` với `N` là cỡ gallery ứng viên hiệu dụng (`N − 1` khi loại ảnh tham chiếu ở CIR / I2I), báo trung bình trên từng nhóm.
+- Hệ thống (`cfg_v5_11` cho T2I, `cir_v1_08` cho CIR): đọc trực tiếp từ `per_query.csv` đã lưu (chỉ có `R@10` và `AP@10`, không chạy lại Hệ thống).
+- Kiểm chứng nhất quán: trung bình có trọng số theo `n` của 4 nhóm khớp tuyệt đối (`< 1e-4`) với tổng toàn tập ở các bảng B0–B3 bộ tự xây và benchmark công khai.
+
+#### Bộ crawl đầu tiên (test, N=6.926) — Text→Ảnh (n=250, N hiệu dụng=6.926)
+
+| Nhóm `g` | n (%) | `g` TB | Ngẫu nhiên E[R@10] | B0 R@1 / R@5 / R@10 / mAP@10 | **B1 R@1 / R@5 / R@10 / mAP@10** | B2 R@1 / R@5 / R@10 / mAP@10 | B3 R@1 / R@5 / R@10 / mAP@10 | Hệ thống `cfg_v5_11` R@10 / mAP@10 | Bootstrap B1−B0 R@10 [95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1–5 | 31 (12,4%) | 4,0 | 0,0057 | 0,2903 / 0,4194 / 0,4516 / 0,2227 | **0,4194 / 0,6774 / 0,7097 / 0,3248** | 0,0968 / 0,1613 / 0,1935 / 0,0345 | 0,0645 / 0,2581 / 0,3226 / 0,0998 | 0,8065 / 0,6315 | **`+0,2581 [+0,0968; +0,4194]`** |
+| 6–20 | 96 (38,4%) | 10,7 | 0,0153 | 0,4167 / 0,8229 / 0,9062 / 0,2301 | **0,4479 / 0,7917 / 0,8646 / 0,2647** | 0,1667 / 0,3958 / 0,5625 / 0,0968 | 0,1771 / 0,3333 / 0,5104 / 0,0926 | 0,8958 / 0,7685 | `-0,0417 [-0,1042; +0,0208]` |
+| 21–100 | 72 (28,8%) | 46,5 | 0,0649 | 0,6944 / 0,8750 / 0,9028 / 0,4426 | **0,7639 / 0,9028 / 0,9444 / 0,5689** | 0,2778 / 0,4722 / 0,6111 / 0,2292 | 0,4583 / 0,6528 / 0,8056 / 0,2995 | 0,9028 / 0,7894 | — |
+| >100 | 51 (20,4%) | 373,9 | 0,3905 | 0,8627 / 1,0000 / 1,0000 / 0,7605 | **0,8431 / 0,9412 / 0,9608 / 0,6692** | 0,4118 / 0,6275 / 0,6863 / 0,3200 | 0,7059 / 0,9412 / 0,9608 / 0,6119 | 0,9608 / 0,9437 | — |
+| **Tổng** | **250 (100%)** | **94,3** | **0,1049** | 0,5720 / 0,8240 / 0,8680 / 0,3986 | **0,6160 / 0,8400 / 0,8880 / 0,4423** | 0,2400 / 0,4360 / 0,5560 / 0,1727 | 0,3520 / 0,5400 / 0,6640 / 0,2590 | 0,9000 / 0,7933 | — |
+
+#### Bộ crawl đầu tiên (test, N=6.926) — CIR `sum` (n=120, N hiệu dụng=6.925)
+
+| Nhóm `g` | n (%) | `g` TB | Ngẫu nhiên E[R@10] | B0 R@1 / R@5 / R@10 / mAP@10 | **B1 R@1 / R@5 / R@10 / mAP@10** | B2 R@1 / R@5 / R@10 / mAP@10 | B3 R@1 / R@5 / R@10 / mAP@10 | Hệ thống `cir_v1_08` R@10 / mAP@10 | Bootstrap B1−B0 R@10 [95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1–5 | 29 (24,2%) | 3,6 | 0,0052 | 0,0345 / 0,1379 / 0,2414 / 0,0185 | **0,0690 / 0,2069 / 0,3793 / 0,0478** | 0,0345 / 0,0690 / 0,1724 / 0,0158 | 0,0000 / 0,0000 / 0,0690 / 0,0029 | 0,9310 / 0,8791 | `+0,1379 [-0,1034; +0,3793]` |
+| 6–20 | 54 (45,0%) | 10,4 | 0,0150 | 0,0926 / 0,2778 / 0,3333 / 0,0342 | **0,1296 / 0,3519 / 0,5000 / 0,0540** | 0,0556 / 0,2037 / 0,2778 / 0,0270 | 0,0185 / 0,1667 / 0,2407 / 0,0164 | 0,8704 / 0,8016 | **`+0,1667 [+0,0370; +0,2963]`** |
+| 21–100 | 31 (25,8%) | 45,7 | 0,0637 | 0,2581 / 0,4839 / 0,6774 / 0,1385 | **0,2903 / 0,5806 / 0,7419 / 0,1110** | 0,1290 / 0,2581 / 0,3871 / 0,0583 | 0,0968 / 0,4194 / 0,5484 / 0,0781 | 1,0000 / 1,0000 | — |
+| >100 | 6 (5,0%) | 209,5 | 0,2599 | 0,0000 / 0,8333 / 1,0000 / 0,0542 | **0,3333 / 0,5000 / 0,6667 / 0,2003** | 0,3333 / 0,3333 / 0,3333 / 0,2195 | 0,1667 / 0,5000 / 0,6667 / 0,0379 | 1,0000 / 0,9833 | — |
+| **Tổng** | **120 (100%)** | **27,9** | **0,0375** | 0,1167 / 0,3250 / 0,4333 / 0,0583 | **0,1667 / 0,3833 / 0,5417 / 0,0746** | 0,0833 / 0,1917 / 0,2833 / 0,0420 | 0,0417 / 0,2083 / 0,3000 / 0,0301 | 0,9250 / 0,8807 | — |
+
+#### Bộ crawl mới (N=3.587) — Text→Ảnh (n=209, N hiệu dụng=3.587)
+
+| Nhóm `g` | n (%) | `g` TB | Ngẫu nhiên E[R@10] | B0 R@1 / R@5 / R@10 / mAP@10 | **B1 R@1 / R@5 / R@10 / mAP@10** | B2 R@1 / R@5 / R@10 / mAP@10 | B3 R@1 / R@5 / R@10 / mAP@10 | Hệ thống `cfg_v5_11` R@10 / mAP@10 | Bootstrap B1−B0 R@10 [95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1–5 | 35 (16,8%) | 4,0 | 0,0110 | 0,4571 / 0,7429 / 0,8571 / 0,3037 | **0,6000 / 0,8286 / 0,9143 / 0,4154** | 0,1714 / 0,3429 / 0,5143 / 0,1311 | 0,1714 / 0,3714 / 0,4286 / 0,1164 | 0,9143 / 0,7156 | `+0,0571 [-0,0857; +0,2000]` |
+| 6–20 | 77 (36,8%) | 10,9 | 0,0300 | 0,4675 / 0,7143 / 0,8442 / 0,2382 | **0,4545 / 0,8442 / 0,9091 / 0,3347** | 0,1818 / 0,4026 / 0,5065 / 0,1222 | 0,3896 / 0,5195 / 0,5844 / 0,1770 | 0,9481 / 0,7595 | `+0,0649 [-0,0260; +0,1558]` |
+| 21–100 | 58 (27,8%) | 43,4 | 0,1132 | 0,7069 / 0,8793 / 0,8793 / 0,3721 | **0,6552 / 0,8793 / 0,9655 / 0,4472** | 0,2069 / 0,5862 / 0,6724 / 0,1644 | 0,4655 / 0,7414 / 0,7586 / 0,3234 | 0,9483 / 0,8072 | — |
+| >100 | 39 (18,7%) | 246,8 | 0,4658 | 0,6923 / 0,8462 / 0,8974 / 0,5207 | **0,5641 / 0,8718 / 1,0000 / 0,4224** | 0,3590 / 0,8205 / 0,8462 / 0,3094 | 0,6667 / 0,7949 / 0,9231 / 0,4635 | 0,9231 / 0,8028 | — |
+| **Tổng** | **209 (100%)** | **62,8** | **0,1312** | 0,5742 / 0,7895 / 0,8660 / 0,3390 | **0,5550 / 0,8565 / 0,9426 / 0,3958** | 0,2201 / 0,5215 / 0,6172 / 0,1703 | 0,4258 / 0,6077 / 0,6699 / 0,2610 | 0,9378 / 0,7735 | — |
+
+#### Bộ crawl mới (N=3.587) — CIR `sum` (n=120, N hiệu dụng=3.586)
+
+| Nhóm `g` | n (%) | `g` TB | Ngẫu nhiên E[R@10] | B0 R@1 / R@5 / R@10 / mAP@10 | **B1 R@1 / R@5 / R@10 / mAP@10** | B2 R@1 / R@5 / R@10 / mAP@10 | B3 R@1 / R@5 / R@10 / mAP@10 | Hệ thống `cir_v1_08` R@10 / mAP@10 | Bootstrap B1−B0 R@10 [95% CI] |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---|
+| 1–5 | 37 (30,8%) | 4,2 | 0,0116 | 0,0811 / 0,2162 / 0,2432 / 0,0580 | **0,0270 / 0,1351 / 0,2162 / 0,0232** | 0,0811 / 0,2162 / 0,2432 / 0,0512 | 0,0541 / 0,1622 / 0,1622 / 0,0292 | 0,9189 / 0,9047 | `-0,0270 [-0,1622; +0,1081]` |
+| 6–20 | 50 (41,7%) | 11,8 | 0,0325 | 0,0600 / 0,2000 / 0,3000 / 0,0215 | **0,1200 / 0,3400 / 0,4400 / 0,0418** | 0,0000 / 0,1800 / 0,2400 / 0,0183 | 0,0200 / 0,1400 / 0,2800 / 0,0122 | 0,9400 / 0,9029 | **`+0,1400 [+0,0200; +0,2605]`** |
+| 21–100 | 33 (27,5%) | 36,1 | 0,0956 | 0,1515 / 0,3030 / 0,4545 / 0,0409 | **0,1818 / 0,3636 / 0,5152 / 0,0548** | 0,0606 / 0,1818 / 0,3030 / 0,0277 | 0,0909 / 0,2121 / 0,3030 / 0,0326 | 1,0000 / 0,9559 | — |
+| >100 | 0 (0,0%) | — | — | — | — | — | — | — | — |
+| **Tổng** | **120 (100%)** | **16,1** | **0,0434** | 0,0917 / 0,2333 / 0,3250 / 0,0381 | **0,1083 / 0,2833 / 0,3917 / 0,0396** | 0,0417 / 0,1917 / 0,2583 / 0,0310 | 0,0500 / 0,1667 / 0,2500 / 0,0230 | 0,9500 / 0,9180 | — |
+
+#### Phân bố số ảnh đúng `g` và R@10 trên benchmark công khai (bản `full`)
+
+| Bộ công khai & tác vụ | Nhóm `g` | n (%) | `g` TB | Ngẫu nhiên E[R@10] | B0 R@10 / mAP@10 | B1 R@10 / mAP@10 | B2 R@10 / mAP@10 | B3 R@10 / mAP@10 |
+|---|---|---:|---:|---:|---:|---:|---:|---:|
+| Fashion200K T2I EN (N=29.786) | 1–5 | 9.256 (93,9%) | 2,6 | 0,0009 | 0,5975 / 0,3280 | 0,2079 / 0,0629 | 0,0014 / 0,0001 | 0,6006 / 0,3243 |
+| Fashion200K T2I EN (N=29.786) | 6–20 | 568 (5,8%) | 7,7 | 0,0026 | 0,6180 / 0,2380 | 0,2975 / 0,0482 | 0,0035 / 0,0001 | 0,5898 / 0,2078 |
+| Fashion200K T2I EN (N=29.786) | 21–100 | 27 (0,3%) | 39,9 | 0,0133 | 0,8148 / 0,2865 | 0,6667 / 0,0967 | 0,0370 / 0,0019 | 0,7778 / 0,2223 |
+| Fashion200K T2I EN (N=29.786) | >100 | 2 (0,0%) | 124,0 | 0,0409 | 1,0000 / 0,3299 | 0,5000 / 0,0050 | 0,0000 / 0,0000 | 1,0000 / 0,2890 |
+| Fashion200K T2I VI v2 (N=29.786) | 1–5 | 9.256 (93,9%) | 2,6 | 0,0009 | 0,3308 / 0,1445 | 0,1019 / 0,0278 | 0,0100 / 0,0020 | 0,0578 / 0,0184 |
+| Fashion200K T2I VI v2 (N=29.786) | 6–20 | 568 (5,8%) | 7,7 | 0,0026 | 0,4067 / 0,1066 | 0,1637 / 0,0230 | 0,0158 / 0,0013 | 0,1232 / 0,0237 |
+| Fashion200K T2I VI v2 (N=29.786) | 21–100 | 27 (0,3%) | 39,9 | 0,0133 | 0,2963 / 0,0500 | 0,3333 / 0,0361 | 0,0370 / 0,0012 | 0,1481 / 0,0158 |
+| Fashion200K T2I VI v2 (N=29.786) | >100 | 2 (0,0%) | 124,0 | 0,0409 | 0,0000 / 0,0000 | 0,5000 / 0,0417 | 0,0000 / 0,0000 | 0,0000 / 0,0000 |
+| Fashion200K I2I (N=29.785) | 1–5 | 24.739 (92,5%) | 2,7 | 0,0009 | 0,9295 / 0,6873 | 0,7429 / 0,4128 | 0,7223 / 0,4052 | 0,9177 / 0,6714 |
+| Fashion200K I2I (N=29.785) | 6–20 | 1.852 (6,9%) | 8,6 | 0,0029 | 0,9784 / 0,5822 | 0,8558 / 0,3260 | 0,8364 / 0,3147 | 0,9644 / 0,5620 |
+| Fashion200K I2I (N=29.785) | 21–100 | 150 (0,6%) | 24,3 | 0,0081 | 0,9400 / 0,6289 | 0,8200 / 0,3809 | 0,8600 / 0,4283 | 0,9667 / 0,6449 |
+| FashionIQ CIR `sum` EN (TB 3 loại, g=1) | 1–5 (100% `g=1`) | 5.669 (100,0%) | 1,0 | 0,0021 | 0,2777 / — | 0,0927 / — | 0,0266 / — | 0,2603 / — |
+| FashionIQ CIR `sum` VI (TB 3 loại, g=1) | 1–5 (100% `g=1`) | 5.669 (100,0%) | 1,0 | 0,0021 | 0,2338 / — | 0,0762 / — | 0,0450 / — | 0,1397 / — |
+
+#### Bảng đối chiếu độ khó cùng nhóm số ảnh đúng `g` (Model thuần B0 vs B1 — R@10 & mốc ngẫu nhiên)
+
+| Bộ dữ liệu & tác vụ | Nhóm `1–5`: n / rand / B0 / **B1** | Nhóm `6–20`: n / rand / B0 / **B1** | Nhóm `21–100`: n / rand / B0 / **B1** | Nhóm `>100`: n / rand / B0 / **B1** |
+|---|---|---|---|---|
+| Công khai — Fashion200K T2I EN | 9.256 / 0,0009 / 0,5975 / **0,2079** | 568 / 0,0026 / 0,6180 / **0,2975** | 27 / 0,0133 / 0,8148 / **0,6667** | 2 / 0,0409 / 1,0000 / **0,5000** |
+| Công khai — Fashion200K T2I VI v2 | 9.256 / 0,0009 / 0,3308 / **0,1019** | 568 / 0,0026 / 0,4067 / **0,1637** | 27 / 0,0133 / 0,2963 / **0,3333** | 2 / 0,0409 / 0,0000 / **0,5000** |
+| Công khai — Fashion200K I2I | 24.739 / 0,0009 / 0,9295 / **0,7429** | 1.852 / 0,0029 / 0,9784 / **0,8558** | 150 / 0,0081 / 0,9400 / **0,8200** | — (`n=0`) |
+| Tự xây — Bộ crawl đầu tiên test T2I | 31 / 0,0057 / 0,4516 / **0,7097** | 96 / 0,0153 / 0,9062 / **0,8646** | 72 / 0,0649 / 0,9028 / **0,9444** | 51 / 0,3905 / 1,0000 / **0,9608** |
+| Tự xây — Bộ crawl mới T2I | 35 / 0,0110 / 0,8571 / **0,9143** | 77 / 0,0300 / 0,8442 / **0,9091** | 58 / 0,1132 / 0,8793 / **0,9655** | 39 / 0,4658 / 0,8974 / **1,0000** |
+| Tự xây — Bộ crawl đầu tiên test CIR `sum` | 29 / 0,0052 / 0,2414 / **0,3793** | 54 / 0,0150 / 0,3333 / **0,5000** | 31 / 0,0637 / 0,6774 / **0,7419** | 6 / 0,2599 / 1,0000 / **0,6667** |
+| Tự xây — Bộ crawl mới CIR `sum` | 37 / 0,0116 / 0,2432 / **0,2162** | 50 / 0,0325 / 0,3000 / **0,4400** | 33 / 0,0956 / 0,4545 / **0,5152** | — (`n=0`) |
+| Công khai — FashionIQ CIR `sum` EN (`g=1`) | 5.669 / 0,0021 / 0,2777 / **0,0927** | — (`n=0`) | — (`n=0`) | — (`n=0`) |
+| Công khai — FashionIQ CIR `sum` VI (`g=1`) | 5.669 / 0,0021 / 0,2338 / **0,0762** | — (`n=0`) | — (`n=0`) | — (`n=0`) |
+
+![Phân tích theo nhóm số ảnh đúng g và đối chiếu độ khó giữa benchmark công khai và tự xây](figures/bench_by_ngt_difficulty.png)
+
+- **Nhận xét định lượng theo nhóm `g` (chỉ dựa trên số đo và 95% CI, không suy diễn nguyên nhân)**:
+  - **Phân bố độ khó và mốc ngẫu nhiên chênh lệch mạnh giữa công khai và tự xây**: trên benchmark công khai, `93,9%` truy vấn Fashion200K T2I (`9.256/9.853`), `92,5%` Fashion200K I2I (`24.739/26.741`) và `100,0%` FashionIQ CIR (`5.669`, `g=1`) nằm ở nhóm `1–5` với mốc ngẫu nhiên `E[R@10_rand] = 0,0009–0,0021`. Ngược lại, trên bộ tự xây T2I có `49,2%` (bộ crawl đầu tiên test: `123/250`) và `46,4%` (bộ crawl mới: `97/209`) truy vấn nằm ở `g > 20`; riêng nhóm `>100` (`g` TB `373,9` và `246,8`) có `E[R@10_rand]` đạt `0,3905` và `0,4658` (toàn tập `0,1049` và `0,1312`).
+  - **Trong nhóm khó nhất (`1–5`, `E[R@10_rand] = 0,0052–0,0116`)**:
+    - T2I bộ tự xây: cả B0 và B1 vẫn vượt rất xa mốc ngẫu nhiên; trên bộ crawl đầu tiên test (`n=31`), `B1 = 0,7097` cao hơn `B0 = 0,4516` có ý nghĩa thống kê (`Δ = +0,2581 [+0,0968; +0,4194]`, CI rộng do `n=31`); trên bộ crawl mới (`n=35`), `B1 = 0,9143` vs `B0 = 0,8571` (`Δ = +0,0571 [-0,0857; +0,2000]`, CI rộng chứa 0).
+    - CIR `sum` Model thuần bộ tự xây: R@10 hạ mạnh so với trung bình toàn tập (`B1 = 0,3793` trên `n=29` và `0,2162` trên `n=37`; `B0 = 0,2414` và `0,2432`), cả hai CI của `B1 − B0` đều rộng và chứa 0 (`[-0,1034; +0,3793]` và `[-0,1622; +0,1081]`). Ở nhóm `6–20` (`n=54` và `n=50`), `B1 > B0` có ý nghĩa 95% CI trên cả hai bộ (`+0,1667 [+0,0370; +0,2963]` và `+0,1400 [+0,0200; +0,2605]`).
+    - Cùng nhóm `1–5` trên công khai: Fashion200K T2I VI v2 `B0 = 0,3308` / `B1 = 0,1019`, T2I EN `B0 = 0,5975` / `B1 = 0,2079`, FashionIQ CIR VI (`g=1`) `B0 = 0,2338` / `B1 = 0,0762` — chiều `B1 < B0` giữ nguyên ở nhóm `1–5` và `6–20` công khai, trái chiều với phần lớn nhóm tương ứng trên bộ tự xây.
+  - **Hệ thống (`cfg_v5_11`, `cir_v1_08`) ở nhóm khó `1–5`**: T2I đạt `0,8065 / 0,6315` (bộ crawl đầu tiên) và `0,9143 / 0,7156` (bộ crawl mới); CIR đạt `0,9310 / 0,8791` và `0,9189 / 0,9047` (cần đọc kèm giới hạn định nghĩa ground truth theo thuộc tính đã nêu).
+
 ---
 
 ## Tệp và mã nguồn Pha 4
 
 - Mã thư viện: `src/eval/benchmarks/{download.py,encoders.py,leakage.py,protocols.py,translate.py,query_cache.py}`, `src/eval/own_bench.py`.
-- Script: `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_verify_decoupled.py`, `scripts/p4_diagnose_b2.py`, `scripts/p4_fix_f200k_vi.py`, `scripts/p4_encode_f200k_vi_v2.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_tables.py`, `scripts/p4_examples.py`, `scripts/p4_latency.py`, `scripts/p4f_own_bench_inventory.py`, `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py` (và các script 4.2 trước đó `scripts/p4_build_bench_index.py`, `p4_parity.py`, `p4_lowmem_parity.py`, `p4_ram_load.py`, `p4_sanity_recheck.py`).
-- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`, `own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json`, `own_bench_crawl_v3_results.json`, `own_bench_crawl_v3_bootstrap.json`.
-- Hình ảnh: `reports/hoan_thien/figures/bench_{fashion200k_t2i,fashion200k_i2i,fashioniq_cir}_examples_{good,bad}.png`, `reports/hoan_thien/figures/bench_own_vs_public.png`.
+- Script: `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_verify_decoupled.py`, `scripts/p4_diagnose_b2.py`, `scripts/p4_fix_f200k_vi.py`, `scripts/p4_encode_f200k_vi_v2.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_tables.py`, `scripts/p4_examples.py`, `scripts/p4_latency.py`, `scripts/p4f_own_bench_inventory.py`, `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py`, `scripts/p4f5_by_ngt.py` (và các script 4.2 trước đó `scripts/p4_build_bench_index.py`, `p4_parity.py`, `p4_lowmem_parity.py`, `p4_ram_load.py`, `p4_sanity_recheck.py`).
+- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`, `own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json`, `own_bench_crawl_v3_results.json`, `own_bench_crawl_v3_bootstrap.json`, `own_bench_by_ngt.json`.
+- Hình ảnh: `reports/hoan_thien/figures/bench_{fashion200k_t2i,fashion200k_i2i,fashioniq_cir}_examples_{good,bad}.png`, `reports/hoan_thien/figures/bench_own_vs_public.png`, `reports/hoan_thien/figures/bench_by_ngt_difficulty.png`.
 - Cache vector truy vấn & gallery bổ sung (có `manifest.json` Hash Guard, nằm trong `.gitignore`): `index/bench_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache_crawl_v3/{B0,B1,B2,B3}/`, `index/bench_own_crawl_v2_test_{B0,B3}/`, `index/bench_own_crawl_v3_{B0,B3}/`.
 - Test tự động: `tests/test_p4_benchmarks.py`.
