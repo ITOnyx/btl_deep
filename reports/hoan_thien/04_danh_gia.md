@@ -520,15 +520,18 @@ Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_results.json`, `reports/
 
 ### 4.F.3 Bảng tổng hợp "Công khai vs Tự xây" (Model thuần B0–B3 & Hệ thống SigLIP2)
 
-Đơn vị trong mỗi ô: **R@10 / mAP@10** (riêng FashionIQ CIR là trung bình 3 loại **R@10 / R@50**, giao thức bỏ ảnh tham chiếu).
+- Định nghĩa thống nhất (khớp tuyệt đối các bảng chính từ các tệp JSON nguồn, bản `full`):
+  - **Fashion200K T2I (EN, VI v2) & I2I**: bản `full` (`29.786` ảnh, không lọc `dedup`), hiển thị `R@10 / mAP@10` với `mAP@10` dự án chia cho `min(số ảnh đúng, 10)` (nguồn: `bench_fashion200k_{B0..B3}.json`, `bench_f200k_vi_v2_comparison.json`).
+  - **FashionIQ CIR `sum` (EN, VI)**: bản `full`, biến thể **bỏ ảnh tham chiếu** (`bo_tham_chieu`), **trung bình không trọng số 3 loại** (`dress`, `shirt`, `toptee`), hiển thị `R@10 / R@50` (nguồn: `bench_fashioniq_{B0..B3}.json`).
+  - **Bộ crawl đầu tiên (test) & bộ crawl mới**: hiển thị `R@10 / mAP@10` theo `is_item_relevant(..., policy="hybrid")` (nguồn: `own_bench_results.json`, `reports/crawl_v2_test_eval/*/summary.json`, `reports/crawl_v3_eval/*/summary.json`).
 
 | Nhóm & Bộ dữ liệu | Tác vụ & Ngôn ngữ | n | B0 (SigLIP2 gốc) | **B1 (SigLIP2 FT)** | B2 (SigLIP FT) | B3 (SigLIP gốc) | Hệ thống SigLIP2 (`cfg_v5_11` / `cir_v1_08`) |
 |---|---|---:|---:|---:|---:|---:|---:|
-| Công khai — Fashion200K (29.786 ảnh) | T2I EN | 9.853 | **0,5993 / 0,3227** | 0,2144 / 0,0622 | 0,0016 / 0,0001 | 0,6011 / 0,3170 | — (thiếu nhãn thuộc tính) |
-| Công khai — Fashion200K (29.786 ảnh) | T2I VI (v2) | 9.853 | **0,3350 / 0,1420** | 0,1062 / 0,0276 | 0,0105 / 0,0019 | 0,0618 / 0,0187 | — (thiếu nhãn thuộc tính) |
-| Công khai — Fashion200K (29.786 ảnh) | I2I (thay DeepFashion) | 26.741 | **0,9329 / 0,6797** | 0,7509 / 0,4073 | 0,7309 / 0,3987 | 0,9211 / 0,6643 | — (I2I chỉ dùng vector ảnh) |
-| Công khai — FashionIQ (14.975 ảnh) | CIR `sum` EN (R@10/R@50) | 5.669 | **0,2781 / 0,4683** | 0,0932 / 0,2315 | 0,0268 / 0,0891 | 0,2601 / 0,4354 | — (thiếu nhãn thuộc tính) |
-| Công khai — FashionIQ (14.975 ảnh) | CIR `sum` VI (R@10/R@50) | 5.669 | **0,2338 / 0,3965** | 0,0762 / 0,1975 | 0,0452 / 0,1279 | 0,1401 / 0,2678 | — (thiếu nhãn thuộc tính) |
+| Công khai — Fashion200K (29.786 ảnh, `full`) | T2I EN | 9.853 | **0,5993 / 0,3227** | 0,2144 / 0,0622 | 0,0016 / 0,0001 | 0,6005 / 0,3173 | — (thiếu nhãn thuộc tính) |
+| Công khai — Fashion200K (29.786 ảnh, `full`) | T2I VI (v2) | 9.853 | **0,3350 / 0,1420** | 0,1062 / 0,0276 | 0,0105 / 0,0019 | 0,0618 / 0,0187 | — (thiếu nhãn thuộc tính) |
+| Công khai — Fashion200K (29.786 ảnh, `full`) | I2I (thay DeepFashion) | 26.741 | **0,9329 / 0,6797** | 0,7512 / 0,4066 | 0,7310 / 0,3991 | 0,9212 / 0,6637 | — (I2I chỉ dùng vector ảnh) |
+| Công khai — FashionIQ (14.975 ảnh, `full`, TB 3 loại) | CIR `sum` EN (R@10/R@50) | 5.669 | **0,2777 / 0,4556** | 0,0927 / 0,2203 | 0,0266 / 0,0728 | 0,2603 / 0,4254 | — (thiếu nhãn thuộc tính) |
+| Công khai — FashionIQ (14.975 ảnh, `full`, TB 3 loại) | CIR `sum` VI (R@10/R@50) | 5.669 | **0,2338 / 0,3965** | 0,0762 / 0,1894 | 0,0450 / 0,1163 | 0,1397 / 0,2622 | — (thiếu nhãn thuộc tính) |
 | **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **T2I VI** | 250 | 0,8680 / 0,3986 | **0,8880 / 0,4423** | 0,5560 / 0,1727 | 0,6640 / 0,2590 | **0,9000 / 0,7933** (`cfg_v5_11`) |
 | **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **CIR VI** (`sum` / hệ thống) | 120 | 0,4333 / 0,0583 | **0,5417 / 0,0746** | 0,2833 / 0,0420 | 0,3000 / 0,0301 | **0,9250 / 0,8807** (`cir_v1_08`) |
 | Tự xây — Bộ crawl mới (3.587 ảnh) | T2I VI | 209 | — (chưa chạy, chờ duyệt) | **0,9426 / 0,3959** | 0,6172 / 0,1699 | — (chưa chạy, chờ duyệt) | **0,9378 / 0,7735** (`cfg_v5_11`) |
