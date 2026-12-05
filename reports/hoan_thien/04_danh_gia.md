@@ -516,14 +516,14 @@ Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_results.json`, `reports/
 | CIR `sum` (120) | **B2 vs B3** (SigLIP FT − gốc) | `-0,0167 [-0,1250; +0,0833]` | Chưa rõ (CI chứa 0) | `+0,0119 [-0,0153; +0,0364]` | Chưa rõ (CI chứa 0) |
 | CIR `sum` (120) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,2583 [+0,1583; +0,3583]`** | **Có ý nghĩa (B1 > B2)** | **`+0,0325 [+0,0078; +0,0575]`** | **Có ý nghĩa (B1 > B2)** |
 
-- **Cần quyết định**: **chưa chạy B0 và B3 trên bộ crawl mới** (3.587 ảnh, tập kiểm thử độc lập đã khóa SHA-256). Đề xuất người dùng duyệt có chạy bổ sung một lần B0/B3 trên bộ crawl mới hay giữ nguyên số hiện có của B1/B2.
+- Ghi chú: phần đánh giá bổ sung một lần trên bộ crawl mới cho B0–B3 được trình bày ngay sau bảng tổng hợp (đã có duyệt ngày 05/12/2026).
 
 ### 4.F.3 Bảng tổng hợp "Công khai vs Tự xây" (Model thuần B0–B3 & Hệ thống SigLIP2)
 
 - Định nghĩa thống nhất (khớp tuyệt đối các bảng chính từ các tệp JSON nguồn, bản `full`):
   - **Fashion200K T2I (EN, VI v2) & I2I**: bản `full` (`29.786` ảnh, không lọc `dedup`), hiển thị `R@10 / mAP@10` với `mAP@10` dự án chia cho `min(số ảnh đúng, 10)` (nguồn: `bench_fashion200k_{B0..B3}.json`, `bench_f200k_vi_v2_comparison.json`).
   - **FashionIQ CIR `sum` (EN, VI)**: bản `full`, biến thể **bỏ ảnh tham chiếu** (`bo_tham_chieu`), **trung bình không trọng số 3 loại** (`dress`, `shirt`, `toptee`), hiển thị `R@10 / R@50` (nguồn: `bench_fashioniq_{B0..B3}.json`).
-  - **Bộ crawl đầu tiên (test) & bộ crawl mới**: hiển thị `R@10 / mAP@10` theo `is_item_relevant(..., policy="hybrid")` (nguồn: `own_bench_results.json`, `reports/crawl_v2_test_eval/*/summary.json`, `reports/crawl_v3_eval/*/summary.json`).
+  - **Bộ crawl đầu tiên (test) & bộ crawl mới**: hiển thị `R@10 / mAP@10` theo `is_item_relevant(..., policy="hybrid")` (nguồn: `own_bench_results.json`, `own_bench_crawl_v3_results.json`, `reports/crawl_v2_test_eval/*/summary.json`, `reports/crawl_v3_eval/*/summary.json`).
 
 | Nhóm & Bộ dữ liệu | Tác vụ & Ngôn ngữ | n | B0 (SigLIP2 gốc) | **B1 (SigLIP2 FT)** | B2 (SigLIP FT) | B3 (SigLIP gốc) | Hệ thống SigLIP2 (`cfg_v5_11` / `cir_v1_08`) |
 |---|---|---:|---:|---:|---:|---:|---:|
@@ -534,16 +534,45 @@ Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_results.json`, `reports/
 | Công khai — FashionIQ (14.975 ảnh, `full`, TB 3 loại) | CIR `sum` VI (R@10/R@50) | 5.669 | **0,2338 / 0,3965** | 0,0762 / 0,1894 | 0,0450 / 0,1163 | 0,1397 / 0,2622 | — (thiếu nhãn thuộc tính) |
 | **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **T2I VI** | 250 | 0,8680 / 0,3986 | **0,8880 / 0,4423** | 0,5560 / 0,1727 | 0,6640 / 0,2590 | **0,9000 / 0,7933** (`cfg_v5_11`) |
 | **Tự xây — Bộ crawl đầu tiên test (6.926 ảnh)** | **CIR VI** (`sum` / hệ thống) | 120 | 0,4333 / 0,0583 | **0,5417 / 0,0746** | 0,2833 / 0,0420 | 0,3000 / 0,0301 | **0,9250 / 0,8807** (`cir_v1_08`) |
-| Tự xây — Bộ crawl mới (3.587 ảnh) | T2I VI | 209 | — (chưa chạy, chờ duyệt) | **0,9426 / 0,3959** | 0,6172 / 0,1699 | — (chưa chạy, chờ duyệt) | **0,9378 / 0,7735** (`cfg_v5_11`) |
-| Tự xây — Bộ crawl mới (3.587 ảnh) | CIR VI | 120 | — (chưa chạy, chờ duyệt) | — (chưa chạy `sum`) | — (chưa chạy `sum`) | — (chưa chạy, chờ duyệt) | **0,9500 / 0,9180** (`cir_v1_08`) |
+| **Tự xây — Bộ crawl mới (3.587 ảnh, duyệt 05/12)** | **T2I VI** | 209 | 0,8660 / 0,3390 | **0,9426 / 0,3958** | 0,6172 / 0,1703 | 0,6699 / 0,2610 | **0,9378 / 0,7735** (`cfg_v5_11`) |
+| **Tự xây — Bộ crawl mới (3.587 ảnh, duyệt 05/12)** | **CIR VI** (`sum` / hệ thống) | 120 | 0,3250 / 0,0381 | **0,3917 / 0,0396** | 0,2583 / 0,0310 | 0,2500 / 0,0230 | **0,9500 / 0,9180** (`cir_v1_08`) |
 
 ![So sánh Model thuần B0–B3 giữa benchmark công khai và benchmark tự xây](figures/bench_own_vs_public.png)
 
 - **Nhận xét định lượng (chỉ dựa trên số đo và khoảng tin cậy 95%)**:
-  - **Đảo chiều hiệu ứng `B1 − B0` giữa hai loại benchmark**: trên toàn bộ benchmark công khai (Fashion200K EN/VI v2, I2I, FashionIQ EN/VI), `B1 < B0` rõ rệt (vd. Fashion200K T2I VI v2 Δ R@10 `−0,2289 [−0,2390; −0,2194]`); ngược lại trên tập test bộ crawl đầu tiên, `B1 > B0` ở cả T2I (Δ mAP@10 `+0,0437 [+0,0079; +0,0747]` có ý nghĩa, Δ R@10 `+0,0200 [−0,0200; +0,0601]`) và CIR `sum` (Δ R@10 `+0,1083 [+0,0000; +0,2000]`).
-  - **Chiều hiệu ứng `B2 − B3` trên SigLIP**: trên tập test bộ crawl đầu tiên, `B2 < B3` có ý nghĩa ở T2I (Δ R@10 `−0,1080 [−0,1760; −0,0359]`, Δ mAP@10 `−0,0863 [−0,1293; −0,0421]`), chủ yếu do nhóm `kind="title"` (`0,5700` so với `0,8300`); ở CIR `sum` chênh lệch không có ý nghĩa (`−0,0167 [−0,1250; +0,0833]`).
-  - **Chênh lệch `B1 − B2`**: SigLIP2 fine-tune vượt SigLIP fine-tune có ý nghĩa trên cả T2I (Δ R@10 `+0,3320`, Δ mAP@10 `+0,2696`) lẫn CIR `sum` (Δ R@10 `+0,2583`, Δ mAP@10 `+0,0325`).
-  - **Đóng góp của tầng hệ thống**: trên tập test bộ crawl đầu tiên, chuyển từ Model thuần B1 sang Hệ thống SigLIP2 đẩy T2I mAP@10 từ `0,4423 → 0,7933` (`+0,3510`, đạt chuẩn `≥ 0,75`) và CIR R@10 / mAP@10 từ `0,5417 / 0,0746 → 0,9250 / 0,8807`.
+  - **Đảo chiều hiệu ứng `B1 − B0` nhất quán trên cả hai bộ tự xây**: trên toàn bộ benchmark công khai (Fashion200K EN/VI v2, I2I, FashionIQ EN/VI), `B1 < B0` rõ rệt (vd. Fashion200K T2I VI v2 Δ R@10 `−0,2289 [−0,2390; −0,2194]`); ngược lại trên cả hai bộ tự xây, `B1 > B0` ở T2I (bộ crawl đầu tiên Δ mAP@10 `+0,0437 [+0,0079; +0,0747]`; bộ crawl mới Δ R@10 `+0,0766 [+0,0287; +0,1244]` và Δ mAP@10 `+0,0568 [+0,0155; +0,1008]`, cả hai có ý nghĩa 95% CI) và dương ở CIR `sum` (`+0,1083` và `+0,0667` R@10).
+  - **Chiều hiệu ứng `B2 − B3` trên SigLIP**: trên cả hai bộ tự xây, `B2 < B3` có ý nghĩa ở T2I mAP@10 (`−0,0863` và `−0,0906`); tách theo loại câu cho thấy trên bộ crawl mới B2 tăng mạnh ở câu mẫu tiếng Việt (`kind="template"`: `0,7156` vs `0,5046`) và câu không dấu (`0,4242` vs `0,2424`) nhưng giảm sâu ở câu tiêu đề lẫn tiếng Anh/SKU (`kind="title"`: `0,5100` vs `0,8500`).
+  - **Chênh lệch `B1 − B2`**: SigLIP2 fine-tune vượt SigLIP fine-tune có ý nghĩa trên cả hai bộ tự xây ở cả T2I (Δ R@10 `+0,3320` và `+0,3254`) lẫn CIR `sum` (Δ R@10 `+0,2583` và `+0,1333`).
+  - **Đóng góp của tầng hệ thống**: trên cả hai bộ tự xây, chuyển từ Model thuần B1 sang Hệ thống SigLIP2 đẩy T2I mAP@10 từ `0,4423 → 0,7933` (bộ crawl đầu tiên) và `0,3958 → 0,7735` (bộ crawl mới), đều vượt ngưỡng đề cương `≥ 0,75`; CIR đạt `0,9250 / 0,8807` và `0,9500 / 0,9180`.
+
+### 4.F.4 Đánh giá B0–B3 Model thuần trên bộ crawl mới (3.587 ảnh — chạy một lần, có duyệt ngày 05/12/2026)
+
+Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_crawl_v3_results.json`, `reports/hoan_thien/data/own_bench_crawl_v3_bootstrap.json`; script: `scripts/p4f_build_own_gallery.py --dataset crawl_v3`, `scripts/p4f_encode_own_queries.py --dataset crawl_v3`, `scripts/p4f_eval_own_bench.py --dataset crawl_v3`.
+- **Điều kiện ngoại lệ có duyệt (05/12/2026)**: chạy đúng **một lần** cho B0 (T2I + CIR), B3 (T2I + CIR) và CIR `sum` Model thuần cho B1, B2 trên tập kiểm thử độc lập bộ crawl mới (3.587 ảnh, 14 thương hiệu); không chỉnh sửa gì sau khi xem số.
+- **Kiểm định trước chạy & đối chiếu**:
+  - SHA-256 của `eval/crawl_v3_t2i_queries.json` và `eval/crawl_v3_cir_pairs.json` khớp tuyệt đối `eval/crawl_v3_eval_set.sha256` (CRLF).
+  - Gallery B0 (`index/bench_own_crawl_v3_B0`, RAM trống trước nạp `7,06 GB`) và B3 (`index/bench_own_crawl_v3_B3`, RAM trống trước nạp `7,18 GB`) dựng mới trên đúng 3.587 ảnh cùng thứ tự `id_map.json`; B1 (`index/crawl_v3_gallery`, `2a67b15f…`) và B2 (`index/_backup_vit2/crawl_v3_gallery`, `5ceac018…`) dùng lại vector đã có sau khi kiểm Hash Guard.
+  - Đối chiếu chéo T2I `model_only` với kết quả đã lưu: B1 R@10 `0,9426` vs `0,9426` (mAP@10 `0,3958` vs `0,3959`); B2 R@10 `0,6172` vs `0,6172` (mAP@10 `0,1703` vs `0,1699`).
+
+#### Bảng 4.F.4a — Kết quả B0–B3 Model thuần trên bộ crawl mới (3.587 ảnh, chạy một lần, có duyệt ngày 05/12/2026)
+
+| Cấu hình (Model thuần) | T2I (209) R@1 | T2I (209) R@5 | **T2I (209) R@10** | **T2I (209) mAP@10** | T2I `template` (109) / `title` (100) R@10 | T2I có dấu (176) / không dấu (33) R@10 | CIR `sum` (120) R@1 | CIR `sum` (120) R@5 | **CIR `sum` (120) R@10** | **CIR `sum` (120) mAP@10** | CIR đổi màu (84) / đổi giới (36) R@10 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| **B0** SigLIP2 gốc (zero-shot) | **0,5742** | 0,7895 | 0,8660 | 0,3390 | 0,7798 / 0,9600 | 0,9034 / 0,6667 | 0,0917 | 0,2333 | 0,3250 | 0,0381 | 0,4167 / 0,1111 |
+| **B1** SigLIP2 fine-tune | 0,5550 | **0,8565** | **0,9426** | **0,3958** | **0,9174** / **0,9700** | **0,9602** / **0,8485** | **0,1083** | **0,2833** | **0,3917** | **0,0396** | **0,4643** / **0,2222** |
+| **B2** SigLIP fine-tune | 0,2201 | 0,5215 | 0,6172 | 0,1703 | 0,7156 / 0,5100 | 0,6534 / 0,4242 | 0,0417 | 0,1917 | 0,2583 | 0,0310 | 0,2738 / **0,2222** |
+| **B3** SigLIP gốc (zero-shot) | 0,4258 | 0,6077 | 0,6699 | 0,2610 | 0,5046 / 0,8500 | 0,7500 / 0,2424 | 0,0500 | 0,1667 | 0,2500 | 0,0230 | 0,3095 / 0,1111 |
+
+#### Bảng 4.F.4b — Bootstrap 1.000 lần ghép cặp trên bộ crawl mới (`seed=42`, hiệu `A − B`)
+
+| Tác vụ | So sánh (`A vs B`) | Δ R@10 [95% CI] | Ý nghĩa (95% CI) | Δ mAP@10 [95% CI] | Ý nghĩa (95% CI) |
+|---|---|---:|---|---:|---|
+| Text→Ảnh (209) | **B1 vs B0** (SigLIP2 FT − gốc) | **`+0,0766 [+0,0287; +0,1244]`** | **Có ý nghĩa (B1 > B0)** | **`+0,0568 [+0,0155; +0,1008]`** | **Có ý nghĩa (B1 > B0)** |
+| Text→Ảnh (209) | **B2 vs B3** (SigLIP FT − gốc) | `-0,0526 [-0,1435; +0,0432]` | Chưa rõ (CI chứa 0) | **`-0,0906 [-0,1401; -0,0432]`** | **Có ý nghĩa (B2 < B3)** |
+| Text→Ảnh (209) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,3254 [+0,2630; +0,4019]`** | **Có ý nghĩa (B1 > B2)** | **`+0,2255 [+0,1790; +0,2753]`** | **Có ý nghĩa (B1 > B2)** |
+| CIR `sum` (120) | **B1 vs B0** (SigLIP2 FT − gốc) | `+0,0667 [-0,0250; +0,1500]` | Chưa rõ (CI chứa 0) | `+0,0015 [-0,0219; +0,0203]` | Chưa rõ (CI chứa 0) |
+| CIR `sum` (120) | **B2 vs B3** (SigLIP FT − gốc) | `+0,0083 [-0,0750; +0,0917]` | Chưa rõ (CI chứa 0) | `+0,0080 [-0,0088; +0,0264]` | Chưa rõ (CI chứa 0) |
+| CIR `sum` (120) | **B1 vs B2** (SigLIP2 FT − SigLIP FT) | **`+0,1333 [+0,0417; +0,2167]`** | **Có ý nghĩa (B1 > B2)** | `+0,0086 [-0,0076; +0,0218]` | Chưa rõ (CI chứa 0) |
 
 ---
 
@@ -551,7 +580,7 @@ Nguồn dữ liệu: `reports/hoan_thien/data/own_bench_results.json`, `reports/
 
 - Mã thư viện: `src/eval/benchmarks/{download.py,encoders.py,leakage.py,protocols.py,translate.py,query_cache.py}`, `src/eval/own_bench.py`.
 - Script: `scripts/p4_encode_queries.py`, `scripts/p4_eval_from_cache.py`, `scripts/p4_verify_decoupled.py`, `scripts/p4_diagnose_b2.py`, `scripts/p4_fix_f200k_vi.py`, `scripts/p4_encode_f200k_vi_v2.py`, `scripts/p4_eval_f200k_vi_v2.py`, `scripts/p4_bootstrap.py`, `scripts/p4_tables.py`, `scripts/p4_examples.py`, `scripts/p4_latency.py`, `scripts/p4f_own_bench_inventory.py`, `scripts/p4f_build_own_gallery.py`, `scripts/p4f_encode_own_queries.py`, `scripts/p4f_eval_own_bench.py` (và các script 4.2 trước đó `scripts/p4_build_bench_index.py`, `p4_parity.py`, `p4_lowmem_parity.py`, `p4_ram_load.py`, `p4_sanity_recheck.py`).
-- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`, `own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json`.
+- Dữ liệu kết quả: `reports/hoan_thien/data/bench_fashion200k_{B0..B3}.json`, `bench_fashioniq_{B0..B3}.json`, `bench_b2_diagnosis.json`, `bench_translations_fashion200k_v2.json`, `bench_f200k_vi_fix_audit.json`, `bench_f200k_vi_v2_comparison.json`, `bench_perquery/*.npz`, `bench_bootstrap.json`, `bench_breakdowns.json`, `bench_summary.csv`, `bench_tables.md`, `bench_ram_4a.json`, `bench_4a_verify_b1_dress200.json`, `bench_latency_B1_fashion200k.json`, `bench_latency_B1_fashioniq_shirt.json`, `own_bench_inventory.json`, `own_bench_results.json`, `own_bench_bootstrap.json`, `own_bench_crawl_v3_results.json`, `own_bench_crawl_v3_bootstrap.json`.
 - Hình ảnh: `reports/hoan_thien/figures/bench_{fashion200k_t2i,fashion200k_i2i,fashioniq_cir}_examples_{good,bad}.png`, `reports/hoan_thien/figures/bench_own_vs_public.png`.
-- Cache vector truy vấn & gallery bổ sung (có `manifest.json` Hash Guard, nằm trong `.gitignore`): `index/bench_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_crawl_v2_test_{B0,B3}/`.
+- Cache vector truy vấn & gallery bổ sung (có `manifest.json` Hash Guard, nằm trong `.gitignore`): `index/bench_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache/{B0,B1,B2,B3}/`, `index/bench_own_query_cache_crawl_v3/{B0,B1,B2,B3}/`, `index/bench_own_crawl_v2_test_{B0,B3}/`, `index/bench_own_crawl_v3_{B0,B3}/`.
 - Test tự động: `tests/test_p4_benchmarks.py`.
