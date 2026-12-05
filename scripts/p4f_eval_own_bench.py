@@ -16,6 +16,7 @@ Bootstrap 1.000 lần ghép cặp (seed=42): B1 vs B0, B2 vs B3, B1 vs B2.
 """
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import hashlib
 import json
@@ -34,21 +35,58 @@ from src.eval.metrics import (  # noqa: E402
     is_item_relevant,
     load_gender_gt_policy,
 )
-from src.eval.own_bench import compose_sum_l2  # noqa: E402
+from src.eval.own_bench import compose_sum_l2, verify_eval_sha256_manifest  # noqa: E402
 from src.index.faiss_index import FaissHNSWIndex  # noqa: E402
 
 DATA = ROOT / "reports" / "hoan_thien" / "data"
 FIG = ROOT / "reports" / "hoan_thien" / "figures"
-QCACHE = ROOT / "index" / "bench_own_query_cache"
-OUT_RES = DATA / "own_bench_results.json"
-OUT_BOOT = DATA / "own_bench_bootstrap.json"
 OUT_PNG = FIG / "bench_own_vs_public.png"
 
-GALLERY_DIRS = {
-    "B0": ROOT / "index" / "bench_own_crawl_v2_test_B0",
-    "B1": ROOT / "index" / "crawl_v2_test_gallery",
-    "B2": ROOT / "index" / "_backup_vit2" / "crawl_v2_test_gallery",
-    "B3": ROOT / "index" / "bench_own_crawl_v2_test_B3",
+DATASET_SPECS = {
+    "crawl_v2_test": {
+        "title": "crawl_v2_test (bộ crawl đầu tiên — tập test 6.926 ảnh)",
+        "note": "Đánh giá Model thuần B0–B3 trên tập test bộ crawl đầu tiên (250 T2I + 120 CIR sum). Ảnh→Ảnh: không áp dụng.",
+        "t2i_file": ROOT / "eval" / "crawl_v2_test_t2i_queries.json",
+        "cir_file": ROOT / "eval" / "crawl_v2_test_cir_pairs.json",
+        "sha_file": ROOT / "eval" / "crawl_v2_test_eval_set.sha256",
+        "qcache": ROOT / "index" / "bench_own_query_cache",
+        "t2i_npy": "t2i_250.npy",
+        "cir_npy": "cir_mod_120.npy",
+        "out_res": DATA / "own_bench_results.json",
+        "out_boot": DATA / "own_bench_bootstrap.json",
+        "galleries": {
+            "B0": ROOT / "index" / "bench_own_crawl_v2_test_B0",
+            "B1": ROOT / "index" / "crawl_v2_test_gallery",
+            "B2": ROOT / "index" / "_backup_vit2" / "crawl_v2_test_gallery",
+            "B3": ROOT / "index" / "bench_own_crawl_v2_test_B3",
+        },
+        "saved_summary": {
+            "B1": ROOT / "reports" / "crawl_v2_test_eval" / "siglip2_app" / "summary.json",
+            "B2": ROOT / "reports" / "crawl_v2_test_eval" / "vit2_app" / "summary.json",
+        },
+    },
+    "crawl_v3": {
+        "title": "crawl_v3 (bộ crawl mới — 3.587 ảnh, chạy một lần có duyệt ngày 05/12/2026)",
+        "note": "Đánh giá Model thuần B0–B3 trên bộ crawl mới (209 T2I + 120 CIR sum) — chạy một lần, có duyệt ngày 05/12/2026. Ảnh→Ảnh: không áp dụng.",
+        "t2i_file": ROOT / "eval" / "crawl_v3_t2i_queries.json",
+        "cir_file": ROOT / "eval" / "crawl_v3_cir_pairs.json",
+        "sha_file": ROOT / "eval" / "crawl_v3_eval_set.sha256",
+        "qcache": ROOT / "index" / "bench_own_query_cache_crawl_v3",
+        "t2i_npy": "t2i_209.npy",
+        "cir_npy": "cir_mod_120.npy",
+        "out_res": DATA / "own_bench_crawl_v3_results.json",
+        "out_boot": DATA / "own_bench_crawl_v3_bootstrap.json",
+        "galleries": {
+            "B0": ROOT / "index" / "bench_own_crawl_v3_B0",
+            "B1": ROOT / "index" / "crawl_v3_gallery",
+            "B2": ROOT / "index" / "_backup_vit2" / "crawl_v3_gallery",
+            "B3": ROOT / "index" / "bench_own_crawl_v3_B3",
+        },
+        "saved_summary": {
+            "B1": ROOT / "reports" / "crawl_v3_eval" / "siglip2" / "summary.json",
+            "B2": ROOT / "reports" / "crawl_v3_eval" / "summary.json",
+        },
+    },
 }
 EXPECTED_CKPT = {
     "B0": "base_zero_shot:google/siglip2-so400m-patch16-256",
@@ -153,41 +191,49 @@ def _score_cir_sum(
     return {"r@1": r1, "r@5": r5, "r@10": r10, "ap@10": ap10}
 
 
-def _plot_public_vs_own(own_res: dict) -> None:
+def _plot_public_vs_own() -> None:
     import matplotlib
     matplotlib.use("Agg")
     import matplotlib.pyplot as plt
 
-    f200k = {c: json.load(open(DATA / f"bench_fashion200k_{c}.json", encoding="utf-8")) for c in ("B0", "B1", "B2", "B3")}
-    fiq = {c: json.load(open(DATA / f"bench_fashioniq_{c}.json", encoding="utf-8")) for c in ("B0", "B1", "B2", "B3")}
-    v2 = json.load(open(DATA / "bench_f200k_vi_v2_comparison.json", encoding="utf-8"))
-
     codes = ["B0", "B1", "B2", "B3"]
-    labels = ["B0\nSigLIP2 gốc", "B1\nSigLIP2 FT", "B2\nSigLIP FT", "B3\nSigLIP gốc"]
+    labels = ["B0 (SigLIP2 gốc)", "B1 (SigLIP2 FT)", "B2 (SigLIP FT)", "B3 (SigLIP gốc)"]
     colors = ["#4C78A8", "#2CA02C", "#F58518", "#9ECAE1"]
+
+    f200k = {c: json.load(open(DATA / f"bench_fashion200k_{c}.json", encoding="utf-8")) for c in codes}
+    fiq = {c: json.load(open(DATA / f"bench_fashioniq_{c}.json", encoding="utf-8")) for c in codes}
+    v2 = json.load(open(DATA / "bench_f200k_vi_v2_comparison.json", encoding="utf-8"))
+    own_v2 = json.load(open(DATA / "own_bench_results.json", encoding="utf-8"))
 
     tasks = [
         ("Công khai\nF200K T2I EN", [f200k[c]["t2i__en__full"]["r@10"] for c in codes]),
         ("Công khai\nF200K T2I VI v2", [v2["by_code"][c]["all_full"]["v2"]["r@10"] for c in codes]),
-        ("Công khai\nFashionIQ CIR VI", [fiq[c]["cir__sum__vi__bo_tham_chieu__full"]["avg"]["r@10"] for c in codes]),
-        ("Tự xây\nCrawl đầu T2I VI", [own_res["by_code"][c]["t2i"]["all"]["r@10"] for c in codes]),
-        ("Tự xây\nCrawl đầu CIR VI", [own_res["by_code"][c]["cir_sum"]["all"]["r@10"] for c in codes]),
+        ("Công khai\nFIQ CIR EN", [fiq[c]["cir__sum__en__bo_tham_chieu__full"]["avg"]["r@10"] for c in codes]),
+        ("Công khai\nFIQ CIR VI", [fiq[c]["cir__sum__vi__bo_tham_chieu__full"]["avg"]["r@10"] for c in codes]),
+        ("Tự xây\nCrawl đầu T2I", [own_v2["by_code"][c]["t2i"]["all"]["r@10"] for c in codes]),
+        ("Tự xây\nCrawl đầu CIR", [own_v2["by_code"][c]["cir_sum"]["all"]["r@10"] for c in codes]),
     ]
+    v3_path = DATA / "own_bench_crawl_v3_results.json"
+    if v3_path.exists():
+        own_v3 = json.load(open(v3_path, encoding="utf-8"))
+        tasks.append(("Tự xây\nCrawl mới T2I", [own_v3["by_code"][c]["t2i"]["all"]["r@10"] for c in codes]))
+        tasks.append(("Tự xây\nCrawl mới CIR", [own_v3["by_code"][c]["cir_sum"]["all"]["r@10"] for c in codes]))
 
     FIG.mkdir(parents=True, exist_ok=True)
-    fig, ax = plt.subplots(figsize=(12.5, 5.2))
+    fig, ax = plt.subplots(figsize=(15.0 if v3_path.exists() else 13.5, 5.5))
     x = np.arange(len(tasks))
     w = 0.19
-    for idx, (c, lbl, col) in enumerate(zip(codes, labels, colors)):
+    for idx, (lbl, col) in enumerate(zip(labels, colors)):
         ys = [t[1][idx] for t in tasks]
-        bars = ax.bar(x + (idx - 1.5) * w, ys, w, label=lbl.replace("\n", " "), color=col)
+        bars = ax.bar(x + (idx - 1.5) * w, ys, w, label=lbl, color=col)
         for b, val in zip(bars, ys):
-            ax.text(b.get_x() + b.get_width() / 2, val + 0.012, f"{val:.2f}", ha="center", va="bottom", fontsize=7.5)
+            ax.text(b.get_x() + b.get_width() / 2, val + 0.012, f"{val:.3f}", ha="center", va="bottom", fontsize=6.8)
+    ax.axvline(3.5, color="#555555", linestyle="--", linewidth=1.0, alpha=0.7)
     ax.set_xticks(x)
-    ax.set_xticklabels([t[0] for t in tasks], fontsize=9.5)
+    ax.set_xticklabels([t[0] for t in tasks], fontsize=8.8)
     ax.set_ylabel("Recall@10 (Model thuần)")
-    ax.set_ylim(0, 1.02)
-    ax.set_title("So sánh Model thuần B0–B3: Benchmark công khai vs Benchmark tự xây (bộ crawl đầu tiên, tập test)")
+    ax.set_ylim(0, 1.04)
+    ax.set_title("So sánh Model thuần B0–B3: Công khai vs Tự xây (bản full; FashionIQ: TB 3 loại, bỏ ảnh tham chiếu)")
     ax.grid(axis="y", alpha=0.3)
     ax.legend(loc="upper left", ncol=2, fontsize=8.5)
     fig.tight_layout()
@@ -197,8 +243,17 @@ def _plot_public_vs_own(own_res: dict) -> None:
 
 
 def main() -> None:
-    t2i_qs = json.load(open(ROOT / "eval" / "crawl_v2_test_t2i_queries.json", encoding="utf-8"))["queries"]
-    cir_ps = json.load(open(ROOT / "eval" / "crawl_v2_test_cir_pairs.json", encoding="utf-8"))["pairs"]
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
+    a = ap.parse_args()
+    spec = DATASET_SPECS[a.dataset]
+
+    sha_res = verify_eval_sha256_manifest(spec["sha_file"], ROOT / "eval")
+    if not all(r["matched"] for r in sha_res):
+        raise SystemExit(f"LỆCH SHA-256 trong {spec['sha_file']}: {sha_res}")
+
+    t2i_qs = json.load(open(spec["t2i_file"], encoding="utf-8"))["queries"]
+    cir_ps = json.load(open(spec["cir_file"], encoding="utf-8"))["pairs"]
     policy = load_gender_gt_policy(ROOT / "eval" / "gender_gt_policy.json")
     strict_cats = set(policy["policies"]["hybrid"].get("strict_categories", []))
 
@@ -209,11 +264,12 @@ def main() -> None:
     per_t2i: dict[str, dict[str, np.ndarray]] = {}
     per_cir: dict[str, dict[str, np.ndarray]] = {}
     by_code: dict[str, dict] = {}
+    qcache = spec["qcache"]
 
     for code in ("B0", "B1", "B2", "B3"):
-        gdir = GALLERY_DIRS[code]
+        gdir = spec["galleries"][code]
         man_g = json.load(open(gdir / "manifest.json", encoding="utf-8"))
-        man_q = json.load(open(QCACHE / code / "manifest.json", encoding="utf-8"))
+        man_q = json.load(open(qcache / code / "manifest.json", encoding="utf-8"))
 
         # Hash Guard (Luật 6)
         exp_h = EXPECTED_CKPT[code].lower()
@@ -233,8 +289,8 @@ def main() -> None:
 
         embs = np.load(gdir / "image_embeddings.npy").astype(np.float32)
         hnsw = FaissHNSWIndex.load(gdir / "faiss_hnsw.bin", ef_search=128)
-        t2i_vecs = np.load(QCACHE / code / "t2i_250.npy").astype(np.float32)
-        cir_vecs = np.load(QCACHE / code / "cir_mod_120.npy").astype(np.float32)
+        t2i_vecs = np.load(qcache / code / spec["t2i_npy"]).astype(np.float32)
+        cir_vecs = np.load(qcache / code / spec["cir_npy"]).astype(np.float32)
 
         m_t2i = _score_t2i(t2i_vecs, hnsw, id_map, t2i_qs, strict_cats)
         m_cir = _score_cir_sum(embs, cir_vecs, hnsw, id_map, cir_ps, strict_cats)
@@ -264,19 +320,16 @@ def main() -> None:
             "cir_sum": cir_slices,
         }
         print(
-            f"[{code}] T2I R@1={t2i_slices['all']['r@1']:.4f} R@5={t2i_slices['all']['r@5']:.4f} "
+            f"[{a.dataset} | {code}] T2I R@1={t2i_slices['all']['r@1']:.4f} R@5={t2i_slices['all']['r@5']:.4f} "
             f"R@10={t2i_slices['all']['r@10']:.4f} mAP@10={t2i_slices['all']['map@10']:.4f} | "
             f"CIR(sum) R@1={cir_slices['all']['r@1']:.4f} R@5={cir_slices['all']['r@5']:.4f} "
             f"R@10={cir_slices['all']['r@10']:.4f} mAP@10={cir_slices['all']['map@10']:.4f}",
             flush=True,
         )
 
-    # Đối chiếu chéo B1 & B2 với kết quả đã lưu trước đó trong reports/crawl_v2_test_eval/
+    # Đối chiếu chéo B1 & B2 với kết quả đã lưu trước đó trong reports/
     crosscheck = {}
-    for code, rpath in (
-        ("B1", ROOT / "reports" / "crawl_v2_test_eval" / "siglip2_app" / "summary.json"),
-        ("B2", ROOT / "reports" / "crawl_v2_test_eval" / "vit2_app" / "summary.json"),
-    ):
+    for code, rpath in spec["saved_summary"].items():
         if rpath.exists():
             saved = json.load(open(rpath, encoding="utf-8"))["configs"]["t2i:model_only"]["all"]
             got = by_code[code]["t2i"]["all"]
@@ -286,11 +339,18 @@ def main() -> None:
                 "got_r10": got["r@10"],
                 "saved_map10": saved["ap10"],
                 "got_map10": got["map@10"],
+                "r10_exact_match": abs(got["r@10"] - saved["r10"]) < 1e-4,
             }
+            print(
+                f"  [CROSSCHECK {code}] saved R@10={saved['r10']:.4f} vs got={got['r@10']:.4f} | "
+                f"saved mAP@10={saved['ap10']:.4f} vs got={got['map@10']:.4f}",
+                flush=True,
+            )
 
     # Bootstrap 1.000 lần ghép cặp (seed=42): B1 vs B0, B2 vs B3, B1 vs B2
     pairs_cmp = [("B1", "B0"), ("B2", "B3"), ("B1", "B2")]
     boot_out = {
+        "dataset": a.dataset,
         "n_resamples": 1000,
         "seed": 42,
         "note": "Bootstrap ghép cặp mean(A) - mean(B), ký hiệu 'A_vs_B' = A trừ B (dương nghĩa là A cao hơn B).",
@@ -300,25 +360,26 @@ def main() -> None:
     }
     for task_name, store in (("t2i", per_t2i), ("cir_sum", per_cir)):
         boot_out["comparisons"][task_name] = {}
-        for a, b in pairs_cmp:
-            key = f"{a}_vs_{b}"
-            # bootstrap_ci_diff(scores_a, scores_b) trả về mean(scores_b) - mean(scores_a) -> truyền (b, a) để lấy A - B
-            ci_r10 = bootstrap_ci_diff(store[b]["r@10"], store[a]["r@10"], n_resamples=1000, seed=42)
-            ci_ap = bootstrap_ci_diff(store[b]["ap@10"], store[a]["ap@10"], n_resamples=1000, seed=42)
+        for a_code, b_code in pairs_cmp:
+            key = f"{a_code}_vs_{b_code}"
+            ci_r10 = bootstrap_ci_diff(store[b_code]["r@10"], store[a_code]["r@10"], n_resamples=1000, seed=42)
+            ci_ap = bootstrap_ci_diff(store[b_code]["ap@10"], store[a_code]["ap@10"], n_resamples=1000, seed=42)
             boot_out["comparisons"][task_name][key] = {
                 "r@10": {k: round(float(v), 4) for k, v in ci_r10.items()},
                 "map@10": {k: round(float(v), 4) for k, v in ci_ap.items()},
             }
             print(
-                f"  [BOOT {task_name:7s}] {a} - {b}: "
+                f"  [BOOT {task_name:7s}] {a_code} - {b_code}: "
                 f"ΔR@10={ci_r10['diff_b_minus_a']:+.4f} [{ci_r10['ci_low']:+.4f}, {ci_r10['ci_high']:+.4f}] | "
                 f"ΔmAP@10={ci_ap['diff_b_minus_a']:+.4f} [{ci_ap['ci_low']:+.4f}, {ci_ap['ci_high']:+.4f}]",
                 flush=True,
             )
 
     res_out = {
-        "dataset": "crawl_v2_test (bộ crawl đầu tiên — tập test 6.926 ảnh)",
-        "note": "Đánh giá Model thuần B0–B3 trên tập test bộ crawl đầu tiên (250 T2I + 120 CIR sum). Ảnh→Ảnh: không áp dụng. KHÔNG chạy bộ crawl mới cho B0/B3.",
+        "dataset": spec["title"],
+        "dataset_key": a.dataset,
+        "note": spec["note"],
+        "eval_sha256_verified": True,
         "i2i": "không áp dụng",
         "crosscheck_saved_model_only": crosscheck,
         "by_code": by_code,
@@ -326,10 +387,10 @@ def main() -> None:
         "seed": 42,
         "evaluated_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
-    OUT_RES.write_text(json.dumps(res_out, ensure_ascii=False, indent=2), encoding="utf-8")
-    OUT_BOOT.write_text(json.dumps(boot_out, ensure_ascii=False, indent=2), encoding="utf-8")
-    _plot_public_vs_own(res_out)
-    print(f"Saved -> {OUT_RES} & {OUT_BOOT}", flush=True)
+    spec["out_res"].write_text(json.dumps(res_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    spec["out_boot"].write_text(json.dumps(boot_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    _plot_public_vs_own()
+    print(f"Saved -> {spec['out_res']} & {spec['out_boot']}", flush=True)
 
 
 if __name__ == "__main__":

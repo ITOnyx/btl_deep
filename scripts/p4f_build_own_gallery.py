@@ -39,7 +39,10 @@ from src.eval.benchmarks.encoders import BenchEncoder  # noqa: E402
 from src.eval.benchmarks.query_cache import get_git_head  # noqa: E402
 from src.index.faiss_index import FaissHNSWIndex  # noqa: E402
 
-SRC_IDMAP = ROOT / "index" / "crawl_v2_test_gallery" / "id_map.json"
+SRC_IDMAPS = {
+    "crawl_v2_test": ROOT / "index" / "crawl_v2_test_gallery" / "id_map.json",
+    "crawl_v3": ROOT / "index" / "crawl_v3_gallery" / "id_map.json",
+}
 
 
 def _sha256_bytes(b: bytes) -> str:
@@ -80,17 +83,19 @@ def _valid_shard(path: pathlib.Path, expected_rows: int) -> bool:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--code", required=True, choices=["B0", "B3"])
+    ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--shard-size", type=int, default=500)
     a = ap.parse_args()
 
     t0 = time.time()
-    out_dir = ROOT / "index" / f"bench_own_crawl_v2_test_{a.code}"
+    src_idmap = SRC_IDMAPS[a.dataset]
+    out_dir = ROOT / "index" / f"bench_own_{a.dataset}_{a.code}"
     shard_dir = out_dir / "_shards"
     out_dir.mkdir(parents=True, exist_ok=True)
     shard_dir.mkdir(parents=True, exist_ok=True)
 
-    idmap_raw = SRC_IDMAP.read_bytes()
+    idmap_raw = src_idmap.read_bytes()
     idmap_sha = _sha256_bytes(idmap_raw)
     id_map = json.loads(idmap_raw.decode("utf-8"))
     n_total = len(id_map)
@@ -106,11 +111,18 @@ def main() -> None:
         if not _valid_shard(dst, e - s):
             pending.append((s, e))
 
+    free_before_load = _free_ram_gb()
     print(
-        f"[{a.code}] Gallery {n_total} ảnh | {len(shards_plan) - len(pending)}/{len(shards_plan)} shard hợp lệ | "
-        f"free RAM={_free_ram_gb():.2f} GB | batch={a.batch_size}",
+        f"[{a.code} | {a.dataset}] Gallery {n_total} ảnh | {len(shards_plan) - len(pending)}/{len(shards_plan)} shard hợp lệ | "
+        f"free RAM={free_before_load:.2f} GB | batch={a.batch_size}",
         flush=True,
     )
+    if pending and free_before_load < 6.0:
+        print(f"  [CẢNH BÁO RAM] RAM trống {free_before_load:.2f} GB < 6,0 GB; gọi gc và chờ 5s trước khi nạp...", flush=True)
+        gc.collect()
+        time.sleep(5)
+        free_before_load = _free_ram_gb()
+        print(f"  [RAM sau chờ] free RAM={free_before_load:.2f} GB", flush=True)
 
     enc_info = None
     if pending:
@@ -168,7 +180,7 @@ def main() -> None:
     assert embs.shape == (n_total, 1152), f"Shape lệch: {embs.shape}"
     assert np.all(np.isfinite(embs)), "Embedding chứa NaN/inf"
     np.save(out_dir / "image_embeddings.npy", embs)
-    shutil.copyfile(SRC_IDMAP, out_dir / "id_map.json")
+    shutil.copyfile(src_idmap, out_dir / "id_map.json")
 
     # Dựng FAISS HNSW đúng chuẩn Mục A (M=32, efConstruction=200, efSearch=128, inner product)
     hnsw = FaissHNSWIndex(dim=1152, M=32, ef_construction=200, ef_search=128)
@@ -177,13 +189,15 @@ def main() -> None:
 
     ckpt_tag = f"base_zero_shot:{enc_info['model_name']}"
     manifest = {
-        "gallery_type": "own_benchmark_crawl_v2_test",
+        "gallery_type": f"own_benchmark_{a.dataset}",
+        "dataset": a.dataset,
         "code": a.code,
         "label": enc_info["label"],
         "model_name": enc_info["model_name"],
         "checkpoint_hash": ckpt_tag,
-        "source_id_map": "index/crawl_v2_test_gallery/id_map.json",
+        "source_id_map": str(src_idmap.relative_to(ROOT)).replace("\\", "/"),
         "source_id_map_sha256": idmap_sha,
+        "free_ram_before_load_gb": round(free_before_load, 2),
         "n_vectors": n_total,
         "embedding_dim": 1152,
         "hnsw_params": {

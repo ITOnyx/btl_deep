@@ -296,5 +296,17 @@ def test_own_bench_artifacts_invariants():
         assert abs(res["crosscheck_saved_model_only"]["B1"]["got_r10"] - res["crosscheck_saved_model_only"]["B1"]["saved_r10"]) < 1e-4
         assert abs(res["crosscheck_saved_model_only"]["B2"]["got_r10"] - res["crosscheck_saved_model_only"]["B2"]["saved_r10"]) < 1e-4
 
+    v3_path = data_dir / "own_bench_crawl_v3_results.json"
+    if v3_path.exists():
+        v3 = json.loads(v3_path.read_text(encoding="utf-8"))
+        assert v3["eval_sha256_verified"] is True
+        assert set(v3["by_code"].keys()) == {"B0", "B1", "B2", "B3"}
+        for code in ("B0", "B1", "B2", "B3"):
+            assert v3["by_code"][code]["n_gallery"] == 3587
+        assert v3["crosscheck_saved_model_only"]["B1"]["r10_exact_match"] is True
+        assert v3["crosscheck_saved_model_only"]["B2"]["r10_exact_match"] is True
+        assert abs(v3["by_code"]["B1"]["t2i"]["all"]["r@10"] - 0.9426) < 1e-4
+        assert abs(v3["by_code"]["B2"]["t2i"]["all"]["r@10"] - 0.6172) < 1e-4
+
 
 

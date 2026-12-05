@@ -31,8 +31,26 @@ sys.path.insert(0, str(ROOT))
 
 from src.eval.benchmarks.encoders import BenchEncoder  # noqa: E402
 from src.eval.benchmarks.query_cache import get_git_head  # noqa: E402
+from src.eval.own_bench import verify_eval_sha256_manifest  # noqa: E402
 
-CACHE_ROOT = ROOT / "index" / "bench_own_query_cache"
+DATASET_CFGS = {
+    "crawl_v2_test": {
+        "t2i": ROOT / "eval" / "crawl_v2_test_t2i_queries.json",
+        "cir": ROOT / "eval" / "crawl_v2_test_cir_pairs.json",
+        "sha": ROOT / "eval" / "crawl_v2_test_eval_set.sha256",
+        "cache_root": ROOT / "index" / "bench_own_query_cache",
+        "t2i_npy": "t2i_250.npy",
+        "cir_npy": "cir_mod_120.npy",
+    },
+    "crawl_v3": {
+        "t2i": ROOT / "eval" / "crawl_v3_t2i_queries.json",
+        "cir": ROOT / "eval" / "crawl_v3_cir_pairs.json",
+        "sha": ROOT / "eval" / "crawl_v3_eval_set.sha256",
+        "cache_root": ROOT / "index" / "bench_own_query_cache_crawl_v3",
+        "t2i_npy": "t2i_209.npy",
+        "cir_npy": "cir_mod_120.npy",
+    },
+}
 
 
 def _hash_texts(texts: list[str]) -> str:
@@ -42,12 +60,18 @@ def _hash_texts(texts: list[str]) -> str:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
     ap.add_argument("--batch-size", type=int, default=64)
     a = ap.parse_args()
 
     t0 = time.time()
-    t2i = json.load(open(ROOT / "eval" / "crawl_v2_test_t2i_queries.json", encoding="utf-8"))["queries"]
-    cir = json.load(open(ROOT / "eval" / "crawl_v2_test_cir_pairs.json", encoding="utf-8"))["pairs"]
+    dcfg = DATASET_CFGS[a.dataset]
+    sha_res = verify_eval_sha256_manifest(dcfg["sha"], ROOT / "eval")
+    if not all(r["matched"] for r in sha_res):
+        raise SystemExit(f"LỆCH SHA-256 trong {dcfg['sha']}: {sha_res}")
+
+    t2i = json.load(open(dcfg["t2i"], encoding="utf-8"))["queries"]
+    cir = json.load(open(dcfg["cir"], encoding="utf-8"))["pairs"]
 
     t2i_qids = [q["id"] for q in t2i]
     t2i_texts = [q["query"] for q in t2i]
@@ -68,25 +92,27 @@ def main() -> None:
     t2i_vecs = (t2i_vecs / np.linalg.norm(t2i_vecs, axis=1, keepdims=True).clip(min=1e-12)).astype(np.float32)
     cir_vecs = (cir_vecs / np.linalg.norm(cir_vecs, axis=1, keepdims=True).clip(min=1e-12)).astype(np.float32)
 
-    out_dir = CACHE_ROOT / a.code
+    out_dir = dcfg["cache_root"] / a.code
     out_dir.mkdir(parents=True, exist_ok=True)
-    np.save(out_dir / "t2i_250.npy", t2i_vecs)
-    np.save(out_dir / "cir_mod_120.npy", cir_vecs)
+    np.save(out_dir / dcfg["t2i_npy"], t2i_vecs)
+    np.save(out_dir / dcfg["cir_npy"], cir_vecs)
 
     info = enc.info()
     ckpt_tag = info["checkpoint_hash"] if info["checkpoint_hash"] else f"base_zero_shot:{info['model_name']}"
     manifest = {
+        "dataset": a.dataset,
         "code": a.code,
         "checkpoint_hash": ckpt_tag,
         "encoder_info": info,
+        "eval_sha256_verified": True,
         "t2i": {
-            "file": "t2i_250.npy",
+            "file": dcfg["t2i_npy"],
             "n": len(t2i_texts),
             "qids": t2i_qids,
             "texts_sha256": _hash_texts(t2i_texts),
         },
         "cir_mod": {
-            "file": "cir_mod_120.npy",
+            "file": dcfg["cir_npy"],
             "n": len(cir_mods),
             "pids": cir_pids,
             "texts_sha256": _hash_texts(cir_mods),

@@ -60,5 +60,7 @@ reports/crawl_v2/gallery/thumbs/
 reports/hoan_thien/data/bench_perquery/
 index/bench_query_cache/
 index/bench_own_query_cache/
+index/bench_own_query_cache_crawl_v3/
 index/bench_own_crawl_v2_test_*/
+index/bench_own_crawl_v3_*/
 index/p5_trunc_cache/
