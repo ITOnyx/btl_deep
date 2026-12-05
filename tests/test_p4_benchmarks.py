@@ -309,4 +309,83 @@ def test_own_bench_artifacts_invariants():
         assert abs(v3["by_code"]["B2"]["t2i"]["all"]["r@10"] - 0.6172) < 1e-4
 
 
+def test_ngt_bucket_and_random_recall():
+    from src.eval import own_bench as OB
+
+    assert OB.NGT_BUCKETS == ("1-5", "6-20", "21-100", ">100")
+    assert OB.assign_ngt_bucket(1) == "1-5"
+    assert OB.assign_ngt_bucket(5) == "1-5"
+    assert OB.assign_ngt_bucket(6) == "6-20"
+    assert OB.assign_ngt_bucket(20) == "6-20"
+    assert OB.assign_ngt_bucket(21) == "21-100"
+    assert OB.assign_ngt_bucket(100) == "21-100"
+    assert OB.assign_ngt_bucket(101) == ">100"
+
+    assert OB.random_recall_at_k(100, 0, k=10) == 0.0
+    assert abs(OB.random_recall_at_k(100, 1, k=10) - 0.1) < 1e-12
+    assert OB.random_recall_at_k(100, 91, k=10) == 1.0
+    assert OB.random_recall_at_k(100, 100, k=10) == 1.0
+    # Monotonic in g
+    r_prev = 0.0
+    for g in (1, 5, 10, 20, 50, 100):
+        r_cur = OB.random_recall_at_k(6926, g, k=10)
+        assert r_cur > r_prev
+        r_prev = r_cur
+    # Exact check: N=20, g=2, k=10 -> 1 - C(18,10)/C(20,10) = 1 - (10*9)/(20*19) = 290/380
+    assert abs(OB.random_recall_at_k(20, 2, k=10) - (290.0 / 380.0)) < 1e-12
+
+
+def test_own_bench_by_ngt_invariants():
+    import json
+
+    data_dir = ROOT / "reports" / "hoan_thien" / "data"
+    ngt_path = data_dir / "own_bench_by_ngt.json"
+    if not ngt_path.exists():
+        return
+    ngt = json.loads(ngt_path.read_text(encoding="utf-8"))
+    buckets = tuple(ngt["buckets_fixed"])
+    assert buckets == ("1-5", "6-20", "21-100", ">100")
+
+    # Verify weighted bucket sums match overall metrics in 4.F.2 and 4.F.4
+    v2_path = data_dir / "own_bench_results.json"
+    v3_path = data_dir / "own_bench_crawl_v3_results.json"
+    pairs = []
+    if v2_path.exists():
+        pairs.append(("crawl_v2_test", json.loads(v2_path.read_text(encoding="utf-8"))))
+    if v3_path.exists():
+        pairs.append(("crawl_v3", json.loads(v3_path.read_text(encoding="utf-8"))))
+
+    for ds, ref in pairs:
+        for task in ("t2i", "cir_sum"):
+            sec = ngt["own"][ds][task]
+            tot_n = sum(sec["by_bucket"][b]["n"] for b in buckets)
+            assert tot_n == sec["overall"]["n"]
+            for code in ("B0", "B1", "B2", "B3"):
+                w_r10 = sum(
+                    sec["by_bucket"][b]["n"] * sec["by_bucket"][b]["models"][code]["r@10"]
+                    for b in buckets
+                    if sec["by_bucket"][b]["n"] > 0
+                ) / tot_n
+                w_map = sum(
+                    sec["by_bucket"][b]["n"] * sec["by_bucket"][b]["models"][code]["map@10"]
+                    for b in buckets
+                    if sec["by_bucket"][b]["n"] > 0
+                ) / tot_n
+                exp_r10 = ref["by_code"][code][task]["all"]["r@10"]
+                exp_map = ref["by_code"][code][task]["all"]["map@10"]
+                assert abs(w_r10 - exp_r10) < 1e-4, f"{ds} {task} {code} r@10 mismatch"
+                assert abs(w_map - exp_map) < 1e-4, f"{ds} {task} {code} map@10 mismatch"
+            # Bootstrap must exist for 1-5 and 6-20
+            assert "bootstrap_B1_vs_B0" in sec["by_bucket"]["1-5"]
+            assert "bootstrap_B1_vs_B0" in sec["by_bucket"]["6-20"]
+
+    # Public benchmarks sanity
+    pub = ngt["public"]
+    assert pub["fashioniq"]["cir_sum_en"]["n_pairs_total"] == 5669
+    assert pub["fashioniq"]["cir_sum_en"]["g_all_equal"] == 1
+    assert pub["fashion200k_t2i_en"]["overall"]["n"] == 9853
+    assert pub["fashion200k_i2i"]["overall"]["n"] == 26741
+
+
+
 

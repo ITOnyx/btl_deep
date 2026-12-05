@@ -5,6 +5,7 @@ cho bộ benchmark tự xây (bộ crawl đầu tiên dev/test và bộ crawl m�
 from __future__ import annotations
 
 import hashlib
+import math
 from collections import Counter
 from pathlib import Path
 from typing import Any, Dict, List, Sequence, Tuple
@@ -199,3 +200,36 @@ def compose_sum_l2(ref_vecs: np.ndarray, mod_vecs: np.ndarray) -> np.ndarray:
     norms = np.linalg.norm(comb, axis=1, keepdims=True)
     norms = np.where(norms > 1e-12, norms, 1.0)
     return (comb / norms).astype(np.float32)
+
+
+NGT_BUCKETS: Tuple[str, ...] = ("1-5", "6-20", "21-100", ">100")
+
+
+def assign_ngt_bucket(g: int) -> str:
+    """Phân nhóm cố định theo số ảnh đúng g mỗi truy vấn/cặp: 1-5, 6-20, 21-100, >100."""
+    if g <= 0:
+        raise ValueError(f"Số ảnh đúng g phải >= 1, nhận {g}")
+    if g <= 5:
+        return "1-5"
+    if g <= 20:
+        return "6-20"
+    if g <= 100:
+        return "21-100"
+    return ">100"
+
+
+def random_recall_at_k(n_gallery: int, n_rel: int, k: int = 10) -> float:
+    """
+    R@K kỳ vọng khi xếp hạng ngẫu nhiên (không hoàn lại):
+      E[R@K_rand] = 1 - C(N - g, K) / C(N, K)
+    với N = cỡ gallery ứng viên hiệu dụng, g = số ảnh đúng.
+    """
+    if n_gallery <= 0 or k <= 0:
+        raise ValueError(f"n_gallery và k phải > 0, nhận N={n_gallery}, k={k}")
+    if n_rel <= 0:
+        return 0.0
+    if n_rel >= n_gallery or (n_gallery - n_rel) < k:
+        return 1.0
+    if k >= n_gallery:
+        return 1.0
+    return float(1.0 - (math.comb(n_gallery - n_rel, k) / math.comb(n_gallery, k)))
