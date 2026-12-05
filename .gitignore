@@ -56,7 +56,9 @@ reports/crawl_v2/gallery/thumbs/
 
 .venv_siglip2/
 
-# Phase 4 & 5 benchmark per-query NPZ and query embedding caches
+# Phase 4, 4.F & 5 benchmark per-query NPZ, query embedding caches and temp galleries
 reports/hoan_thien/data/bench_perquery/
 index/bench_query_cache/
+index/bench_own_query_cache/
+index/bench_own_crawl_v2_test_*/
 index/p5_trunc_cache/

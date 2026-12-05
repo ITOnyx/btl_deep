@@ -53,8 +53,8 @@ data_policy:
   dedup_against_eval_crawls:
     enabled: true
     sha1_exact_filter: true
-    phash_dhash_bits: 64
-    phash_max_hamming_dist: 6   # Loại mọi ảnh crawl_v4 có khoảng cách Hamming <= 6 với bất kỳ ảnh nào thuộc bộ crawl đầu tiên hoặc bộ crawl mới
+    phash_method: "imagehash.phash (src.data.image_quality.compute_sha1_and_phash)"
+    phash_max_hamming_dist: 4   # Chuẩn dự án (crawl_v3/crawl_v4): loại mọi ảnh crawl_v4 có pHash Hamming <= 4 với bất kỳ ảnh nào thuộc bộ crawl đầu tiên hoặc bộ crawl mới
 
 post_hoc_anti_forgetting:
   wise_ft_enabled: true

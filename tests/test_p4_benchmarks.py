@@ -211,3 +211,90 @@ def test_f200k_vi_glossary_fix_conditioned_on_en():
     assert unchanged == "băng đô đầu màu đỏ" and fired_none == []
 
 
+def test_own_bench_sha256_manifest_handles_crlf(tmp_path):
+    from src.eval import own_bench as OB
+
+    f1 = tmp_path / "a.json"
+    f1.write_text('{"ok": true}\n', encoding="utf-8")
+    h1 = OB.sha256_file(f1)
+    sha_file = tmp_path / "set.sha256"
+    sha_file.write_bytes(f"{h1}  a.json\r\n{'0'*64}  missing.json\r\n".encode("utf-8"))
+
+    res = OB.verify_eval_sha256_manifest(sha_file, tmp_path)
+    assert len(res) == 2
+    assert res[0]["matched"] is True and res[0]["file"] == "a.json"
+    assert res[1]["matched"] is False and res[1]["exists"] is False
+
+
+def test_own_bench_t2i_cir_integrity_and_sum_composer():
+    from src.eval import own_bench as OB
+
+    id_map = [
+        {"item_id": "p1", "articleType": "Tshirts", "gender": "Men", "baseColour": "Black"},
+        {"item_id": "p2", "articleType": "Tshirts", "gender": "Men", "baseColour": "White"},
+        {"item_id": "p3", "articleType": "Jeans", "gender": "Women", "baseColour": "Blue"},
+    ]
+    strict = {"Tshirts"}
+    qs = [
+        {"id": "q1", "kind": "template", "query": "áo thun nam đen", "has_diacritics": True,
+         "spec": {"articleType": ["Tshirts"], "gender": "Men", "baseColour": ["Black"]}},
+        {"id": "q2", "kind": "title", "query": "Quần Jean Nữ SKU01", "has_diacritics": True,
+         "spec": {"articleType": ["Jeans"], "gender": "Women"}},
+    ]
+    t2i_out = OB.check_t2i_integrity(qs, id_map, strict)
+    assert t2i_out["all_have_at_least_one_relevant"] is True
+    assert t2i_out["kind_counts"] == {"template": 1, "title": 1}
+
+    pairs_ok = [
+        {"id": "c1", "ref_product_id": "p1", "changed_attr": "baseColour", "modifier_vi": "đổi sang màu trắng",
+         "target_attrs": {"articleType": "Tshirts", "gender": "Men", "baseColour": "White"},
+         "gt_product_ids": ["p2"]},
+    ]
+    cir_ok = OB.check_cir_integrity(pairs_ok, id_map, strict)
+    assert cir_ok["integrity"]["all_ok"] is True
+
+    pairs_bad = [
+        {"id": "c2", "ref_product_id": "p1", "changed_attr": "baseColour", "modifier_vi": "đổi sang màu trắng",
+         "target_attrs": {"articleType": "Tshirts", "gender": "Men", "baseColour": "White"},
+         "gt_product_ids": ["p1", "p3"]},  # p1 = ref_in_gt, p3 = attr mismatch
+    ]
+    cir_bad = OB.check_cir_integrity(pairs_bad, id_map, strict)
+    assert cir_bad["integrity"]["all_ok"] is False
+    assert cir_bad["integrity"]["ref_in_gt_count"] == 1
+    assert cir_bad["integrity"]["gt_attr_mismatch_count"] == 2  # cả p1 (Black!=White) lẫn p3 (Jeans!=Tshirts)
+
+    v = OB.compose_sum_l2(np.array([[1.0, 0.0]], dtype=np.float32), np.array([[0.0, 1.0]], dtype=np.float32))
+    assert np.allclose(np.linalg.norm(v, axis=1), 1.0, atol=1e-6)
+    assert np.allclose(v[0], [1 / np.sqrt(2), 1 / np.sqrt(2)], atol=1e-6)
+
+
+def test_own_bench_artifacts_invariants():
+    import json
+    data_dir = ROOT / "reports" / "hoan_thien" / "data"
+    inv_path = data_dir / "own_bench_inventory.json"
+    if inv_path.exists():
+        inv = json.loads(inv_path.read_text(encoding="utf-8"))
+        assert inv["eval_sha256_verification"]["all_matched"] is True
+        assert inv["eval_sha256_verification"]["n_files"] == 8
+        dedup = inv["dedup_verification"]
+        assert all(v == 0 for v in dedup["sha1_overlap_with_local_train"].values())
+        assert all(v == 0 for v in dedup["sha1_overlap_between_galleries"].values())
+        assert dedup["product_id_overlap_dev_vs_test"] == 0
+        for split, exp_dup in (("crawl_v2_dev", 61), ("crawl_v2_test", 65), ("crawl_v3", 69)):
+            g = inv["galleries"][split]
+            assert g["t2i"]["all_have_at_least_one_relevant"] is True
+            assert g["t2i"]["kind_counts"]["title"] == 100
+            assert g["cir"]["integrity"]["all_ok"] is True
+            assert g["cir"]["duplicate_modifiers"] == exp_dup
+
+    res_path = data_dir / "own_bench_results.json"
+    if res_path.exists():
+        res = json.loads(res_path.read_text(encoding="utf-8"))
+        assert set(res["by_code"].keys()) == {"B0", "B1", "B2", "B3"}
+        for code in ("B0", "B1", "B2", "B3"):
+            assert res["by_code"][code]["n_gallery"] == 6926
+        assert abs(res["crosscheck_saved_model_only"]["B1"]["got_r10"] - res["crosscheck_saved_model_only"]["B1"]["saved_r10"]) < 1e-4
+        assert abs(res["crosscheck_saved_model_only"]["B2"]["got_r10"] - res["crosscheck_saved_model_only"]["B2"]["saved_r10"]) < 1e-4
+
+
+

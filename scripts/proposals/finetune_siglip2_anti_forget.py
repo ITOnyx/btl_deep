@@ -29,8 +29,8 @@ Các thay đổi đề xuất và lý do trực tiếp từ số liệu Pha 4 & 
      - Lý do (Pha 4): B0 mạnh vượt trội ngoài miền (Fashion200K EN 0,5067, VI v2 0,3350), B1 mạnh trên thương hiệu Việt
        (dev bộ crawl đầu tiên model_only 0,9216). Chọn `alpha` CHỈ trên tập dev bộ crawl đầu tiên + tập con Fashion200K.
   6. Khử trùng tuyệt đối dữ liệu ngoài miền (nếu bật `--extra-crawl-jsonl` với `crawl_v4`):
-     - TUYỆT ĐỐI loại trừ ảnh/sản phẩm của bộ crawl đầu tiên (cả dev lẫn test) và bộ crawl mới bằng SHA-1 chính xác
-       + dHash/pHash 64-bit (ngưỡng Hamming <= 6).
+     - TUYỆT ĐỐI loại trừ ảnh/sản phẩm của bộ crawl đầu tiên (cả dev lẫn test) và bộ crawl mới bằng chuẩn dự án
+       SHA-1 chính xác + pHash 64-bit (`src.data.image_quality.compute_sha1_and_phash`, ngưỡng Hamming <= 4, thống nhất với crawl_v3/crawl_v4).
 
 Lưu ý: Kịch bản này CHỈ viết để đề xuất cho lần huấn luyện Colab tiếp theo do người dùng tự chạy; KHÔNG chạy trên máy này.
 """
@@ -54,27 +54,24 @@ from transformers import AutoModel, AutoTokenizer, get_cosine_schedule_with_warm
 
 
 # ==============================================================================
-# 1. KHỬ TRÙNG SHA-1 + pHash (dHash 64-bit) CHỐNG RÒ RỈ TẬP ĐÁNH GIÁ
+# 1. KHỬ TRÙNG SHA-1 + pHash <= 4 (CHUẨN DỰ ÁN) CHỐNG RÒ RỈ TẬP ĐÁNH GIÁ
 # ==============================================================================
 
-def file_sha1(path: Path) -> str:
-    h = hashlib.sha1()
-    with open(path, "rb") as f:
-        for chunk in iter(lambda: f.read(1 << 16), b""):
-            h.update(chunk)
-    return h.hexdigest()
-
-
-def image_dhash64(path: Path) -> int:
-    """Tính perceptual difference hash 64-bit (nhanh, ổn định với đổi cỡ/nén JPEG nhẹ)."""
-    with Image.open(path) as im:
-        gray = im.convert("L").resize((9, 8), Image.Resampling.BILINEAR)
-        arr = np.asarray(gray, dtype=np.int16)
-    diff = arr[:, 1:] > arr[:, :-1]
-    bits = 0
-    for b in diff.flatten():
-        bits = (bits << 1) | int(bool(b))
-    return bits
+def compute_sha1_phash_pair(path: Path) -> tuple[str, Optional[int]]:
+    """Dùng đúng `compute_sha1_and_phash` của dự án (imagehash.phash 64-bit); fallback SHA-1 + pHash DCT nếu chạy tách rời."""
+    try:
+        from src.data.image_quality import compute_sha1_and_phash
+        s, ph_hex = compute_sha1_and_phash(str(path))
+        return s, (int(ph_hex, 16) if ph_hex else None)
+    except Exception:  # noqa: BLE001
+        h = hashlib.sha1()
+        with open(path, "rb") as f:
+            for chunk in iter(lambda: f.read(1 << 16), b""):
+                h.update(chunk)
+        import imagehash
+        with Image.open(path) as im:
+            ph = int(str(imagehash.phash(im.convert("L"))), 16)
+        return h.hexdigest(), ph
 
 
 def hamming64(a: int, b: int) -> int:
@@ -85,10 +82,10 @@ def filter_extra_crawl_against_eval(
     candidate_records: list[dict],
     eval_image_paths: Iterable[Path],
     *,
-    max_hamming: int = 6,
+    max_hamming: int = 4,
 ) -> tuple[list[dict], dict]:
     """
-    Lọc bỏ mọi bản ghi (vd. từ crawl_v4) trùng SHA-1 hoặc có dHash64 cách <= `max_hamming`
+    Lọc bỏ mọi bản ghi (vd. từ crawl_v4) trùng SHA-1 hoặc có pHash 64-bit cách <= `max_hamming` (chuẩn dự án: 4)
     với bất kỳ ảnh nào trong bộ crawl đầu tiên (cả dev + test) và bộ crawl mới.
     """
     eval_sha1: set[str] = set()
@@ -96,11 +93,13 @@ def filter_extra_crawl_against_eval(
     for p in eval_image_paths:
         if not p.is_file():
             continue
-        eval_sha1.add(file_sha1(p))
         try:
-            eval_hashes.append(image_dhash64(p))
+            s, ph = compute_sha1_phash_pair(p)
         except Exception:  # noqa: BLE001
             continue
+        eval_sha1.add(s)
+        if ph is not None:
+            eval_hashes.append(ph)
 
     kept: list[dict] = []
     dropped_sha1 = 0
@@ -111,15 +110,15 @@ def filter_extra_crawl_against_eval(
         if not img_path.is_file():
             dropped_missing += 1
             continue
-        if file_sha1(img_path) in eval_sha1:
-            dropped_sha1 += 1
-            continue
         try:
-            dh = image_dhash64(img_path)
+            s, ph = compute_sha1_phash_pair(img_path)
         except Exception:  # noqa: BLE001
             dropped_missing += 1
             continue
-        if any(hamming64(dh, eh) <= max_hamming for eh in eval_hashes):
+        if s in eval_sha1:
+            dropped_sha1 += 1
+            continue
+        if ph is not None and any(hamming64(ph, eh) <= max_hamming for eh in eval_hashes):
             dropped_phash += 1
             continue
         kept.append(rec)
@@ -127,7 +126,7 @@ def filter_extra_crawl_against_eval(
     report = {
         "n_candidates": len(candidate_records),
         "n_eval_reference_images": len(eval_sha1),
-        "max_hamming": max_hamming,
+        "phash_max_hamming": max_hamming,
         "dropped_sha1": dropped_sha1,
         "dropped_phash": dropped_phash,
         "dropped_missing_or_corrupt": dropped_missing,
