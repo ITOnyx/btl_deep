@@ -128,6 +128,9 @@ SPECS = {
                       "data/checkpoints_siglip-vit-2/best_model.pt",
                       "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111", False),
     "B3": EncoderSpec("B3", "SigLIP gốc (zero-shot)", "google/siglip-so400m-patch14-224", None, None, None, False),
+    "B4": EncoderSpec("B4", "SigLIP2 fine-tune (10 epoch)", "google/siglip2-so400m-patch16-256", "config.yaml",
+                      "data/checkpoints_siglip2_10ep/best_model.pt",
+                      "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e", True),
 }
 
 

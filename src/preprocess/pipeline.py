@@ -11,7 +11,7 @@ from typing import List, Union, Dict, Any, Optional
 
 import torch
 from PIL import Image
-from transformers import AutoProcessor
+from transformers import AutoImageProcessor, AutoProcessor, AutoTokenizer
 
 # Dọn dẹp biến môi trường TLS Windows nếu có
 os.environ.pop("CURL_CA_BUNDLE", None)
@@ -25,14 +25,26 @@ class SigLIPPreprocessor:
     """
     def __init__(
         self,
-        model_name: str = "google/siglip-so400m-patch14-224",
-        max_length: int = 128,
-        device: str = "cuda" if torch.cuda.is_available() else "cpu"
+        model_name: Optional[str] = None,
+        max_length: Optional[int] = None,
+        device: str = "cuda" if torch.cuda.is_available() else "cpu",
+        lowercase: Optional[bool] = None,
     ):
-        self.model_name = model_name
-        self.max_length = max_length
+        # Để trống -> lấy theo config.yaml (mục checkpoint), cùng nguồn với load_siglip_model.
+        from src.model.siglip_model import checkpoint_settings
+        st = checkpoint_settings()
+        self.model_name = model_name or st["model_name"]
+        same_model = self.model_name == st["model_name"]
+        self.max_length = max_length or (st["max_text_length"] if same_model else 128)
+        # Mô hình khác config (vd. SigLIP cũ) -> không tự chuyển chữ thường theo config của SigLIP2.
+        if lowercase is None:
+            lowercase = st["text_lowercase"] if same_model else ("siglip2" in self.model_name.lower())
+        self.lowercase = lowercase
         self.device = device
-        self.processor = AutoProcessor.from_pretrained(model_name)
+        # Nạp riêng image processor và tokenizer: SigLIP2 dùng tokenizer Gemma, một số bản transformers
+        # không ghép được thành AutoProcessor; với SigLIP cũ kết quả giống hệt SiglipProcessor.
+        self.image_processor = AutoImageProcessor.from_pretrained(self.model_name)
+        self.tokenizer = AutoTokenizer.from_pretrained(self.model_name)
 
     def load_image(self, image_input: Union[str, pathlib.Path, Image.Image]) -> Image.Image:
         """Nạp và chuẩn hóa ảnh về định dạng PIL RGB."""
@@ -61,7 +73,7 @@ class SigLIPPreprocessor:
             images = [images]
 
         pil_images = [self.load_image(img) for img in images]
-        inputs = self.processor(images=pil_images, return_tensors="pt")
+        inputs = self.image_processor(images=pil_images, return_tensors="pt")
         pixel_values = inputs["pixel_values"].to(target_device)
 
         if half_precision and target_device == "cuda":
@@ -76,25 +88,31 @@ class SigLIPPreprocessor:
     ) -> Dict[str, torch.Tensor]:
         """
         Tiền xử lý chuỗi văn bản (query hoặc modifier).
-        Quy định: max_length=128, padding='max_length', truncation=True.
+        Quy định: max_length theo checkpoint (SigLIP cũ 128, SigLIP2 64), padding='max_length', truncation=True;
+        SigLIP2 chuyển chữ thường. Không trả attention_mask: lúc train cả hai mô hình đều không dùng mask
+        (tokenizer SigLIP cũ vốn không sinh mask; với SigLIP2 train.py bỏ mask), nên bỏ để khớp train.
         """
         target_device = device or self.device
         if isinstance(texts, str):
             texts = [texts]
 
-        cleaned_texts = [t.strip() for t in texts]
-        inputs = self.processor(
-            text=cleaned_texts,
+        cleaned_texts = [t.strip().lower() if self.lowercase else t.strip() for t in texts]
+        inputs = self.tokenizer(
+            cleaned_texts,
             padding="max_length",
             truncation=True,
             max_length=self.max_length,
             return_tensors="pt"
         )
 
-        res = {"input_ids": inputs["input_ids"].to(target_device)}
-        if "attention_mask" in inputs:
-            res["attention_mask"] = inputs["attention_mask"].to(target_device)
-        return res
+        return {"input_ids": inputs["input_ids"].to(target_device)}
+
+    @property
+    def processor(self):
+        """AutoProcessor gộp (chỉ để tương thích script cũ gọi preproc.processor); nạp khi cần."""
+        if not hasattr(self, "_processor"):
+            self._processor = AutoProcessor.from_pretrained(self.model_name)
+        return self._processor
 
     def preprocess_single_image(
         self,

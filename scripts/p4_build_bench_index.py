@@ -14,6 +14,7 @@ from __future__ import annotations
 
 import argparse
 import datetime as dt
+import gc
 import hashlib
 import json
 import pathlib
@@ -32,7 +33,7 @@ from src.eval.benchmarks import protocols as P  # noqa: E402
 from src.eval.benchmarks.encoders import BenchEncoder  # noqa: E402
 from src.index.faiss_index import FaissHNSWIndex  # noqa: E402
 
-ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system"}
+ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system", "B4": "venv_siglip2"}
 
 
 def commit_hash() -> str:
@@ -74,6 +75,7 @@ def encode_resumable(enc: BenchEncoder, items: list[dict], out_dir: pathlib.Path
         meta["seconds"] = secs
         meta_p.write_text(json.dumps(meta), encoding="utf-8")
         shards.append(e)
+        gc.collect()
         print(f"    {out_dir.name}: {min(s + SHARD, len(items))}/{len(items)} ảnh, {secs:.0f}s", flush=True)
     return np.concatenate(shards).astype(np.float32), secs
 
@@ -126,14 +128,17 @@ def build_one(enc: BenchEncoder, items: list[dict], out_dir: pathlib.Path, extra
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3", "B4"])
     ap.add_argument("--dataset", required=True, choices=["fashion200k", "fashioniq"])
+    ap.add_argument("--out-root", type=pathlib.Path, default=None,
+                    help="Thư mục gốc chứa bench_<dataset>_<code> (mặc định: index/)")
     a = ap.parse_args()
     exp_env = ENV_FOR_CODE[a.code]
     is_venv = ".venv_siglip2" in sys.executable
     if (exp_env == "venv_siglip2") != is_venv:
         sys.exit(f"{a.code} phải chạy bằng môi trường {exp_env} (parity Pha 4.2); đang dùng {sys.executable}")
-    root = ROOT / "index" / f"bench_{a.dataset}_{a.code}"
+    out_base = (ROOT / a.out_root if (a.out_root and not a.out_root.is_absolute()) else a.out_root) or (ROOT / "index")
+    root = out_base / f"bench_{a.dataset}_{a.code}"
     targets = [root] if a.dataset == "fashion200k" else [root / c for c in P.FIQ_CATS]
     if all((t / "manifest.json").exists() for t in targets):
         print(f"{root} đã xong — bỏ qua")

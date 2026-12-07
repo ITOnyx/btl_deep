@@ -40,7 +40,7 @@ from src.eval.benchmarks.query_cache import (  # noqa: E402
 )
 
 DATA = ROOT / "reports" / "hoan_thien" / "data"
-ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system"}
+ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system", "B4": "venv_siglip2"}
 
 
 def _check_env(code: str) -> None:
@@ -50,14 +50,24 @@ def _check_env(code: str) -> None:
         raise SystemExit(f"{code} phải chạy bằng môi trường {exp}; đang dùng {sys.executable}")
 
 
+def _resolve(p: pathlib.Path | None, default: pathlib.Path) -> pathlib.Path:
+    if p is None:
+        return default
+    return p if p.is_absolute() else ROOT / p
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3", "B4"])
+    ap.add_argument("--index-root", type=pathlib.Path, default=None)
+    ap.add_argument("--cache-root", type=pathlib.Path, default=None)
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
 
     _check_env(a.code)
-    idx_dir = ROOT / "index" / f"bench_fashion200k_{a.code}"
+    index_root = _resolve(a.index_root, ROOT / "index")
+    cache_root = _resolve(a.cache_root, CACHE_ROOT)
+    idx_dir = index_root / f"bench_fashion200k_{a.code}"
     idx_man = json.load(open(idx_dir / "manifest.json", encoding="utf-8"))
     idmap = json.load(open(idx_dir / "id_map.json", encoding="utf-8"))
     ckpt_hash = idx_man["checkpoint_hash"]
@@ -70,7 +80,7 @@ def main() -> None:
     texts_v1 = [tr_v1[q["text_en"]] for q in qs]
     texts_v2 = [tr_v2[q["text_en"]] for q in qs]
 
-    cache_dir = CACHE_ROOT / a.code
+    cache_dir = cache_root / a.code
     if not a.force:
         ok, _ = validate_entry(
             cache_dir,

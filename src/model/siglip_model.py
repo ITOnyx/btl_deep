@@ -19,6 +19,28 @@ os.environ.pop("CURL_CA_BUNDLE", None)
 os.environ.pop("REQUESTS_CA_BUNDLE", None)
 
 
+_PROJECT_ROOT = pathlib.Path(__file__).resolve().parents[2]
+_SETTINGS_CACHE: Dict[str, Dict[str, Any]] = {}
+
+
+def checkpoint_settings(config_path: Optional[str | pathlib.Path] = None) -> Dict[str, Any]:
+    """Thông số mô hình đang dùng, đọc từ config.yaml (mục checkpoint):
+    model_name, max_text_length, text_lowercase (SigLIP2 được train bằng chữ thường)."""
+    path = pathlib.Path(config_path) if config_path else _PROJECT_ROOT / "config.yaml"
+    key = str(path)
+    if key not in _SETTINGS_CACHE:
+        import yaml
+        with open(path, "r", encoding="utf-8") as f:
+            ck = (yaml.safe_load(f) or {}).get("checkpoint", {}) or {}
+        name = ck.get("model_name", "google/siglip-so400m-patch14-224")
+        _SETTINGS_CACHE[key] = {
+            "model_name": name,
+            "max_text_length": int(ck.get("max_text_length", 128)),
+            "text_lowercase": bool(ck.get("text_lowercase", "siglip2" in name.lower())),
+        }
+    return dict(_SETTINGS_CACHE[key])
+
+
 def compute_file_sha256(filepath: str | pathlib.Path, chunk_size: int = 1024 * 1024) -> str:
     """Tính toán SHA-256 checksum của một tệp."""
     hasher = hashlib.sha256()
@@ -235,21 +257,32 @@ def load_siglip_model(
     expected_hash: Optional[str] = "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d",
     device: str = "cuda",
     fp16: bool = True,
-    model_name: str = "google/siglip-so400m-patch14-224"
+    model_name: Optional[str] = None
 ) -> HighlyEffectiveSigLIP:
     """
-    Nạp checkpoint SigLIP tuân thủ Hash Guard.
+    Nạp checkpoint SigLIP / SigLIP2 tuân thủ Hash Guard.
+
+    model_name để trống -> lấy checkpoint.model_name trong config.yaml (một nguồn duy nhất cho mọi script).
+    Số vị trí token lấy từ chính checkpoint: SigLIP cũ được kéo dài 16/64 -> 128, SigLIP2 giữ 64 vị trí gốc.
     """
     if expected_hash:
         verify_checkpoint_hash(checkpoint_path, expected_hash)
-
-    model = HighlyEffectiveSigLIP(model_name=model_name, max_length=128)
-    expand_siglip_position_embeddings(model, target_max_length=128)
+    model_name = model_name or checkpoint_settings()["model_name"]
 
     state_dict = torch.load(checkpoint_path, map_location="cpu", weights_only=True)
-    missing, unexpected = model.load_state_dict(state_dict, strict=True)
-    if len(missing) > 0 or len(unexpected) > 0:
-        raise RuntimeError(f"Lỗi nạp weights: missing={len(missing)}, unexpected={len(unexpected)}")
+    pos_key = "siglip.text_model.embeddings.position_embedding.weight"
+    n_pos = int(state_dict[pos_key].shape[0]) if pos_key in state_dict else 128
+
+    model = HighlyEffectiveSigLIP(model_name=model_name, max_length=n_pos)
+    expand_siglip_position_embeddings(model, target_max_length=n_pos)
+
+    # position_ids là buffer; tùy phiên bản transformers nó có/không nằm trong state_dict -> bỏ qua riêng khóa này.
+    missing, unexpected = model.load_state_dict(state_dict, strict=False)
+    missing = [k for k in missing if not k.endswith("position_ids")]
+    unexpected = [k for k in unexpected if not k.endswith("position_ids")]
+    if missing or unexpected:
+        raise RuntimeError(f"Lỗi nạp weights: missing={missing[:5]} ({len(missing)}), "
+                           f"unexpected={unexpected[:5]} ({len(unexpected)})")
 
     del state_dict
     gc.collect()

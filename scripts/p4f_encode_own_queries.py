@@ -59,8 +59,10 @@ def _hash_texts(texts: list[str]) -> str:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3", "B4"])
     ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
+    ap.add_argument("--cache-root", type=pathlib.Path, default=None,
+                    help="Thư mục gốc lưu query cache (mặc định: theo DATASET_CFGS)")
     ap.add_argument("--batch-size", type=int, default=64)
     a = ap.parse_args()
 
@@ -92,7 +94,8 @@ def main() -> None:
     t2i_vecs = (t2i_vecs / np.linalg.norm(t2i_vecs, axis=1, keepdims=True).clip(min=1e-12)).astype(np.float32)
     cir_vecs = (cir_vecs / np.linalg.norm(cir_vecs, axis=1, keepdims=True).clip(min=1e-12)).astype(np.float32)
 
-    out_dir = dcfg["cache_root"] / a.code
+    cache_base = (ROOT / a.cache_root if (a.cache_root and not a.cache_root.is_absolute()) else a.cache_root) or dcfg["cache_root"]
+    out_dir = cache_base / a.code
     out_dir.mkdir(parents=True, exist_ok=True)
     np.save(out_dir / dcfg["t2i_npy"], t2i_vecs)
     np.save(out_dir / dcfg["cir_npy"], cir_vecs)

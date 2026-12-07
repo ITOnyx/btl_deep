@@ -45,7 +45,7 @@ from src.eval.benchmarks.query_cache import (  # noqa: E402
 
 DATA = ROOT / "reports" / "hoan_thien" / "data"
 RAM_OUT = DATA / "bench_ram_4a.json"
-ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system"}
+ENV_FOR_CODE = {"B0": "venv_siglip2", "B1": "venv_siglip2", "B2": "system", "B3": "system", "B4": "venv_siglip2"}
 
 
 def _check_env(code: str) -> None:
@@ -62,10 +62,10 @@ def _load_translations(dataset: str) -> dict[str, str]:
     return json.load(open(p, encoding="utf-8"))["translations"] if p.exists() else {}
 
 
-def _canonical_checkpoint_hash(code: str) -> str:
+def _canonical_checkpoint_hash(code: str, index_root: pathlib.Path) -> str:
     """Đọc checkpoint_hash từ các index đã dựng và kiểm tra nhất quán (Hash Guard)."""
-    paths = [ROOT / "index" / f"bench_fashion200k_{code}" / "manifest.json"] + [
-        ROOT / "index" / f"bench_fashioniq_{code}" / c / "manifest.json" for c in P.FIQ_CATS
+    paths = [index_root / f"bench_fashion200k_{code}" / "manifest.json"] + [
+        index_root / f"bench_fashioniq_{code}" / c / "manifest.json" for c in P.FIQ_CATS
     ]
     hashes = set()
     for p in paths:
@@ -93,11 +93,11 @@ def _combine_vectors(enc: BenchEncoder, img: np.ndarray, txt: np.ndarray, batch_
     return np.concatenate(out).astype(np.float32) if out else np.zeros((0, 1152), np.float32)
 
 
-def build_tasks(code: str, langs: list[str], datasets: list[str]) -> list[dict]:
+def build_tasks(code: str, langs: list[str], datasets: list[str], index_root: pathlib.Path) -> list[dict]:
     tasks: list[dict] = []
 
     if "fashion200k" in datasets:
-        idmap = json.load(open(ROOT / "index" / f"bench_fashion200k_{code}" / "id_map.json", encoding="utf-8"))
+        idmap = json.load(open(index_root / f"bench_fashion200k_{code}" / "id_map.json", encoding="utf-8"))
         qs = P.fashion200k_t2i(idmap, drop_leak=False)
         tr = _load_translations("fashion200k")
         for lang in langs:
@@ -116,7 +116,7 @@ def build_tasks(code: str, langs: list[str], datasets: list[str]) -> list[dict]:
         gal = {}
         gal_man_sha = {}
         for c in P.FIQ_CATS:
-            cdir = ROOT / "index" / f"bench_fashioniq_{code}" / c
+            cdir = index_root / f"bench_fashioniq_{code}" / c
             gal[c] = json.load(open(cdir / "id_map.json", encoding="utf-8"))
             gal_man_sha[c] = sha256_file(cdir / "manifest.json")
         cir = P.fashioniq_cir(gal, drop_leak=False)
@@ -156,18 +156,30 @@ def build_tasks(code: str, langs: list[str], datasets: list[str]) -> list[dict]:
     return tasks
 
 
+def _resolve(p: pathlib.Path | None, default: pathlib.Path) -> pathlib.Path:
+    if p is None:
+        return default
+    return p if p.is_absolute() else ROOT / p
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--code", required=True, choices=["B0", "B1", "B2", "B3", "B4"])
     ap.add_argument("--langs", nargs="+", default=["en", "vi"])
     ap.add_argument("--datasets", nargs="+", default=["fashion200k", "fashioniq"], choices=["fashion200k", "fashioniq"])
+    ap.add_argument("--index-root", type=pathlib.Path, default=None)
+    ap.add_argument("--cache-root", type=pathlib.Path, default=None)
+    ap.add_argument("--ram-out", type=pathlib.Path, default=None)
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
 
     _check_env(a.code)
-    ckpt_hash = _canonical_checkpoint_hash(a.code)
-    cache_dir = CACHE_ROOT / a.code
-    tasks = build_tasks(a.code, a.langs, a.datasets)
+    index_root = _resolve(a.index_root, ROOT / "index")
+    cache_root = _resolve(a.cache_root, CACHE_ROOT)
+    ram_out = _resolve(a.ram_out, RAM_OUT)
+    ckpt_hash = _canonical_checkpoint_hash(a.code, index_root)
+    cache_dir = cache_root / a.code
+    tasks = build_tasks(a.code, a.langs, a.datasets, index_root)
 
     ram = RamMonitor(interval_s=0.5).start()
     t0 = time.time()
@@ -178,7 +190,7 @@ def main() -> None:
             vecs = enc.encode_texts(task["texts"], batch_size=64)
         elif task["kind"] == "combiner":
             c = task["category"]
-            emb = np.load(ROOT / "index" / f"bench_fashioniq_{a.code}" / c / "image_embeddings.npy")
+            emb = np.load(index_root / f"bench_fashioniq_{a.code}" / c / "image_embeddings.npy")
             iv = np.ascontiguousarray(emb[task["ref_idxs"]], dtype=np.float32)
             tv = np.ascontiguousarray(np.load(cache_dir / f"{task['text_source_key']}.npy"), dtype=np.float32)
             vecs = _combine_vectors(enc, iv, tv, batch_size=256)
@@ -225,13 +237,13 @@ def main() -> None:
         "measured_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
 
-    RAM_OUT.parent.mkdir(parents=True, exist_ok=True)
-    all_ram = json.load(open(RAM_OUT, encoding="utf-8")) if RAM_OUT.exists() else {}
+    ram_out.parent.mkdir(parents=True, exist_ok=True)
+    all_ram = json.load(open(ram_out, encoding="utf-8")) if ram_out.exists() else {}
     # Chỉ ghi đè số đo RAM mã hóa khi có nạp mô hình thật (hoặc chưa từng có số đo)
     rec_key = f"encode__{a.code}"
     if summary["loaded_model"] or rec_key not in all_ram:
         all_ram[rec_key] = record
-        RAM_OUT.write_text(json.dumps(all_ram, ensure_ascii=False, indent=2), encoding="utf-8")
+        ram_out.write_text(json.dumps(all_ram, ensure_ascii=False, indent=2), encoding="utf-8")
 
     print(
         f"DONE encode {a.code}: loaded_model={summary['loaded_model']}, "

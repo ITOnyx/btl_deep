@@ -84,7 +84,10 @@ def main() -> None:
     verify_frozen()
     if NAME in RUN_ONCE:
         done = list((ROOT / "reports" / f"{NAME}_eval").rglob("summary.json"))
-        if done:
+        # Ngoại lệ duy nhất, người dùng duyệt ngày 02/12/2026: chạy lần thứ hai với checkpoint SigLIP2 (RUN_TAG=siglip2).
+        if done and os.environ.get("CRAWL_V3_SECOND_RUN") == "siglip2_2026-12-02" and os.environ.get("RUN_TAG") == "siglip2":
+            print(f"CẢNH BÁO: {NAME} đã chạy trước đó ({done[0]}); đây là lần chạy thứ hai, đã được duyệt.", flush=True)
+        elif done:
             raise SystemExit(f"{NAME} là tập test chính thức và đã chạy ({done[0]}) — không chạy lại.")
     t2i = json.load(open(T2I_FILE, encoding="utf-8"))["queries"]
     cir = json.load(open(CIR_FILE, encoding="utf-8"))["pairs"]

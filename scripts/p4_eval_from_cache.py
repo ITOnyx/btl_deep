@@ -51,6 +51,7 @@ EXPECTED_CHECKPOINT_HASH = {
     "B1": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
     "B2": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
     "B3": None,
+    "B4": "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e",
 }
 
 
@@ -108,13 +109,13 @@ def metrics_for(
     return m
 
 
-def save_perq(name: str, qids: list[str], m: dict, ranked: list[list[int]]) -> None:
-    PERQ.mkdir(parents=True, exist_ok=True)
+def save_perq(name: str, qids: list[str], m: dict, ranked: list[list[int]], perq_dir: pathlib.Path = PERQ) -> None:
+    perq_dir.mkdir(parents=True, exist_ok=True)
     top10 = np.full((len(ranked), 10), -1, dtype=np.int32)
     for j, r in enumerate(ranked):
         top10[j, :len(r[:10])] = r[:10]
     np.savez_compressed(
-        PERQ / f"{name}.npz",
+        perq_dir / f"{name}.npz",
         qids=np.array(qids),
         top10=top10,
         **{k.replace("@", "_at_"): v for k, v in m.items()},
@@ -130,15 +131,33 @@ def load_translations(dataset: str) -> dict[str, str]:
     return json.load(open(p, encoding="utf-8"))["translations"] if p.exists() else {}
 
 
+def _rel(p: pathlib.Path) -> str:
+    """Đường dẫn tương đối theo ROOT nếu nằm trong dự án, ngược lại giữ đường dẫn tuyệt đối."""
+    try:
+        return str(p.relative_to(ROOT)).replace("\\", "/")
+    except ValueError:
+        return str(p).replace("\\", "/")
+
+
 def l2n(x: np.ndarray) -> np.ndarray:
     return x / np.maximum(np.linalg.norm(x, axis=1, keepdims=True), 1e-12)
 
 
-def eval_f200k(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, save, force: bool) -> dict:
-    man, idmap, emb, hn = load_index(ROOT / "index" / f"bench_fashion200k_{code}", "fashion200k", code)
+def eval_f200k(
+    code: str,
+    langs: list[str],
+    cache_dir: pathlib.Path,
+    res: dict,
+    save,
+    force: bool,
+    index_root: pathlib.Path = ROOT / "index",
+    perq_dir: pathlib.Path = PERQ,
+) -> dict:
+    idx_path = index_root / f"bench_fashion200k_{code}"
+    man, idmap, emb, hn = load_index(idx_path, "fashion200k", code)
     tr = load_translations("fashion200k")
     leaked = {it["idx"] for it in idmap if it.get("leak")}
-    res.update({"index": f"index/bench_fashion200k_{code}", "n_gallery": len(idmap), "n_leak": len(leaked)})
+    res.update({"index": _rel(idx_path), "n_gallery": len(idmap), "n_leak": len(leaked)})
 
     qs_full = P.fashion200k_t2i(idmap, drop_leak=False)
     full_vecs: dict[str, tuple[np.ndarray, dict[str, int]]] = {}
@@ -174,7 +193,7 @@ def eval_f200k(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, 
             qv = vecs_all[rows]
             ranked = search(hn, qv, 50, None, gex)
             m = metrics_for(ranked, [qs[j]["relevant"] for j in keep], ks=(1, 5, 10, 50))
-            save_perq(f"fashion200k__t2i__{code}__{lang}__{var}", [qs[j]["qid"] for j in keep], m, ranked)
+            save_perq(f"fashion200k__t2i__{code}__{lang}__{var}", [qs[j]["qid"] for j in keep], m, ranked, perq_dir=perq_dir)
             res[key] = summarize(m)
             print(code, "t2i", lang, var, res[key], flush=True)
             save()
@@ -186,18 +205,28 @@ def eval_f200k(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, 
         qi = P.fashion200k_i2i(idmap, drop_leak=(var == "dedup"))
         ranked = search(hn, emb[[q["query_idx"] for q in qi]], 50, [set(q["exclude"]) for q in qi], gex)
         m = metrics_for(ranked, [q["relevant"] for q in qi], ks=(1, 5, 10, 20, 50))
-        save_perq(f"fashion200k__i2i__{code}__img__{var}", [q["qid"] for q in qi], m, ranked)
+        save_perq(f"fashion200k__i2i__{code}__img__{var}", [q["qid"] for q in qi], m, ranked, perq_dir=perq_dir)
         res[i2i_key] = summarize(m) | {"n_products": len({q["product_id"] for q in qi})}
         print(code, "i2i", var, res[i2i_key], flush=True)
         save()
     return res
 
 
-def eval_fiq(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, save, force: bool) -> dict:
+def eval_fiq(
+    code: str,
+    langs: list[str],
+    cache_dir: pathlib.Path,
+    res: dict,
+    save,
+    force: bool,
+    index_root: pathlib.Path = ROOT / "index",
+    perq_dir: pathlib.Path = PERQ,
+) -> dict:
     tr = load_translations("fashioniq")
-    idx = {c: load_index(ROOT / "index" / f"bench_fashioniq_{code}" / c, "fashioniq", code) for c in P.FIQ_CATS}
+    fiq_root = index_root / f"bench_fashioniq_{code}"
+    idx = {c: load_index(fiq_root / c, "fashioniq", code) for c in P.FIQ_CATS}
     gal = {c: idx[c][1] for c in P.FIQ_CATS}
-    res["index"] = f"index/bench_fashioniq_{code}/<loại>"
+    res["index"] = f"{_rel(fiq_root)}/<loại>"
     any_leak = any(it.get("leak") for c in P.FIQ_CATS for it in gal[c])
     has_combiner = EXPECTED_CHECKPOINT_HASH[code] is not None
     methods = ["img", "text", "sum"] + (["combiner"] if has_combiner else [])
@@ -208,7 +237,7 @@ def eval_fiq(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, sa
     cached_cmb: dict[tuple[str, str], tuple[np.ndarray, dict[str, int]]] = {}
     for c in P.FIQ_CATS:
         man_c = idx[c][0]
-        gal_man_sha = sha256_file(ROOT / "index" / f"bench_fashioniq_{code}" / c / "manifest.json")
+        gal_man_sha = sha256_file(fiq_root / c / "manifest.json")
         qs_c = cir_full[c]["queries"]
         for lang in langs:
             texts_f = [q["text_en"] if lang == "en" else tr.get(q["text_en"]) for q in qs_c]
@@ -278,7 +307,7 @@ def eval_fiq(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, sa
                         ex = [{q["ref_idx"]} for q in qs_k] if gv == "bo_tham_chieu" else None
                         ranked = search(hn, qv, 50, ex, gex)
                         m = metrics_for(ranked, [[q["target_idx"]] for q in qs_k], ks=(1, 10, 50))
-                        save_perq(f"fashioniq__{c}__{code}__{lg}__{meth}__{gv}__{var}", [q["qid"] for q in qs_k], m, ranked)
+                        save_perq(f"fashioniq__{c}__{code}__{lg}__{meth}__{gv}__{var}", [q["qid"] for q in qs_k], m, ranked, perq_dir=perq_dir)
                         per_cat[c] = summarize(m)
                     avg = {k: round(float(np.mean([per_cat[c][k] for c in P.FIQ_CATS])), 4) for k in ("r@10", "r@50")}
                     res[key] = {"per_category": per_cat, "avg": avg}
@@ -287,12 +316,28 @@ def eval_fiq(code: str, langs: list[str], cache_dir: pathlib.Path, res: dict, sa
     return res
 
 
-def run_one(code: str, dataset: str, langs: list[str], force: bool) -> dict:
-    cache_dir = CACHE_ROOT / code
+def _resolve(p: pathlib.Path | None, default: pathlib.Path) -> pathlib.Path:
+    if p is None:
+        return default
+    return p if p.is_absolute() else ROOT / p
+
+
+def run_one(
+    code: str,
+    dataset: str,
+    langs: list[str],
+    force: bool,
+    index_root: pathlib.Path = ROOT / "index",
+    cache_root: pathlib.Path = CACHE_ROOT,
+    out_dir: pathlib.Path = DATA,
+    perq_dir: pathlib.Path = PERQ,
+) -> dict:
+    cache_dir = cache_root / code
     qman = load_manifest(cache_dir)
     if qman is None:
         raise SystemExit(f"Thiếu query cache cho {code}: chạy scripts/p4_encode_queries.py --code {code} trước")
-    out = DATA / f"bench_{dataset}_{code}.json"
+    out_dir.mkdir(parents=True, exist_ok=True)
+    out = out_dir / f"bench_{dataset}_{code}.json"
     res = json.load(open(out, encoding="utf-8")) if (out.exists() and not force) else {}
     if res.get("complete") and not force:
         print(out.name, "đã xong — bỏ qua", flush=True)
@@ -304,12 +349,12 @@ def run_one(code: str, dataset: str, langs: list[str], force: bool) -> dict:
 
     t0 = time.time()
     if dataset == "fashion200k":
-        eval_f200k(code, langs, cache_dir, res, save, force)
+        eval_f200k(code, langs, cache_dir, res, save, force, index_root=index_root, perq_dir=perq_dir)
     else:
-        eval_fiq(code, langs, cache_dir, res, save, force)
+        eval_fiq(code, langs, cache_dir, res, save, force, index_root=index_root, perq_dir=perq_dir)
     res["encoder"] = qman.get("encoder", {"code": code})
     res["eval_mode"] = "decoupled_from_cache (không nạp mô hình)"
-    res["query_cache_dir"] = str(cache_dir.relative_to(ROOT)).replace("\\", "/")
+    res["query_cache_dir"] = _rel(cache_dir)
     res["commit"] = get_git_head(ROOT)
     res["seed"] = 42
     res["python"] = sys.executable
@@ -322,22 +367,33 @@ def run_one(code: str, dataset: str, langs: list[str], force: bool) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--codes", nargs="+", required=True, choices=["B0", "B1", "B2", "B3"])
+    ap.add_argument("--codes", nargs="+", required=True, choices=["B0", "B1", "B2", "B3", "B4"])
     ap.add_argument("--datasets", nargs="+", default=["fashion200k", "fashioniq"], choices=["fashion200k", "fashioniq"])
     ap.add_argument("--langs", nargs="+", default=["en", "vi"])
+    ap.add_argument("--index-root", type=pathlib.Path, default=None)
+    ap.add_argument("--cache-root", type=pathlib.Path, default=None)
+    ap.add_argument("--out-dir", type=pathlib.Path, default=None)
+    ap.add_argument("--perq-dir", type=pathlib.Path, default=None)
+    ap.add_argument("--ram-out", type=pathlib.Path, default=None)
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
+
+    index_root = _resolve(a.index_root, ROOT / "index")
+    cache_root = _resolve(a.cache_root, CACHE_ROOT)
+    out_dir = _resolve(a.out_dir, DATA)
+    perq_dir = _resolve(a.perq_dir, PERQ)
+    ram_out = _resolve(a.ram_out, RAM_OUT)
 
     ram = RamMonitor(interval_s=0.5).start()
     t0 = time.time()
     for code in a.codes:
         for ds in a.datasets:
-            run_one(code, ds, a.langs, a.force)
+            run_one(code, ds, a.langs, a.force, index_root=index_root, cache_root=cache_root, out_dir=out_dir, perq_dir=perq_dir)
     elapsed = round(time.time() - t0, 2)
     ram_stats = ram.stop()
 
-    RAM_OUT.parent.mkdir(parents=True, exist_ok=True)
-    all_ram = json.load(open(RAM_OUT, encoding="utf-8")) if RAM_OUT.exists() else {}
+    ram_out.parent.mkdir(parents=True, exist_ok=True)
+    all_ram = json.load(open(ram_out, encoding="utf-8")) if ram_out.exists() else {}
     rec_key = "eval__" + "_".join(a.codes)
     all_ram[rec_key] = {
         "step": "eval_from_cache",
@@ -349,7 +405,7 @@ def main() -> None:
         "ram": ram_stats,
         "measured_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
-    RAM_OUT.write_text(json.dumps(all_ram, ensure_ascii=False, indent=2), encoding="utf-8")
+    ram_out.write_text(json.dumps(all_ram, ensure_ascii=False, indent=2), encoding="utf-8")
     print(
         f"DONE eval {a.codes} ({elapsed}s): peak_ws={ram_stats['peak_sampled_gb']['working_set']} GB "
         f"(OS={ram_stats.get('peak_os_gb', {}).get('PeakWorkingSetSize')} GB)",

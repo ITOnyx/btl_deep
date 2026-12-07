@@ -4,7 +4,8 @@ from .siglip_model import (
     expand_siglip_position_embeddings,
     verify_checkpoint_hash,
     compute_file_sha256,
-    load_siglip_model
+    load_siglip_model,
+    checkpoint_settings
 )
 
 __all__ = [
@@ -13,5 +14,6 @@ __all__ = [
     "expand_siglip_position_embeddings",
     "verify_checkpoint_hash",
     "compute_file_sha256",
-    "load_siglip_model"
+    "load_siglip_model",
+    "checkpoint_settings"
 ]

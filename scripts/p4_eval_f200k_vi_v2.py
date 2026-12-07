@@ -8,6 +8,7 @@ và so sánh trước/sau sửa trên toàn bộ 9.853 câu, nhóm 2.597 câu đ
 """
 from __future__ import annotations
 
+import argparse
 import datetime as dt
 import json
 import pathlib
@@ -36,7 +37,26 @@ def _load_npz(path: pathlib.Path) -> dict[str, np.ndarray]:
         return {k: z[k] for k in z.files}
 
 
+def _resolve(p: pathlib.Path | None, default: pathlib.Path) -> pathlib.Path:
+    if p is None:
+        return default
+    return p if p.is_absolute() else ROOT / p
+
+
 def main() -> None:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--codes", nargs="+", default=CODES, choices=["B0", "B1", "B2", "B3", "B4"])
+    ap.add_argument("--index-root", type=pathlib.Path, default=None)
+    ap.add_argument("--cache-root", type=pathlib.Path, default=None)
+    ap.add_argument("--perq-dir", type=pathlib.Path, default=None)
+    ap.add_argument("--out", type=pathlib.Path, default=None)
+    a = ap.parse_args()
+
+    index_root = _resolve(a.index_root, ROOT / "index")
+    cache_root = _resolve(a.cache_root, CACHE_ROOT)
+    perq_dir = _resolve(a.perq_dir, PERQ)
+    out_path = _resolve(a.out, OUT)
+
     tr_v1 = json.load(open(DATA / "bench_translations_fashion200k.json", encoding="utf-8"))["translations"]
     tr_v2 = json.load(open(DATA / "bench_translations_fashion200k_v2.json", encoding="utf-8"))["translations"]
 
@@ -66,14 +86,14 @@ def main() -> None:
     }
 
     per_code_v2_full: dict[str, dict[str, np.ndarray]] = {}
-    for code in CODES:
-        man, idmap, _, hn = E.load_index(ROOT / "index" / f"bench_fashion200k_{code}", "fashion200k", code)
+    for code in a.codes:
+        man, idmap, _, hn = E.load_index(index_root / f"bench_fashion200k_{code}", "fashion200k", code)
         leaked = {it["idx"] for it in idmap if it.get("leak")}
         qs_full = P.fashion200k_t2i(idmap, drop_leak=False)
         qids_f = [q["qid"] for q in qs_full]
         txts_v2 = [tr_v2[q["text_en"]] for q in qs_full]
         vecs_v2 = load_validated_entry(
-            CACHE_ROOT / code,
+            cache_root / code,
             "f200k_t2i_vi_v2",
             expected_code=code,
             expected_checkpoint_hash=man["checkpoint_hash"],
@@ -86,7 +106,7 @@ def main() -> None:
         # full
         ranked_full = E.search(hn, vecs_v2, 50, None, set())
         m_v2 = E.metrics_for(ranked_full, [q["relevant"] for q in qs_full], ks=(1, 5, 10, 50))
-        E.save_perq(f"fashion200k__t2i__{code}__vi_v2__full", qids_f, m_v2, ranked_full)
+        E.save_perq(f"fashion200k__t2i__{code}__vi_v2__full", qids_f, m_v2, ranked_full, perq_dir=perq_dir)
         per_code_v2_full[code] = m_v2
 
         # dedup
@@ -94,10 +114,10 @@ def main() -> None:
         rows_dd = [en_to_row[q["text_en"]] for q in qs_dd]
         ranked_dd = E.search(hn, vecs_v2[rows_dd], 50, None, leaked)
         m_dd = E.metrics_for(ranked_dd, [q["relevant"] for q in qs_dd], ks=(1, 5, 10, 50))
-        E.save_perq(f"fashion200k__t2i__{code}__vi_v2__dedup", [q["qid"] for q in qs_dd], m_dd, ranked_dd)
+        E.save_perq(f"fashion200k__t2i__{code}__vi_v2__dedup", [q["qid"] for q in qs_dd], m_dd, ranked_dd, perq_dir=perq_dir)
 
         # So sánh với v1 đã lưu
-        z_v1 = _load_npz(PERQ / f"fashion200k__t2i__{code}__vi__full.npz")
+        z_v1 = _load_npz(perq_dir / f"fashion200k__t2i__{code}__vi__full.npz")
         assert np.array_equal(z_v1["qids"], np.array(qids_f))
 
         def _sub_stats(mask: np.ndarray | None) -> dict:
@@ -144,17 +164,21 @@ def main() -> None:
             flush=True,
         )
 
-    for a_code in ("B0", "B2"):
-        ci_r10 = bootstrap_ci_diff(per_code_v2_full[a_code]["r@10"], per_code_v2_full["B1"]["r@10"], n_resamples=1000, seed=42)
-        ci_ap = bootstrap_ci_diff(per_code_v2_full[a_code]["ap@10"], per_code_v2_full["B1"]["ap@10"], n_resamples=1000, seed=42)
-        out["bootstrap_v2_models"][f"f200k_t2i_vi_v2: B1 vs {a_code}"] = {
-            "n_queries_paired": len(qs_ref),
-            "r_at_10": {k: round(v, 4) for k, v in ci_r10.items()} | {"significant": ci_r10["ci_low"] > 0 or ci_r10["ci_high"] < 0},
-            "ap_at_10": {k: round(v, 4) for k, v in ci_ap.items()} | {"significant": ci_ap["ci_low"] > 0 or ci_ap["ci_high"] < 0},
-        }
+    if "B1" in per_code_v2_full:
+        for a_code in ("B0", "B2"):
+            if a_code not in per_code_v2_full:
+                continue
+            ci_r10 = bootstrap_ci_diff(per_code_v2_full[a_code]["r@10"], per_code_v2_full["B1"]["r@10"], n_resamples=1000, seed=42)
+            ci_ap = bootstrap_ci_diff(per_code_v2_full[a_code]["ap@10"], per_code_v2_full["B1"]["ap@10"], n_resamples=1000, seed=42)
+            out["bootstrap_v2_models"][f"f200k_t2i_vi_v2: B1 vs {a_code}"] = {
+                "n_queries_paired": len(qs_ref),
+                "r_at_10": {k: round(v, 4) for k, v in ci_r10.items()} | {"significant": ci_r10["ci_low"] > 0 or ci_r10["ci_high"] < 0},
+                "ap_at_10": {k: round(v, 4) for k, v in ci_ap.items()} | {"significant": ci_ap["ci_low"] > 0 or ci_ap["ci_high"] < 0},
+            }
 
-    OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Saved -> {OUT}")
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text(json.dumps(out, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"Saved -> {out_path}")
 
 
 if __name__ == "__main__":

@@ -119,13 +119,13 @@ def sync():
     torch.cuda.synchronize()
 
 
-def resolve_gallery(code: str, dataset: str) -> tuple[pathlib.Path, pathlib.Path]:
+def resolve_gallery(code: str, dataset: str, index_root: pathlib.Path) -> tuple[pathlib.Path, pathlib.Path]:
     if dataset == "fashion200k":
-        return ROOT / "index" / f"bench_fashion200k_{code}", DATA / f"bench_latency_{code}_fashion200k.json"
+        return index_root / f"bench_fashion200k_{code}", DATA / f"bench_latency_{code}_fashion200k.json"
     # FashionIQ: chọn gallery lớn nhất trong 3 loại (dress / shirt / toptee)
     best_cat, best_n, best_dir = "", -1, None
     for c in P.FIQ_CATS:
-        d = ROOT / "index" / f"bench_fashioniq_{code}" / c
+        d = index_root / f"bench_fashioniq_{code}" / c
         man = json.load(open(d / "manifest.json", encoding="utf-8"))
         if man["n_vectors"] > best_n:
             best_n = man["n_vectors"]
@@ -138,11 +138,22 @@ def resolve_gallery(code: str, dataset: str) -> tuple[pathlib.Path, pathlib.Path
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default="fashion200k", choices=["fashion200k", "fashioniq"])
+    ap.add_argument("--code", default="B1")
+    ap.add_argument("--index-root", default="index")
+    ap.add_argument("--out", default=None)
     ap.add_argument("--force", action="store_true")
     a = ap.parse_args()
 
-    code = "B1"
-    d, out_p = resolve_gallery(code, a.dataset)
+    code = a.code
+    idx_root = pathlib.Path(a.index_root)
+    if not idx_root.is_absolute():
+        idx_root = ROOT / idx_root
+    d, out_p = resolve_gallery(code, a.dataset, idx_root)
+    if a.out:
+        out_p = pathlib.Path(a.out)
+        if not out_p.is_absolute():
+            out_p = ROOT / out_p
+        out_p.parent.mkdir(parents=True, exist_ok=True)
     prev = json.load(open(out_p, encoding="utf-8")) if (out_p.exists() and not a.force) else {}
     if prev.get("complete") and not a.force:
         print(out_p.name, "đã xong — bỏ qua")

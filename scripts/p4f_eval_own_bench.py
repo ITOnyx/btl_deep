@@ -93,12 +93,14 @@ EXPECTED_CKPT = {
     "B1": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
     "B2": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
     "B3": "base_zero_shot:google/siglip-so400m-patch14-224",
+    "B4": "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e",
 }
 LABELS = {
     "B0": "SigLIP2 gốc (zero-shot)",
     "B1": "SigLIP2 fine-tune",
     "B2": "SigLIP fine-tune",
     "B3": "SigLIP gốc (zero-shot)",
+    "B4": "SigLIP2 fine-tune (10 epoch)",
 }
 K = 10
 
@@ -242,9 +244,25 @@ def _plot_public_vs_own() -> None:
     print(f"Saved figure -> {OUT_PNG}")
 
 
+def _resolve(p: pathlib.Path | None, default: pathlib.Path | None) -> pathlib.Path | None:
+    if p is None:
+        return default
+    return p if p.is_absolute() else ROOT / p
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
+    ap.add_argument("--codes", nargs="+", default=["B0", "B1", "B2", "B3"], choices=["B0", "B1", "B2", "B3", "B4"])
+    ap.add_argument("--gallery-root", type=pathlib.Path, default=None,
+                    help="Thư mục gốc chứa bench_own_<dataset>_<code> (ghi đè cho mã ngoài DATASET_SPECS)")
+    ap.add_argument("--qcache-root", type=pathlib.Path, default=None,
+                    help="Thư mục gốc chứa query cache <code>/ (mặc định: theo DATASET_SPECS)")
+    ap.add_argument("--out-res", type=pathlib.Path, default=None)
+    ap.add_argument("--out-boot", type=pathlib.Path, default=None)
+    ap.add_argument("--perq-dir", type=pathlib.Path, default=None,
+                    help="Tùy chọn: lưu per-query .npz (t2i & cir_sum) vào thư mục này")
+    ap.add_argument("--no-plot", action="store_true")
     a = ap.parse_args()
     spec = DATASET_SPECS[a.dataset]
 
@@ -260,14 +278,28 @@ def main() -> None:
     t2i_hash = _hash_texts([q["query"] for q in t2i_qs])
     cir_hash = _hash_texts([p["modifier_vi"] for p in cir_ps])
 
+    # Đối chiếu thứ tự id_map với gallery chuẩn của B1 nếu có
     ref_ids = None
+    b1_idmap_path = spec["galleries"]["B1"] / "id_map.json"
+    if b1_idmap_path.exists():
+        ref_ids = [str(it["item_id"]) for it in json.load(open(b1_idmap_path, encoding="utf-8"))]
+
     per_t2i: dict[str, dict[str, np.ndarray]] = {}
     per_cir: dict[str, dict[str, np.ndarray]] = {}
     by_code: dict[str, dict] = {}
-    qcache = spec["qcache"]
+    qcache = _resolve(a.qcache_root, spec["qcache"])
+    gallery_root = _resolve(a.gallery_root, None)
+    perq_dir = _resolve(a.perq_dir, None)
+    out_res = _resolve(a.out_res, spec["out_res"])
+    out_boot = _resolve(a.out_boot, spec["out_boot"])
 
-    for code in ("B0", "B1", "B2", "B3"):
-        gdir = spec["galleries"][code]
+    for code in a.codes:
+        if gallery_root is not None and code not in spec["galleries"]:
+            gdir = gallery_root / f"bench_own_{a.dataset}_{code}"
+        elif gallery_root is not None and len(a.codes) == 1:
+            gdir = gallery_root / f"bench_own_{a.dataset}_{code}"
+        else:
+            gdir = spec["galleries"][code]
         man_g = json.load(open(gdir / "manifest.json", encoding="utf-8"))
         man_q = json.load(open(qcache / code / "manifest.json", encoding="utf-8"))
 
@@ -285,7 +317,7 @@ def main() -> None:
         if ref_ids is None:
             ref_ids = ids_seq
         elif ids_seq != ref_ids:
-            raise RuntimeError(f"Thứ tự item_id của gallery [{code}] lệch so với B0!")
+            raise RuntimeError(f"Thứ tự item_id của gallery [{code}] lệch so với gallery chuẩn!")
 
         embs = np.load(gdir / "image_embeddings.npy").astype(np.float32)
         hnsw = FaissHNSWIndex.load(gdir / "faiss_hnsw.bin", ef_search=128)
@@ -296,6 +328,19 @@ def main() -> None:
         m_cir = _score_cir_sum(embs, cir_vecs, hnsw, id_map, cir_ps, strict_cats)
         per_t2i[code] = m_t2i
         per_cir[code] = m_cir
+
+        if perq_dir is not None:
+            perq_dir.mkdir(parents=True, exist_ok=True)
+            np.savez_compressed(
+                perq_dir / f"own__{a.dataset}__t2i__{code}.npz",
+                qids=np.array([q["id"] for q in t2i_qs]),
+                r_at_1=m_t2i["r@1"], r_at_5=m_t2i["r@5"], r_at_10=m_t2i["r@10"], ap_at_10=m_t2i["ap@10"],
+            )
+            np.savez_compressed(
+                perq_dir / f"own__{a.dataset}__cir_sum__{code}.npz",
+                qids=np.array([p["id"] for p in cir_ps]),
+                r_at_1=m_cir["r@1"], r_at_5=m_cir["r@5"], r_at_10=m_cir["r@10"], ap_at_10=m_cir["ap@10"],
+            )
 
         # Phân tầng T2I & CIR
         t2i_slices = {"all": _agg_metrics(m_t2i)}
@@ -330,6 +375,8 @@ def main() -> None:
     # Đối chiếu chéo B1 & B2 với kết quả đã lưu trước đó trong reports/
     crosscheck = {}
     for code, rpath in spec["saved_summary"].items():
+        if code not in by_code:
+            continue
         if rpath.exists():
             saved = json.load(open(rpath, encoding="utf-8"))["configs"]["t2i:model_only"]["all"]
             got = by_code[code]["t2i"]["all"]
@@ -347,8 +394,8 @@ def main() -> None:
                 flush=True,
             )
 
-    # Bootstrap 1.000 lần ghép cặp (seed=42): B1 vs B0, B2 vs B3, B1 vs B2
-    pairs_cmp = [("B1", "B0"), ("B2", "B3"), ("B1", "B2")]
+    # Bootstrap 1.000 lần ghép cặp (seed=42): chỉ chạy cho các cặp có đủ cả 2 mã trong a.codes
+    pairs_cmp = [(x, y) for (x, y) in [("B1", "B0"), ("B2", "B3"), ("B1", "B2")] if x in by_code and y in by_code]
     boot_out = {
         "dataset": a.dataset,
         "n_resamples": 1000,
@@ -387,10 +434,14 @@ def main() -> None:
         "seed": 42,
         "evaluated_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
-    spec["out_res"].write_text(json.dumps(res_out, ensure_ascii=False, indent=2), encoding="utf-8")
-    spec["out_boot"].write_text(json.dumps(boot_out, ensure_ascii=False, indent=2), encoding="utf-8")
-    _plot_public_vs_own()
-    print(f"Saved -> {spec['out_res']} & {spec['out_boot']}", flush=True)
+    out_res.parent.mkdir(parents=True, exist_ok=True)
+    out_res.write_text(json.dumps(res_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    if pairs_cmp:
+        out_boot.parent.mkdir(parents=True, exist_ok=True)
+        out_boot.write_text(json.dumps(boot_out, ensure_ascii=False, indent=2), encoding="utf-8")
+    if not a.no_plot:
+        _plot_public_vs_own()
+    print(f"Saved -> {out_res}" + (f" & {out_boot}" if pairs_cmp else ""), flush=True)
 
 
 if __name__ == "__main__":

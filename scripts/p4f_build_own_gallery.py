@@ -82,15 +82,18 @@ def _valid_shard(path: pathlib.Path, expected_rows: int) -> bool:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--code", required=True, choices=["B0", "B3"])
+    ap.add_argument("--code", required=True, choices=["B0", "B3", "B4"])
     ap.add_argument("--dataset", default="crawl_v2_test", choices=["crawl_v2_test", "crawl_v3"])
+    ap.add_argument("--out-root", type=pathlib.Path, default=None,
+                    help="Thư mục gốc chứa bench_own_<dataset>_<code> (mặc định: index/)")
     ap.add_argument("--batch-size", type=int, default=8)
     ap.add_argument("--shard-size", type=int, default=500)
     a = ap.parse_args()
 
     t0 = time.time()
     src_idmap = SRC_IDMAPS[a.dataset]
-    out_dir = ROOT / "index" / f"bench_own_{a.dataset}_{a.code}"
+    out_base = (ROOT / a.out_root if (a.out_root and not a.out_root.is_absolute()) else a.out_root) or (ROOT / "index")
+    out_dir = out_base / f"bench_own_{a.dataset}_{a.code}"
     shard_dir = out_dir / "_shards"
     out_dir.mkdir(parents=True, exist_ok=True)
     shard_dir.mkdir(parents=True, exist_ok=True)
@@ -173,7 +176,8 @@ def main() -> None:
     else:
         from src.eval.benchmarks.encoders import SPECS
         sp = SPECS[a.code]
-        enc_info = {"code": sp.code, "label": sp.label, "model_name": sp.model_name, "checkpoint": None, "checkpoint_hash": None}
+        enc_info = {"code": sp.code, "label": sp.label, "model_name": sp.model_name,
+                    "checkpoint": sp.checkpoint, "checkpoint_hash": sp.checkpoint_hash}
 
     # Ghép toàn bộ shard thành image_embeddings.npy
     embs = np.concatenate([np.load(shard_dir / f"shard_{s:05d}.npy") for s, _ in shards_plan], axis=0).astype(np.float32)
@@ -187,7 +191,7 @@ def main() -> None:
     hnsw.add(embs)
     hnsw.save(out_dir / "faiss_hnsw.bin")
 
-    ckpt_tag = f"base_zero_shot:{enc_info['model_name']}"
+    ckpt_tag = enc_info["checkpoint_hash"] if enc_info.get("checkpoint_hash") else f"base_zero_shot:{enc_info['model_name']}"
     manifest = {
         "gallery_type": f"own_benchmark_{a.dataset}",
         "dataset": a.dataset,
