@@ -1,0 +1,1496 @@
+{
+  "status": "PHASE_6_SMOKE_TEST_COMPLETED",
+  "timestamp_utc": "2026-11-24T14:47:25Z",
+  "service_metadata": {
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 2050",
+    "vram_allocated_mb": 1716.2509765625,
+    "vram_total_gb": 3.99957275390625,
+    "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+    "index_name": "test_gallery",
+    "total_items": 1290,
+    "hash_guard_ok": true,
+    "ef_search": 128,
+    "seed": 42,
+    "is_reference_gallery": false
+  },
+  "streams": {
+    "stream1_text_to_image": [
+      {
+        "test_id": "smoke_t2i_01",
+        "query": "áo sơ mi công sở nam màu xanh dương",
+        "has_diacritics": true,
+        "parsed_attributes": {
+          "articleType": [
+            "Shirts"
+          ],
+          "gender": "Men",
+          "baseColour": [
+            "Blue"
+          ],
+          "normalized_query": "ao so mi cong so nam mau xanh duong"
+        },
+        "elapsed_ms": 460.3401999993366,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "51431",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7901774644851685,
+            "attribute_bonus": 1.5,
+            "final_score": 2.2901774644851685
+          },
+          {
+            "rank": 2,
+            "product_id": "12177",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7598387002944946,
+            "attribute_bonus": 1.5,
+            "final_score": 2.2598387002944946
+          },
+          {
+            "rank": 3,
+            "product_id": "51408",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7492474317550659,
+            "attribute_bonus": 1.5,
+            "final_score": 2.249247431755066
+          },
+          {
+            "rank": 4,
+            "product_id": "37787",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7452600002288818,
+            "attribute_bonus": 1.5,
+            "final_score": 2.245260000228882
+          },
+          {
+            "rank": 5,
+            "product_id": "13733",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7280381917953491,
+            "attribute_bonus": 1.5,
+            "final_score": 2.228038191795349
+          },
+          {
+            "rank": 6,
+            "product_id": "7177",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.7043966054916382,
+            "attribute_bonus": 1.5,
+            "final_score": 2.204396605491638
+          },
+          {
+            "rank": 7,
+            "product_id": "12047",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.6988868117332458,
+            "attribute_bonus": 1.5,
+            "final_score": 2.198886811733246
+          },
+          {
+            "rank": 8,
+            "product_id": "41598",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.6888205409049988,
+            "attribute_bonus": 1.5,
+            "final_score": 2.188820540904999
+          },
+          {
+            "rank": 9,
+            "product_id": "11083",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.6557633876800537,
+            "attribute_bonus": 1.5,
+            "final_score": 2.1557633876800537
+          },
+          {
+            "rank": 10,
+            "product_id": "31661",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.6466020345687866,
+            "attribute_bonus": 1.5,
+            "final_score": 2.1466020345687866
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_t2i_02",
+        "query": "dam da hoi nu mau do sang trong",
+        "has_diacritics": false,
+        "parsed_attributes": {
+          "articleType": [
+            "Dresses"
+          ],
+          "gender": "Women",
+          "baseColour": [
+            "Red"
+          ],
+          "normalized_query": "dam da hoi nu mau do sang trong"
+        },
+        "elapsed_ms": 27.46099999785656,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "52488",
+            "title": "Women Red Camisoles",
+            "articleType": "Camisoles",
+            "gender": "Women",
+            "baseColour": "Red",
+            "cosine_score": 0.3838713467121124,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 1.050538013378779
+          },
+          {
+            "rank": 2,
+            "product_id": "52518",
+            "title": "Women Red Baby Dolls",
+            "articleType": "Baby Dolls",
+            "gender": "Women",
+            "baseColour": "Red",
+            "cosine_score": 0.37663963437080383,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 1.0433063010374704
+          },
+          {
+            "rank": 3,
+            "product_id": "38431",
+            "title": "Women Red Clutches",
+            "articleType": "Clutches",
+            "gender": "Women",
+            "baseColour": "Red",
+            "cosine_score": 0.28543221950531006,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.9520988861719767
+          },
+          {
+            "rank": 4,
+            "product_id": "53146",
+            "title": "Women Red Heels",
+            "articleType": "Heels",
+            "gender": "Women",
+            "baseColour": "Red",
+            "cosine_score": 0.266685426235199,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.9333520929018656
+          },
+          {
+            "rank": 5,
+            "product_id": "52303",
+            "title": "Women Red Pendant",
+            "articleType": "Pendant",
+            "gender": "Women",
+            "baseColour": "Red",
+            "cosine_score": 0.25217506289482117,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.9188417295614878
+          },
+          {
+            "rank": 6,
+            "product_id": "25935",
+            "title": "Women Peach Scarves",
+            "articleType": "Scarves",
+            "gender": "Women",
+            "baseColour": "Peach",
+            "cosine_score": 0.5483784675598145,
+            "attribute_bonus": 0.3333333333333333,
+            "final_score": 0.8817118008931477
+          },
+          {
+            "rank": 7,
+            "product_id": "52513",
+            "title": "Women White Bath Robe",
+            "articleType": "Bath Robe",
+            "gender": "Women",
+            "baseColour": "White",
+            "cosine_score": 0.4582398533821106,
+            "attribute_bonus": 0.3333333333333333,
+            "final_score": 0.7915731867154439
+          },
+          {
+            "rank": 8,
+            "product_id": "31873",
+            "title": "Women Orange Dupatta",
+            "articleType": "Dupatta",
+            "gender": "Women",
+            "baseColour": "Orange",
+            "cosine_score": 0.4556451141834259,
+            "attribute_bonus": 0.3333333333333333,
+            "final_score": 0.7889784475167592
+          },
+          {
+            "rank": 9,
+            "product_id": "34970",
+            "title": "Women Off White Stoles",
+            "articleType": "Stoles",
+            "gender": "Women",
+            "baseColour": "Off White",
+            "cosine_score": 0.44401079416275024,
+            "attribute_bonus": 0.3333333333333333,
+            "final_score": 0.7773441274960835
+          },
+          {
+            "rank": 10,
+            "product_id": "47961",
+            "title": "Women Grey Clutches",
+            "articleType": "Clutches",
+            "gender": "Women",
+            "baseColour": "Grey",
+            "cosine_score": 0.43063029646873474,
+            "attribute_bonus": 0.3333333333333333,
+            "final_score": 0.763963629802068
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_t2i_03",
+        "query": "giày thể thao chạy bộ nam màu đen",
+        "has_diacritics": true,
+        "parsed_attributes": {
+          "articleType": [
+            "Sports Shoes"
+          ],
+          "gender": "Men",
+          "baseColour": [
+            "Black"
+          ],
+          "normalized_query": "giay the thao chay bo nam mau den"
+        },
+        "elapsed_ms": 25.184600002830848,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "4513",
+            "title": "Unisex Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Unisex",
+            "baseColour": "Black",
+            "cosine_score": 0.8290108442306519,
+            "attribute_bonus": 1.5,
+            "final_score": 2.329010844230652
+          },
+          {
+            "rank": 2,
+            "product_id": "18657",
+            "title": "Men Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.7588508129119873,
+            "attribute_bonus": 1.5,
+            "final_score": 2.2588508129119873
+          },
+          {
+            "rank": 3,
+            "product_id": "32736",
+            "title": "Men Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.7438616752624512,
+            "attribute_bonus": 1.5,
+            "final_score": 2.243861675262451
+          },
+          {
+            "rank": 4,
+            "product_id": "4480",
+            "title": "Unisex Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Unisex",
+            "baseColour": "Black",
+            "cosine_score": 0.7223290205001831,
+            "attribute_bonus": 1.5,
+            "final_score": 2.222329020500183
+          },
+          {
+            "rank": 5,
+            "product_id": "3182",
+            "title": "Men Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.4170338213443756,
+            "attribute_bonus": 1.5,
+            "final_score": 1.9170338213443756
+          },
+          {
+            "rank": 6,
+            "product_id": "15729",
+            "title": "Men Black Sports Shoes",
+            "articleType": "Sports Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.4080430865287781,
+            "attribute_bonus": 1.5,
+            "final_score": 1.908043086528778
+          },
+          {
+            "rank": 7,
+            "product_id": "24450",
+            "title": "Men Black Casual Shoes",
+            "articleType": "Casual Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.8136155605316162,
+            "attribute_bonus": 0.8333333333333334,
+            "final_score": 1.6469488938649497
+          },
+          {
+            "rank": 8,
+            "product_id": "7813",
+            "title": "Unisex Black Casual Shoes",
+            "articleType": "Casual Shoes",
+            "gender": "Unisex",
+            "baseColour": "Black",
+            "cosine_score": 0.8117480278015137,
+            "attribute_bonus": 0.8333333333333334,
+            "final_score": 1.6450813611348472
+          },
+          {
+            "rank": 9,
+            "product_id": "15882",
+            "title": "Unisex Black Casual Shoes",
+            "articleType": "Casual Shoes",
+            "gender": "Unisex",
+            "baseColour": "Black",
+            "cosine_score": 0.7891513705253601,
+            "attribute_bonus": 0.8333333333333334,
+            "final_score": 1.6224847038586936
+          },
+          {
+            "rank": 10,
+            "product_id": "13969",
+            "title": "Men Black Casual Shoes",
+            "articleType": "Casual Shoes",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.7859643697738647,
+            "attribute_bonus": 0.8333333333333334,
+            "final_score": 1.6192977031071982
+          }
+        ]
+      }
+    ],
+    "stream2_image_to_image": [
+      {
+        "test_id": "smoke_i2i_01",
+        "query_product_id": "15970",
+        "expected_top1": "15970",
+        "sanity_check_passed": true,
+        "elapsed_ms": 476.8287999977474,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "15970",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.9999974370002747,
+            "final_score": 0.9999974370002747
+          },
+          {
+            "rank": 2,
+            "product_id": "17172",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.9669525623321533,
+            "final_score": 0.9669525623321533
+          },
+          {
+            "rank": 3,
+            "product_id": "11083",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.9515587687492371,
+            "final_score": 0.9515587687492371
+          },
+          {
+            "rank": 4,
+            "product_id": "14663",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.9512934684753418,
+            "final_score": 0.9512934684753418
+          },
+          {
+            "rank": 5,
+            "product_id": "12047",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.915131688117981,
+            "final_score": 0.915131688117981
+          },
+          {
+            "rank": 6,
+            "product_id": "16298",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.8764724135398865,
+            "final_score": 0.8764724135398865
+          },
+          {
+            "rank": 7,
+            "product_id": "51408",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.8638460636138916,
+            "final_score": 0.8638460636138916
+          },
+          {
+            "rank": 8,
+            "product_id": "7177",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.8286413550376892,
+            "final_score": 0.8286413550376892
+          },
+          {
+            "rank": 9,
+            "product_id": "14667",
+            "title": "Men White Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "White",
+            "cosine_score": 0.8107940554618835,
+            "final_score": 0.8107940554618835
+          },
+          {
+            "rank": 10,
+            "product_id": "33059",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.8055799007415771,
+            "final_score": 0.8055799007415771
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_i2i_02",
+        "query_product_id": "1855",
+        "expected_top1": "1855",
+        "sanity_check_passed": true,
+        "elapsed_ms": 102.4771000011242,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "1855",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9999985694885254,
+            "final_score": 0.9999985694885254
+          },
+          {
+            "rank": 2,
+            "product_id": "19582",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9832152724266052,
+            "final_score": 0.9832152724266052
+          },
+          {
+            "rank": 3,
+            "product_id": "7270",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9831157326698303,
+            "final_score": 0.9831157326698303
+          },
+          {
+            "rank": 4,
+            "product_id": "12884",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9778919219970703,
+            "final_score": 0.9778919219970703
+          },
+          {
+            "rank": 5,
+            "product_id": "7456",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.969012975692749,
+            "final_score": 0.969012975692749
+          },
+          {
+            "rank": 6,
+            "product_id": "31259",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9687563180923462,
+            "final_score": 0.9687563180923462
+          },
+          {
+            "rank": 7,
+            "product_id": "4370",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.9533647298812866,
+            "final_score": 0.9533647298812866
+          },
+          {
+            "rank": 8,
+            "product_id": "44852",
+            "title": "Men Grey Melange Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey Melange",
+            "cosine_score": 0.9364204406738281,
+            "final_score": 0.9364204406738281
+          },
+          {
+            "rank": 9,
+            "product_id": "34101",
+            "title": "Boys Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Grey",
+            "cosine_score": 0.9230014681816101,
+            "final_score": 0.9230014681816101
+          },
+          {
+            "rank": 10,
+            "product_id": "16631",
+            "title": "Men Charcoal Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Charcoal",
+            "cosine_score": 0.9219632148742676,
+            "final_score": 0.9219632148742676
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_i2i_03",
+        "query_product_id": "7990",
+        "expected_top1": "7990",
+        "sanity_check_passed": true,
+        "elapsed_ms": 88.99209999799496,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "7990",
+            "title": "Men Navy Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.9999825954437256,
+            "final_score": 0.9999825954437256
+          },
+          {
+            "rank": 2,
+            "product_id": "2682",
+            "title": "Men Navy Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.8877958059310913,
+            "final_score": 0.8877958059310913
+          },
+          {
+            "rank": 3,
+            "product_id": "5826",
+            "title": "Men Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.8417928218841553,
+            "final_score": 0.8417928218841553
+          },
+          {
+            "rank": 4,
+            "product_id": "21858",
+            "title": "Boys Navy Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.8360813856124878,
+            "final_score": 0.8360813856124878
+          },
+          {
+            "rank": 5,
+            "product_id": "33576",
+            "title": "Men Navy Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.8069726228713989,
+            "final_score": 0.8069726228713989
+          },
+          {
+            "rank": 6,
+            "product_id": "36311",
+            "title": "Boys Black Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Black",
+            "cosine_score": 0.7770606875419617,
+            "final_score": 0.7770606875419617
+          },
+          {
+            "rank": 7,
+            "product_id": "6216",
+            "title": "Men Black Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.7522773742675781,
+            "final_score": 0.7522773742675781
+          },
+          {
+            "rank": 8,
+            "product_id": "29049",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.7260102033615112,
+            "final_score": 0.7260102033615112
+          },
+          {
+            "rank": 9,
+            "product_id": "6280",
+            "title": "Men Pink Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Pink",
+            "cosine_score": 0.7226182818412781,
+            "final_score": 0.7226182818412781
+          },
+          {
+            "rank": 10,
+            "product_id": "35890",
+            "title": "Boys Navy Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.7052507400512695,
+            "final_score": 0.7052507400512695
+          }
+        ]
+      }
+    ],
+    "stream3_cir_catalog": [
+      {
+        "test_id": "smoke_cir_cat_01",
+        "ref_product_id": "15970",
+        "modifier": "nhưng màu vàng tươi rực rỡ",
+        "parsed_attributes": {
+          "articleType": [],
+          "gender": null,
+          "baseColour": [
+            "Yellow"
+          ],
+          "normalized_query": "nhung mau vang tuoi ruc ro"
+        },
+        "elapsed_ms": 55.53840000357013,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "37771",
+            "title": "Men Yellow Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Yellow",
+            "cosine_score": 0.07217442244291306,
+            "attribute_bonus": 1.5,
+            "final_score": 1.572174422442913
+          },
+          {
+            "rank": 2,
+            "product_id": "12047",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.1548454761505127,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1548454761505127
+          },
+          {
+            "rank": 3,
+            "product_id": "33067",
+            "title": "Men Green Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.15410327911376953,
+            "attribute_bonus": 0.0,
+            "final_score": 0.15410327911376953
+          },
+          {
+            "rank": 4,
+            "product_id": "14663",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.15133152902126312,
+            "attribute_bonus": 0.0,
+            "final_score": 0.15133152902126312
+          },
+          {
+            "rank": 5,
+            "product_id": "11083",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.148000568151474,
+            "attribute_bonus": 0.0,
+            "final_score": 0.148000568151474
+          },
+          {
+            "rank": 6,
+            "product_id": "51408",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.13963279128074646,
+            "attribute_bonus": 0.0,
+            "final_score": 0.13963279128074646
+          },
+          {
+            "rank": 7,
+            "product_id": "17172",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.13812501728534698,
+            "attribute_bonus": 0.0,
+            "final_score": 0.13812501728534698
+          },
+          {
+            "rank": 8,
+            "product_id": "33064",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.1371423900127411,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1371423900127411
+          },
+          {
+            "rank": 9,
+            "product_id": "16538",
+            "title": "Men White Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "White",
+            "cosine_score": 0.13694195449352264,
+            "attribute_bonus": 0.0,
+            "final_score": 0.13694195449352264
+          },
+          {
+            "rank": 10,
+            "product_id": "15970",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.13472291827201843,
+            "attribute_bonus": 0.0,
+            "final_score": 0.13472291827201843
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_cir_cat_02",
+        "ref_product_id": "1855",
+        "modifier": "thay bằng màu tím lavender",
+        "parsed_attributes": {
+          "articleType": [],
+          "gender": null,
+          "baseColour": [
+            "Purple"
+          ],
+          "normalized_query": "thay bang mau tim lavender"
+        },
+        "elapsed_ms": 29.96319999510888,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "9424",
+            "title": "Men Purple Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Purple",
+            "cosine_score": 0.07173004746437073,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5717300474643707
+          },
+          {
+            "rank": 2,
+            "product_id": "28648",
+            "title": "Women Purple Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Purple",
+            "cosine_score": 0.06491968035697937,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5649196803569794
+          },
+          {
+            "rank": 3,
+            "product_id": "28569",
+            "title": "Men Purple Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Purple",
+            "cosine_score": 0.06392072141170502,
+            "attribute_bonus": 1.5,
+            "final_score": 1.563920721411705
+          },
+          {
+            "rank": 4,
+            "product_id": "8896",
+            "title": "Men Purple Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Purple",
+            "cosine_score": 0.06382954120635986,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5638295412063599
+          },
+          {
+            "rank": 5,
+            "product_id": "38598",
+            "title": "Men Purple Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Purple",
+            "cosine_score": 0.06298758089542389,
+            "attribute_bonus": 1.5,
+            "final_score": 1.562987580895424
+          },
+          {
+            "rank": 6,
+            "product_id": "9833",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.10724114626646042,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10724114626646042
+          },
+          {
+            "rank": 7,
+            "product_id": "34101",
+            "title": "Boys Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Grey",
+            "cosine_score": 0.10676497966051102,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10676497966051102
+          },
+          {
+            "rank": 8,
+            "product_id": "6578",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.10631661117076874,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10631661117076874
+          },
+          {
+            "rank": 9,
+            "product_id": "31789",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.10467511415481567,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10467511415481567
+          },
+          {
+            "rank": 10,
+            "product_id": "33067",
+            "title": "Men Green Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.10402269661426544,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10402269661426544
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_cir_cat_03",
+        "ref_product_id": "7990",
+        "modifier": "kiểu áo thun cho nữ màu hồng phấn",
+        "parsed_attributes": {
+          "articleType": [
+            "Tshirts"
+          ],
+          "gender": "Women",
+          "baseColour": [
+            "Pink"
+          ],
+          "normalized_query": "kieu ao thun cho nu mau hong phan"
+        },
+        "elapsed_ms": 28.01480000198353,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "1651",
+            "title": "Women Pink Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Pink",
+            "cosine_score": 0.1064489334821701,
+            "attribute_bonus": 1.5,
+            "final_score": 1.60644893348217
+          },
+          {
+            "rank": 2,
+            "product_id": "33556",
+            "title": "Women Pink Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Pink",
+            "cosine_score": 0.08233103156089783,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5823310315608978
+          },
+          {
+            "rank": 3,
+            "product_id": "19015",
+            "title": "Women Pink Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Pink",
+            "cosine_score": 0.08114191144704819,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5811419114470482
+          },
+          {
+            "rank": 4,
+            "product_id": "22588",
+            "title": "Women Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Grey",
+            "cosine_score": 0.11643067002296448,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7830973366896311
+          },
+          {
+            "rank": 5,
+            "product_id": "40120",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.1096285879611969,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7762952546278635
+          },
+          {
+            "rank": 6,
+            "product_id": "2557",
+            "title": "Women Black Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Black",
+            "cosine_score": 0.09601141512393951,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7626780817906061
+          },
+          {
+            "rank": 7,
+            "product_id": "8420",
+            "title": "Girls Pink Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Girls",
+            "baseColour": "Pink",
+            "cosine_score": 0.09418510645627975,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7608517731229464
+          },
+          {
+            "rank": 8,
+            "product_id": "41131",
+            "title": "Women Pink Tops",
+            "articleType": "Tops",
+            "gender": "Women",
+            "baseColour": "Pink",
+            "cosine_score": 0.09327880293130875,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7599454695979754
+          },
+          {
+            "rank": 9,
+            "product_id": "9833",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.09306023269891739,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.759726899365584
+          },
+          {
+            "rank": 10,
+            "product_id": "6948",
+            "title": "Women Blue Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Blue",
+            "cosine_score": 0.09206067025661469,
+            "attribute_bonus": 0.6666666666666666,
+            "final_score": 0.7587273369232813
+          }
+        ]
+      }
+    ],
+    "stream4_cir_upload": [
+      {
+        "test_id": "smoke_cir_upl_01",
+        "image_source": "data/fashion-dataset/images/15970.jpg",
+        "modifier": "nhưng có màu nâu sẫm lịch lãm",
+        "parsed_attributes": {
+          "articleType": [],
+          "gender": null,
+          "baseColour": [
+            "Brown"
+          ],
+          "normalized_query": "nhung co mau nau sam lich lam"
+        },
+        "elapsed_ms": 119.73790000047302,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "28807",
+            "title": "Men Brown Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Brown",
+            "cosine_score": 0.1477860063314438,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6477860063314438
+          },
+          {
+            "rank": 2,
+            "product_id": "46151",
+            "title": "Women Brown Necklace and Chains",
+            "articleType": "Necklace and Chains",
+            "gender": "Women",
+            "baseColour": "Brown",
+            "cosine_score": 0.0758209303021431,
+            "attribute_bonus": 1.5,
+            "final_score": 1.575820930302143
+          },
+          {
+            "rank": 3,
+            "product_id": "58112",
+            "title": "Women Brown Earrings",
+            "articleType": "Earrings",
+            "gender": "Women",
+            "baseColour": "Brown",
+            "cosine_score": 0.07355065643787384,
+            "attribute_bonus": 1.5,
+            "final_score": 1.5735506564378738
+          },
+          {
+            "rank": 4,
+            "product_id": "12047",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.1704147458076477,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1704147458076477
+          },
+          {
+            "rank": 5,
+            "product_id": "14663",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.1692151427268982,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1692151427268982
+          },
+          {
+            "rank": 6,
+            "product_id": "33067",
+            "title": "Men Green Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.16501426696777344,
+            "attribute_bonus": 0.0,
+            "final_score": 0.16501426696777344
+          },
+          {
+            "rank": 7,
+            "product_id": "11083",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.1641779989004135,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1641779989004135
+          },
+          {
+            "rank": 8,
+            "product_id": "16538",
+            "title": "Men White Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "White",
+            "cosine_score": 0.15524822473526,
+            "attribute_bonus": 0.0,
+            "final_score": 0.15524822473526
+          },
+          {
+            "rank": 9,
+            "product_id": "15970",
+            "title": "Men Navy Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Navy Blue",
+            "cosine_score": 0.1541914939880371,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1541914939880371
+          },
+          {
+            "rank": 10,
+            "product_id": "51408",
+            "title": "Men Blue Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Blue",
+            "cosine_score": 0.15132051706314087,
+            "attribute_bonus": 0.0,
+            "final_score": 0.15132051706314087
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_cir_upl_02",
+        "image_source": "data/fashion-dataset/images/1855.jpg",
+        "modifier": "chuyển thành màu xanh lá cây mát mẻ",
+        "parsed_attributes": {
+          "articleType": [],
+          "gender": null,
+          "baseColour": [
+            "Green"
+          ],
+          "normalized_query": "chuyen thanh mau xanh la cay mat me"
+        },
+        "elapsed_ms": 149.48680000088643,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "38584",
+            "title": "Men Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.12298402190208435,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6229840219020844
+          },
+          {
+            "rank": 2,
+            "product_id": "9833",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.12046609818935394,
+            "attribute_bonus": 1.5,
+            "final_score": 1.620466098189354
+          },
+          {
+            "rank": 3,
+            "product_id": "12592",
+            "title": "Unisex Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Unisex",
+            "baseColour": "Green",
+            "cosine_score": 0.11807093769311905,
+            "attribute_bonus": 1.5,
+            "final_score": 1.618070937693119
+          },
+          {
+            "rank": 4,
+            "product_id": "2266",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.11665879189968109,
+            "attribute_bonus": 1.5,
+            "final_score": 1.616658791899681
+          },
+          {
+            "rank": 5,
+            "product_id": "31107",
+            "title": "Boys Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Boys",
+            "baseColour": "Green",
+            "cosine_score": 0.11592291295528412,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6159229129552841
+          },
+          {
+            "rank": 6,
+            "product_id": "31789",
+            "title": "Women Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Women",
+            "baseColour": "Green",
+            "cosine_score": 0.1138751283288002,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6138751283288002
+          },
+          {
+            "rank": 7,
+            "product_id": "33067",
+            "title": "Men Green Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.10688721388578415,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6068872138857841
+          },
+          {
+            "rank": 8,
+            "product_id": "19749",
+            "title": "Men Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.10613507032394409,
+            "attribute_bonus": 1.5,
+            "final_score": 1.606135070323944
+          },
+          {
+            "rank": 9,
+            "product_id": "36248",
+            "title": "Men Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.10489541292190552,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6048954129219055
+          },
+          {
+            "rank": 10,
+            "product_id": "16912",
+            "title": "Men Green Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.10460419952869415,
+            "attribute_bonus": 1.5,
+            "final_score": 1.6046041995286942
+          }
+        ]
+      },
+      {
+        "test_id": "smoke_cir_upl_03",
+        "image_source": "data/fashion-dataset/images/7990.jpg",
+        "modifier": "nhưng đổi sang màu cam nổi bật",
+        "parsed_attributes": {
+          "articleType": [],
+          "gender": null,
+          "baseColour": [
+            "Orange"
+          ],
+          "normalized_query": "nhung doi sang mau cam noi bat"
+        },
+        "elapsed_ms": 123.56050000380492,
+        "top10": [
+          {
+            "rank": 1,
+            "product_id": "19696",
+            "title": "Men Grey Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.12524059414863586,
+            "attribute_bonus": 0.0,
+            "final_score": 0.12524059414863586
+          },
+          {
+            "rank": 2,
+            "product_id": "43488",
+            "title": "Men Beige Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Beige",
+            "cosine_score": 0.12425566464662552,
+            "attribute_bonus": 0.0,
+            "final_score": 0.12425566464662552
+          },
+          {
+            "rank": 3,
+            "product_id": "11411",
+            "title": "Men Olive Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Olive",
+            "cosine_score": 0.12218780815601349,
+            "attribute_bonus": 0.0,
+            "final_score": 0.12218780815601349
+          },
+          {
+            "rank": 4,
+            "product_id": "19721",
+            "title": "Men Grey Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.12119120359420776,
+            "attribute_bonus": 0.0,
+            "final_score": 0.12119120359420776
+          },
+          {
+            "rank": 5,
+            "product_id": "33067",
+            "title": "Men Green Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Green",
+            "cosine_score": 0.11517349630594254,
+            "attribute_bonus": 0.0,
+            "final_score": 0.11517349630594254
+          },
+          {
+            "rank": 6,
+            "product_id": "15646",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.1137792244553566,
+            "attribute_bonus": 0.0,
+            "final_score": 0.1137792244553566
+          },
+          {
+            "rank": 7,
+            "product_id": "6578",
+            "title": "Men Grey Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey",
+            "cosine_score": 0.11198056489229202,
+            "attribute_bonus": 0.0,
+            "final_score": 0.11198056489229202
+          },
+          {
+            "rank": 8,
+            "product_id": "28808",
+            "title": "Men Black Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Black",
+            "cosine_score": 0.10874301195144653,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10874301195144653
+          },
+          {
+            "rank": 9,
+            "product_id": "44852",
+            "title": "Men Grey Melange Tshirts",
+            "articleType": "Tshirts",
+            "gender": "Men",
+            "baseColour": "Grey Melange",
+            "cosine_score": 0.10694152116775513,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10694152116775513
+          },
+          {
+            "rank": 10,
+            "product_id": "9424",
+            "title": "Men Purple Shirts",
+            "articleType": "Shirts",
+            "gender": "Men",
+            "baseColour": "Purple",
+            "cosine_score": 0.10542198270559311,
+            "attribute_bonus": 0.0,
+            "final_score": 0.10542198270559311
+          }
+        ]
+      }
+    ]
+  }
+}

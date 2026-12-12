@@ -1,0 +1,4177 @@
+{
+ "source_gallery": "index/crawl_v3_gallery",
+ "seed": 42,
+ "gallery_id_map_sha256": "7605e0fce6220883bde096ad917b4d70efbabefab424f951b16e097144f372e5",
+ "pairs": [
+  {
+   "id": "cv3_c000",
+   "ref_product_id": "cr3_001698",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh navy",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_003353",
+    "cr3_004004",
+    "cr3_004083",
+    "cr3_004179"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c001",
+   "ref_product_id": "cr3_000215",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Orange"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau den",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000271",
+    "cr3_000282",
+    "cr3_002846",
+    "cr3_002935",
+    "cr3_003466"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c002",
+   "ref_product_id": "cr3_003754",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000380",
+    "cr3_001430",
+    "cr3_001738",
+    "cr3_002148",
+    "cr3_002220",
+    "cr3_002337",
+    "cr3_002412",
+    "cr3_002767",
+    "cr3_003254",
+    "cr3_003404",
+    "cr3_003654",
+    "cr3_003695",
+    "cr3_003708",
+    "cr3_003738",
+    "cr3_003940",
+    "cr3_003984",
+    "cr3_004011",
+    "cr3_004084",
+    "cr3_004140",
+    "cr3_004189",
+    "cr3_004219",
+    "cr3_004374",
+    "cr3_004403",
+    "cr3_004489",
+    "cr3_004505"
+   ],
+   "n_gt": 25
+  },
+  {
+   "id": "cv3_c003",
+   "ref_product_id": "cr3_003279",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mau danh cho nu",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000515",
+    "cr3_000558",
+    "cr3_000609",
+    "cr3_000683",
+    "cr3_001023",
+    "cr3_001086",
+    "cr3_001723",
+    "cr3_001943",
+    "cr3_002684",
+    "cr3_003085",
+    "cr3_003100",
+    "cr3_003589",
+    "cr3_003613",
+    "cr3_003677",
+    "cr3_003976",
+    "cr3_004056",
+    "cr3_004139",
+    "cr3_004211",
+    "cr3_004335",
+    "cr3_004397"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c004",
+   "ref_product_id": "cr3_000605",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000228",
+    "cr3_000378",
+    "cr3_000424",
+    "cr3_000838"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c005",
+   "ref_product_id": "cr3_000552",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu màu da",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Skin"
+   },
+   "gt_product_ids": [
+    "cr3_001702",
+    "cr3_001713",
+    "cr3_001718",
+    "cr3_001722",
+    "cr3_001729",
+    "cr3_001759",
+    "cr3_001766",
+    "cr3_001770",
+    "cr3_001812",
+    "cr3_001816",
+    "cr3_002203"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv3_c006",
+   "ref_product_id": "cr3_003184",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau hong",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_000186",
+    "cr3_000573",
+    "cr3_003307",
+    "cr3_003876",
+    "cr3_003912",
+    "cr3_004307",
+    "cr3_004458"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv3_c007",
+   "ref_product_id": "cr3_003854",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000123",
+    "cr3_000128",
+    "cr3_000165",
+    "cr3_000257",
+    "cr3_000449",
+    "cr3_000488",
+    "cr3_000647",
+    "cr3_000801",
+    "cr3_000866",
+    "cr3_000874",
+    "cr3_000932",
+    "cr3_001164",
+    "cr3_001196",
+    "cr3_001334",
+    "cr3_001433",
+    "cr3_001476",
+    "cr3_001520",
+    "cr3_001529",
+    "cr3_001600",
+    "cr3_001659",
+    "cr3_001660",
+    "cr3_001677",
+    "cr3_001699",
+    "cr3_001700",
+    "cr3_001780",
+    "cr3_001845",
+    "cr3_001870",
+    "cr3_001885",
+    "cr3_001933",
+    "cr3_001972",
+    "cr3_002011",
+    "cr3_002071",
+    "cr3_002112",
+    "cr3_002139",
+    "cr3_002167",
+    "cr3_002235",
+    "cr3_002321",
+    "cr3_002348",
+    "cr3_002395",
+    "cr3_002493",
+    "cr3_002553",
+    "cr3_002602",
+    "cr3_002604",
+    "cr3_002744",
+    "cr3_002762",
+    "cr3_002769",
+    "cr3_002825",
+    "cr3_002969",
+    "cr3_003015",
+    "cr3_003029",
+    "cr3_003074",
+    "cr3_003187",
+    "cr3_003197",
+    "cr3_003230",
+    "cr3_003467",
+    "cr3_003469",
+    "cr3_003500",
+    "cr3_003506",
+    "cr3_003518",
+    "cr3_003520",
+    "cr3_003528",
+    "cr3_003538",
+    "cr3_003541",
+    "cr3_003544",
+    "cr3_003551",
+    "cr3_003562",
+    "cr3_003647",
+    "cr3_003657",
+    "cr3_003661",
+    "cr3_003703",
+    "cr3_003707",
+    "cr3_003712",
+    "cr3_003795",
+    "cr3_003888",
+    "cr3_003909",
+    "cr3_003916",
+    "cr3_003919",
+    "cr3_003923"
+   ],
+   "n_gt": 78
+  },
+  {
+   "id": "cv3_c008",
+   "ref_product_id": "cr3_002985",
+   "ref_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_001106",
+    "cr3_001443",
+    "cr3_001609",
+    "cr3_001688",
+    "cr3_001894",
+    "cr3_002757",
+    "cr3_003081",
+    "cr3_003612",
+    "cr3_003676"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c009",
+   "ref_product_id": "cr3_004101",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nam",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001059",
+    "cr3_001348",
+    "cr3_003943"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c010",
+   "ref_product_id": "cr3_002973",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000457",
+    "cr3_000800",
+    "cr3_001274",
+    "cr3_001317",
+    "cr3_001479",
+    "cr3_001534",
+    "cr3_001598",
+    "cr3_001648",
+    "cr3_001708",
+    "cr3_002043",
+    "cr3_002135",
+    "cr3_002236",
+    "cr3_002264",
+    "cr3_002279",
+    "cr3_002369",
+    "cr3_002442",
+    "cr3_002564",
+    "cr3_002765",
+    "cr3_002789",
+    "cr3_002800",
+    "cr3_002879",
+    "cr3_003054",
+    "cr3_003372",
+    "cr3_003483",
+    "cr3_003546",
+    "cr3_003655",
+    "cr3_003757"
+   ],
+   "n_gt": 27
+  },
+  {
+   "id": "cv3_c011",
+   "ref_product_id": "cr3_003436",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau kaki",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Khaki"
+   },
+   "gt_product_ids": [
+    "cr3_001851",
+    "cr3_002455",
+    "cr3_002456",
+    "cr3_002460",
+    "cr3_002487",
+    "cr3_002490",
+    "cr3_002505",
+    "cr3_002512",
+    "cr3_002540",
+    "cr3_002549",
+    "cr3_002552",
+    "cr3_002560",
+    "cr3_003848"
+   ],
+   "n_gt": 13
+  },
+  {
+   "id": "cv3_c012",
+   "ref_product_id": "cr3_001156",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000414",
+    "cr3_001053",
+    "cr3_001104",
+    "cr3_001579",
+    "cr3_001671",
+    "cr3_002047",
+    "cr3_002077",
+    "cr3_003032",
+    "cr3_003044",
+    "cr3_003789",
+    "cr3_003799",
+    "cr3_003812",
+    "cr3_003831",
+    "cr3_004240",
+    "cr3_004275",
+    "cr3_004316",
+    "cr3_004434",
+    "cr3_004475"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv3_c013",
+   "ref_product_id": "cr3_001164",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu cam",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Orange"
+   },
+   "gt_product_ids": [
+    "cr3_000809",
+    "cr3_001017",
+    "cr3_001395",
+    "cr3_001871",
+    "cr3_002087",
+    "cr3_002092",
+    "cr3_002179",
+    "cr3_002302",
+    "cr3_003869"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c014",
+   "ref_product_id": "cr3_000048",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh navy",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000743",
+    "cr3_000779",
+    "cr3_001425",
+    "cr3_001905",
+    "cr3_002249",
+    "cr3_002958",
+    "cr3_003424",
+    "cr3_003522",
+    "cr3_003540",
+    "cr3_003759",
+    "cr3_003819",
+    "cr3_003901"
+   ],
+   "n_gt": 12
+  },
+  {
+   "id": "cv3_c015",
+   "ref_product_id": "cr3_003232",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_001162",
+    "cr3_001819",
+    "cr3_001917",
+    "cr3_002522",
+    "cr3_003970",
+    "cr3_004167"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c016",
+   "ref_product_id": "cr3_003359",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_002408",
+    "cr3_003147",
+    "cr3_003284",
+    "cr3_003715"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c017",
+   "ref_product_id": "cr3_002088",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000131",
+    "cr3_000223",
+    "cr3_000268",
+    "cr3_000417",
+    "cr3_000475",
+    "cr3_000584",
+    "cr3_000944",
+    "cr3_001085",
+    "cr3_001219",
+    "cr3_001237",
+    "cr3_001243",
+    "cr3_001339",
+    "cr3_001346",
+    "cr3_001380",
+    "cr3_001414",
+    "cr3_001417",
+    "cr3_001470",
+    "cr3_001552",
+    "cr3_001576",
+    "cr3_001622",
+    "cr3_001653",
+    "cr3_001663",
+    "cr3_001681",
+    "cr3_001685",
+    "cr3_001728",
+    "cr3_001852",
+    "cr3_001873",
+    "cr3_001897",
+    "cr3_001900",
+    "cr3_001953",
+    "cr3_001977",
+    "cr3_002107",
+    "cr3_002136",
+    "cr3_002158",
+    "cr3_002183",
+    "cr3_002246",
+    "cr3_002269",
+    "cr3_002362",
+    "cr3_002887",
+    "cr3_003479",
+    "cr3_003879"
+   ],
+   "n_gt": 41
+  },
+  {
+   "id": "cv3_c018",
+   "ref_product_id": "cr3_002186",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu nâu",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_000867",
+    "cr3_001568",
+    "cr3_002335",
+    "cr3_003419",
+    "cr3_003556",
+    "cr3_004010",
+    "cr3_004029",
+    "cr3_004030",
+    "cr3_004089",
+    "cr3_004101",
+    "cr3_004201",
+    "cr3_004233",
+    "cr3_004262",
+    "cr3_004276",
+    "cr3_004379"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv3_c019",
+   "ref_product_id": "cr3_001206",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000930",
+    "cr3_001230",
+    "cr3_002575",
+    "cr3_003631",
+    "cr3_003689"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c020",
+   "ref_product_id": "cr3_001117",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau trang",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000162",
+    "cr3_000172",
+    "cr3_000278",
+    "cr3_000321",
+    "cr3_000405",
+    "cr3_000406",
+    "cr3_000503",
+    "cr3_000506",
+    "cr3_000512",
+    "cr3_000571",
+    "cr3_000604",
+    "cr3_000675",
+    "cr3_000720",
+    "cr3_000752",
+    "cr3_000782",
+    "cr3_000811",
+    "cr3_000817",
+    "cr3_000860",
+    "cr3_000884",
+    "cr3_000885",
+    "cr3_000890",
+    "cr3_000908",
+    "cr3_000960",
+    "cr3_001014",
+    "cr3_001063",
+    "cr3_001071",
+    "cr3_001107",
+    "cr3_001125",
+    "cr3_001135",
+    "cr3_001175",
+    "cr3_001181",
+    "cr3_001206",
+    "cr3_001228",
+    "cr3_001236",
+    "cr3_001255",
+    "cr3_001279",
+    "cr3_001494",
+    "cr3_001572",
+    "cr3_003082",
+    "cr3_003102",
+    "cr3_003117",
+    "cr3_003119",
+    "cr3_003133",
+    "cr3_003181",
+    "cr3_003222",
+    "cr3_003251",
+    "cr3_003285",
+    "cr3_003363",
+    "cr3_003387",
+    "cr3_003391",
+    "cr3_003412",
+    "cr3_003550",
+    "cr3_003651",
+    "cr3_003863",
+    "cr3_004383",
+    "cr3_004422"
+   ],
+   "n_gt": 56
+  },
+  {
+   "id": "cv3_c021",
+   "ref_product_id": "cr3_001125",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phien ban nu",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000729",
+    "cr3_001003",
+    "cr3_001114",
+    "cr3_001294",
+    "cr3_001428",
+    "cr3_001715",
+    "cr3_001773",
+    "cr3_001850",
+    "cr3_001927",
+    "cr3_002466",
+    "cr3_002799",
+    "cr3_003165",
+    "cr3_003388",
+    "cr3_003396",
+    "cr3_003416",
+    "cr3_003525",
+    "cr3_003539",
+    "cr3_003592",
+    "cr3_003619",
+    "cr3_003623",
+    "cr3_003632",
+    "cr3_003634",
+    "cr3_003698",
+    "cr3_003924",
+    "cr3_003973",
+    "cr3_003992",
+    "cr3_003993",
+    "cr3_004002",
+    "cr3_004033",
+    "cr3_004065",
+    "cr3_004178",
+    "cr3_004202",
+    "cr3_004264",
+    "cr3_004278",
+    "cr3_004281",
+    "cr3_004286",
+    "cr3_004291",
+    "cr3_004315",
+    "cr3_004342",
+    "cr3_004351",
+    "cr3_004409",
+    "cr3_004441",
+    "cr3_004468",
+    "cr3_004491",
+    "cr3_004507"
+   ],
+   "n_gt": 45
+  },
+  {
+   "id": "cv3_c022",
+   "ref_product_id": "cr3_004227",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu tím",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr3_003758",
+    "cr3_004107",
+    "cr3_004380"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c023",
+   "ref_product_id": "cr3_004012",
+   "ref_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phien ban nam",
+   "target_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_001106",
+    "cr3_001443",
+    "cr3_001609",
+    "cr3_001688",
+    "cr3_001894",
+    "cr3_002757",
+    "cr3_003081",
+    "cr3_003612",
+    "cr3_003676"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c024",
+   "ref_product_id": "cr3_001414",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000802",
+    "cr3_001266",
+    "cr3_004449"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c025",
+   "ref_product_id": "cr3_003888",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh navy",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000743",
+    "cr3_000779",
+    "cr3_001425",
+    "cr3_001905",
+    "cr3_002249",
+    "cr3_002958",
+    "cr3_003424",
+    "cr3_003522",
+    "cr3_003540",
+    "cr3_003759",
+    "cr3_003819",
+    "cr3_003901"
+   ],
+   "n_gt": 12
+  },
+  {
+   "id": "cv3_c026",
+   "ref_product_id": "cr3_001446",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000131",
+    "cr3_000223",
+    "cr3_000268",
+    "cr3_000417",
+    "cr3_000475",
+    "cr3_000584",
+    "cr3_000944",
+    "cr3_001085",
+    "cr3_001219",
+    "cr3_001237",
+    "cr3_001243",
+    "cr3_001339",
+    "cr3_001346",
+    "cr3_001380",
+    "cr3_001414",
+    "cr3_001417",
+    "cr3_001470",
+    "cr3_001552",
+    "cr3_001576",
+    "cr3_001622",
+    "cr3_001653",
+    "cr3_001663",
+    "cr3_001681",
+    "cr3_001685",
+    "cr3_001728",
+    "cr3_001852",
+    "cr3_001873",
+    "cr3_001897",
+    "cr3_001900",
+    "cr3_001953",
+    "cr3_001977",
+    "cr3_002107",
+    "cr3_002136",
+    "cr3_002158",
+    "cr3_002183",
+    "cr3_002246",
+    "cr3_002269",
+    "cr3_002362",
+    "cr3_002887",
+    "cr3_003479",
+    "cr3_003879"
+   ],
+   "n_gt": 41
+  },
+  {
+   "id": "cv3_c027",
+   "ref_product_id": "cr3_004282",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nam",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_001287",
+    "cr3_001986",
+    "cr3_002174",
+    "cr3_002921"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c028",
+   "ref_product_id": "cr3_001175",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000729",
+    "cr3_001003",
+    "cr3_001114",
+    "cr3_001294",
+    "cr3_001428",
+    "cr3_001715",
+    "cr3_001773",
+    "cr3_001850",
+    "cr3_001927",
+    "cr3_002466",
+    "cr3_002799",
+    "cr3_003165",
+    "cr3_003388",
+    "cr3_003396",
+    "cr3_003416",
+    "cr3_003525",
+    "cr3_003539",
+    "cr3_003592",
+    "cr3_003619",
+    "cr3_003623",
+    "cr3_003632",
+    "cr3_003634",
+    "cr3_003698",
+    "cr3_003924",
+    "cr3_003973",
+    "cr3_003992",
+    "cr3_003993",
+    "cr3_004002",
+    "cr3_004033",
+    "cr3_004065",
+    "cr3_004178",
+    "cr3_004202",
+    "cr3_004264",
+    "cr3_004278",
+    "cr3_004281",
+    "cr3_004286",
+    "cr3_004291",
+    "cr3_004315",
+    "cr3_004342",
+    "cr3_004351",
+    "cr3_004409",
+    "cr3_004441",
+    "cr3_004468",
+    "cr3_004491",
+    "cr3_004507"
+   ],
+   "n_gt": 45
+  },
+  {
+   "id": "cv3_c029",
+   "ref_product_id": "cr3_004397",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nam",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000022",
+    "cr3_000190",
+    "cr3_000334",
+    "cr3_000372",
+    "cr3_000697",
+    "cr3_000776",
+    "cr3_000790",
+    "cr3_000958",
+    "cr3_001142",
+    "cr3_001203",
+    "cr3_001270",
+    "cr3_001303",
+    "cr3_001333",
+    "cr3_001383",
+    "cr3_001515",
+    "cr3_001675",
+    "cr3_001860",
+    "cr3_001892",
+    "cr3_001914",
+    "cr3_002116",
+    "cr3_002250",
+    "cr3_002338",
+    "cr3_002382",
+    "cr3_002387",
+    "cr3_002472",
+    "cr3_002580",
+    "cr3_002931",
+    "cr3_002956",
+    "cr3_002964",
+    "cr3_002987",
+    "cr3_002993",
+    "cr3_003047",
+    "cr3_003121",
+    "cr3_003183",
+    "cr3_003194",
+    "cr3_003198",
+    "cr3_003216",
+    "cr3_003240",
+    "cr3_003244",
+    "cr3_003262",
+    "cr3_003279",
+    "cr3_003290",
+    "cr3_003293",
+    "cr3_003312",
+    "cr3_003330",
+    "cr3_003436",
+    "cr3_003811",
+    "cr3_003820"
+   ],
+   "n_gt": 48
+  },
+  {
+   "id": "cv3_c030",
+   "ref_product_id": "cr3_001461",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau den",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000037",
+    "cr3_000134",
+    "cr3_000329",
+    "cr3_000642",
+    "cr3_000805",
+    "cr3_000835",
+    "cr3_000917",
+    "cr3_001078",
+    "cr3_001218",
+    "cr3_001234",
+    "cr3_001242",
+    "cr3_001369",
+    "cr3_001487",
+    "cr3_001530",
+    "cr3_001720",
+    "cr3_001935",
+    "cr3_001958",
+    "cr3_002111",
+    "cr3_002340",
+    "cr3_002459",
+    "cr3_002793",
+    "cr3_003135",
+    "cr3_003179",
+    "cr3_003229",
+    "cr3_003252",
+    "cr3_003283",
+    "cr3_003329",
+    "cr3_003383",
+    "cr3_003406",
+    "cr3_003446",
+    "cr3_003452",
+    "cr3_003558",
+    "cr3_003624",
+    "cr3_003747",
+    "cr3_003816",
+    "cr3_003824",
+    "cr3_003928"
+   ],
+   "n_gt": 37
+  },
+  {
+   "id": "cv3_c031",
+   "ref_product_id": "cr3_003685",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu nâu",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_000888",
+    "cr3_001678",
+    "cr3_001847",
+    "cr3_001940",
+    "cr3_002106",
+    "cr3_002151",
+    "cr3_002191",
+    "cr3_003055",
+    "cr3_003173",
+    "cr3_003756",
+    "cr3_003783",
+    "cr3_003864",
+    "cr3_003866",
+    "cr3_004160",
+    "cr3_004204",
+    "cr3_004210",
+    "cr3_004214",
+    "cr3_004293",
+    "cr3_004438",
+    "cr3_004509"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c032",
+   "ref_product_id": "cr3_004182",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nam",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000123",
+    "cr3_000128",
+    "cr3_000165",
+    "cr3_000257",
+    "cr3_000449",
+    "cr3_000488",
+    "cr3_000647",
+    "cr3_000801",
+    "cr3_000866",
+    "cr3_000874",
+    "cr3_000932",
+    "cr3_001164",
+    "cr3_001196",
+    "cr3_001334",
+    "cr3_001433",
+    "cr3_001476",
+    "cr3_001520",
+    "cr3_001529",
+    "cr3_001600",
+    "cr3_001659",
+    "cr3_001660",
+    "cr3_001677",
+    "cr3_001699",
+    "cr3_001700",
+    "cr3_001780",
+    "cr3_001845",
+    "cr3_001870",
+    "cr3_001885",
+    "cr3_001933",
+    "cr3_001972",
+    "cr3_002011",
+    "cr3_002071",
+    "cr3_002112",
+    "cr3_002139",
+    "cr3_002167",
+    "cr3_002235",
+    "cr3_002321",
+    "cr3_002348",
+    "cr3_002395",
+    "cr3_002493",
+    "cr3_002553",
+    "cr3_002602",
+    "cr3_002604",
+    "cr3_002744",
+    "cr3_002762",
+    "cr3_002769",
+    "cr3_002825",
+    "cr3_002969",
+    "cr3_003015",
+    "cr3_003029",
+    "cr3_003074",
+    "cr3_003187",
+    "cr3_003197",
+    "cr3_003230",
+    "cr3_003467",
+    "cr3_003469",
+    "cr3_003500",
+    "cr3_003506",
+    "cr3_003518",
+    "cr3_003520",
+    "cr3_003528",
+    "cr3_003538",
+    "cr3_003541",
+    "cr3_003544",
+    "cr3_003551",
+    "cr3_003562",
+    "cr3_003647",
+    "cr3_003657",
+    "cr3_003661",
+    "cr3_003703",
+    "cr3_003707",
+    "cr3_003712",
+    "cr3_003795",
+    "cr3_003888",
+    "cr3_003909",
+    "cr3_003916",
+    "cr3_003919",
+    "cr3_003923"
+   ],
+   "n_gt": 78
+  },
+  {
+   "id": "cv3_c033",
+   "ref_product_id": "cr3_001078",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000930",
+    "cr3_001230",
+    "cr3_002575",
+    "cr3_003631",
+    "cr3_003689"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c034",
+   "ref_product_id": "cr3_003558",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001295",
+    "cr3_003286",
+    "cr3_003340",
+    "cr3_003417",
+    "cr3_003420"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c035",
+   "ref_product_id": "cr3_003910",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000414",
+    "cr3_001053",
+    "cr3_001104",
+    "cr3_001579",
+    "cr3_001671",
+    "cr3_002047",
+    "cr3_002077",
+    "cr3_003032",
+    "cr3_003044",
+    "cr3_003789",
+    "cr3_003799",
+    "cr3_003812",
+    "cr3_003831",
+    "cr3_004240",
+    "cr3_004275",
+    "cr3_004316",
+    "cr3_004434",
+    "cr3_004475"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv3_c036",
+   "ref_product_id": "cr3_003981",
+   "ref_attrs": {
+    "articleType": "Clothing Set",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau hong",
+   "target_attrs": {
+    "articleType": "Clothing Set",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_003766",
+    "cr3_003818",
+    "cr3_004080"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c037",
+   "ref_product_id": "cr3_001467",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nam",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000101",
+    "cr3_000117",
+    "cr3_000253",
+    "cr3_000859",
+    "cr3_000883",
+    "cr3_001381",
+    "cr3_001992"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv3_c038",
+   "ref_product_id": "cr3_003897",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau hong",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_001592",
+    "cr3_003150",
+    "cr3_004520"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c039",
+   "ref_product_id": "cr3_002463",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau be",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_001113",
+    "cr3_001691",
+    "cr3_002144",
+    "cr3_002896"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c040",
+   "ref_product_id": "cr3_000942",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_004035",
+    "cr3_004279",
+    "cr3_004340",
+    "cr3_004356",
+    "cr3_004445",
+    "cr3_004479"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c041",
+   "ref_product_id": "cr3_004175",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu be",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_004024",
+    "cr3_004026",
+    "cr3_004028",
+    "cr3_004131",
+    "cr3_004173",
+    "cr3_004209",
+    "cr3_004237",
+    "cr3_004239"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv3_c042",
+   "ref_product_id": "cr3_000255",
+   "ref_attrs": {
+    "articleType": "Sweaters",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Sweaters",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000013",
+    "cr3_000029",
+    "cr3_000409",
+    "cr3_000530",
+    "cr3_001517",
+    "cr3_001813",
+    "cr3_002173",
+    "cr3_003219",
+    "cr3_003361",
+    "cr3_003957",
+    "cr3_004109",
+    "cr3_004133",
+    "cr3_004259",
+    "cr3_004344",
+    "cr3_004363"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv3_c043",
+   "ref_product_id": "cr3_000981",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_001162",
+    "cr3_001819",
+    "cr3_001917",
+    "cr3_002522",
+    "cr3_003970",
+    "cr3_004167"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c044",
+   "ref_product_id": "cr3_001456",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000343",
+    "cr3_000995",
+    "cr3_001128",
+    "cr3_001472",
+    "cr3_002007",
+    "cr3_002547",
+    "cr3_002918",
+    "cr3_003131",
+    "cr3_003167",
+    "cr3_003288",
+    "cr3_003515",
+    "cr3_003521",
+    "cr3_003531",
+    "cr3_003726",
+    "cr3_004112",
+    "cr3_004181",
+    "cr3_004182",
+    "cr3_004205",
+    "cr3_004331",
+    "cr3_004410"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c045",
+   "ref_product_id": "cr3_001396",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000414",
+    "cr3_001053",
+    "cr3_001104",
+    "cr3_001579",
+    "cr3_001671",
+    "cr3_002047",
+    "cr3_002077",
+    "cr3_003032",
+    "cr3_003044",
+    "cr3_003789",
+    "cr3_003799",
+    "cr3_003812",
+    "cr3_003831",
+    "cr3_004240",
+    "cr3_004275",
+    "cr3_004316",
+    "cr3_004434",
+    "cr3_004475"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv3_c046",
+   "ref_product_id": "cr3_004409",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000162",
+    "cr3_000172",
+    "cr3_000278",
+    "cr3_000321",
+    "cr3_000405",
+    "cr3_000406",
+    "cr3_000503",
+    "cr3_000506",
+    "cr3_000512",
+    "cr3_000571",
+    "cr3_000604",
+    "cr3_000675",
+    "cr3_000720",
+    "cr3_000752",
+    "cr3_000782",
+    "cr3_000811",
+    "cr3_000817",
+    "cr3_000860",
+    "cr3_000884",
+    "cr3_000885",
+    "cr3_000890",
+    "cr3_000908",
+    "cr3_000960",
+    "cr3_001014",
+    "cr3_001063",
+    "cr3_001071",
+    "cr3_001107",
+    "cr3_001125",
+    "cr3_001135",
+    "cr3_001175",
+    "cr3_001181",
+    "cr3_001206",
+    "cr3_001228",
+    "cr3_001236",
+    "cr3_001255",
+    "cr3_001279",
+    "cr3_001494",
+    "cr3_001572",
+    "cr3_003082",
+    "cr3_003102",
+    "cr3_003117",
+    "cr3_003119",
+    "cr3_003133",
+    "cr3_003181",
+    "cr3_003222",
+    "cr3_003251",
+    "cr3_003285",
+    "cr3_003363",
+    "cr3_003387",
+    "cr3_003391",
+    "cr3_003412",
+    "cr3_003550",
+    "cr3_003651",
+    "cr3_003863",
+    "cr3_004383",
+    "cr3_004422"
+   ],
+   "n_gt": 56
+  },
+  {
+   "id": "cv3_c047",
+   "ref_product_id": "cr3_004313",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_001989",
+    "cr3_002598",
+    "cr3_002637",
+    "cr3_003886",
+    "cr3_004016"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c048",
+   "ref_product_id": "cr3_004085",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000969",
+    "cr3_001254",
+    "cr3_001608",
+    "cr3_001826",
+    "cr3_002392",
+    "cr3_002433",
+    "cr3_002573",
+    "cr3_002626",
+    "cr3_002652",
+    "cr3_002706",
+    "cr3_002845",
+    "cr3_003110",
+    "cr3_003591",
+    "cr3_003845"
+   ],
+   "n_gt": 14
+  },
+  {
+   "id": "cv3_c049",
+   "ref_product_id": "cr3_002182",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_002104",
+    "cr3_002774",
+    "cr3_002910",
+    "cr3_003129",
+    "cr3_003378",
+    "cr3_004382"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c050",
+   "ref_product_id": "cr3_001895",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu kem",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_000016",
+    "cr3_002641",
+    "cr3_002653",
+    "cr3_003239",
+    "cr3_003668",
+    "cr3_003686",
+    "cr3_003855",
+    "cr3_003873",
+    "cr3_004224",
+    "cr3_004392"
+   ],
+   "n_gt": 10
+  },
+  {
+   "id": "cv3_c051",
+   "ref_product_id": "cr3_002557",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Navy Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000022",
+    "cr3_000190",
+    "cr3_000334",
+    "cr3_000372",
+    "cr3_000697",
+    "cr3_000776",
+    "cr3_000790",
+    "cr3_000958",
+    "cr3_001142",
+    "cr3_001203",
+    "cr3_001270",
+    "cr3_001303",
+    "cr3_001333",
+    "cr3_001383",
+    "cr3_001515",
+    "cr3_001675",
+    "cr3_001860",
+    "cr3_001892",
+    "cr3_001914",
+    "cr3_002116",
+    "cr3_002250",
+    "cr3_002338",
+    "cr3_002382",
+    "cr3_002387",
+    "cr3_002472",
+    "cr3_002580",
+    "cr3_002931",
+    "cr3_002956",
+    "cr3_002964",
+    "cr3_002987",
+    "cr3_002993",
+    "cr3_003047",
+    "cr3_003121",
+    "cr3_003183",
+    "cr3_003194",
+    "cr3_003198",
+    "cr3_003216",
+    "cr3_003240",
+    "cr3_003244",
+    "cr3_003262",
+    "cr3_003279",
+    "cr3_003290",
+    "cr3_003293",
+    "cr3_003312",
+    "cr3_003330",
+    "cr3_003436",
+    "cr3_003811",
+    "cr3_003820"
+   ],
+   "n_gt": 48
+  },
+  {
+   "id": "cv3_c052",
+   "ref_product_id": "cr3_002636",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Yellow"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001386",
+    "cr3_001747",
+    "cr3_002593",
+    "cr3_003090",
+    "cr3_003124",
+    "cr3_003326",
+    "cr3_003496",
+    "cr3_003579",
+    "cr3_003660",
+    "cr3_003664",
+    "cr3_003764",
+    "cr3_003769",
+    "cr3_003814",
+    "cr3_003817",
+    "cr3_003847",
+    "cr3_003851",
+    "cr3_003892",
+    "cr3_003907",
+    "cr3_003962",
+    "cr3_004057",
+    "cr3_004070",
+    "cr3_004077",
+    "cr3_004124",
+    "cr3_004144",
+    "cr3_004156",
+    "cr3_004218",
+    "cr3_004377"
+   ],
+   "n_gt": 27
+  },
+  {
+   "id": "cv3_c053",
+   "ref_product_id": "cr3_003802",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_000507",
+    "cr3_001268",
+    "cr3_002263",
+    "cr3_003583",
+    "cr3_003736",
+    "cr3_003781",
+    "cr3_004049",
+    "cr3_004420",
+    "cr3_004525"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c054",
+   "ref_product_id": "cr3_001850",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000154",
+    "cr3_001006",
+    "cr3_001201",
+    "cr3_001271",
+    "cr3_003061",
+    "cr3_003215",
+    "cr3_003227",
+    "cr3_003480",
+    "cr3_003642",
+    "cr3_003690",
+    "cr3_003905",
+    "cr3_003936",
+    "cr3_003956",
+    "cr3_003980",
+    "cr3_003988",
+    "cr3_004009",
+    "cr3_004031",
+    "cr3_004168",
+    "cr3_004188",
+    "cr3_004258",
+    "cr3_004277",
+    "cr3_004532"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv3_c055",
+   "ref_product_id": "cr3_003291",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu hồng",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_000872",
+    "cr3_002880",
+    "cr3_003405",
+    "cr3_004052",
+    "cr3_004061",
+    "cr3_004162",
+    "cr3_004314",
+    "cr3_004346",
+    "cr3_004502",
+    "cr3_004510"
+   ],
+   "n_gt": 10
+  },
+  {
+   "id": "cv3_c056",
+   "ref_product_id": "cr3_003798",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu cam",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Orange"
+   },
+   "gt_product_ids": [
+    "cr3_003300",
+    "cr3_003392",
+    "cr3_003719",
+    "cr3_003880",
+    "cr3_004448"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c057",
+   "ref_product_id": "cr3_003060",
+   "ref_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000431",
+    "cr3_000598",
+    "cr3_000660",
+    "cr3_001227",
+    "cr3_001337",
+    "cr3_001361",
+    "cr3_001580",
+    "cr3_001901",
+    "cr3_002419",
+    "cr3_002423",
+    "cr3_002865",
+    "cr3_003031",
+    "cr3_003076"
+   ],
+   "n_gt": 13
+  },
+  {
+   "id": "cv3_c058",
+   "ref_product_id": "cr3_001762",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000969",
+    "cr3_001254",
+    "cr3_001608",
+    "cr3_001826",
+    "cr3_002392",
+    "cr3_002433",
+    "cr3_002573",
+    "cr3_002626",
+    "cr3_002652",
+    "cr3_002706",
+    "cr3_002845",
+    "cr3_003110",
+    "cr3_003591",
+    "cr3_003845"
+   ],
+   "n_gt": 14
+  },
+  {
+   "id": "cv3_c059",
+   "ref_product_id": "cr3_002005",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_001109",
+    "cr3_001657",
+    "cr3_002281",
+    "cr3_002410",
+    "cr3_003399"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c060",
+   "ref_product_id": "cr3_003983",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000705",
+    "cr3_002081",
+    "cr3_002195",
+    "cr3_002223",
+    "cr3_003175",
+    "cr3_003440",
+    "cr3_003658",
+    "cr3_003883",
+    "cr3_004058",
+    "cr3_004138",
+    "cr3_004289",
+    "cr3_004364",
+    "cr3_004369",
+    "cr3_004435",
+    "cr3_004508",
+    "cr3_004519"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c061",
+   "ref_product_id": "cr3_003329",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000930",
+    "cr3_001230",
+    "cr3_002575",
+    "cr3_003631",
+    "cr3_003689"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c062",
+   "ref_product_id": "cr3_003695",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000154",
+    "cr3_001006",
+    "cr3_001201",
+    "cr3_001271",
+    "cr3_003061",
+    "cr3_003215",
+    "cr3_003227",
+    "cr3_003480",
+    "cr3_003642",
+    "cr3_003690",
+    "cr3_003905",
+    "cr3_003936",
+    "cr3_003956",
+    "cr3_003980",
+    "cr3_003988",
+    "cr3_004009",
+    "cr3_004031",
+    "cr3_004168",
+    "cr3_004188",
+    "cr3_004258",
+    "cr3_004277",
+    "cr3_004532"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv3_c063",
+   "ref_product_id": "cr3_001294",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh navy",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_002064",
+    "cr3_002295",
+    "cr3_003345"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c064",
+   "ref_product_id": "cr3_003529",
+   "ref_attrs": {
+    "articleType": "Sweaters",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Sweaters",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000058",
+    "cr3_000175",
+    "cr3_000317",
+    "cr3_002618",
+    "cr3_004411",
+    "cr3_004439",
+    "cr3_004461"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv3_c065",
+   "ref_product_id": "cr3_003651",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xám",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr3_000147",
+    "cr3_000489",
+    "cr3_000532",
+    "cr3_000538",
+    "cr3_000785",
+    "cr3_000904",
+    "cr3_000909",
+    "cr3_001040",
+    "cr3_001090",
+    "cr3_001094",
+    "cr3_001246",
+    "cr3_001409",
+    "cr3_001743",
+    "cr3_001983",
+    "cr3_003246",
+    "cr3_003899"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c066",
+   "ref_product_id": "cr3_001165",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nam",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000133",
+    "cr3_000211",
+    "cr3_000663",
+    "cr3_000770",
+    "cr3_001048",
+    "cr3_001124",
+    "cr3_001426",
+    "cr3_001645",
+    "cr3_002478",
+    "cr3_002664",
+    "cr3_002897",
+    "cr3_002940",
+    "cr3_003059",
+    "cr3_003083",
+    "cr3_003089",
+    "cr3_003166",
+    "cr3_003298",
+    "cr3_003308",
+    "cr3_003319",
+    "cr3_003327"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c067",
+   "ref_product_id": "cr3_003850",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xám",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr3_000052",
+    "cr3_000089",
+    "cr3_000427",
+    "cr3_000814",
+    "cr3_000832",
+    "cr3_000950",
+    "cr3_000990",
+    "cr3_001190",
+    "cr3_001353",
+    "cr3_001442",
+    "cr3_001446",
+    "cr3_001464",
+    "cr3_001776",
+    "cr3_001909",
+    "cr3_002000",
+    "cr3_002048",
+    "cr3_002165",
+    "cr3_002206",
+    "cr3_003038",
+    "cr3_003595",
+    "cr3_003753",
+    "cr3_003797",
+    "cr3_003854",
+    "cr3_003857"
+   ],
+   "n_gt": 24
+  },
+  {
+   "id": "cv3_c068",
+   "ref_product_id": "cr3_003469",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu cam",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Orange"
+   },
+   "gt_product_ids": [
+    "cr3_000809",
+    "cr3_001017",
+    "cr3_001395",
+    "cr3_001871",
+    "cr3_002087",
+    "cr3_002092",
+    "cr3_002179",
+    "cr3_002302",
+    "cr3_003869"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c069",
+   "ref_product_id": "cr3_003410",
+   "ref_attrs": {
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau be",
+   "target_attrs": {
+    "articleType": "Tops",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_001602",
+    "cr3_001661",
+    "cr3_002445",
+    "cr3_002612",
+    "cr3_002742",
+    "cr3_002810"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c070",
+   "ref_product_id": "cr3_003244",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau do",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_002408",
+    "cr3_003147",
+    "cr3_003284",
+    "cr3_003715"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c071",
+   "ref_product_id": "cr3_003032",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau xanh navy",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000438",
+    "cr3_001311",
+    "cr3_002211",
+    "cr3_002326",
+    "cr3_002977",
+    "cr3_003036"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv3_c072",
+   "ref_product_id": "cr3_003139",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_000265",
+    "cr3_001154",
+    "cr3_003052"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c073",
+   "ref_product_id": "cr3_003234",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh lá",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr3_000583",
+    "cr3_001240",
+    "cr3_001670",
+    "cr3_001706",
+    "cr3_001921",
+    "cr3_002948",
+    "cr3_002980",
+    "cr3_003010",
+    "cr3_003116",
+    "cr3_003156",
+    "cr3_003162",
+    "cr3_003220",
+    "cr3_003332",
+    "cr3_003337"
+   ],
+   "n_gt": 14
+  },
+  {
+   "id": "cv3_c074",
+   "ref_product_id": "cr3_000002",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_000478",
+    "cr3_000508",
+    "cr3_000701",
+    "cr3_000715",
+    "cr3_000788"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c075",
+   "ref_product_id": "cr3_004013",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000154",
+    "cr3_001006",
+    "cr3_001201",
+    "cr3_001271",
+    "cr3_003061",
+    "cr3_003215",
+    "cr3_003227",
+    "cr3_003480",
+    "cr3_003642",
+    "cr3_003690",
+    "cr3_003905",
+    "cr3_003936",
+    "cr3_003956",
+    "cr3_003980",
+    "cr3_003988",
+    "cr3_004009",
+    "cr3_004031",
+    "cr3_004168",
+    "cr3_004188",
+    "cr3_004258",
+    "cr3_004277",
+    "cr3_004532"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv3_c076",
+   "ref_product_id": "cr3_001985",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000448",
+    "cr3_001293",
+    "cr3_001452",
+    "cr3_001478",
+    "cr3_001698",
+    "cr3_002695",
+    "cr3_003195",
+    "cr3_003224",
+    "cr3_003341",
+    "cr3_003983",
+    "cr3_003990",
+    "cr3_004017",
+    "cr3_004221",
+    "cr3_004334",
+    "cr3_004367",
+    "cr3_004522"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c077",
+   "ref_product_id": "cr3_003434",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu be",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_000371",
+    "cr3_000632",
+    "cr3_001298",
+    "cr3_001352",
+    "cr3_001429",
+    "cr3_002892",
+    "cr3_002972",
+    "cr3_003024",
+    "cr3_003040",
+    "cr3_003206",
+    "cr3_003356",
+    "cr3_003514",
+    "cr3_003875",
+    "cr3_003902"
+   ],
+   "n_gt": 14
+  },
+  {
+   "id": "cv3_c078",
+   "ref_product_id": "cr3_002453",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000414",
+    "cr3_001053",
+    "cr3_001104",
+    "cr3_001579",
+    "cr3_001671",
+    "cr3_002047",
+    "cr3_002077",
+    "cr3_003032",
+    "cr3_003044",
+    "cr3_003789",
+    "cr3_003799",
+    "cr3_003812",
+    "cr3_003831",
+    "cr3_004240",
+    "cr3_004275",
+    "cr3_004316",
+    "cr3_004434",
+    "cr3_004475"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv3_c079",
+   "ref_product_id": "cr3_000253",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_001436",
+    "cr3_001467",
+    "cr3_002720"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c080",
+   "ref_product_id": "cr3_003036",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau xam",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr3_001456",
+    "cr3_002842",
+    "cr3_003856"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c081",
+   "ref_product_id": "cr3_002647",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000414",
+    "cr3_001053",
+    "cr3_001104",
+    "cr3_001579",
+    "cr3_001671",
+    "cr3_002047",
+    "cr3_002077",
+    "cr3_003032",
+    "cr3_003044",
+    "cr3_003789",
+    "cr3_003799",
+    "cr3_003812",
+    "cr3_003831",
+    "cr3_004240",
+    "cr3_004275",
+    "cr3_004316",
+    "cr3_004434",
+    "cr3_004475"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv3_c082",
+   "ref_product_id": "cr3_001107",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000729",
+    "cr3_001003",
+    "cr3_001114",
+    "cr3_001294",
+    "cr3_001428",
+    "cr3_001715",
+    "cr3_001773",
+    "cr3_001850",
+    "cr3_001927",
+    "cr3_002466",
+    "cr3_002799",
+    "cr3_003165",
+    "cr3_003388",
+    "cr3_003396",
+    "cr3_003416",
+    "cr3_003525",
+    "cr3_003539",
+    "cr3_003592",
+    "cr3_003619",
+    "cr3_003623",
+    "cr3_003632",
+    "cr3_003634",
+    "cr3_003698",
+    "cr3_003924",
+    "cr3_003973",
+    "cr3_003992",
+    "cr3_003993",
+    "cr3_004002",
+    "cr3_004033",
+    "cr3_004065",
+    "cr3_004178",
+    "cr3_004202",
+    "cr3_004264",
+    "cr3_004278",
+    "cr3_004281",
+    "cr3_004286",
+    "cr3_004291",
+    "cr3_004315",
+    "cr3_004342",
+    "cr3_004351",
+    "cr3_004409",
+    "cr3_004441",
+    "cr3_004468",
+    "cr3_004491",
+    "cr3_004507"
+   ],
+   "n_gt": 45
+  },
+  {
+   "id": "cv3_c083",
+   "ref_product_id": "cr3_003922",
+   "ref_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Sweatshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_001076",
+    "cr3_001323",
+    "cr3_002024",
+    "cr3_002985"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c084",
+   "ref_product_id": "cr3_003994",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_004024",
+    "cr3_004026",
+    "cr3_004028",
+    "cr3_004131",
+    "cr3_004173",
+    "cr3_004209",
+    "cr3_004237",
+    "cr3_004239"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv3_c085",
+   "ref_product_id": "cr3_002456",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Khaki"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000133",
+    "cr3_000211",
+    "cr3_000663",
+    "cr3_000770",
+    "cr3_001048",
+    "cr3_001124",
+    "cr3_001426",
+    "cr3_001645",
+    "cr3_002478",
+    "cr3_002664",
+    "cr3_002897",
+    "cr3_002940",
+    "cr3_003059",
+    "cr3_003083",
+    "cr3_003089",
+    "cr3_003166",
+    "cr3_003298",
+    "cr3_003308",
+    "cr3_003319",
+    "cr3_003327"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c086",
+   "ref_product_id": "cr3_004254",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_000016",
+    "cr3_002641",
+    "cr3_002653",
+    "cr3_003239",
+    "cr3_003668",
+    "cr3_003686",
+    "cr3_003855",
+    "cr3_003873",
+    "cr3_004224",
+    "cr3_004392"
+   ],
+   "n_gt": 10
+  },
+  {
+   "id": "cv3_c087",
+   "ref_product_id": "cr3_003548",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000448",
+    "cr3_001293",
+    "cr3_001452",
+    "cr3_001478",
+    "cr3_001698",
+    "cr3_002695",
+    "cr3_003195",
+    "cr3_003224",
+    "cr3_003341",
+    "cr3_003983",
+    "cr3_003990",
+    "cr3_004017",
+    "cr3_004221",
+    "cr3_004334",
+    "cr3_004367",
+    "cr3_004522"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c088",
+   "ref_product_id": "cr3_000757",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau hong",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_000186",
+    "cr3_000573",
+    "cr3_003307",
+    "cr3_003876",
+    "cr3_003912",
+    "cr3_004307",
+    "cr3_004458"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv3_c089",
+   "ref_product_id": "cr3_002179",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Orange"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_000795",
+    "cr3_001264",
+    "cr3_001325",
+    "cr3_001406",
+    "cr3_001683",
+    "cr3_001733",
+    "cr3_001787",
+    "cr3_001877",
+    "cr3_002247",
+    "cr3_002283",
+    "cr3_002991",
+    "cr3_003471",
+    "cr3_003487",
+    "cr3_003565",
+    "cr3_003610",
+    "cr3_003620",
+    "cr3_003699",
+    "cr3_003723",
+    "cr3_003802",
+    "cr3_003813",
+    "cr3_003850"
+   ],
+   "n_gt": 21
+  },
+  {
+   "id": "cv3_c090",
+   "ref_product_id": "cr3_001550",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau xam",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr3_000302",
+    "cr3_001160",
+    "cr3_001431",
+    "cr3_003580",
+    "cr3_003607"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c091",
+   "ref_product_id": "cr3_003551",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_001109",
+    "cr3_001657",
+    "cr3_002281",
+    "cr3_002410",
+    "cr3_003399"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c092",
+   "ref_product_id": "cr3_002514",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000228",
+    "cr3_000378",
+    "cr3_000424",
+    "cr3_000838"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c093",
+   "ref_product_id": "cr3_004249",
+   "ref_attrs": {
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000431",
+    "cr3_000598",
+    "cr3_000660",
+    "cr3_001227",
+    "cr3_001337",
+    "cr3_001361",
+    "cr3_001580",
+    "cr3_001901",
+    "cr3_002419",
+    "cr3_002423",
+    "cr3_002865",
+    "cr3_003031",
+    "cr3_003076"
+   ],
+   "n_gt": 13
+  },
+  {
+   "id": "cv3_c094",
+   "ref_product_id": "cr3_003197",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr3_000343",
+    "cr3_000995",
+    "cr3_001128",
+    "cr3_001472",
+    "cr3_002007",
+    "cr3_002547",
+    "cr3_002918",
+    "cr3_003131",
+    "cr3_003167",
+    "cr3_003288",
+    "cr3_003515",
+    "cr3_003521",
+    "cr3_003531",
+    "cr3_003726",
+    "cr3_004112",
+    "cr3_004181",
+    "cr3_004182",
+    "cr3_004205",
+    "cr3_004331",
+    "cr3_004410"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c095",
+   "ref_product_id": "cr3_000134",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000380",
+    "cr3_001430",
+    "cr3_001738",
+    "cr3_002148",
+    "cr3_002220",
+    "cr3_002337",
+    "cr3_002412",
+    "cr3_002767",
+    "cr3_003254",
+    "cr3_003404",
+    "cr3_003654",
+    "cr3_003695",
+    "cr3_003708",
+    "cr3_003738",
+    "cr3_003940",
+    "cr3_003984",
+    "cr3_004011",
+    "cr3_004084",
+    "cr3_004140",
+    "cr3_004189",
+    "cr3_004219",
+    "cr3_004374",
+    "cr3_004403",
+    "cr3_004489",
+    "cr3_004505"
+   ],
+   "n_gt": 25
+  },
+  {
+   "id": "cv3_c096",
+   "ref_product_id": "cr3_004011",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000816",
+    "cr3_001247",
+    "cr3_001269",
+    "cr3_003022",
+    "cr3_003828",
+    "cr3_004023",
+    "cr3_004130",
+    "cr3_004146",
+    "cr3_004321",
+    "cr3_004415"
+   ],
+   "n_gt": 10
+  },
+  {
+   "id": "cv3_c097",
+   "ref_product_id": "cr3_004038",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_002033",
+    "cr3_002053",
+    "cr3_003080",
+    "cr3_003208",
+    "cr3_003295",
+    "cr3_003462",
+    "cr3_003697",
+    "cr3_003800",
+    "cr3_003838",
+    "cr3_003948",
+    "cr3_004036",
+    "cr3_004094",
+    "cr3_004102",
+    "cr3_004104",
+    "cr3_004180",
+    "cr3_004226",
+    "cr3_004238",
+    "cr3_004320",
+    "cr3_004348",
+    "cr3_004399",
+    "cr3_004400",
+    "cr3_004402",
+    "cr3_004437",
+    "cr3_004463",
+    "cr3_004524",
+    "cr3_004534"
+   ],
+   "n_gt": 26
+  },
+  {
+   "id": "cv3_c098",
+   "ref_product_id": "cr3_001086",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nam",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000022",
+    "cr3_000190",
+    "cr3_000334",
+    "cr3_000372",
+    "cr3_000697",
+    "cr3_000776",
+    "cr3_000790",
+    "cr3_000958",
+    "cr3_001142",
+    "cr3_001203",
+    "cr3_001270",
+    "cr3_001303",
+    "cr3_001333",
+    "cr3_001383",
+    "cr3_001515",
+    "cr3_001675",
+    "cr3_001860",
+    "cr3_001892",
+    "cr3_001914",
+    "cr3_002116",
+    "cr3_002250",
+    "cr3_002338",
+    "cr3_002382",
+    "cr3_002387",
+    "cr3_002472",
+    "cr3_002580",
+    "cr3_002931",
+    "cr3_002956",
+    "cr3_002964",
+    "cr3_002987",
+    "cr3_002993",
+    "cr3_003047",
+    "cr3_003121",
+    "cr3_003183",
+    "cr3_003194",
+    "cr3_003198",
+    "cr3_003216",
+    "cr3_003240",
+    "cr3_003244",
+    "cr3_003262",
+    "cr3_003279",
+    "cr3_003290",
+    "cr3_003293",
+    "cr3_003312",
+    "cr3_003330",
+    "cr3_003436",
+    "cr3_003811",
+    "cr3_003820"
+   ],
+   "n_gt": 48
+  },
+  {
+   "id": "cv3_c099",
+   "ref_product_id": "cr3_003061",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nam",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000139",
+    "cr3_000205",
+    "cr3_000208",
+    "cr3_000290",
+    "cr3_000356",
+    "cr3_000403",
+    "cr3_000411",
+    "cr3_000443",
+    "cr3_000526",
+    "cr3_000537",
+    "cr3_000671",
+    "cr3_000693",
+    "cr3_000812",
+    "cr3_000829",
+    "cr3_000894",
+    "cr3_000925",
+    "cr3_000926",
+    "cr3_001018",
+    "cr3_001096",
+    "cr3_001117",
+    "cr3_001147",
+    "cr3_001188",
+    "cr3_001281",
+    "cr3_001326",
+    "cr3_001351",
+    "cr3_001461",
+    "cr3_001540",
+    "cr3_001546",
+    "cr3_001558",
+    "cr3_001611",
+    "cr3_001632",
+    "cr3_001647",
+    "cr3_001772",
+    "cr3_001957",
+    "cr3_003088",
+    "cr3_003111",
+    "cr3_003139",
+    "cr3_003154",
+    "cr3_003169",
+    "cr3_003190",
+    "cr3_003202",
+    "cr3_003210",
+    "cr3_003221",
+    "cr3_003238",
+    "cr3_003249",
+    "cr3_003872"
+   ],
+   "n_gt": 46
+  },
+  {
+   "id": "cv3_c100",
+   "ref_product_id": "cr3_001503",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh navy",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_003353",
+    "cr3_004004",
+    "cr3_004083",
+    "cr3_004179"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c101",
+   "ref_product_id": "cr3_001472",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu hồng",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr3_000630",
+    "cr3_002482",
+    "cr3_003068",
+    "cr3_004282",
+    "cr3_004301"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c102",
+   "ref_product_id": "cr3_002478",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000818",
+    "cr3_001165",
+    "cr3_002884",
+    "cr3_003382",
+    "cr3_003443"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c103",
+   "ref_product_id": "cr3_001622",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000802",
+    "cr3_001266",
+    "cr3_004449"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c104",
+   "ref_product_id": "cr3_001380",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000457",
+    "cr3_000800",
+    "cr3_001274",
+    "cr3_001317",
+    "cr3_001479",
+    "cr3_001534",
+    "cr3_001598",
+    "cr3_001648",
+    "cr3_001708",
+    "cr3_002043",
+    "cr3_002135",
+    "cr3_002236",
+    "cr3_002264",
+    "cr3_002279",
+    "cr3_002369",
+    "cr3_002442",
+    "cr3_002564",
+    "cr3_002765",
+    "cr3_002789",
+    "cr3_002800",
+    "cr3_002879",
+    "cr3_003054",
+    "cr3_003372",
+    "cr3_003483",
+    "cr3_003546",
+    "cr3_003655",
+    "cr3_003757"
+   ],
+   "n_gt": 27
+  },
+  {
+   "id": "cv3_c105",
+   "ref_product_id": "cr3_000035",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau kem",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr3_000539",
+    "cr3_000943",
+    "cr3_001138",
+    "cr3_002807",
+    "cr3_003007",
+    "cr3_003143",
+    "cr3_003376",
+    "cr3_003808",
+    "cr3_003835",
+    "cr3_003908",
+    "cr3_003911",
+    "cr3_004059",
+    "cr3_004100",
+    "cr3_004106",
+    "cr3_004158",
+    "cr3_004212",
+    "cr3_004283",
+    "cr3_004347",
+    "cr3_004413",
+    "cr3_004453",
+    "cr3_004470",
+    "cr3_004503"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv3_c106",
+   "ref_product_id": "cr3_004386",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Orange"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_000119",
+    "cr3_000283",
+    "cr3_000834",
+    "cr3_001075",
+    "cr3_001575",
+    "cr3_002616",
+    "cr3_004085",
+    "cr3_004097",
+    "cr3_004113",
+    "cr3_004251",
+    "cr3_004298",
+    "cr3_004442",
+    "cr3_004460"
+   ],
+   "n_gt": 13
+  },
+  {
+   "id": "cv3_c107",
+   "ref_product_id": "cr3_001474",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001827",
+    "cr3_003075",
+    "cr3_003390",
+    "cr3_004137"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c108",
+   "ref_product_id": "cr3_002882",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phien ban nu",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001827",
+    "cr3_003075",
+    "cr3_003390",
+    "cr3_004137"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c109",
+   "ref_product_id": "cr3_004210",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh navy",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000907",
+    "cr3_001258",
+    "cr3_001804",
+    "cr3_002127",
+    "cr3_003048"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c110",
+   "ref_product_id": "cr3_002894",
+   "ref_attrs": {
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Jeans",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000900",
+    "cr3_001545",
+    "cr3_002555",
+    "cr3_002610",
+    "cr3_002611",
+    "cr3_002615",
+    "cr3_002624",
+    "cr3_002675",
+    "cr3_002685",
+    "cr3_002704",
+    "cr3_003571",
+    "cr3_003659",
+    "cr3_004123",
+    "cr3_004207",
+    "cr3_004249",
+    "cr3_004263"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c111",
+   "ref_product_id": "cr3_003980",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh navy",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr3_002064",
+    "cr3_002295",
+    "cr3_003345"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv3_c112",
+   "ref_product_id": "cr3_004406",
+   "ref_attrs": {
+    "articleType": "Blazers",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Blazers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr3_001795",
+    "cr3_002124",
+    "cr3_003933",
+    "cr3_004345",
+    "cr3_004381",
+    "cr3_004389",
+    "cr3_004440",
+    "cr3_004465"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv3_c113",
+   "ref_product_id": "cr3_001791",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_001143",
+    "cr3_002371",
+    "cr3_003884",
+    "cr3_003900",
+    "cr3_003920",
+    "cr3_003969",
+    "cr3_003975",
+    "cr3_004045",
+    "cr3_004087",
+    "cr3_004103",
+    "cr3_004155",
+    "cr3_004166",
+    "cr3_004284",
+    "cr3_004330",
+    "cr3_004432",
+    "cr3_004521"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv3_c114",
+   "ref_product_id": "cr3_002472",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr3_000133",
+    "cr3_000211",
+    "cr3_000663",
+    "cr3_000770",
+    "cr3_001048",
+    "cr3_001124",
+    "cr3_001426",
+    "cr3_001645",
+    "cr3_002478",
+    "cr3_002664",
+    "cr3_002897",
+    "cr3_002940",
+    "cr3_003059",
+    "cr3_003083",
+    "cr3_003089",
+    "cr3_003166",
+    "cr3_003298",
+    "cr3_003308",
+    "cr3_003319",
+    "cr3_003327"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv3_c115",
+   "ref_product_id": "cr3_001325",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_000507",
+    "cr3_001268",
+    "cr3_002263",
+    "cr3_003583",
+    "cr3_003736",
+    "cr3_003781",
+    "cr3_004049",
+    "cr3_004420",
+    "cr3_004525"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv3_c116",
+   "ref_product_id": "cr3_004345",
+   "ref_attrs": {
+    "articleType": "Blazers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Blazers",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr3_002368",
+    "cr3_004406",
+    "cr3_004478",
+    "cr3_004513"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv3_c117",
+   "ref_product_id": "cr3_000098",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nam",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_000823",
+    "cr3_001005",
+    "cr3_001087",
+    "cr3_001263",
+    "cr3_003271"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv3_c118",
+   "ref_product_id": "cr3_003719",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Orange"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau do",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr3_000592",
+    "cr3_000648",
+    "cr3_000740",
+    "cr3_000929",
+    "cr3_001332",
+    "cr3_001908",
+    "cr3_002305",
+    "cr3_002432",
+    "cr3_002559",
+    "cr3_002709",
+    "cr3_002782",
+    "cr3_002840",
+    "cr3_002868",
+    "cr3_002891",
+    "cr3_002929",
+    "cr3_003248",
+    "cr3_003309",
+    "cr3_003339",
+    "cr3_003344",
+    "cr3_003400",
+    "cr3_003447",
+    "cr3_003598",
+    "cr3_003645",
+    "cr3_003774",
+    "cr3_003798",
+    "cr3_003844",
+    "cr3_003932",
+    "cr3_004114",
+    "cr3_004206",
+    "cr3_004220",
+    "cr3_004223",
+    "cr3_004250",
+    "cr3_004302",
+    "cr3_004358",
+    "cr3_004419",
+    "cr3_004531",
+    "cr3_004535"
+   ],
+   "n_gt": 37
+  },
+  {
+   "id": "cv3_c119",
+   "ref_product_id": "cr3_001717",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr3_000371",
+    "cr3_000632",
+    "cr3_001298",
+    "cr3_001352",
+    "cr3_001429",
+    "cr3_002892",
+    "cr3_002972",
+    "cr3_003024",
+    "cr3_003040",
+    "cr3_003206",
+    "cr3_003356",
+    "cr3_003514",
+    "cr3_003875",
+    "cr3_003902"
+   ],
+   "n_gt": 14
+  }
+ ]
+}

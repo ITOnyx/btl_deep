@@ -1,0 +1,173 @@
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 7/888 [00:00<00:15, 56.45it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:36, 24.18it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:33, 25.96it/s]Loading weights:   2%|▏         | 21/888 [00:00<00:35, 24.11it/s]Loading weights:   3%|▎         | 27/888 [00:00<00:27, 31.89it/s]Loading weights:   3%|▎         | 31/888 [00:01<00:29, 29.21it/s]Loading weights:   4%|▍         | 35/888 [00:01<00:39, 21.47it/s]Loading weights:   5%|▍         | 40/888 [00:01<00:37, 22.50it/s]Loading weights:   5%|▍         | 43/888 [00:01<00:39, 21.54it/s]Loading weights:   5%|▌         | 46/888 [00:01<00:39, 21.53it/s]Loading weights:   6%|▌         | 51/888 [00:02<00:32, 25.45it/s]Loading weights:   6%|▌         | 55/888 [00:02<00:35, 23.36it/s]Loading weights:   7%|▋         | 59/888 [00:02<00:37, 22.09it/s]Loading weights:   7%|▋         | 62/888 [00:02<00:36, 22.68it/s]Loading weights:   7%|▋         | 65/888 [00:02<00:38, 21.25it/s]Loading weights:   8%|▊         | 68/888 [00:02<00:38, 21.53it/s]Loading weights:   8%|▊         | 71/888 [00:03<00:40, 20.26it/s]Loading weights:   8%|▊         | 74/888 [00:03<00:42, 19.05it/s]Loading weights:   9%|▊         | 77/888 [00:03<00:38, 20.82it/s]Loading weights:   9%|▉         | 80/888 [00:03<00:58, 13.82it/s]Loading weights:   9%|▉         | 83/888 [00:03<00:56, 14.30it/s]Loading weights:  10%|█         | 89/888 [00:04<00:36, 21.73it/s]Loading weights:  10%|█         | 93/888 [00:04<00:33, 23.68it/s]Loading weights:  11%|█         | 96/888 [00:04<00:38, 20.71it/s]Loading weights:  11%|█         | 99/888 [00:04<00:43, 18.28it/s]Loading weights: 100%|██████████| 888/888 [00:04<00:00, 193.13it/s]
+[test_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\test_gallery
+[test_gallery] 1290/1290 đã lưu phần part_000000.npy  (95s, mã hóa 1290, dùng lại 0)
+[test_gallery] xong 1290 vector trong 96s
+[reference_plus_crawl_v4_s100k_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\reference_plus_crawl_v4_s100k_gallery
+[reference_plus_crawl_v4_s100k_gallery] 1600/110677 đã lưu phần part_000000.npy  (113s, mã hóa 1551, dùng lại 49)
+[reference_plus_crawl_v4_s100k_gallery] 3200/110677 đã lưu phần part_001600.npy  (231s, mã hóa 3091, dùng lại 109)
+[reference_plus_crawl_v4_s100k_gallery] 4800/110677 đã lưu phần part_003200.npy  (351s, mã hóa 4631, dùng lại 169)
+[reference_plus_crawl_v4_s100k_gallery] 6400/110677 đã lưu phần part_004800.npy  (467s, mã hóa 6183, dùng lại 217)
+[reference_plus_crawl_v4_s100k_gallery] 8000/110677 đã lưu phần part_006400.npy  (582s, mã hóa 7724, dùng lại 276)
+[reference_plus_crawl_v4_s100k_gallery] 9600/110677 đã lưu phần part_008000.npy  (696s, mã hóa 9258, dùng lại 342)
+[reference_plus_crawl_v4_s100k_gallery] 11200/110677 đã lưu phần part_009600.npy  (811s, mã hóa 10810, dùng lại 390)
+[reference_plus_crawl_v4_s100k_gallery] 12800/110677 đã lưu phần part_011200.npy  (926s, mã hóa 12343, dùng lại 457)
+[reference_plus_crawl_v4_s100k_gallery] 14400/110677 đã lưu phần part_012800.npy  (1040s, mã hóa 13891, dùng lại 509)
+[reference_plus_crawl_v4_s100k_gallery] 16000/110677 đã lưu phần part_014400.npy  (1154s, mã hóa 15447, dùng lại 553)
+[reference_plus_crawl_v4_s100k_gallery] 17600/110677 đã lưu phần part_016000.npy  (1270s, mã hóa 17003, dùng lại 597)
+[reference_plus_crawl_v4_s100k_gallery] 19200/110677 đã lưu phần part_017600.npy  (1385s, mã hóa 18552, dùng lại 648)
+[reference_plus_crawl_v4_s100k_gallery] 20800/110677 đã lưu phần part_019200.npy  (1499s, mã hóa 20099, dùng lại 701)
+[reference_plus_crawl_v4_s100k_gallery] 22400/110677 đã lưu phần part_020800.npy  (1612s, mã hóa 21650, dùng lại 750)
+[reference_plus_crawl_v4_s100k_gallery] 24000/110677 đã lưu phần part_022400.npy  (1723s, mã hóa 23197, dùng lại 803)
+[reference_plus_crawl_v4_s100k_gallery] 25600/110677 đã lưu phần part_024000.npy  (1837s, mã hóa 24755, dùng lại 845)
+[reference_plus_crawl_v4_s100k_gallery] 27200/110677 đã lưu phần part_025600.npy  (1952s, mã hóa 26298, dùng lại 902)
+[reference_plus_crawl_v4_s100k_gallery] 28800/110677 đã lưu phần part_027200.npy  (2069s, mã hóa 27847, dùng lại 953)
+[reference_plus_crawl_v4_s100k_gallery] 30400/110677 đã lưu phần part_028800.npy  (2184s, mã hóa 29389, dùng lại 1011)
+[reference_plus_crawl_v4_s100k_gallery] 32000/110677 đã lưu phần part_030400.npy  (2302s, mã hóa 30935, dùng lại 1065)
+[reference_plus_crawl_v4_s100k_gallery] 33600/110677 đã lưu phần part_032000.npy  (2420s, mã hóa 32460, dùng lại 1140)
+[reference_plus_crawl_v4_s100k_gallery] 35200/110677 đã lưu phần part_033600.npy  (2537s, mã hóa 34011, dùng lại 1189)
+[reference_plus_crawl_v4_s100k_gallery] 36800/110677 đã lưu phần part_035200.npy  (2655s, mã hóa 35563, dùng lại 1237)
+[reference_plus_crawl_v4_s100k_gallery] 38400/110677 đã lưu phần part_036800.npy  (2771s, mã hóa 37118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 40000/110677 đã lưu phần part_038400.npy  (2884s, mã hóa 38718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 41600/110677 đã lưu phần part_040000.npy  (3000s, mã hóa 40318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 43200/110677 đã lưu phần part_041600.npy  (3113s, mã hóa 41918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 44800/110677 đã lưu phần part_043200.npy  (3230s, mã hóa 43518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 46400/110677 đã lưu phần part_044800.npy  (3335s, mã hóa 45118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 48000/110677 đã lưu phần part_046400.npy  (3426s, mã hóa 46718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 49600/110677 đã lưu phần part_048000.npy  (3508s, mã hóa 48318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 51200/110677 đã lưu phần part_049600.npy  (3591s, mã hóa 49918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 52800/110677 đã lưu phần part_051200.npy  (3674s, mã hóa 51518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 54400/110677 đã lưu phần part_052800.npy  (3755s, mã hóa 53118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 56000/110677 đã lưu phần part_054400.npy  (3837s, mã hóa 54718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 57600/110677 đã lưu phần part_056000.npy  (3917s, mã hóa 56318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 59200/110677 đã lưu phần part_057600.npy  (4000s, mã hóa 57918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 60800/110677 đã lưu phần part_059200.npy  (4081s, mã hóa 59518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 62400/110677 đã lưu phần part_060800.npy  (4162s, mã hóa 61118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 64000/110677 đã lưu phần part_062400.npy  (4243s, mã hóa 62718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 65600/110677 đã lưu phần part_064000.npy  (4327s, mã hóa 64318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 67200/110677 đã lưu phần part_065600.npy  (4412s, mã hóa 65918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 68800/110677 đã lưu phần part_067200.npy  (4495s, mã hóa 67518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 70400/110677 đã lưu phần part_068800.npy  (4578s, mã hóa 69118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 72000/110677 đã lưu phần part_070400.npy  (4662s, mã hóa 70718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 73600/110677 đã lưu phần part_072000.npy  (4746s, mã hóa 72318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 75200/110677 đã lưu phần part_073600.npy  (4829s, mã hóa 73918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 76800/110677 đã lưu phần part_075200.npy  (4911s, mã hóa 75518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 78400/110677 đã lưu phần part_076800.npy  (4995s, mã hóa 77118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 80000/110677 đã lưu phần part_078400.npy  (5079s, mã hóa 78718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 81600/110677 đã lưu phần part_080000.npy  (5163s, mã hóa 80318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 83200/110677 đã lưu phần part_081600.npy  (5245s, mã hóa 81918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 84800/110677 đã lưu phần part_083200.npy  (5330s, mã hóa 83518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 86400/110677 đã lưu phần part_084800.npy  (5413s, mã hóa 85118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 88000/110677 đã lưu phần part_086400.npy  (5496s, mã hóa 86718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 89600/110677 đã lưu phần part_088000.npy  (5579s, mã hóa 88318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 91200/110677 đã lưu phần part_089600.npy  (5663s, mã hóa 89918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 92800/110677 đã lưu phần part_091200.npy  (5746s, mã hóa 91518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 94400/110677 đã lưu phần part_092800.npy  (5829s, mã hóa 93118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 96000/110677 đã lưu phần part_094400.npy  (5914s, mã hóa 94718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 97600/110677 đã lưu phần part_096000.npy  (5996s, mã hóa 96318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 99200/110677 đã lưu phần part_097600.npy  (6078s, mã hóa 97918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 100800/110677 đã lưu phần part_099200.npy  (6161s, mã hóa 99518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 102400/110677 đã lưu phần part_100800.npy  (6245s, mã hóa 101118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 104000/110677 đã lưu phần part_102400.npy  (6329s, mã hóa 102718, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 105600/110677 đã lưu phần part_104000.npy  (6413s, mã hóa 104318, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 107200/110677 đã lưu phần part_105600.npy  (6498s, mã hóa 105918, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 108800/110677 đã lưu phần part_107200.npy  (6581s, mã hóa 107518, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 110400/110677 đã lưu phần part_108800.npy  (6667s, mã hóa 109118, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] 110677/110677 đã lưu phần part_110400.npy  (6681s, mã hóa 109395, dùng lại 1282)
+[reference_plus_crawl_v4_s100k_gallery] xong 110677 vector trong 6719s
+[reference_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\reference_gallery
+[reference_gallery] 1600/38646 đã lưu phần part_000000.npy  (2s, mã hóa 12, dùng lại 1588)
+[reference_gallery] 3200/38646 đã lưu phần part_001600.npy  (4s, mã hóa 39, dùng lại 3161)
+[reference_gallery] 4800/38646 đã lưu phần part_003200.npy  (6s, mã hóa 61, dùng lại 4739)
+[reference_gallery] 6400/38646 đã lưu phần part_004800.npy  (6s, mã hóa 66, dùng lại 6334)
+[reference_gallery] 8000/38646 đã lưu phần part_006400.npy  (7s, mã hóa 77, dùng lại 7923)
+[reference_gallery] 9600/38646 đã lưu phần part_008000.npy  (8s, mã hóa 94, dùng lại 9506)
+[reference_gallery] 11200/38646 đã lưu phần part_009600.npy  (9s, mã hóa 102, dùng lại 11098)
+[reference_gallery] 12800/38646 đã lưu phần part_011200.npy  (10s, mã hóa 116, dùng lại 12684)
+[reference_gallery] 14400/38646 đã lưu phần part_012800.npy  (10s, mã hóa 129, dùng lại 14271)
+[reference_gallery] 16000/38646 đã lưu phần part_014400.npy  (11s, mã hóa 143, dùng lại 15857)
+[reference_gallery] 17600/38646 đã lưu phần part_016000.npy  (12s, mã hóa 149, dùng lại 17451)
+[reference_gallery] 19200/38646 đã lưu phần part_017600.npy  (13s, mã hóa 164, dùng lại 19036)
+[reference_gallery] 20800/38646 đã lưu phần part_019200.npy  (15s, mã hóa 185, dùng lại 20615)
+[reference_gallery] 22400/38646 đã lưu phần part_020800.npy  (15s, mã hóa 199, dùng lại 22201)
+[reference_gallery] 24000/38646 đã lưu phần part_022400.npy  (17s, mã hóa 215, dùng lại 23785)
+[reference_gallery] 25600/38646 đã lưu phần part_024000.npy  (18s, mã hóa 230, dùng lại 25370)
+[reference_gallery] 27200/38646 đã lưu phần part_025600.npy  (19s, mã hóa 248, dùng lại 26952)
+[reference_gallery] 28800/38646 đã lưu phần part_027200.npy  (20s, mã hóa 267, dùng lại 28533)
+[reference_gallery] 30400/38646 đã lưu phần part_028800.npy  (21s, mã hóa 292, dùng lại 30108)
+[reference_gallery] 32000/38646 đã lưu phần part_030400.npy  (23s, mã hóa 320, dùng lại 31680)
+[reference_gallery] 33600/38646 đã lưu phần part_032000.npy  (24s, mã hóa 339, dùng lại 33261)
+[reference_gallery] 35200/38646 đã lưu phần part_033600.npy  (25s, mã hóa 348, dùng lại 34852)
+[reference_gallery] 36800/38646 đã lưu phần part_035200.npy  (26s, mã hóa 360, dùng lại 36440)
+[reference_gallery] 38400/38646 đã lưu phần part_036800.npy  (26s, mã hóa 368, dùng lại 38032)
+[reference_gallery] 38646/38646 đã lưu phần part_038400.npy  (27s, mã hóa 372, dùng lại 38274)
+[reference_gallery] xong 38646 vector trong 36s
+[reference_plus_crawl_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\reference_plus_crawl_gallery
+[reference_plus_crawl_gallery] 1600/48703 đã lưu phần part_000000.npy  (1s, mã hóa 0, dùng lại 1600)
+[reference_plus_crawl_gallery] 3200/48703 đã lưu phần part_001600.npy  (1s, mã hóa 0, dùng lại 3200)
+[reference_plus_crawl_gallery] 4800/48703 đã lưu phần part_003200.npy  (1s, mã hóa 0, dùng lại 4800)
+[reference_plus_crawl_gallery] 6400/48703 đã lưu phần part_004800.npy  (1s, mã hóa 0, dùng lại 6400)
+[reference_plus_crawl_gallery] 8000/48703 đã lưu phần part_006400.npy  (1s, mã hóa 0, dùng lại 8000)
+[reference_plus_crawl_gallery] 9600/48703 đã lưu phần part_008000.npy  (1s, mã hóa 0, dùng lại 9600)
+[reference_plus_crawl_gallery] 11200/48703 đã lưu phần part_009600.npy  (1s, mã hóa 0, dùng lại 11200)
+[reference_plus_crawl_gallery] 12800/48703 đã lưu phần part_011200.npy  (1s, mã hóa 0, dùng lại 12800)
+[reference_plus_crawl_gallery] 14400/48703 đã lưu phần part_012800.npy  (1s, mã hóa 0, dùng lại 14400)
+[reference_plus_crawl_gallery] 16000/48703 đã lưu phần part_014400.npy  (1s, mã hóa 0, dùng lại 16000)
+[reference_plus_crawl_gallery] 17600/48703 đã lưu phần part_016000.npy  (1s, mã hóa 0, dùng lại 17600)
+[reference_plus_crawl_gallery] 19200/48703 đã lưu phần part_017600.npy  (1s, mã hóa 0, dùng lại 19200)
+[reference_plus_crawl_gallery] 20800/48703 đã lưu phần part_019200.npy  (1s, mã hóa 0, dùng lại 20800)
+[reference_plus_crawl_gallery] 22400/48703 đã lưu phần part_020800.npy  (1s, mã hóa 0, dùng lại 22400)
+[reference_plus_crawl_gallery] 24000/48703 đã lưu phần part_022400.npy  (1s, mã hóa 0, dùng lại 24000)
+[reference_plus_crawl_gallery] 25600/48703 đã lưu phần part_024000.npy  (1s, mã hóa 0, dùng lại 25600)
+[reference_plus_crawl_gallery] 27200/48703 đã lưu phần part_025600.npy  (1s, mã hóa 0, dùng lại 27200)
+[reference_plus_crawl_gallery] 28800/48703 đã lưu phần part_027200.npy  (1s, mã hóa 0, dùng lại 28800)
+[reference_plus_crawl_gallery] 30400/48703 đã lưu phần part_028800.npy  (1s, mã hóa 0, dùng lại 30400)
+[reference_plus_crawl_gallery] 32000/48703 đã lưu phần part_030400.npy  (1s, mã hóa 0, dùng lại 32000)
+[reference_plus_crawl_gallery] 33600/48703 đã lưu phần part_032000.npy  (1s, mã hóa 0, dùng lại 33600)
+[reference_plus_crawl_gallery] 35200/48703 đã lưu phần part_033600.npy  (1s, mã hóa 0, dùng lại 35200)
+[reference_plus_crawl_gallery] 36800/48703 đã lưu phần part_035200.npy  (1s, mã hóa 0, dùng lại 36800)
+[reference_plus_crawl_gallery] 38400/48703 đã lưu phần part_036800.npy  (1s, mã hóa 0, dùng lại 38400)
+[reference_plus_crawl_gallery] 40000/48703 đã lưu phần part_038400.npy  (35s, mã hóa 422, dùng lại 39578)
+[reference_plus_crawl_gallery] 41600/48703 đã lưu phần part_040000.npy  (71s, mã hóa 930, dùng lại 40670)
+[reference_plus_crawl_gallery] 43200/48703 đã lưu phần part_041600.npy  (109s, mã hóa 1428, dùng lại 41772)
+[reference_plus_crawl_gallery] 44800/48703 đã lưu phần part_043200.npy  (150s, mã hóa 1945, dùng lại 42855)
+[reference_plus_crawl_gallery] 46400/48703 đã lưu phần part_044800.npy  (193s, mã hóa 2488, dùng lại 43912)
+[reference_plus_crawl_gallery] 48000/48703 đã lưu phần part_046400.npy  (223s, mã hóa 2904, dùng lại 45096)
+[reference_plus_crawl_gallery] 48703/48703 đã lưu phần part_048000.npy  (244s, mã hóa 3263, dùng lại 45440)
+[reference_plus_crawl_gallery] xong 48703 vector trong 258s
+[reference_plus_crawl_v4_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\reference_plus_crawl_v4_gallery
+[reference_plus_crawl_v4_gallery] 1600/50503 đã lưu phần part_000000.npy  (1s, mã hóa 0, dùng lại 1600)
+[reference_plus_crawl_v4_gallery] 3200/50503 đã lưu phần part_001600.npy  (1s, mã hóa 0, dùng lại 3200)
+[reference_plus_crawl_v4_gallery] 4800/50503 đã lưu phần part_003200.npy  (1s, mã hóa 0, dùng lại 4800)
+[reference_plus_crawl_v4_gallery] 6400/50503 đã lưu phần part_004800.npy  (1s, mã hóa 0, dùng lại 6400)
+[reference_plus_crawl_v4_gallery] 8000/50503 đã lưu phần part_006400.npy  (1s, mã hóa 0, dùng lại 8000)
+[reference_plus_crawl_v4_gallery] 9600/50503 đã lưu phần part_008000.npy  (1s, mã hóa 0, dùng lại 9600)
+[reference_plus_crawl_v4_gallery] 11200/50503 đã lưu phần part_009600.npy  (1s, mã hóa 0, dùng lại 11200)
+[reference_plus_crawl_v4_gallery] 12800/50503 đã lưu phần part_011200.npy  (1s, mã hóa 0, dùng lại 12800)
+[reference_plus_crawl_v4_gallery] 14400/50503 đã lưu phần part_012800.npy  (1s, mã hóa 0, dùng lại 14400)
+[reference_plus_crawl_v4_gallery] 16000/50503 đã lưu phần part_014400.npy  (1s, mã hóa 0, dùng lại 16000)
+[reference_plus_crawl_v4_gallery] 17600/50503 đã lưu phần part_016000.npy  (1s, mã hóa 0, dùng lại 17600)
+[reference_plus_crawl_v4_gallery] 19200/50503 đã lưu phần part_017600.npy  (1s, mã hóa 0, dùng lại 19200)
+[reference_plus_crawl_v4_gallery] 20800/50503 đã lưu phần part_019200.npy  (1s, mã hóa 0, dùng lại 20800)
+[reference_plus_crawl_v4_gallery] 22400/50503 đã lưu phần part_020800.npy  (1s, mã hóa 0, dùng lại 22400)
+[reference_plus_crawl_v4_gallery] 24000/50503 đã lưu phần part_022400.npy  (1s, mã hóa 0, dùng lại 24000)
+[reference_plus_crawl_v4_gallery] 25600/50503 đã lưu phần part_024000.npy  (2s, mã hóa 0, dùng lại 25600)
+[reference_plus_crawl_v4_gallery] 27200/50503 đã lưu phần part_025600.npy  (2s, mã hóa 0, dùng lại 27200)
+[reference_plus_crawl_v4_gallery] 28800/50503 đã lưu phần part_027200.npy  (2s, mã hóa 0, dùng lại 28800)
+[reference_plus_crawl_v4_gallery] 30400/50503 đã lưu phần part_028800.npy  (2s, mã hóa 0, dùng lại 30400)
+[reference_plus_crawl_v4_gallery] 32000/50503 đã lưu phần part_030400.npy  (2s, mã hóa 0, dùng lại 32000)
+[reference_plus_crawl_v4_gallery] 33600/50503 đã lưu phần part_032000.npy  (2s, mã hóa 0, dùng lại 33600)
+[reference_plus_crawl_v4_gallery] 35200/50503 đã lưu phần part_033600.npy  (2s, mã hóa 0, dùng lại 35200)
+[reference_plus_crawl_v4_gallery] 36800/50503 đã lưu phần part_035200.npy  (2s, mã hóa 0, dùng lại 36800)
+[reference_plus_crawl_v4_gallery] 38400/50503 đã lưu phần part_036800.npy  (2s, mã hóa 0, dùng lại 38400)
+[reference_plus_crawl_v4_gallery] 40000/50503 đã lưu phần part_038400.npy  (2s, mã hóa 0, dùng lại 40000)
+[reference_plus_crawl_v4_gallery] 41600/50503 đã lưu phần part_040000.npy  (2s, mã hóa 0, dùng lại 41600)
+[reference_plus_crawl_v4_gallery] 43200/50503 đã lưu phần part_041600.npy  (2s, mã hóa 0, dùng lại 43200)
+[reference_plus_crawl_v4_gallery] 44800/50503 đã lưu phần part_043200.npy  (2s, mã hóa 0, dùng lại 44800)
+[reference_plus_crawl_v4_gallery] 46400/50503 đã lưu phần part_044800.npy  (2s, mã hóa 0, dùng lại 46400)
+[reference_plus_crawl_v4_gallery] 48000/50503 đã lưu phần part_046400.npy  (2s, mã hóa 0, dùng lại 48000)
+[reference_plus_crawl_v4_gallery] 49600/50503 đã lưu phần part_048000.npy  (2s, mã hóa 8, dùng lại 49592)
+[reference_plus_crawl_v4_gallery] 50503/50503 đã lưu phần part_049600.npy  (8s, mã hóa 93, dùng lại 50410)
+[reference_plus_crawl_v4_gallery] xong 50503 vector trong 23s
+EXIT 0

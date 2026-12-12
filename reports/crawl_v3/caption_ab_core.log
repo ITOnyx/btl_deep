@@ -1,0 +1,44 @@
+[16:12:51] Loading D:\hf_cache\hub\models--OpenGVLab--InternVL2-2B\snapshots\e4f6747bd20f139e637642c6a058c6bd00b36919 in 8-bit...
+C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\site-packages\timm\models\layers\__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+FlashAttention2 is not installed.
+InternLM2ForCausalLM has generative capabilities, as `prepare_inputs_for_generation` is explicitly overwritten. However, it doesn't directly inherit from `GenerationMixin`. From 👉v4.50👈 onwards, `PreTrainedModel` will NOT inherit from `GenerationMixin`, and this model will lose the ability to call `generate` and other related functions.
+  - If you're using `trust_remote_code=True`, you can get rid of this warning by loading the model with an auto class. See https://huggingface.co/docs/transformers/en/model_doc/auto#auto-classes
+  - If you are the owner of the model architecture code, please modify your model class such that it inherits from `GenerationMixin` (after `PreTrainedModel`, otherwise you'll get an exception).
+  - If you are not the owner of the model architecture class, please contact the model code owner to update it.
+Warning: Flash attention is not available, using eager attention instead.
+[16:13:02] Loaded D:\hf_cache\hub\models--OpenGVLab--InternVL2-2B\snapshots\e4f6747bd20f139e637642c6a058c6bd00b36919! Peak VRAM: 2.80 GB
+C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\Image.py:981: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[25/300] Saved cache. Avg speed: 5.94s/img
+[50/300] Saved cache. Avg speed: 5.77s/img
+[75/300] Saved cache. Avg speed: 5.68s/img
+[100/300] Saved cache. Avg speed: 5.82s/img
+[125/300] Saved cache. Avg speed: 5.98s/img
+[150/300] Saved cache. Avg speed: 6.12s/img
+[175/300] Saved cache. Avg speed: 6.27s/img
+[200/300] Saved cache. Avg speed: 6.37s/img
+[225/300] Saved cache. Avg speed: 6.29s/img
+[250/300] Saved cache. Avg speed: 6.24s/img
+[275/300] Saved cache. Avg speed: 6.19s/img
+[300/300] Saved cache. Avg speed: 6.15s/img
+[16:43:48] Unloaded model. VRAM freed.
+{
+  "seed": 42,
+  "n_samples": 300,
+  "quantization": "8bit",
+  "gen_params": {
+    "max_new_tokens": 48,
+    "do_sample": false,
+    "num_beams": 1
+  },
+  "internvl2": {
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "n": 300,
+    "n_error": 0,
+    "peak_vram_gb": 3.44,
+    "mean_latency_sec": 6.152,
+    "wall_sec_this_run": 1857.4
+  }
+}

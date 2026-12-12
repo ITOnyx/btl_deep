@@ -1,0 +1,201 @@
+split,stream,config,query,target_domain,dom_err,grp_err,col_hit_ov,col_hit_wd,joint_prec,k
+heldout,text_to_image,cfg_v5_09,áo sơ mi nữ màu trắng,Quần áo,0.0,0.0,0.4,0.4,0.3,10
+heldout,text_to_image,cfg_v5_10,áo sơ mi nữ màu trắng,Quần áo,0.0,0.0,0.5,0.5,0.5,10
+heldout,text_to_image,cfg_v5_09,ao so mi nam mau trang,Quần áo,0.0,0.1,0.5,0.5,0.0,10
+heldout,text_to_image,cfg_v5_10,ao so mi nam mau trang,Quần áo,0.0,0.0,0.9,0.9,0.0,10
+heldout,text_to_image,cfg_v5_09,áo thun nam màu đỏ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_10,áo thun nam màu đỏ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,ao thun nu mau den,Quần áo,0.0,0.0,0.6,0.6,0.6,10
+heldout,text_to_image,cfg_v5_10,ao thun nu mau den,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,áo khoác nữ màu đen,Quần áo,0.1,0.2,0.9,0.8888888888888888,0.0,10
+heldout,text_to_image,cfg_v5_10,áo khoác nữ màu đen,Quần áo,0.0,0.0,0.9,0.9,0.0,10
+heldout,text_to_image,cfg_v5_09,áo len nam màu xám,Quần áo,0.0,0.0,0.8,0.8,0.2,10
+heldout,text_to_image,cfg_v5_10,áo len nam màu xám,Quần áo,0.0,0.0,0.8,0.8,0.2,10
+heldout,text_to_image,cfg_v5_09,quần jean nữ màu xanh,Quần áo,0.1,0.2,0.9,0.8888888888888888,0.3,10
+heldout,text_to_image,cfg_v5_10,quần jean nữ màu xanh,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,quan tay nu mau den,Quần áo,1.0,1.0,1.0,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,quan tay nu mau den,Quần áo,0.0,0.7,0.5,0.5,0.0,10
+heldout,text_to_image,cfg_v5_09,quần short nam màu xanh,Quần áo,0.3,0.6,0.4,0.2857142857142857,0.1,10
+heldout,text_to_image,cfg_v5_10,quần short nam màu xanh,Quần áo,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,chân váy nữ màu đỏ,Quần áo,0.7,0.7,0.8,0.3333333333333333,0.1,10
+heldout,text_to_image,cfg_v5_10,chân váy nữ màu đỏ,Quần áo,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,váy liền nữ màu đen,Quần áo,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_10,váy liền nữ màu đen,Quần áo,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_09,vay nu mau xanh,Quần áo,0.0,0.1,0.2,0.2,0.1,10
+heldout,text_to_image,cfg_v5_10,vay nu mau xanh,Quần áo,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,áo lót nữ màu đen,Quần áo,0.0,0.9,1.0,1.0,0.1,10
+heldout,text_to_image,cfg_v5_10,áo lót nữ màu đen,Quần áo,0.0,0.8,1.0,1.0,0.1,10
+heldout,text_to_image,cfg_v5_09,quần lót nam màu xám,Quần áo,0.0,0.0,0.2,0.2,0.2,10
+heldout,text_to_image,cfg_v5_10,quần lót nam màu xám,Quần áo,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_09,đồ bơi nữ màu đen,Quần áo,0.4,0.7,1.0,1.0,0.1,10
+heldout,text_to_image,cfg_v5_10,đồ bơi nữ màu đen,Quần áo,0.0,0.0,0.5,0.5,0.1,10
+heldout,text_to_image,cfg_v5_09,áo hoodie nam màu đen,Quần áo,0.0,0.2,1.0,1.0,0.1,10
+heldout,text_to_image,cfg_v5_10,áo hoodie nam màu đen,Quần áo,0.0,0.0,0.5,0.5,0.2,10
+heldout,text_to_image,cfg_v5_09,giày thể thao nữ màu trắng,Giày dép,0.0,0.0,1.0,1.0,0.6,10
+heldout,text_to_image,cfg_v5_10,giày thể thao nữ màu trắng,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,giay the thao nu,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_10,giay the thao nu,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,giày thường nữ màu đen,Giày dép,0.0,0.0,0.9,0.9,0.4,10
+heldout,text_to_image,cfg_v5_10,giày thường nữ màu đen,Giày dép,0.0,0.0,0.9,0.9,0.9,10
+heldout,text_to_image,cfg_v5_09,giày tây nam màu nâu,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_10,giày tây nam màu nâu,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,giày cao gót nữ màu đen,Giày dép,0.0,0.1,1.0,1.0,0.4,10
+heldout,text_to_image,cfg_v5_10,giày cao gót nữ màu đen,Giày dép,0.0,0.0,0.4,0.4,0.4,10
+heldout,text_to_image,cfg_v5_09,giay bup be nu mau den,Giày dép,0.0,0.0,0.2,0.2,0.2,10
+heldout,text_to_image,cfg_v5_10,giay bup be nu mau den,Giày dép,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_09,sandal nam màu nâu,Giày dép,0.9,0.9,0.5,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,sandal nam màu nâu,Giày dép,0.0,0.9,0.4,0.4,0.0,10
+heldout,text_to_image,cfg_v5_09,dép xỏ ngón nữ màu hồng,Giày dép,0.0,0.1,0.2,0.2,0.1,10
+heldout,text_to_image,cfg_v5_10,dép xỏ ngón nữ màu hồng,Giày dép,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,túi xách nữ màu đen,Túi & Ví,0.0,0.0,0.6,0.6,0.4,10
+heldout,text_to_image,cfg_v5_10,túi xách nữ màu đen,Túi & Ví,0.0,0.0,0.5,0.5,0.5,10
+heldout,text_to_image,cfg_v5_09,tui xach nu mau trang,Túi & Ví,0.1,0.1,0.1,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,tui xach nu mau trang,Túi & Ví,0.0,0.0,0.0,0.0,0.0,10
+heldout,text_to_image,cfg_v5_09,túi xách màu nâu,Túi & Ví,0.0,0.0,0.8,0.8,0.8,10
+heldout,text_to_image,cfg_v5_10,túi xách màu nâu,Túi & Ví,0.0,0.0,0.8,0.8,0.8,10
+heldout,text_to_image,cfg_v5_09,balo nữ màu đen,Túi & Ví,0.0,0.0,0.7,0.7,0.6,10
+heldout,text_to_image,cfg_v5_10,balo nữ màu đen,Túi & Ví,0.0,0.0,0.6,0.6,0.6,10
+heldout,text_to_image,cfg_v5_09,balo nam màu xám,Túi & Ví,0.0,0.0,0.3,0.3,0.2,10
+heldout,text_to_image,cfg_v5_10,balo nam màu xám,Túi & Ví,0.0,0.0,0.2,0.2,0.2,10
+heldout,text_to_image,cfg_v5_09,ví cầm tay nữ màu đen,Túi & Ví,0.0,0.3,0.8,0.8,0.5,10
+heldout,text_to_image,cfg_v5_10,ví cầm tay nữ màu đen,Túi & Ví,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,ví nam màu đen,Túi & Ví,0.0,0.0,0.6,0.6,0.6,10
+heldout,text_to_image,cfg_v5_10,ví nam màu đen,Túi & Ví,0.0,0.0,0.9,0.9,0.9,10
+heldout,text_to_image,cfg_v5_09,đồng hồ nam màu bạc,Đồng hồ,0.0,0.0,0.6,0.6,0.6,10
+heldout,text_to_image,cfg_v5_10,đồng hồ nam màu bạc,Đồng hồ,0.0,0.0,0.9,0.9,0.9,10
+heldout,text_to_image,cfg_v5_09,dong ho nu mau trang,Đồng hồ,1.0,1.0,0.4,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,dong ho nu mau trang,Đồng hồ,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_09,đồng hồ nữ màu vàng hồng,Đồng hồ,0.0,0.0,0.0,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,đồng hồ nữ màu vàng hồng,Đồng hồ,0.0,0.0,0.0,0.0,0.0,10
+heldout,text_to_image,cfg_v5_09,đồng hồ thể thao nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_10,đồng hồ thể thao nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,dong ho day da nam,Đồng hồ,1.0,1.0,1.0,1.0,0.0,10
+heldout,text_to_image,cfg_v5_10,dong ho day da nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,vòng tay nữ màu vàng,Trang sức,0.6,0.6,0.1,0.25,0.0,10
+heldout,text_to_image,cfg_v5_10,vòng tay nữ màu vàng,Trang sức,0.0,0.0,0.1,0.1,0.0,10
+heldout,text_to_image,cfg_v5_09,bông tai nữ màu bạc,Trang sức,0.2,0.2,1.0,1.0,0.3,10
+heldout,text_to_image,cfg_v5_10,bông tai nữ màu bạc,Trang sức,0.0,0.0,0.3,0.3,0.3,10
+heldout,text_to_image,cfg_v5_09,dây chuyền nữ màu vàng,Trang sức,0.5,0.5,0.0,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,dây chuyền nữ màu vàng,Trang sức,0.0,0.0,0.1,0.1,0.0,10
+heldout,text_to_image,cfg_v5_09,nhẫn nữ màu bạc,Trang sức,0.2,0.2,1.0,1.0,0.2,10
+heldout,text_to_image,cfg_v5_10,nhẫn nữ màu bạc,Trang sức,0.0,0.0,0.8,0.8,0.2,10
+heldout,text_to_image,cfg_v5_09,vong co nu,Trang sức,1.0,1.0,1.0,1.0,0.0,10
+heldout,text_to_image,cfg_v5_10,vong co nu,Trang sức,0.0,0.0,1.0,1.0,0.0,10
+heldout,text_to_image,cfg_v5_09,kính mát nữ màu đen,Kính mắt,0.0,0.0,0.7,0.7,0.7,10
+heldout,text_to_image,cfg_v5_10,kính mát nữ màu đen,Kính mắt,0.0,0.0,0.8,0.8,0.8,10
+heldout,text_to_image,cfg_v5_09,kinh mat nam mau nau,Kính mắt,0.2,0.2,0.3,0.125,0.1,10
+heldout,text_to_image,cfg_v5_10,kinh mat nam mau nau,Kính mắt,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,kính mát gọng bạc,Kính mắt,0.0,0.0,0.2,0.2,0.2,10
+heldout,text_to_image,cfg_v5_10,kính mát gọng bạc,Kính mắt,0.0,0.0,0.2,0.2,0.2,10
+heldout,text_to_image,cfg_v5_09,kinh ram nu,Kính mắt,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_10,kinh ram nu,Kính mắt,0.0,0.0,1.0,1.0,1.0,10
+heldout,text_to_image,cfg_v5_09,thắt lưng nam màu đen,Phụ kiện thời trang,0.0,0.0,0.5,0.5,0.5,10
+heldout,text_to_image,cfg_v5_10,thắt lưng nam màu đen,Phụ kiện thời trang,0.0,0.0,0.5,0.5,0.5,10
+heldout,text_to_image,cfg_v5_09,cà vạt nam màu xanh,Phụ kiện thời trang,0.7,0.7,0.9,1.0,0.3,10
+heldout,text_to_image,cfg_v5_10,cà vạt nam màu xanh,Phụ kiện thời trang,0.0,0.5,0.8,0.8,0.3,10
+heldout,text_to_image,cfg_v5_09,mũ lưỡi trai nữ màu trắng,Phụ kiện thời trang,0.2,0.2,0.3,0.125,0.1,10
+heldout,text_to_image,cfg_v5_10,mũ lưỡi trai nữ màu trắng,Phụ kiện thời trang,0.0,0.0,0.1,0.1,0.1,10
+heldout,text_to_image,cfg_v5_09,khăn choàng nữ màu đỏ,Phụ kiện thời trang,0.5,0.5,0.5,0.0,0.0,10
+heldout,text_to_image,cfg_v5_10,khăn choàng nữ màu đỏ,Phụ kiện thời trang,0.0,0.0,0.1,0.1,0.0,10
+heldout,text_to_image,cfg_v5_09,tất nữ màu trắng,Phụ kiện thời trang,0.4,0.4,0.7,0.5,0.3,10
+heldout,text_to_image,cfg_v5_10,tất nữ màu trắng,Phụ kiện thời trang,0.0,0.0,0.4,0.4,0.4,10
+heldout,cir,cir_v1_05,PID 28714 + nhưng cho nữ,Quần áo,0.1,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 28714 + nhưng cho nữ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 32495 + nhưng màu đen,Giày dép,0.3,0.4,1.0,1.0,0.3,10
+heldout,cir,cir_v1_06,PID 32495 + nhưng màu đen,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 36919 + nhưng màu trắng,Túi & Ví,0.7,0.7,0.8,0.3333333333333333,0.1,10
+heldout,cir,cir_v1_06,PID 36919 + nhưng màu trắng,Túi & Ví,0.0,0.0,0.1,0.1,0.1,10
+heldout,cir,cir_v1_05,PID 45144 + nhưng màu đỏ,Đồng hồ,1.0,1.0,0.3,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 45144 + nhưng màu đỏ,Đồng hồ,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 52165 + nhưng cho nữ,Trang sức,0.7,0.7,1.0,1.0,0.1,10
+heldout,cir,cir_v1_06,PID 52165 + nhưng cho nữ,Trang sức,0.0,0.0,1.0,1.0,0.5,10
+heldout,cir,cir_v1_05,PID 16096 + nhưng màu đỏ,Kính mắt,0.5,0.5,0.5,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 16096 + nhưng màu đỏ,Kính mắt,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 33983 + nhưng cho nam,Phụ kiện thời trang,0.8,0.8,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 33983 + nhưng cho nam,Phụ kiện thời trang,0.0,0.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_05,PID 26864 + nhưng cho nữ,Quần áo,0.2,0.2,1.0,1.0,0.4,10
+heldout,cir,cir_v1_06,PID 26864 + nhưng cho nữ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 6455 + nhưng màu hồng,Giày dép,0.9,0.9,0.3,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 6455 + nhưng màu hồng,Giày dép,0.0,0.0,0.1,0.1,0.1,10
+heldout,cir,cir_v1_05,PID 4605 + nhưng màu trắng,Túi & Ví,0.5,0.5,0.2,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 4605 + nhưng màu trắng,Túi & Ví,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 31835 + nhưng cho nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_06,PID 31835 + nhưng cho nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 46151 + nhưng màu đen,Trang sức,0.9,0.9,0.0,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 46151 + nhưng màu đen,Trang sức,0.0,0.0,0.1,0.1,0.0,10
+heldout,cir,cir_v1_05,PID 8705 + nhưng màu hồng,Kính mắt,0.3,0.3,0.4,0.2857142857142857,0.2,10
+heldout,cir,cir_v1_06,PID 8705 + nhưng màu hồng,Kính mắt,0.0,0.0,0.2,0.2,0.2,10
+heldout,cir,cir_v1_05,PID 38404 + nhưng màu đỏ,Phụ kiện thời trang,0.8,0.9,0.4,0.5,0.0,10
+heldout,cir,cir_v1_06,PID 38404 + nhưng màu đỏ,Phụ kiện thời trang,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 19661 + nhưng màu hồng,Quần áo,0.5,0.5,0.7,0.4,0.0,10
+heldout,cir,cir_v1_06,PID 19661 + nhưng màu hồng,Quần áo,0.0,0.0,0.3,0.3,0.0,10
+heldout,cir,cir_v1_05,PID 33511 + nhưng màu xanh dương,Giày dép,0.2,0.4,0.3,0.375,0.1,10
+heldout,cir,cir_v1_06,PID 33511 + nhưng màu xanh dương,Giày dép,0.0,0.0,0.3,0.3,0.3,10
+heldout,cir,cir_v1_05,PID 47344 + nhưng màu xanh dương,Túi & Ví,0.9,0.9,1.0,1.0,0.1,10
+heldout,cir,cir_v1_06,PID 47344 + nhưng màu xanh dương,Túi & Ví,0.0,0.0,0.1,0.1,0.1,10
+heldout,cir,cir_v1_05,PID 30095 + nhưng màu trắng,Đồng hồ,1.0,1.0,0.7,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 30095 + nhưng màu trắng,Đồng hồ,0.0,0.0,0.2,0.2,0.2,10
+heldout,cir,cir_v1_05,PID 48806 + nhưng màu đỏ,Trang sức,1.0,1.0,0.8,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 48806 + nhưng màu đỏ,Trang sức,0.0,0.0,0.2,0.2,0.1,10
+heldout,cir,cir_v1_05,PID 50206 + nhưng màu trắng,Kính mắt,0.5,0.5,0.6,0.4,0.2,10
+heldout,cir,cir_v1_06,PID 50206 + nhưng màu trắng,Kính mắt,0.0,0.0,0.2,0.2,0.2,10
+heldout,cir,cir_v1_05,PID 35246 + nhưng cho nam,Phụ kiện thời trang,1.0,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 35246 + nhưng cho nam,Phụ kiện thời trang,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 6286 + nhưng màu hồng,Quần áo,0.2,0.2,0.5,0.375,0.3,10
+heldout,cir,cir_v1_06,PID 6286 + nhưng màu hồng,Quần áo,0.0,0.0,0.4,0.4,0.4,10
+heldout,cir,cir_v1_05,PID 44465 + nhưng màu trắng,Giày dép,0.3,0.6,0.7,0.5714285714285714,0.3,10
+heldout,cir,cir_v1_06,PID 44465 + nhưng màu trắng,Giày dép,0.0,0.0,0.3,0.3,0.3,10
+heldout,cir,cir_v1_05,PID 21811 + nhưng cho nam,Túi & Ví,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_06,PID 21811 + nhưng cho nam,Túi & Ví,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 40562 + nhưng màu đen,Đồng hồ,0.5,0.5,1.0,1.0,0.5,10
+heldout,cir,cir_v1_06,PID 40562 + nhưng màu đen,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 46034 + nhưng màu đen,Trang sức,0.9,0.9,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 46034 + nhưng màu đen,Trang sức,0.0,0.0,0.1,0.1,0.0,10
+heldout,cir,cir_v1_05,PID 29890 + nhưng màu đỏ,Kính mắt,0.9,0.9,0.9,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 29890 + nhưng màu đỏ,Kính mắt,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 25715 + nhưng màu đen,Phụ kiện thời trang,0.9,0.9,1.0,1.0,0.1,10
+heldout,cir,cir_v1_06,PID 25715 + nhưng màu đen,Phụ kiện thời trang,0.0,0.2,0.3,0.3,0.1,10
+heldout,cir,cir_v1_05,PID 28799 + nhưng cho nữ,Quần áo,0.8,0.9,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 28799 + nhưng cho nữ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 3227 + nhưng cho nữ,Giày dép,0.6,0.6,1.0,1.0,0.3,10
+heldout,cir,cir_v1_06,PID 3227 + nhưng cho nữ,Giày dép,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 7618 + nhưng màu đen,Túi & Ví,0.1,0.1,1.0,1.0,0.9,10
+heldout,cir,cir_v1_06,PID 7618 + nhưng màu đen,Túi & Ví,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 29509 + nhưng màu xanh dương,Đồng hồ,0.7,0.7,0.6,1.0,0.3,10
+heldout,cir,cir_v1_06,PID 29509 + nhưng màu xanh dương,Đồng hồ,0.0,0.0,0.5,0.5,0.5,10
+heldout,cir,cir_v1_05,PID 52177 + nhưng màu hồng,Trang sức,0.9,0.9,0.8,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 52177 + nhưng màu hồng,Trang sức,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 51736 + nhưng cho nữ,Kính mắt,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_06,PID 51736 + nhưng cho nữ,Kính mắt,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 33727 + nhưng màu xanh dương,Phụ kiện thời trang,0.6,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 33727 + nhưng màu xanh dương,Phụ kiện thời trang,0.0,0.3,0.5,0.5,0.1,10
+heldout,cir,cir_v1_05,PID 2035 + nhưng màu trắng,Quần áo,0.1,0.3,1.0,1.0,0.7,10
+heldout,cir,cir_v1_06,PID 2035 + nhưng màu trắng,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 25018 + nhưng màu vàng,Giày dép,0.0,0.2,0.6,0.6,0.3,10
+heldout,cir,cir_v1_06,PID 25018 + nhưng màu vàng,Giày dép,0.0,0.0,0.3,0.3,0.3,10
+heldout,cir,cir_v1_05,PID 46978 + nhưng màu đen,Túi & Ví,0.5,1.0,0.9,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 46978 + nhưng màu đen,Túi & Ví,0.0,0.0,0.2,0.2,0.2,10
+heldout,cir,cir_v1_05,PID 53578 + nhưng cho nam,Đồng hồ,0.2,0.2,1.0,1.0,0.8,10
+heldout,cir,cir_v1_06,PID 53578 + nhưng cho nam,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 48788 + nhưng màu đen,Trang sức,1.0,1.0,1.0,0.0,0.0,10
+heldout,cir,cir_v1_06,PID 48788 + nhưng màu đen,Trang sức,0.0,0.0,0.2,0.2,0.0,10
+heldout,cir,cir_v1_05,PID 39999 + nhưng màu đen,Kính mắt,0.2,0.2,1.0,1.0,0.8,10
+heldout,cir,cir_v1_06,PID 39999 + nhưng màu đen,Kính mắt,0.0,0.0,0.8,0.8,0.8,10
+heldout,cir,cir_v1_05,PID 35246 + nhưng cho nữ,Phụ kiện thời trang,1.0,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 35246 + nhưng cho nữ,Phụ kiện thời trang,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 23154 + nhưng màu đỏ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_06,PID 23154 + nhưng màu đỏ,Quần áo,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 45581 + nhưng màu đen,Giày dép,0.1,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 45581 + nhưng màu đen,Giày dép,0.0,0.0,0.0,0.0,0.0,10
+heldout,cir,cir_v1_05,PID 48186 + nhưng màu đen,Túi & Ví,0.6,0.7,1.0,1.0,0.3,10
+heldout,cir,cir_v1_06,PID 48186 + nhưng màu đen,Túi & Ví,0.0,0.0,0.4,0.4,0.4,10
+heldout,cir,cir_v1_05,PID 28577 + nhưng cho nữ,Đồng hồ,1.0,1.0,1.0,1.0,0.0,10
+heldout,cir,cir_v1_06,PID 28577 + nhưng cho nữ,Đồng hồ,0.0,0.0,1.0,1.0,1.0,10
+heldout,cir,cir_v1_05,PID 43794 + nhưng màu trắng,Trang sức,0.9,0.9,1.0,1.0,0.1,10
+heldout,cir,cir_v1_06,PID 43794 + nhưng màu trắng,Trang sức,0.0,0.0,0.2,0.2,0.1,10
+heldout,cir,cir_v1_05,PID 30270 + nhưng màu hồng,Kính mắt,0.5,0.5,0.7,0.4,0.2,10
+heldout,cir,cir_v1_06,PID 30270 + nhưng màu hồng,Kính mắt,0.0,0.0,0.2,0.2,0.2,10
+heldout,cir,cir_v1_05,PID 25434 + nhưng màu trắng,Phụ kiện thời trang,0.6,0.6,1.0,1.0,0.4,10
+heldout,cir,cir_v1_06,PID 25434 + nhưng màu trắng,Phụ kiện thời trang,0.0,0.0,0.4,0.4,0.4,10
+heldout,cir,cir_v1_05,PID 7520 + nhưng màu đỏ,Quần áo,0.2,0.2,1.0,1.0,0.7,10
+heldout,cir,cir_v1_06,PID 7520 + nhưng màu đỏ,Quần áo,0.0,0.0,1.0,1.0,1.0,10

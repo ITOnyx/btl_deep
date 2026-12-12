@@ -1,0 +1,132 @@
+{
+  "timestamp_utc": "2026-11-26T17:19:30+00:00",
+  "git_head": "0d7982a4ef4a601e43931038d4539ef02ee04644",
+  "mode": "full",
+  "elapsed_sec": 1017.6,
+  "user_agent": "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)",
+  "n_records": 2246,
+  "n_pass": 2166,
+  "pass_by_source": {
+    "pantio": 700,
+    "cardina": 700,
+    "dottie": 3,
+    "oldsailor": 84,
+    "yame": 404,
+    "coolmate": 275
+  },
+  "label_status": {
+    "ok": 1994,
+    "needs_review": 172
+  },
+  "colour_coverage": {
+    "Black": 497,
+    "Blue": 285,
+    "White": 278,
+    "Brown": 242,
+    "Grey": 177,
+    "Pink": 122,
+    "Red": 81,
+    "Navy Blue": 81,
+    "Beige": 59,
+    "Yellow": 54,
+    "Orange": 51,
+    "Green": 42,
+    "Cream": 36,
+    "Tan": 28,
+    "Purple": 25,
+    "(trống)": 23,
+    "Rose": 12,
+    "Turquoise Blue": 12,
+    "Maroon": 12,
+    "Olive": 10,
+    "Sea Green": 7,
+    "Lavender": 6,
+    "Peach": 5,
+    "Nude": 5,
+    "Charcoal": 5,
+    "Grey Melange": 4,
+    "Burgundy": 2,
+    "Silver": 2,
+    "Khaki": 2,
+    "Bronze": 1
+  },
+  "per_source_stats": [
+    {
+      "source": "coolmate",
+      "target_pass": 900,
+      "already_pass": 8,
+      "new_pass": 267,
+      "started": 1795712553.0163445,
+      "halted": "",
+      "elapsed": 851.0,
+      "drop": {
+        "banner_url_keyword": 8,
+        "out_of_scope": 5,
+        "blurry": 1,
+        "download_failed": 1
+      }
+    },
+    {
+      "source": "yame",
+      "target_pass": 500,
+      "already_pass": 8,
+      "new_pass": 396,
+      "started": 1795712553.017234,
+      "halted": "",
+      "elapsed": 1017.5,
+      "drop": {
+        "out_of_scope": 11,
+        "blurry": 34,
+        "banner": 1
+      }
+    }
+  ],
+  "config": {
+    "seed": 42,
+    "user_agent": "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)",
+    "max_req_per_sec_per_domain": 1.0,
+    "max_concurrent_per_domain": 2,
+    "max_domain_workers": 6,
+    "timeout_sec": 15,
+    "max_retries": 3,
+    "backoff_factor": 1.5,
+    "preserve_raw_bytes": true,
+    "exclude_url_sources": [
+      "data/crawl_v2/raw_crawled.jsonl",
+      "data/external_test/raw_crawled.jsonl",
+      "data/crawl_v3/raw_crawled.jsonl"
+    ],
+    "paths": {
+      "data_dir": "data/crawl_v4",
+      "images_dir": "data/crawl_v4/images",
+      "quarantine_dir": "data/crawl_v4/_quarantine",
+      "raw_state_file": "data/crawl_v4/raw_crawled.jsonl",
+      "reports_dir": "reports/crawl_v4",
+      "robots_dir": "reports/crawl_v4/robots",
+      "crawl_log_csv": "reports/crawl_v4/crawl_log.csv",
+      "quarantine_log_csv": "reports/crawl_v4/quarantine_log.csv",
+      "metadata_csv": "reports/crawl_v4/metadata.csv",
+      "metadata_jsonl": "reports/crawl_v4/metadata.jsonl",
+      "run_manifest_json": "reports/crawl_v4/run_manifest.json"
+    },
+    "quality_filter": {
+      "min_short_side": 224,
+      "blur_laplacian_threshold": 12.0,
+      "phash_hamming_threshold": 1,
+      "cross_phash_hamming_threshold": 4
+    },
+    "quotas": {
+      "pilot_per_source": 8,
+      "per_source": {
+        "teelab": 600,
+        "cardina": 700,
+        "pantio": 700,
+        "oldsailor": 600,
+        "dottie": 250,
+        "chautfifth": 150,
+        "coolmate": 900,
+        "yame": 500
+      }
+    }
+  }
+}

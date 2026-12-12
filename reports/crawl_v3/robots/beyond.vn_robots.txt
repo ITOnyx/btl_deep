@@ -1,0 +1,13 @@
+# Fetched from: https://beyond.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:12+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# START YOAST BLOCK
+# ---------------------------
+User-agent: *
+Disallow:
+
+Sitemap: https://beyond.vn/sitemap_index.xml
+# ---------------------------
+# END YOAST BLOCK

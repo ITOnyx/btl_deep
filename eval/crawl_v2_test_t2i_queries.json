@@ -1,0 +1,3347 @@
+{
+ "source_gallery": "index/crawl_v2_test_gallery",
+ "seed": 42,
+ "gallery_id_map_sha256": "3e257ca2c3f2bd5ac0988a698eb6248e88bec3e67cb07820d69f4a329d0b13f6",
+ "queries": [
+  {
+   "id": "cv2t_t000",
+   "kind": "template",
+   "query": "giay the thao nu xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t001",
+   "kind": "template",
+   "query": "vay lien nu",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t002",
+   "kind": "template",
+   "query": "quần dài nam màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t003",
+   "kind": "template",
+   "query": "balo xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t004",
+   "kind": "template",
+   "query": "dép xỏ ngón màu hồng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t005",
+   "kind": "template",
+   "query": "áo sơ mi cho bé trai",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Boys"
+   }
+  },
+  {
+   "id": "cv2t_t006",
+   "kind": "template",
+   "query": "giày thể thao cho nam màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t007",
+   "kind": "template",
+   "query": "giày thể thao bé gái trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t008",
+   "kind": "template",
+   "query": "dép xỏ ngón nữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t009",
+   "kind": "template",
+   "query": "giày thể thao nữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t010",
+   "kind": "template",
+   "query": "dép sandal bé gái hồng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t011",
+   "kind": "template",
+   "query": "giày thể thao cho nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t012",
+   "kind": "template",
+   "query": "áo sơ mi nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t013",
+   "kind": "template",
+   "query": "kính mát màu vàng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "baseColour": [
+     "Yellow"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t014",
+   "kind": "template",
+   "query": "quan short cho nam mau den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t015",
+   "kind": "template",
+   "query": "dep sandal cho nu xanh la",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Green"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t016",
+   "kind": "template",
+   "query": "cà vạt cho nam xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ties"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t017",
+   "kind": "template",
+   "query": "tui xach nu mau nau",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t018",
+   "kind": "template",
+   "query": "quan boxer nam mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t019",
+   "kind": "template",
+   "query": "dep xo ngon cho be trai mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t020",
+   "kind": "template",
+   "query": "giay thuong cho nu mau den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t021",
+   "kind": "template",
+   "query": "túi đeo chéo nam nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Messenger Bag"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t022",
+   "kind": "template",
+   "query": "dép sandal nữ màu kem",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t023",
+   "kind": "template",
+   "query": "váy liền bé gái màu vàng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "Yellow"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t024",
+   "kind": "template",
+   "query": "ao thun mau do",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "baseColour": [
+     "Red"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t025",
+   "kind": "template",
+   "query": "bộ quần áo bé trai trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t026",
+   "kind": "template",
+   "query": "kính mát",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t027",
+   "kind": "template",
+   "query": "kính mát nữ màu vàng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Yellow"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t028",
+   "kind": "template",
+   "query": "vay lien nu",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t029",
+   "kind": "template",
+   "query": "kính mát màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t030",
+   "kind": "template",
+   "query": "kính mát nữ tím",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t031",
+   "kind": "template",
+   "query": "balo cho nữ màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t032",
+   "kind": "template",
+   "query": "giay bup be cho nu",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t033",
+   "kind": "template",
+   "query": "dep xo ngon cho nam mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t034",
+   "kind": "template",
+   "query": "balo màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t035",
+   "kind": "template",
+   "query": "áo khoác nam màu xanh rêu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Olive"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t036",
+   "kind": "template",
+   "query": "balo",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t037",
+   "kind": "template",
+   "query": "quan lot tam giac be gai mau be",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Briefs"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "Beige"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t038",
+   "kind": "template",
+   "query": "áo thun nữ màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t039",
+   "kind": "template",
+   "query": "áo sơ mi nữ trắng ngà",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Off White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t040",
+   "kind": "template",
+   "query": "áo thun nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t041",
+   "kind": "template",
+   "query": "quần jean nam màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t042",
+   "kind": "template",
+   "query": "phu kien du lich den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Travel Accessory"
+    ],
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t043",
+   "kind": "template",
+   "query": "dép sandal cho nữ màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t044",
+   "kind": "template",
+   "query": "giày thể thao cho bé trai đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t045",
+   "kind": "template",
+   "query": "giày cao gót nữ màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t046",
+   "kind": "template",
+   "query": "dep sandal nu",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t047",
+   "kind": "template",
+   "query": "áo khoác cho nam màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t048",
+   "kind": "template",
+   "query": "thắt lưng nam màu vàng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Yellow"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t049",
+   "kind": "template",
+   "query": "quan dai be trai mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t050",
+   "kind": "template",
+   "query": "phụ kiện du lịch màu cam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Travel Accessory"
+    ],
+    "baseColour": [
+     "Orange"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t051",
+   "kind": "template",
+   "query": "thắt lưng nam màu bạc",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Silver"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t052",
+   "kind": "template",
+   "query": "quần boxer màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ],
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t053",
+   "kind": "template",
+   "query": "túi trống thể thao màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Duffel Bag"
+    ],
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t054",
+   "kind": "template",
+   "query": "quần dài nam màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t055",
+   "kind": "template",
+   "query": "túi xách màu kem",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t056",
+   "kind": "template",
+   "query": "giày thể thao nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t057",
+   "kind": "template",
+   "query": "giay the thao nam do",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Red"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t058",
+   "kind": "template",
+   "query": "quần short bé trai màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t059",
+   "kind": "template",
+   "query": "giày thể thao cho bé trai màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t060",
+   "kind": "template",
+   "query": "kính mát nam màu hồng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t061",
+   "kind": "template",
+   "query": "ao khoac cho nu mau mau da",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Skin"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t062",
+   "kind": "template",
+   "query": "ao khoac nu mau kem",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t063",
+   "kind": "template",
+   "query": "áo thun nam màu xanh lá",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Green"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t064",
+   "kind": "template",
+   "query": "túi xách cho nữ màu hồng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t065",
+   "kind": "template",
+   "query": "dep sandal cho nu mau trang",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t066",
+   "kind": "template",
+   "query": "balo cho nam màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t067",
+   "kind": "template",
+   "query": "quần short nam be",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Beige"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t068",
+   "kind": "template",
+   "query": "kính mát cho nữ màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t069",
+   "kind": "template",
+   "query": "ca vat nam den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Ties"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t070",
+   "kind": "template",
+   "query": "vay lien mau da",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "baseColour": [
+     "Skin"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t071",
+   "kind": "template",
+   "query": "kính mát",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t072",
+   "kind": "template",
+   "query": "kính mát nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t073",
+   "kind": "template",
+   "query": "váy liền nữ hồng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t074",
+   "kind": "template",
+   "query": "áo sơ mi bé trai màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t075",
+   "kind": "template",
+   "query": "quan short cho nam xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t076",
+   "kind": "template",
+   "query": "áo thun cho nam màu trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t077",
+   "kind": "template",
+   "query": "áo thun nữ màu đỏ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t078",
+   "kind": "template",
+   "query": "váy liền nữ màu trắng ngà",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Off White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t079",
+   "kind": "template",
+   "query": "kính mát cho nữ xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t080",
+   "kind": "template",
+   "query": "giày thể thao nữ màu tím",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t081",
+   "kind": "template",
+   "query": "dep sandal cho be trai den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t082",
+   "kind": "template",
+   "query": "dép xỏ ngón nam màu nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t083",
+   "kind": "template",
+   "query": "chân váy bé gái màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t084",
+   "kind": "template",
+   "query": "áo khoác nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t085",
+   "kind": "template",
+   "query": "dép sandal nữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t086",
+   "kind": "template",
+   "query": "ao mau trang",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Tops"
+    ],
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t087",
+   "kind": "template",
+   "query": "áo thun nam cam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Orange"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t088",
+   "kind": "template",
+   "query": "áo thun cho bé trai",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Boys"
+   }
+  },
+  {
+   "id": "cv2t_t089",
+   "kind": "template",
+   "query": "bộ quần áo cho bé trai màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t090",
+   "kind": "template",
+   "query": "tất vớ cho nam màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t091",
+   "kind": "template",
+   "query": "ao thun cho be trai mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t092",
+   "kind": "template",
+   "query": "quần short nam màu nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t093",
+   "kind": "template",
+   "query": "giày cao gót cho nữ đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t094",
+   "kind": "template",
+   "query": "áo sơ mi cho nam màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t095",
+   "kind": "template",
+   "query": "ví bóp nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t096",
+   "kind": "template",
+   "query": "dep xo ngon nam",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t097",
+   "kind": "template",
+   "query": "dep xo ngon nu xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t098",
+   "kind": "template",
+   "query": "chân váy nữ xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t099",
+   "kind": "template",
+   "query": "dep xo ngon nu cam",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Orange"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t100",
+   "kind": "template",
+   "query": "quan dai cho nam",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t101",
+   "kind": "template",
+   "query": "áo sơ mi nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t102",
+   "kind": "template",
+   "query": "chan vay nu mau den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t103",
+   "kind": "template",
+   "query": "quần dài bé trai màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t104",
+   "kind": "template",
+   "query": "dép sandal cho nữ đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t105",
+   "kind": "template",
+   "query": "váy liền nữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t106",
+   "kind": "template",
+   "query": "tất vớ nam đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t107",
+   "kind": "template",
+   "query": "bộ jumpsuit liền quần nữ màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jumpsuit"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t108",
+   "kind": "template",
+   "query": "ao so mi mau trang",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t109",
+   "kind": "template",
+   "query": "quần dài cho nữ đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t110",
+   "kind": "template",
+   "query": "túi xách nữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t111",
+   "kind": "template",
+   "query": "tất vớ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t112",
+   "kind": "template",
+   "query": "quần short nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t113",
+   "kind": "template",
+   "query": "vali kéo màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trolley Bag"
+    ],
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t114",
+   "kind": "template",
+   "query": "áo sơ mi nam màu tím",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t115",
+   "kind": "template",
+   "query": "áo khoác cho nam be",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Beige"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t116",
+   "kind": "template",
+   "query": "quan short cho be trai mau tim",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t117",
+   "kind": "template",
+   "query": "vay lien tim",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t118",
+   "kind": "template",
+   "query": "chân váy cho nữ màu trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t119",
+   "kind": "template",
+   "query": "quan dai mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t120",
+   "kind": "template",
+   "query": "dep sandal nu mau hong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t121",
+   "kind": "template",
+   "query": "áo khoác cho nữ màu trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t122",
+   "kind": "template",
+   "query": "áo thun nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t123",
+   "kind": "template",
+   "query": "quần boxer nam màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t124",
+   "kind": "template",
+   "query": "túi đeo chéo nam màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Messenger Bag"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t125",
+   "kind": "template",
+   "query": "quần dài màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t126",
+   "kind": "template",
+   "query": "giày cao gót nữ trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t127",
+   "kind": "template",
+   "query": "quan short be trai mau be",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Beige"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t128",
+   "kind": "template",
+   "query": "ví bóp nam nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t129",
+   "kind": "template",
+   "query": "giay bup be nu trang",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t130",
+   "kind": "template",
+   "query": "bộ quần áo cho bé trai màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t131",
+   "kind": "template",
+   "query": "giay cao got nu mau hong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t132",
+   "kind": "template",
+   "query": "dep xo ngon nu mau kem",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t133",
+   "kind": "template",
+   "query": "giày búp bê trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t134",
+   "kind": "template",
+   "query": "ao so mi nu mau tim",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t135",
+   "kind": "template",
+   "query": "quan dai nam xam",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t136",
+   "kind": "template",
+   "query": "váy liền bé gái màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Girls",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t137",
+   "kind": "template",
+   "query": "quần dài cho nam màu nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t138",
+   "kind": "template",
+   "query": "áo khoác nam màu xanh dương",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t139",
+   "kind": "template",
+   "query": "túi xách nữ màu đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t140",
+   "kind": "template",
+   "query": "giày thường cho nữ màu kem",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t141",
+   "kind": "template",
+   "query": "dép xỏ ngón nam màu xám",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t142",
+   "kind": "template",
+   "query": "áo khoác cho nam",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men"
+   }
+  },
+  {
+   "id": "cv2t_t143",
+   "kind": "template",
+   "query": "bo quan ao mau do",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ],
+    "baseColour": [
+     "Red"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t144",
+   "kind": "template",
+   "query": "váy liền nữ màu kem",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t145",
+   "kind": "template",
+   "query": "ao so mi nu mau trang",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t146",
+   "kind": "template",
+   "query": "ao blazer nam mau xanh duong",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Blazers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t147",
+   "kind": "template",
+   "query": "giay cao got nu trang nga",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Off White"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_t148",
+   "kind": "template",
+   "query": "vi cam tay nu",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Clutches"
+    ],
+    "gender": "Women"
+   }
+  },
+  {
+   "id": "cv2t_t149",
+   "kind": "template",
+   "query": "giay bup be mau den",
+   "has_diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "baseColour": [
+     "Black"
+    ]
+   }
+  },
+  {
+   "id": "cv2t_n000",
+   "kind": "title",
+   "query": "Mũ Lưỡi Trai Nam Aristino ACP0030H0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Caps"
+    ]
+   },
+   "source_item": "cr2_007456"
+  },
+  {
+   "id": "cv2t_n001",
+   "kind": "title",
+   "query": "Ví Cầm Tay Zip Long Wallet",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clutches"
+    ]
+   },
+   "source_item": "cr2_004354"
+  },
+  {
+   "id": "cv2t_n002",
+   "kind": "title",
+   "query": "Găng Tay Nam Dệt Kim Ngắn Hở Ngón Chống Trượt - #Y2010 314 Xám Nhạt 19",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Gloves"
+    ]
+   },
+   "source_item": "cr2_001356"
+  },
+  {
+   "id": "cv2t_n003",
+   "kind": "title",
+   "query": "Áo khoác Gile Nam Aristino Golf fit AJLG05W2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Waistcoat"
+    ]
+   },
+   "source_item": "cr2_004273"
+  },
+  {
+   "id": "cv2t_n004",
+   "kind": "title",
+   "query": "Áo Nỉ Sweatshirt Nam Trắng Aristino Regular Fit ASW024BS0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweatshirts"
+    ]
+   },
+   "source_item": "cr2_004486"
+  },
+  {
+   "id": "cv2t_n005",
+   "kind": "title",
+   "query": "[Combo 3] Quần Lót Nam Boxer Aristino ABX012EXP03",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ]
+   },
+   "source_item": "cr2_006418"
+  },
+  {
+   "id": "cv2t_n006",
+   "kind": "title",
+   "query": "Quần rời dệt kim Nam Aristino Regular Fit APA007W3",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Track Pants"
+    ]
+   },
+   "source_item": "cr2_006342"
+  },
+  {
+   "id": "cv2t_n007",
+   "kind": "title",
+   "query": "Quần short thô bé trai Rabity 932.015",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ]
+   },
+   "source_item": "cr2_010260"
+  },
+  {
+   "id": "cv2t_n008",
+   "kind": "title",
+   "query": "Áo Bra Thể Thao Medium Support",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Bra"
+    ]
+   },
+   "source_item": "cr2_000367"
+  },
+  {
+   "id": "cv2t_n009",
+   "kind": "title",
+   "query": "Túi Du Lịch Nam Da bò Aristino AVB0230Z2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Duffel Bag"
+    ]
+   },
+   "source_item": "cr2_009489"
+  },
+  {
+   "id": "cv2t_n010",
+   "kind": "title",
+   "query": "Túi Xách Nhỏ Hobo Phối Lông",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ]
+   },
+   "source_item": "cr2_004404"
+  },
+  {
+   "id": "cv2t_n011",
+   "kind": "title",
+   "query": "Quần Jeans Nam Hiệu Ứng Giặt Mài Aristino AJN2110S0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ]
+   },
+   "source_item": "cr2_005760"
+  },
+  {
+   "id": "cv2t_n012",
+   "kind": "title",
+   "query": "Đầm godet mini phối nẹp nút",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jumpsuit"
+    ]
+   },
+   "source_item": "cr2_001025"
+  },
+  {
+   "id": "cv2t_n013",
+   "kind": "title",
+   "query": "Giày Derby Nam Aristino ASH0150Z3",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Formal Shoes"
+    ]
+   },
+   "source_item": "cr2_007184"
+  },
+  {
+   "id": "cv2t_n014",
+   "kind": "title",
+   "query": "Giày Búp Bê Slingback Mũi Tròn",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ]
+   },
+   "source_item": "cr2_002847"
+  },
+  {
+   "id": "cv2t_n015",
+   "kind": "title",
+   "query": "Combo Travel & Gym Larita Miyo Mint Năng Động",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trolley Bag"
+    ]
+   },
+   "source_item": "cr2_000025"
+  },
+  {
+   "id": "cv2t_n016",
+   "kind": "title",
+   "query": "Áo sơ mi tay kiểu Sleeves",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ]
+   },
+   "source_item": "cr2_001473"
+  },
+  {
+   "id": "cv2t_n017",
+   "kind": "title",
+   "query": "Túi Đeo Chéo Nam Nâu Da Thực Vật Aristino ACB031S0H4",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Messenger Bag"
+    ]
+   },
+   "source_item": "cr2_007727"
+  },
+  {
+   "id": "cv2t_n018",
+   "kind": "title",
+   "query": "Giày Sandal Nam Biti's City Màu Đen BEM004600DEF",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ]
+   },
+   "source_item": "cr2_003958"
+  },
+  {
+   "id": "cv2t_n019",
+   "kind": "title",
+   "query": "Áo thun in chữ",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ]
+   },
+   "source_item": "cr2_004019"
+  },
+  {
+   "id": "cv2t_n020",
+   "kind": "title",
+   "query": "Quần thun dài bé trai Rabity 92862",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ]
+   },
+   "source_item": "cr2_010334"
+  },
+  {
+   "id": "cv2t_n021",
+   "kind": "title",
+   "query": "Áo khoác Blazer Nam Aristino ABZM080Z",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Blazers"
+    ]
+   },
+   "source_item": "cr2_004117"
+  },
+  {
+   "id": "cv2t_n022",
+   "kind": "title",
+   "query": "Balo Nữ Biti's Woven Màu Nâu BBBW01800NAU",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ]
+   },
+   "source_item": "cr2_007545"
+  },
+  {
+   "id": "cv2t_n023",
+   "kind": "title",
+   "query": "Bộ nỉ dài tay bé gái Rabity 966.006",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ]
+   },
+   "source_item": "cr2_011034"
+  },
+  {
+   "id": "cv2t_n024",
+   "kind": "title",
+   "query": "Giày Thể Thao Biti's Nam Màu Đen BSM004300DEN",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ]
+   },
+   "source_item": "cr2_003545"
+  },
+  {
+   "id": "cv2t_n025",
+   "kind": "title",
+   "query": "Đầm xòe đính phụ kiện",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ]
+   },
+   "source_item": "cr2_005616"
+  },
+  {
+   "id": "cv2t_n026",
+   "kind": "title",
+   "query": "Nón Nam Dad Hat Vải Dù Nhăn Trượt Nước \"Chill Mode On\" - #Y2010 208 Đen 99",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ring"
+    ]
+   },
+   "source_item": "cr2_009978"
+  },
+  {
+   "id": "cv2t_n027",
+   "kind": "title",
+   "query": "Dép Xốp Biti's Nữ Màu Đen BXW027100DEN",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ]
+   },
+   "source_item": "cr2_006535"
+  },
+  {
+   "id": "cv2t_n028",
+   "kind": "title",
+   "query": "Cà Vạt Nam Bản Trung Đan Lát Aristino ATI002S0H2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ties"
+    ]
+   },
+   "source_item": "cr2_006767"
+  },
+  {
+   "id": "cv2t_n029",
+   "kind": "title",
+   "query": "Dây lưng lẻ da bò dập vân xỏ kim Aristino ALE0210Z",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ]
+   },
+   "source_item": "cr2_009504"
+  },
+  {
+   "id": "cv2t_n030",
+   "kind": "title",
+   "query": "Ví Ngang Da Bò Epsom Thịnh Vượng 008 Màu Đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ]
+   },
+   "source_item": "cr2_011109"
+  },
+  {
+   "id": "cv2t_n031",
+   "kind": "title",
+   "query": "[Mua 1 Tặng 1] Bộ 02 Quần Lót Nam Briefs Aristino ABF063M0P02",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Briefs"
+    ]
+   },
+   "source_item": "cr2_008671"
+  },
+  {
+   "id": "cv2t_n032",
+   "kind": "title",
+   "query": "Quần Lót Trunk Cotton Co Giãn Comfort",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trunk"
+    ]
+   },
+   "source_item": "cr2_000421"
+  },
+  {
+   "id": "cv2t_n033",
+   "kind": "title",
+   "query": "Gọng Kính G2867",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ]
+   },
+   "source_item": "cr2_007700"
+  },
+  {
+   "id": "cv2t_n034",
+   "kind": "title",
+   "query": "[Độc quyền online] Bộ thun ngắn tay Spider-Man bé trai Rabity 560.903",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Swimwear"
+    ]
+   },
+   "source_item": "cr2_010480"
+  },
+  {
+   "id": "cv2t_n035",
+   "kind": "title",
+   "query": "merino wool high neck sweater - Áo len lông cừu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweaters"
+    ]
+   },
+   "source_item": "cr2_005037"
+  },
+  {
+   "id": "cv2t_n036",
+   "kind": "title",
+   "query": "Mũ bé trai Rabity 371.005",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Hat"
+    ]
+   },
+   "source_item": "cr2_011010"
+  },
+  {
+   "id": "cv2t_n037",
+   "kind": "title",
+   "query": "Khăn Quàng Len Nam Aristino Be AWS010BZ0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Scarves"
+    ]
+   },
+   "source_item": "cr2_009272"
+  },
+  {
+   "id": "cv2t_n038",
+   "kind": "title",
+   "query": "Đồng Hồ Nam Oblvlo GCM-MUT-YGYS",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ]
+   },
+   "source_item": "cr2_001509"
+  },
+  {
+   "id": "cv2t_n039",
+   "kind": "title",
+   "query": "Tất Nam Aristino Cotton ASC035",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ]
+   },
+   "source_item": "cr2_007223"
+  },
+  {
+   "id": "cv2t_n040",
+   "kind": "title",
+   "query": "Giày Bít Gosto Nữ Màu Đen GFW020688DEN",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ]
+   },
+   "source_item": "cr2_008860"
+  },
+  {
+   "id": "cv2t_n041",
+   "kind": "title",
+   "query": "Chân váy kẻ Tweed Kaiwa",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ]
+   },
+   "source_item": "cr2_008162"
+  },
+  {
+   "id": "cv2t_n042",
+   "kind": "title",
+   "query": "Giày Cao Gót Phối Khóa Trang Trí",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ]
+   },
+   "source_item": "cr2_001432"
+  },
+  {
+   "id": "cv2t_n043",
+   "kind": "title",
+   "query": "Áo dệt kim 2 dây phối line màu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tops"
+    ]
+   },
+   "source_item": "cr2_000738"
+  },
+  {
+   "id": "cv2t_n044",
+   "kind": "title",
+   "query": "Larita Embroidery Patches Set S Đa Màu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Travel Accessory"
+    ]
+   },
+   "source_item": "cr2_001303"
+  },
+  {
+   "id": "cv2t_n045",
+   "kind": "title",
+   "query": "Áo Blazer Feline Allure",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ]
+   },
+   "source_item": "cr2_004419"
+  },
+  {
+   "id": "cv2t_n046",
+   "kind": "title",
+   "query": "Nón Baseball Cap Kaki Cotton Đứng Phom - #Y2010 358 Trắng",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Caps"
+    ]
+   },
+   "source_item": "cr2_002061"
+  },
+  {
+   "id": "cv2t_n047",
+   "kind": "title",
+   "query": "Ví Ngắn Nắp Gập Trang Trí Charm",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clutches"
+    ]
+   },
+   "source_item": "cr2_002463"
+  },
+  {
+   "id": "cv2t_n048",
+   "kind": "title",
+   "query": "Găng Tay Nam Nữ Dài Dạng Ống Xỏ Ngón Chống Nắng UPF 50+ - #Y2010 298 Đen 99",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Gloves"
+    ]
+   },
+   "source_item": "cr2_001198"
+  },
+  {
+   "id": "cv2t_n049",
+   "kind": "title",
+   "query": "Áo khoác Gile Bomber Nam Aristino Golf AJLG06W2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Waistcoat"
+    ]
+   },
+   "source_item": "cr2_004282"
+  },
+  {
+   "id": "cv2t_n050",
+   "kind": "title",
+   "query": "Áo nỉ Sweatshirt Nam Aristino Cotton Regular Fit ASW004W2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweatshirts"
+    ]
+   },
+   "source_item": "cr2_004477"
+  },
+  {
+   "id": "cv2t_n051",
+   "kind": "title",
+   "query": "Quần Boxer Nam Aristino Polamide Seamless Technical ABX068",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ]
+   },
+   "source_item": "cr2_006396"
+  },
+  {
+   "id": "cv2t_n052",
+   "kind": "title",
+   "query": "Quần Short Nam Aristino ASO224SAH2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ]
+   },
+   "source_item": "cr2_006028"
+  },
+  {
+   "id": "cv2t_n053",
+   "kind": "title",
+   "query": "Túi Trống Tiny Monogram Neo",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Duffel Bag"
+    ]
+   },
+   "source_item": "cr2_001311"
+  },
+  {
+   "id": "cv2t_n054",
+   "kind": "title",
+   "query": "Túi Xách Nhỏ Croissant Trang Trí Charm",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ]
+   },
+   "source_item": "cr2_001477"
+  },
+  {
+   "id": "cv2t_n055",
+   "kind": "title",
+   "query": "Quần Jeans Nam Aristino Cotton AJNR03",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ]
+   },
+   "source_item": "cr2_005712"
+  },
+  {
+   "id": "cv2t_n056",
+   "kind": "title",
+   "query": "Jumpsuit sơ mi cổ Vest",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jumpsuit"
+    ]
+   },
+   "source_item": "cr2_007328"
+  },
+  {
+   "id": "cv2t_n057",
+   "kind": "title",
+   "query": "Giày Tây Nam Biti's X Màu Đen BVM004288DEN",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Formal Shoes"
+    ]
+   },
+   "source_item": "cr2_006764"
+  },
+  {
+   "id": "cv2t_n058",
+   "kind": "title",
+   "query": "Giày búp bê công chúa đính nơ lấp lánh bé gái Rabity 983.011",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ]
+   },
+   "source_item": "cr2_010761"
+  },
+  {
+   "id": "cv2t_n059",
+   "kind": "title",
+   "query": "Combo Travel Set Larita Miyo Mint Tiện Lợi",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trolley Bag"
+    ]
+   },
+   "source_item": "cr2_000018"
+  },
+  {
+   "id": "cv2t_n060",
+   "kind": "title",
+   "query": "Áo sơ mi cổ đức ly nổi phối hoa",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ]
+   },
+   "source_item": "cr2_002550"
+  },
+  {
+   "id": "cv2t_n061",
+   "kind": "title",
+   "query": "Túi Messenger Vải Da Mềm Mượt Ngăn Rộng 2 Lớp Khóa #Y2010 238 Màu Nâu",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Messenger Bag"
+    ]
+   },
+   "source_item": "cr2_011683"
+  },
+  {
+   "id": "cv2t_n062",
+   "kind": "title",
+   "query": "Sandal Bé Gái Biti's BEG001403",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ]
+   },
+   "source_item": "cr2_007763"
+  },
+  {
+   "id": "cv2t_n063",
+   "kind": "title",
+   "query": "Áo Polo Nam Xanh Tím Than Aristino Golf APSG08AS1",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ]
+   },
+   "source_item": "cr2_009181"
+  },
+  {
+   "id": "cv2t_n064",
+   "kind": "title",
+   "query": "Quần dài (bộ Diệp Tử)",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ]
+   },
+   "source_item": "cr2_007155"
+  },
+  {
+   "id": "cv2t_n065",
+   "kind": "title",
+   "query": "Áo Blazer Nam Aristino Premio ABZ006A0H0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Blazers"
+    ]
+   },
+   "source_item": "cr2_007263"
+  },
+  {
+   "id": "cv2t_n066",
+   "kind": "title",
+   "query": "Balo Biti's Màu Xám BBBU01400XAM",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks"
+    ]
+   },
+   "source_item": "cr2_007496"
+  },
+  {
+   "id": "cv2t_n067",
+   "kind": "title",
+   "query": "Warner Bros | DC Batman Bộ thun sát nách bé trai 167.006",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clothing Set"
+    ]
+   },
+   "source_item": "cr2_010521"
+  },
+  {
+   "id": "cv2t_n068",
+   "kind": "title",
+   "query": "Giày Thể Thao Nam Biti's Soulmate Màu Đỏ BSM007300DOO",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ]
+   },
+   "source_item": "cr2_003365"
+  },
+  {
+   "id": "cv2t_n069",
+   "kind": "title",
+   "query": "Đầm cổ thuyền Black Dahlia",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ]
+   },
+   "source_item": "cr2_006122"
+  },
+  {
+   "id": "cv2t_n070",
+   "kind": "title",
+   "query": "Nón Nam Dad Hat Vải Dù Nhăn \"Healing Club\" - #Y2010 207 Đen 99",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ring"
+    ]
+   },
+   "source_item": "cr2_010284"
+  },
+  {
+   "id": "cv2t_n071",
+   "kind": "title",
+   "query": "Dép Biti's Nữ Màu Nâu BXW020500NAU",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ]
+   },
+   "source_item": "cr2_006526"
+  },
+  {
+   "id": "cv2t_n072",
+   "kind": "title",
+   "query": "Cà Vạt Nam Bản To 7x3.8cm Aristino ATI0150S2",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ties"
+    ]
+   },
+   "source_item": "cr2_006773"
+  },
+  {
+   "id": "cv2t_n073",
+   "kind": "title",
+   "query": "Thắt Lưng Nam Dây Đan Co Giãn Khóa Đa Điểm Linh Hoạt - #Y2010 174 Đen",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ]
+   },
+   "source_item": "cr2_011585"
+  },
+  {
+   "id": "cv2t_n074",
+   "kind": "title",
+   "query": "Ví Henry Đứng [OUTLET]",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ]
+   },
+   "source_item": "cr2_001153"
+  },
+  {
+   "id": "cv2t_n075",
+   "kind": "title",
+   "query": "[Combo 5] Quần Lót Nam Briefs Bamboo Aristino ABF011EXP05",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Briefs"
+    ]
+   },
+   "source_item": "cr2_007777"
+  },
+  {
+   "id": "cv2t_n076",
+   "kind": "title",
+   "query": "Pack 5 Quần Lót Nam Boxer Brief Sporty Colorline",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trunk"
+    ]
+   },
+   "source_item": "cr2_000148"
+  },
+  {
+   "id": "cv2t_n077",
+   "kind": "title",
+   "query": "Gọng Kính Em Bé G2886",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ]
+   },
+   "source_item": "cr2_007774"
+  },
+  {
+   "id": "cv2t_n078",
+   "kind": "title",
+   "query": "Bộ đồ bơi tay ngắn Kuromi bé gái Rabity 974.027",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Swimwear"
+    ]
+   },
+   "source_item": "cr2_011151"
+  },
+  {
+   "id": "cv2t_n079",
+   "kind": "title",
+   "query": "Áo khoác len ngắn tay",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweaters"
+    ]
+   },
+   "source_item": "cr2_005144"
+  },
+  {
+   "id": "cv2t_n080",
+   "kind": "title",
+   "query": "Khăn Lụa Cài Túi Áo Vest Nam Họa Tiết Aristino AK2001S0H4",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Scarves"
+    ]
+   },
+   "source_item": "cr2_007951"
+  },
+  {
+   "id": "cv2t_n081",
+   "kind": "title",
+   "query": "SRWatch Nữ SL22201.1402P",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ]
+   },
+   "source_item": "cr2_010520"
+  },
+  {
+   "id": "cv2t_n082",
+   "kind": "title",
+   "query": "Tất Nam cổ ngắn Aristino ASC069",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ]
+   },
+   "source_item": "cr2_007219"
+  },
+  {
+   "id": "cv2t_n083",
+   "kind": "title",
+   "query": "Giày sandal tập đi bé gái Rabity 982.002",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ]
+   },
+   "source_item": "cr2_011182"
+  },
+  {
+   "id": "cv2t_n084",
+   "kind": "title",
+   "query": "Chân váy maxi nhún eo",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ]
+   },
+   "source_item": "cr2_000768"
+  },
+  {
+   "id": "cv2t_n085",
+   "kind": "title",
+   "query": "Dép Kẹp DK125",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ]
+   },
+   "source_item": "cr2_003541"
+  },
+  {
+   "id": "cv2t_n086",
+   "kind": "title",
+   "query": "Áo dệt kim oversized tay dài",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tops"
+    ]
+   },
+   "source_item": "cr2_003986"
+  },
+  {
+   "id": "cv2t_n087",
+   "kind": "title",
+   "query": "Combo Bộ Đôi Nén Gọn Hành Lý The Travel Star",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Travel Accessory"
+    ]
+   },
+   "source_item": "cr2_001290"
+  },
+  {
+   "id": "cv2t_n088",
+   "kind": "title",
+   "query": "Áo blazer dáng ngắn Vincent",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ]
+   },
+   "source_item": "cr2_004243"
+  },
+  {
+   "id": "cv2t_n089",
+   "kind": "title",
+   "query": "Mũ/nón lưỡi trai Elsa Disney bé gái Rabity 671.501",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Caps"
+    ]
+   },
+   "source_item": "cr2_011098"
+  },
+  {
+   "id": "cv2t_n090",
+   "kind": "title",
+   "query": "Ví mini Tối Giản",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clutches"
+    ]
+   },
+   "source_item": "cr2_004328"
+  },
+  {
+   "id": "cv2t_n091",
+   "kind": "title",
+   "query": "Găng tay Nam Aristino Golf Tay trái AGVG140Z",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Gloves"
+    ]
+   },
+   "source_item": "cr2_009526"
+  },
+  {
+   "id": "cv2t_n092",
+   "kind": "title",
+   "query": "Áo Nỉ Sweatshirt Nam Aristino Casual Fit ASW008BH0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweatshirts"
+    ]
+   },
+   "source_item": "cr2_004551"
+  },
+  {
+   "id": "cv2t_n093",
+   "kind": "title",
+   "query": "Quần Boxer Nam Aristino Bamboo kháng khuẩn ABX1608",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers"
+    ]
+   },
+   "source_item": "cr2_006440"
+  },
+  {
+   "id": "cv2t_n094",
+   "kind": "title",
+   "query": "Quần short kaki bé gái Rabity 930.900",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ]
+   },
+   "source_item": "cr2_010316"
+  },
+  {
+   "id": "cv2t_n095",
+   "kind": "title",
+   "query": "[ARISTINO x QUỐC TRƯỜNG] Túi Du Lịch Nam Da Bò Aristino Leather AVB0110Z",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Duffel Bag"
+    ]
+   },
+   "source_item": "cr2_009531"
+  },
+  {
+   "id": "cv2t_n096",
+   "kind": "title",
+   "query": "Túi Xách Nhỏ Crossbody Đan Dây",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ]
+   },
+   "source_item": "cr2_004226"
+  },
+  {
+   "id": "cv2t_n097",
+   "kind": "title",
+   "query": "Quần Jeans Nam Aristino Slim Fit AJN002A0H0",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ]
+   },
+   "source_item": "cr2_005725"
+  },
+  {
+   "id": "cv2t_n098",
+   "kind": "title",
+   "query": "Đầm mini vải tweed phối nút silver",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jumpsuit"
+    ]
+   },
+   "source_item": "cr2_004680"
+  },
+  {
+   "id": "cv2t_n099",
+   "kind": "title",
+   "query": "Giày Tây Biti's Nam Màu Đen BVM003377DEN",
+   "has_diacritics": true,
+   "spec": {
+    "articleType": [
+     "Formal Shoes"
+    ]
+   },
+   "source_item": "cr2_006709"
+  }
+ ]
+}

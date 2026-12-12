@@ -1,0 +1,14 @@
+config: D:\Kì 7\Hoc_sau_ver4\config.yaml.bak_vit2 | ngưỡng: vit2
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:49, 17.85it/s]Loading weights:   3%|▎         | 23/888 [00:00<00:11, 74.16it/s]Loading weights:   4%|▎         | 32/888 [00:00<00:13, 64.70it/s]Loading weights:   5%|▍         | 40/888 [00:00<00:20, 41.56it/s]Loading weights:   5%|▌         | 46/888 [00:01<00:24, 34.78it/s]Loading weights:   6%|▌         | 53/888 [00:01<00:22, 37.76it/s]Loading weights:   7%|▋         | 58/888 [00:01<00:25, 33.14it/s]Loading weights:   7%|▋         | 62/888 [00:01<00:25, 32.55it/s]Loading weights:   7%|▋         | 66/888 [00:01<00:26, 30.65it/s]Loading weights:   8%|▊         | 70/888 [00:02<00:35, 22.92it/s]Loading weights:   8%|▊         | 73/888 [00:02<00:37, 21.46it/s]Loading weights:   9%|▊         | 76/888 [00:02<00:45, 17.93it/s]Loading weights:   9%|▉         | 80/888 [00:02<00:41, 19.69it/s]Loading weights:   9%|▉         | 83/888 [00:02<00:39, 20.46it/s]Loading weights:  10%|▉         | 87/888 [00:02<00:35, 22.78it/s]Loading weights:  10%|█         | 90/888 [00:03<00:41, 19.40it/s]Loading weights:  11%|█         | 96/888 [00:03<00:29, 27.00it/s]Loading weights:  11%|█▏        | 100/888 [00:03<00:37, 20.85it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 246.39it/s]
+model_only {'r1': 0.272, 'r5': 0.432, 'r10': 0.476, 'ap10': 0.1719, 'dom_err10': 0.2236}
+cfg_v5_09 {'r1': 0.584, 'r5': 0.624, 'r10': 0.644, 'ap10': 0.4506, 'dom_err10': 0.1976}
+cfg_v5_11 {'r1': 0.824, 'r5': 0.864, 'r10': 0.872, 'ap10': 0.7475, 'dom_err10': 0.0432}
+cir_i2i_baseline {'r1': 0.025, 'r5': 0.1833, 'r10': 0.225, 'ap10': 0.0252}
+cir_v1_01 {'r1': 0.0083, 'r5': 0.0667, 'r10': 0.1417, 'ap10': 0.0065}
+cir_v1_05 {'r1': 0.1333, 'r5': 0.2667, 'r10': 0.3167, 'ap10': 0.0808}
+cir_v1_08 {'r1': 0.95, 'r5': 0.95, 'r10': 0.9583, 'ap10': 0.9269}
+i2i {'r1': 0.4896, 'r5': 0.7031, 'r10': 0.7448, 'ap10': 0.3073} 192
+latency {'t2i': {'p50': 35.59, 'p95': 77.38, 'p99': 100.1, 'n': 750}, 'cir_catalog': {'p50': 20.06, 'p95': 40.9, 'p99': 49.6, 'n': 360}, 'cir_upload': {'p50': 97.1, 'p95': 212.86, 'p99': 248.03, 'n': 360}, 'i2i_ram': {'p50': 65.07, 'p95': 139.02, 'p99': 194.0, 'n': 600}, 'i2i_disk': {'p50': 93.17, 'p95': 196.66, 'p99': 271.44, 'n': 600}}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\siglip2_report\vit2_crawl_v2_latency.json

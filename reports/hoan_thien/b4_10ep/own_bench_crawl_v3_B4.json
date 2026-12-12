@@ -1,0 +1,79 @@
+{
+  "dataset": "crawl_v3 (bộ crawl mới — 3.587 ảnh, chạy một lần có duyệt ngày 05/12/2026)",
+  "dataset_key": "crawl_v3",
+  "note": "Đánh giá Model thuần B0–B3 trên bộ crawl mới (209 T2I + 120 CIR sum) — chạy một lần, có duyệt ngày 05/12/2026. Ảnh→Ảnh: không áp dụng.",
+  "eval_sha256_verified": true,
+  "i2i": "không áp dụng",
+  "crosscheck_saved_model_only": {},
+  "by_code": {
+    "B4": {
+      "label": "SigLIP2 fine-tune (10 epoch)",
+      "gallery_dir": "data\\bench_b4_tmp\\bench_own_crawl_v3_B4",
+      "checkpoint_hash": "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e",
+      "n_gallery": 3587,
+      "t2i": {
+        "all": {
+          "n": 209,
+          "r@1": 0.5933,
+          "r@5": 0.8469,
+          "r@10": 0.933,
+          "map@10": 0.4538
+        },
+        "kind:template": {
+          "n": 109,
+          "r@1": 0.4128,
+          "r@5": 0.7431,
+          "r@10": 0.8899,
+          "map@10": 0.2679
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.79,
+          "r@5": 0.96,
+          "r@10": 0.98,
+          "map@10": 0.6564
+        },
+        "accented": {
+          "n": 176,
+          "r@1": 0.6477,
+          "r@5": 0.892,
+          "r@10": 0.9545,
+          "map@10": 0.4988
+        },
+        "unaccented": {
+          "n": 33,
+          "r@1": 0.303,
+          "r@5": 0.6061,
+          "r@10": 0.8182,
+          "map@10": 0.2136
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.15,
+          "r@5": 0.3583,
+          "r@10": 0.475,
+          "map@10": 0.0706
+        },
+        "attr:baseColour": {
+          "n": 84,
+          "r@1": 0.1905,
+          "r@5": 0.4167,
+          "r@10": 0.5476,
+          "map@10": 0.0876
+        },
+        "attr:gender": {
+          "n": 36,
+          "r@1": 0.0556,
+          "r@5": 0.2222,
+          "r@10": 0.3056,
+          "map@10": 0.0308
+        }
+      }
+    }
+  },
+  "commit": "2f9f065315441030371d144983e5c5a763747a63",
+  "seed": 42,
+  "evaluated_at": "2026-12-06T14:25:52"
+}

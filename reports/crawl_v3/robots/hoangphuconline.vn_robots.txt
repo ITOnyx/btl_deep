@@ -1,0 +1,58 @@
+# Fetched from: https://hoangphuconline.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:04+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# Search engines and AI search/assistant crawlers share these rules
+User-agent: *
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+Disallow: /index.php/
+Allow: /hpi_pagebuilder/widget/products/
+Disallow: /*?
+Disallow: /checkout/
+Disallow: /app/
+Disallow: /lib/
+Disallow: /*.php$
+Disallow: /pkginfo/
+Disallow: /report/
+Disallow: /var/
+Disallow: /catalog/
+Disallow: /customer/
+Disallow: /sendfriend/
+Disallow: /review/
+Disallow: /*SID=
+Disallow: /iframe/
+Disallow: /a7672323g7f724h
+Disallow: /bxh-copa
+Disallow: /bxh-euro
+Disallow: /photoreview/
+Disallow: /insider/
+Disallow: /hpi_salesrule/
+Disallow: /hpi_quickview/
+Disallow: /uu-dai-dac-biet-tet-nguyen-dan-danh-rieng-cho-nhan-vien-vpbank.html
+# Chặn trang tìm kiếm nội bộ (tránh spam crawl URL rác)
+Disallow: /catalogsearch/
+# Chặn bot quét module tracking của Facebook và dữ liệu thô JSON / API
+Disallow: /fbe/
+Disallow: /*.json
+Disallow: /rest/
+Disallow: /graphql
+# Chặn trang dữ liệu theo dõi đơn hàng cá nhân
+Disallow: /sales/
+
+# AI training crawlers (also blocked on Cloudflare). Google-Extended and Applebot-Extended can only be blocked here
+User-agent: GPTBot
+User-agent: ClaudeBot
+User-agent: anthropic-ai
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: meta-externalagent
+User-agent: CCBot
+User-agent: Bytespider
+Disallow: /
+Sitemap: https://hoangphuconline.vn/media/sitemap/sitemap.xml

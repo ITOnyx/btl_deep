@@ -1,0 +1,1554 @@
+{
+ "tag": "vit2",
+ "url": "http://127.0.0.1:8501",
+ "t2i": {
+  "áo sơ mi nam màu xanh dương": {
+   "n": 10,
+   "giay": 0.56,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "5971",
+     "score": "3.2174",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#2",
+     "id": "5945",
+     "score": "3.2172",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#3",
+     "id": "8802",
+     "score": "3.2157",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#4",
+     "id": "6009",
+     "score": "3.2118",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#5",
+     "id": "5941",
+     "score": "3.2091",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#6",
+     "id": "5996",
+     "score": "3.2086",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#7",
+     "id": "5966",
+     "score": "3.2062",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#8",
+     "id": "5982",
+     "score": "3.1997",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#9",
+     "id": "5956",
+     "score": "3.1992",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#10",
+     "id": "5951",
+     "score": "3.1968",
+     "title": "Áo sơ mi nam màu xanh dương"
+    }
+   ]
+  },
+  "ao so mi nam mau xanh": {
+   "n": 10,
+   "giay": 0.33,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "5982",
+     "score": "2.4083",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#2",
+     "id": "5943",
+     "score": "2.3995",
+     "title": "Áo sơ mi nam màu xanh lá"
+    },
+    {
+     "rank": "#3",
+     "id": "21149",
+     "score": "2.3983",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#4",
+     "id": "5959",
+     "score": "2.3961",
+     "title": "Áo sơ mi nam màu xanh lá"
+    },
+    {
+     "rank": "#5",
+     "id": "6004",
+     "score": "2.3765",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#6",
+     "id": "6009",
+     "score": "2.3757",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#7",
+     "id": "21150",
+     "score": "2.3749",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#8",
+     "id": "8802",
+     "score": "2.3743",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#9",
+     "id": "5996",
+     "score": "2.3736",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#10",
+     "id": "2162",
+     "score": "2.3709",
+     "title": "Áo sơ mi nam màu xanh dương"
+    }
+   ]
+  },
+  "giày thể thao chạy bộ nam màu đen": {
+   "n": 10,
+   "giay": 0.38,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "3238",
+     "score": "3.2060",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "8967",
+     "score": "3.2030",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "8979",
+     "score": "3.2024",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "4527",
+     "score": "3.2019",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#5",
+     "id": "22543",
+     "score": "3.2011",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#6",
+     "id": "14346",
+     "score": "3.1986",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#7",
+     "id": "6385",
+     "score": "3.1979",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "28606",
+     "score": "3.1974",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "4338",
+     "score": "3.1970",
+     "title": "Giày thể thao nam màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "9720",
+     "score": "3.1929",
+     "title": "Giày thể thao nam màu đen"
+    }
+   ]
+  },
+  "dam da hoi nu mau do sang trong": {
+   "n": 10,
+   "giay": 0.26,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "43633",
+     "score": "2.9700",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#2",
+     "id": "25908",
+     "score": "2.9420",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#3",
+     "id": "37198",
+     "score": "2.9377",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#4",
+     "id": "49633",
+     "score": "2.9310",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#5",
+     "id": "45777",
+     "score": "2.9217",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#6",
+     "id": "57057",
+     "score": "2.9126",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#7",
+     "id": "48482",
+     "score": "2.8947",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#8",
+     "id": "48084",
+     "score": "2.8909",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#9",
+     "id": "41571",
+     "score": "2.8872",
+     "title": "Váy liền nữ màu đỏ"
+    },
+    {
+     "rank": "#10",
+     "id": "48467",
+     "score": "2.8822",
+     "title": "Váy liền nữ màu đỏ"
+    }
+   ]
+  },
+  "túi đeo chéo nam đựng ipad": {
+   "n": 10,
+   "giay": 0.28,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "41527",
+     "score": "2.0046",
+     "title": "Túi đeo chéo nam màu nâu"
+    },
+    {
+     "rank": "#2",
+     "id": "40764",
+     "score": "1.9912",
+     "title": "Túi đeo chéo nam màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "7616",
+     "score": "1.9885",
+     "title": "Túi đeo chéo nam màu xanh lá"
+    },
+    {
+     "rank": "#4",
+     "id": "7608",
+     "score": "1.9819",
+     "title": "Túi đeo chéo nam màu nâu"
+    },
+    {
+     "rank": "#5",
+     "id": "7614",
+     "score": "1.9744",
+     "title": "Túi đeo chéo nam màu nâu"
+    },
+    {
+     "rank": "#6",
+     "id": "7610",
+     "score": "1.9694",
+     "title": "Túi đeo chéo nam màu nâu"
+    },
+    {
+     "rank": "#7",
+     "id": "42937",
+     "score": "1.9523",
+     "title": "Túi đeo chéo nam màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "40763",
+     "score": "1.9224",
+     "title": "Túi đeo chéo nam màu trắng"
+    },
+    {
+     "rank": "#9",
+     "id": "17630",
+     "score": "1.6722",
+     "title": "Túi đeo chéo unisex màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "12743",
+     "score": "1.6281",
+     "title": "Túi đeo chéo unisex màu xanh rêu"
+    }
+   ]
+  },
+  "quan tay nu mau den": {
+   "n": 10,
+   "giay": 0.13,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "41162",
+     "score": "3.1279",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "27908",
+     "score": "3.1190",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "32404",
+     "score": "3.1179",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "27905",
+     "score": "3.1171",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#5",
+     "id": "44667",
+     "score": "3.1137",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#6",
+     "id": "48496",
+     "score": "3.1119",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#7",
+     "id": "39760",
+     "score": "3.1097",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "27920",
+     "score": "3.1078",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "27911",
+     "score": "3.1059",
+     "title": "Quần dài nữ màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "43224",
+     "score": "3.1048",
+     "title": "Quần dài nữ màu đen"
+    }
+   ]
+  },
+  "đồng hồ nam dây da": {
+   "n": 10,
+   "giay": 0.29,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "23264",
+     "score": "2.3680",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#2",
+     "id": "59281",
+     "score": "2.3673",
+     "title": "Đồng hồ nam màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "43153",
+     "score": "2.3647",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#4",
+     "id": "45869",
+     "score": "2.3636",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#5",
+     "id": "21669",
+     "score": "2.3593",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#6",
+     "id": "51553",
+     "score": "2.3572",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#7",
+     "id": "33890",
+     "score": "2.3569",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#8",
+     "id": "52680",
+     "score": "2.3553",
+     "title": "Đồng hồ nam màu bạc"
+    },
+    {
+     "rank": "#9",
+     "id": "51650",
+     "score": "2.3526",
+     "title": "Đồng hồ nam màu nâu"
+    },
+    {
+     "rank": "#10",
+     "id": "45158",
+     "score": "2.3497",
+     "title": "Đồng hồ nam màu nâu"
+    }
+   ]
+  },
+  "dep quai hau nam": {
+   "n": 10,
+   "giay": 0.13,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "22247",
+     "score": "2.2027",
+     "title": "Dép sandal nam màu xám"
+    },
+    {
+     "rank": "#2",
+     "id": "3216",
+     "score": "2.1844",
+     "title": "Dép sandal nam màu nâu"
+    },
+    {
+     "rank": "#3",
+     "id": "2634",
+     "score": "2.1836",
+     "title": "Dép sandal nam màu be"
+    },
+    {
+     "rank": "#4",
+     "id": "4065",
+     "score": "2.1833",
+     "title": "Dép sandal nam màu nâu"
+    },
+    {
+     "rank": "#5",
+     "id": "3837",
+     "score": "2.1830",
+     "title": "Dép sandal nam màu nâu"
+    },
+    {
+     "rank": "#6",
+     "id": "6404",
+     "score": "2.1779",
+     "title": "Dép sandal nam màu vàng"
+    },
+    {
+     "rank": "#7",
+     "id": "42010",
+     "score": "2.1766",
+     "title": "Dép sandal nam màu nâu"
+    },
+    {
+     "rank": "#8",
+     "id": "5606",
+     "score": "2.1765",
+     "title": "Dép sandal nam màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "22250",
+     "score": "2.1751",
+     "title": "Dép sandal nam màu nâu"
+    },
+    {
+     "rank": "#10",
+     "id": "22248",
+     "score": "2.1742",
+     "title": "Dép sandal nam màu xanh lá"
+    }
+   ]
+  },
+  "áo thun nữ màu trắng": {
+   "n": 10,
+   "giay": 0.26,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "6247",
+     "score": "3.2442",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#2",
+     "id": "5153",
+     "score": "3.2427",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#3",
+     "id": "6472",
+     "score": "3.2409",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#4",
+     "id": "6259",
+     "score": "3.2340",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#5",
+     "id": "6254",
+     "score": "3.2293",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#6",
+     "id": "6687",
+     "score": "3.2266",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#7",
+     "id": "38594",
+     "score": "3.2223",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#8",
+     "id": "5810",
+     "score": "3.2222",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#9",
+     "id": "5154",
+     "score": "3.2173",
+     "title": "Áo thun nữ màu trắng"
+    },
+    {
+     "rank": "#10",
+     "id": "6213",
+     "score": "3.2146",
+     "title": "Áo thun nữ màu trắng"
+    }
+   ]
+  },
+  "quan jean nam xanh": {
+   "n": 10,
+   "giay": 0.25,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "53287",
+     "score": "3.0284",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#2",
+     "id": "42264",
+     "score": "3.0283",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#3",
+     "id": "44931",
+     "score": "3.0259",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#4",
+     "id": "56843",
+     "score": "3.0209",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#5",
+     "id": "48398",
+     "score": "3.0209",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#6",
+     "id": "42262",
+     "score": "3.0196",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#7",
+     "id": "9167",
+     "score": "3.0194",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#8",
+     "id": "46914",
+     "score": "3.0165",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#9",
+     "id": "51476",
+     "score": "3.0157",
+     "title": "Quần jean nam màu xanh dương"
+    },
+    {
+     "rank": "#10",
+     "id": "51475",
+     "score": "3.0150",
+     "title": "Quần jean nam màu xanh dương"
+    }
+   ]
+  },
+  "balo du lịch màu đen": {
+   "n": 10,
+   "giay": 0.13,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "2366",
+     "score": "1.4218",
+     "title": "Balo bé gái màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "20928",
+     "score": "1.4122",
+     "title": "Balo nữ màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "36654",
+     "score": "1.4105",
+     "title": "Balo nữ màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "37673",
+     "score": "1.3920",
+     "title": "Balo unisex màu đen"
+    },
+    {
+     "rank": "#5",
+     "id": "39507",
+     "score": "1.3859",
+     "title": "Balo unisex màu đen"
+    },
+    {
+     "rank": "#6",
+     "id": "19947",
+     "score": "1.3817",
+     "title": "Balo unisex màu đen"
+    },
+    {
+     "rank": "#7",
+     "id": "37699",
+     "score": "1.3787",
+     "title": "Balo unisex màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "6554",
+     "score": "1.3773",
+     "title": "Balo unisex màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "29006",
+     "score": "1.3726",
+     "title": "Balo nam màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "17983",
+     "score": "1.3705",
+     "title": "Balo unisex màu đen"
+    }
+   ]
+  },
+  "ví da nữ màu nâu": {
+   "n": 10,
+   "giay": 0.2,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "33384",
+     "score": "3.2243",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#2",
+     "id": "48147",
+     "score": "3.2237",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#3",
+     "id": "20595",
+     "score": "3.2231",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#4",
+     "id": "47424",
+     "score": "3.2227",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#5",
+     "id": "51891",
+     "score": "3.2206",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#6",
+     "id": "47324",
+     "score": "3.2205",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#7",
+     "id": "33447",
+     "score": "3.2179",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#8",
+     "id": "17088",
+     "score": "3.2179",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#9",
+     "id": "21013",
+     "score": "3.2175",
+     "title": "Ví bóp nữ màu nâu"
+    },
+    {
+     "rank": "#10",
+     "id": "48168",
+     "score": "3.2165",
+     "title": "Ví bóp nữ màu nâu"
+    }
+   ]
+  }
+ },
+ "cir": {
+  "57325 + chuyển sang màu trắng": {
+   "n": 10,
+   "giay": 0.38,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "21644",
+     "score": "2.6739",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#2",
+     "id": "30536",
+     "score": "2.6669",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#3",
+     "id": "51015",
+     "score": "2.6605",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#4",
+     "id": "51188",
+     "score": "2.6595",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#5",
+     "id": "30530",
+     "score": "2.6511",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#6",
+     "id": "56279",
+     "score": "2.6408",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#7",
+     "id": "27475",
+     "score": "2.6077",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#8",
+     "id": "57354",
+     "score": "2.6074",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#9",
+     "id": "57335",
+     "score": "2.6052",
+     "title": "Áo lót nữ màu trắng"
+    },
+    {
+     "rank": "#10",
+     "id": "27129",
+     "score": "2.6035",
+     "title": "Áo lót nữ màu trắng"
+    }
+   ],
+   "canh_bao": []
+  },
+  "43776 + chuyển sang màu bạc": {
+   "n": 10,
+   "giay": 0.19,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "35327",
+     "score": "2.7723",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#2",
+     "id": "58129",
+     "score": "2.7718",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#3",
+     "id": "58051",
+     "score": "2.7714",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#4",
+     "id": "35334",
+     "score": "2.7706",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#5",
+     "id": "58022",
+     "score": "2.7576",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#6",
+     "id": "35318",
+     "score": "2.7499",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#7",
+     "id": "58074",
+     "score": "2.7444",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#8",
+     "id": "58110",
+     "score": "2.7426",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#9",
+     "id": "58059",
+     "score": "2.7417",
+     "title": "Bông tai nữ màu bạc"
+    },
+    {
+     "rank": "#10",
+     "id": "31705",
+     "score": "2.7407",
+     "title": "Bông tai nữ màu bạc"
+    }
+   ],
+   "canh_bao": []
+  },
+  "11442 + đổi sang màu xám": {
+   "n": 10,
+   "giay": 0.13,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "58014",
+     "score": "2.6880",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#2",
+     "id": "43622",
+     "score": "2.6238",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#3",
+     "id": "58516",
+     "score": "2.6165",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#4",
+     "id": "43620",
+     "score": "2.6085",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#5",
+     "id": "14583",
+     "score": "2.6075",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#6",
+     "id": "32572",
+     "score": "2.6007",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#7",
+     "id": "42242",
+     "score": "2.6000",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#8",
+     "id": "11434",
+     "score": "2.5934",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#9",
+     "id": "33743",
+     "score": "2.5868",
+     "title": "Áo nữ màu xám"
+    },
+    {
+     "rank": "#10",
+     "id": "8488",
+     "score": "2.5867",
+     "title": "Áo nữ màu xám"
+    }
+   ],
+   "canh_bao": []
+  },
+  "31107 + mẫu dành cho nam": {
+   "n": 10,
+   "giay": 0.25,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "13291",
+     "score": "3.8233",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#2",
+     "id": "10691",
+     "score": "3.8185",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#3",
+     "id": "2861",
+     "score": "3.8087",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#4",
+     "id": "14531",
+     "score": "3.8056",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#5",
+     "id": "16640",
+     "score": "3.8052",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#6",
+     "id": "13510",
+     "score": "3.8048",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#7",
+     "id": "5670",
+     "score": "3.8040",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#8",
+     "id": "26494",
+     "score": "3.8036",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#9",
+     "id": "26714",
+     "score": "3.8036",
+     "title": "Áo thun nam màu xanh lá"
+    },
+    {
+     "rank": "#10",
+     "id": "31261",
+     "score": "3.8035",
+     "title": "Áo thun nam màu xanh lá"
+    }
+   ],
+   "canh_bao": []
+  },
+  "11714 + mẫu dành cho nam": {
+   "n": 10,
+   "giay": 0.41,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "5022",
+     "score": "3.6855",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#2",
+     "id": "13331",
+     "score": "3.6729",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#3",
+     "id": "24267",
+     "score": "3.6403",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#4",
+     "id": "27213",
+     "score": "3.6357",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#5",
+     "id": "10482",
+     "score": "3.6341",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#6",
+     "id": "20368",
+     "score": "3.6311",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#7",
+     "id": "51399",
+     "score": "3.6301",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#8",
+     "id": "11699",
+     "score": "3.6290",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#9",
+     "id": "13315",
+     "score": "3.6273",
+     "title": "Áo sơ mi nam màu xanh dương"
+    },
+    {
+     "rank": "#10",
+     "id": "10800",
+     "score": "3.6251",
+     "title": "Áo sơ mi nam màu xanh dương"
+    }
+   ],
+   "canh_bao": []
+  },
+  "14134 + đổi sang cho nam": {
+   "n": 10,
+   "giay": 0.13,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "9776",
+     "score": "3.6892",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#2",
+     "id": "25033",
+     "score": "3.6886",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#3",
+     "id": "30605",
+     "score": "3.6849",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#4",
+     "id": "38574",
+     "score": "3.6769",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#5",
+     "id": "2190",
+     "score": "3.6616",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#6",
+     "id": "7537",
+     "score": "3.6535",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#7",
+     "id": "28630",
+     "score": "3.6436",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#8",
+     "id": "15022",
+     "score": "3.6431",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#9",
+     "id": "4828",
+     "score": "3.6369",
+     "title": "Quần thể thao dài nam màu xám"
+    },
+    {
+     "rank": "#10",
+     "id": "22585",
+     "score": "3.6331",
+     "title": "Quần thể thao dài nam màu xám"
+    }
+   ],
+   "canh_bao": []
+  }
+ },
+ "i2i": {
+  "46884": {
+   "n": 10,
+   "giay": 0.55,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "46884",
+     "score": "1.0000",
+     "title": "Giày thường bé trai màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "4134",
+     "score": "0.9381",
+     "title": "Giày thường nam màu xanh navy"
+    },
+    {
+     "rank": "#3",
+     "id": "24712",
+     "score": "0.9244",
+     "title": "Giày thường nam màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "33844",
+     "score": "0.9242",
+     "title": "Giày thường nam màu xám"
+    },
+    {
+     "rank": "#5",
+     "id": "10772",
+     "score": "0.9147",
+     "title": "Giày thường bé trai màu xanh navy"
+    },
+    {
+     "rank": "#6",
+     "id": "35679",
+     "score": "0.9130",
+     "title": "Giày thường nam màu xanh navy"
+    },
+    {
+     "rank": "#7",
+     "id": "5327",
+     "score": "0.9114",
+     "title": "Giày thường nam màu xanh navy"
+    },
+    {
+     "rank": "#8",
+     "id": "3585",
+     "score": "0.9113",
+     "title": "Giày thường nam màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "14336",
+     "score": "0.9080",
+     "title": "Giày thường nam màu xanh navy"
+    },
+    {
+     "rank": "#10",
+     "id": "26526",
+     "score": "0.9059",
+     "title": "Giày thường nam màu đen"
+    }
+   ]
+  },
+  "5419": {
+   "n": 10,
+   "giay": 0.3,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "5419",
+     "score": "1.0000",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "8356",
+     "score": "0.9705",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "31103",
+     "score": "0.9669",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "48248",
+     "score": "0.9661",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#5",
+     "id": "17614",
+     "score": "0.9650",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#6",
+     "id": "8340",
+     "score": "0.9644",
+     "title": "Áo thun bé trai màu đen"
+    },
+    {
+     "rank": "#7",
+     "id": "10665",
+     "score": "0.9629",
+     "title": "Áo thun nam màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "28560",
+     "score": "0.9598",
+     "title": "Áo thun nam màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "38644",
+     "score": "0.9547",
+     "title": "Áo thun nam màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "10670",
+     "score": "0.9490",
+     "title": "Áo thun nam màu đen"
+    }
+   ]
+  },
+  "32318": {
+   "n": 10,
+   "giay": 0.31,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "32318",
+     "score": "1.0000",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#2",
+     "id": "46471",
+     "score": "0.9779",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#3",
+     "id": "59246",
+     "score": "0.9766",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#4",
+     "id": "23274",
+     "score": "0.9750",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#5",
+     "id": "45887",
+     "score": "0.9748",
+     "title": "Đồng hồ nam màu màu thép"
+    },
+    {
+     "rank": "#6",
+     "id": "45886",
+     "score": "0.9745",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#7",
+     "id": "45889",
+     "score": "0.9745",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#8",
+     "id": "23267",
+     "score": "0.9738",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#9",
+     "id": "40504",
+     "score": "0.9734",
+     "title": "Đồng hồ nam màu trắng"
+    },
+    {
+     "rank": "#10",
+     "id": "31834",
+     "score": "0.9728",
+     "title": "Đồng hồ nam màu bạc"
+    }
+   ]
+  },
+  "32012": {
+   "n": 10,
+   "giay": 0.34,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "32012",
+     "score": "1.0000",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#2",
+     "id": "32008",
+     "score": "0.9832",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#3",
+     "id": "32007",
+     "score": "0.9825",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#4",
+     "id": "37656",
+     "score": "0.9823",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#5",
+     "id": "32009",
+     "score": "0.9740",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#6",
+     "id": "32010",
+     "score": "0.9724",
+     "title": "Tất vớ nam màu cam"
+    },
+    {
+     "rank": "#7",
+     "id": "57912",
+     "score": "0.9713",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#8",
+     "id": "14611",
+     "score": "0.9694",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#9",
+     "id": "36379",
+     "score": "0.9691",
+     "title": "Tất vớ nam màu đen"
+    },
+    {
+     "rank": "#10",
+     "id": "32011",
+     "score": "0.9653",
+     "title": "Tất vớ nam màu đen"
+    }
+   ]
+  },
+  "38166": {
+   "n": 10,
+   "giay": 0.36,
+   "top": [
+    {
+     "rank": "#1",
+     "id": "38166",
+     "score": "1.0000",
+     "title": "Kính mát nữ màu trắng"
+    },
+    {
+     "rank": "#2",
+     "id": "51696",
+     "score": "0.9905",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#3",
+     "id": "38162",
+     "score": "0.9898",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#4",
+     "id": "38185",
+     "score": "0.9886",
+     "title": "Kính mát nữ màu vàng kim"
+    },
+    {
+     "rank": "#5",
+     "id": "16841",
+     "score": "0.9871",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#6",
+     "id": "58552",
+     "score": "0.9867",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#7",
+     "id": "38187",
+     "score": "0.9862",
+     "title": "Kính mát nữ màu vàng kim"
+    },
+    {
+     "rank": "#8",
+     "id": "29095",
+     "score": "0.9860",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#9",
+     "id": "51732",
+     "score": "0.9844",
+     "title": "Kính mát nữ màu nâu"
+    },
+    {
+     "rank": "#10",
+     "id": "21358",
+     "score": "0.9844",
+     "title": "Kính mát nữ màu nâu"
+    }
+   ]
+  }
+ },
+ "sidebar": [
+  "keyboard_double_arrow_left",
+  "Cài đặt",
+  "Bộ sưu tập",
+  "Cấu hình Text - Ảnh: cfg_v5_11",
+  "Cấu hình CIR: cir_v1_07",
+  "Số lượng kết quả",
+  "10",
+  "1",
+  "20",
+  "keyboard_arrow_down",
+  "Thông tin hệ thống",
+  "Thiết bị: cuda (NVIDIA GeForce RTX 2050)",
+  "VRAM: 1716 MB / 4.0 GB",
+  "Checkpoint: 5ceac0189763ea38...",
+  "Hash Guard: Hợp lệ",
+  "Quy mô gallery: 38,646 vector",
+  "Seed: 42"
+ ],
+ "title": "Tra cứu sản phẩm thời trang"
+}

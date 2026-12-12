@@ -4,8 +4,8 @@
 Hai trang (st.navigation, thanh điều hướng ẩn):
 - "/"          : trang người dùng (app/user_app.py) — một thanh tìm kiếm, không có chữ kỹ thuật.
 - "/ky-thuat"  : chế độ kỹ thuật (app/pages/1_Che_do_ky_thuat.py) — giao diện 4 tab của Pha 3, chọn gallery,
-                 config_id, điểm thô, Hash Guard, bảng độ trễ. Liên kết chỉ hiện ở chân trang khi mở kèm ?dev=1.
-                 Ẩn để giao diện gọn, KHÔNG phải cơ chế bảo mật: ai biết địa chỉ vẫn mở được.
+                 config_id, điểm thô, Hash Guard, bảng độ trễ. Chỉ tài khoản quản trị mở được (app/auth.py).
+- "/dang-nhap", "/nguoi-ban" (người bán, quản trị), "/quan-tri" (quản trị).
 """
 from __future__ import annotations
 
@@ -29,11 +29,20 @@ def main() -> None:
 
     from app.user_app import render_user_page
 
+    from app import shell
+
+    home = st.Page(render_user_page, title="Tìm đồ thời trang", url_path="tim-kiem", default=True)
+    shell.HOME_PAGE = home
     pages = [
-        st.Page(render_user_page, title="Tìm đồ thời trang", url_path="tim-kiem", default=True),
+        home,
         st.Page(TECH_PAGE, title="Chế độ kỹ thuật", url_path="ky-thuat"),
+        st.Page("pages/dang_nhap.py", title="Đăng nhập", url_path="dang-nhap"),
+        st.Page("pages/nguoi_ban.py", title="Người bán", url_path="nguoi-ban"),
+        st.Page("pages/quan_tri.py", title="Quản trị", url_path="quan-tri"),
     ]
-    st.navigation(pages, position="hidden").run()
+    nav = st.navigation(pages, position="hidden")
+    shell.navbar(on_search_page=(nav is home or nav.url_path == home.url_path))
+    nav.run()
 
 
 if __name__ == "__main__":

@@ -1,0 +1,99 @@
+{
+  "đổi màu": {
+    "n_queries": 3587,
+    "cir_v1_07": {
+      "p_ok": 0.6322,
+      "top1_ok": 0.7142,
+      "all10_ok": 0.5397,
+      "p_grp": 0.8421,
+      "p_type": 0.7125,
+      "p_gen": 0.9114,
+      "p_col": 0.7978,
+      "queries_ok>=8/10": 0.5838,
+      "queries_ok<=5/10": 0.385
+    },
+    "cir_v1_08": {
+      "p_ok": 0.6617,
+      "top1_ok": 0.7265,
+      "all10_ok": 0.5626,
+      "p_grp": 0.8418,
+      "p_type": 0.7125,
+      "p_gen": 0.9122,
+      "p_col": 0.8373,
+      "queries_ok>=8/10": 0.617,
+      "queries_ok<=5/10": 0.3493
+    },
+    "diff_p_ok": {
+      "mean_a": 0.6322,
+      "mean_b": 0.6617,
+      "diff_b_minus_a": 0.0295,
+      "ci_low": 0.0265,
+      "ci_high": 0.0329
+    },
+    "worst_types_cir_v1_07": [
+      {
+        "articleType": "Clothing Set",
+        "mean": 0.104,
+        "size": 26
+      },
+      {
+        "articleType": "Skirts",
+        "mean": 0.181,
+        "size": 144
+      },
+      {
+        "articleType": "Jeans",
+        "mean": 0.225,
+        "size": 146
+      },
+      {
+        "articleType": "Blazers",
+        "mean": 0.373,
+        "size": 30
+      },
+      {
+        "articleType": "Trousers",
+        "mean": 0.384,
+        "size": 222
+      },
+      {
+        "articleType": "Trunk",
+        "mean": 0.468,
+        "size": 22
+      }
+    ]
+  },
+  "đổi giới": {
+    "n_queries": 5,
+    "cir_v1_07": {
+      "p_ok": 0.6,
+      "top1_ok": 0.6,
+      "all10_ok": 0.6,
+      "p_grp": 1.0,
+      "p_type": 1.0,
+      "p_gen": 0.82,
+      "p_col": 0.6333,
+      "queries_ok>=8/10": 0.6,
+      "queries_ok<=5/10": 0.4
+    },
+    "cir_v1_08": {
+      "p_ok": 0.6,
+      "top1_ok": 0.6,
+      "all10_ok": 0.6,
+      "p_grp": 1.0,
+      "p_type": 1.0,
+      "p_gen": 0.82,
+      "p_col": 0.6333,
+      "queries_ok>=8/10": 0.6,
+      "queries_ok<=5/10": 0.4
+    },
+    "diff_p_ok": {
+      "mean_a": 0.6,
+      "mean_b": 0.6,
+      "diff_b_minus_a": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0
+    },
+    "worst_types_cir_v1_07": []
+  }
+}

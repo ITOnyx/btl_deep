@@ -1,0 +1,6796 @@
+{
+ "vit-1": {
+  "hash_guard": {
+   "config": "e2f82fee26c7",
+   "manifest": "e2f82fee26c7",
+   "ok": true
+  },
+  "t2i": {
+   "cfg_v5_09|áo sơ mi nam màu xanh dương": {
+    "ids": [
+     "9256",
+     "51431",
+     "17172",
+     "41392",
+     "33059",
+     "41598",
+     "33064",
+     "51408",
+     "7177",
+     "11083"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7536343336105347
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6586588025093079
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6525588631629944
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6353554725646973
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6279916763305664
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6234781742095947
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6092485189437866
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.60517418384552
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5608794689178467
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5411632657051086
+     }
+    ],
+    "ms": 27.251200001046527,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|ao so mi nam mau xanh": {
+    "ids": [
+     "18573",
+     "19394",
+     "19322",
+     "3334",
+     "38758",
+     "19413",
+     "24832",
+     "3333",
+     "6557",
+     "37692"
+    ],
+    "res": [
+     {
+      "articleType": "Sweaters",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5835881233215332
+     },
+     {
+      "articleType": "Jackets",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5781466960906982
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5625789761543274
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.5139502286911011
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.5011801719665527
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.49825412034988403
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.492320716381073
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.4921015202999115
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.47681787610054016
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.4738319516181946
+     }
+    ],
+    "ms": 23.826399999961723,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|giày thể thao chạy bộ nam màu đen": {
+    "ids": [
+     "4513",
+     "32736",
+     "18657",
+     "4480",
+     "3182",
+     "15729",
+     "36467",
+     "24450",
+     "13969",
+     "2812"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8220075368881226
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7253831624984741
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6634795069694519
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6631816029548645
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5416380167007446
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5030374526977539
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7531794309616089
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7502462267875671
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6288080811500549
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6239829063415527
+     }
+    ],
+    "ms": 24.426399999356363,
+    "parsed": {
+     "articleType": [
+      "Sports Shoes"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|dam da hoi nu mau do sang trong": {
+    "ids": [
+     "38431",
+     "52643",
+     "52847",
+     "38475",
+     "42061",
+     "58253",
+     "48785",
+     "43730",
+     "38186",
+     "49009"
+    ],
+    "res": [
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.4476085305213928
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.37494075298309326
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.3528580963611603
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.3528297543525696
+     },
+     {
+      "articleType": "Mobile Pouch",
+      "gender": "Unisex",
+      "baseColour": "Pink",
+      "cosine_score": 0.6200659871101379
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Olive",
+      "cosine_score": 0.5291328430175781
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.5232198238372803
+     },
+     {
+      "articleType": "Bangle",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.5041046142578125
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.4991055130958557
+     },
+     {
+      "articleType": "Ring",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.4949340522289276
+     }
+    ],
+    "ms": 23.841000000174972,
+    "parsed": {
+     "articleType": [
+      "Dresses"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Red"
+     ]
+    }
+   },
+   "cfg_v5_09|túi đeo chéo nam đựng ipad": {
+    "ids": [
+     "25717",
+     "15819",
+     "49979",
+     "50939",
+     "2971",
+     "25370",
+     "50192",
+     "6064",
+     "7479",
+     "28487"
+    ],
+    "res": [
+     {
+      "articleType": "Handbags",
+      "gender": "Unisex",
+      "baseColour": "Khaki",
+      "cosine_score": 0.43547770380973816
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6480057239532471
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.639621913433075
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.6265924572944641
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6226121783256531
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.622545063495636
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5833953619003296
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5752159953117371
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5601460337638855
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5590044260025024
+     }
+    ],
+    "ms": 22.79580000140413,
+    "parsed": {
+     "articleType": [
+      "Handbags"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|quan tay nu mau den": {
+    "ids": [
+     "25153",
+     "42921",
+     "44253",
+     "52647",
+     "16096",
+     "21500",
+     "46076",
+     "58531",
+     "58629",
+     "28278"
+    ],
+    "res": [
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.44541579484939575
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4425419270992279
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4198978841304779
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4082859754562378
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.40200814604759216
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3824253976345062
+     },
+     {
+      "articleType": "Flats",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.37354642152786255
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.3715639114379883
+     },
+     {
+      "articleType": "Bangle",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3543921709060669
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.352672278881073
+     }
+    ],
+    "ms": 25.42660000108299,
+    "parsed": {
+     "articleType": [
+      "Trousers"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|đồng hồ nam dây da": {
+    "ids": [
+     "40517",
+     "40515",
+     "46547",
+     "30052",
+     "37474",
+     "40562",
+     "29417",
+     "23269",
+     "54636",
+     "46734"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.7052547931671143
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.6517541408538818
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Off White",
+      "cosine_score": 0.6184899806976318
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5905075073242188
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5757418870925903
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5752290487289429
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5724173188209534
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5705568790435791
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.5673482418060303
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5654321312904358
+     }
+    ],
+    "ms": 34.27600000031816,
+    "parsed": {
+     "articleType": [
+      "Watches"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|dep quai hau nam": {
+    "ids": [
+     "23297",
+     "10300",
+     "11945",
+     "37958",
+     "20951",
+     "6146",
+     "35587",
+     "12475",
+     "22894",
+     "20840"
+    ],
+    "res": [
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.506683349609375
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.48863255977630615
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.47264790534973145
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.458630234003067
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.45850613713264465
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Unisex",
+      "baseColour": "Brown",
+      "cosine_score": 0.45703983306884766
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.454219788312912
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.4516311287879944
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.4483646750450134
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Olive",
+      "cosine_score": 0.4475429952144623
+     }
+    ],
+    "ms": 29.75450000121782,
+    "parsed": {
+     "articleType": [
+      "Sandals"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|áo thun nữ màu trắng": {
+    "ids": [
+     "7942",
+     "6600",
+     "19014",
+     "3932",
+     "42400",
+     "5416",
+     "22223",
+     "22228",
+     "31789",
+     "3686"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6997119188308716
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6870059967041016
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6059055328369141
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.49372395873069763
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.40320801734924316
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Girls",
+      "baseColour": "White",
+      "cosine_score": 0.5665715336799622
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Yellow",
+      "cosine_score": 0.5292693972587585
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Yellow",
+      "cosine_score": 0.525032103061676
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.511528730392456
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.5030006170272827
+     }
+    ],
+    "ms": 24.79450000100769,
+    "parsed": {
+     "articleType": [
+      "Tshirts"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "White"
+     ]
+    }
+   },
+   "cfg_v5_09|quan jean nam xanh": {
+    "ids": [
+     "19413",
+     "37692",
+     "6553",
+     "3334",
+     "16981",
+     "15877",
+     "24832",
+     "11159",
+     "19223",
+     "19394"
+    ],
+    "res": [
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.42561593651771545
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.3845222294330597
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.38117289543151855
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.37563711404800415
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.3743029236793518
+     },
+     {
+      "articleType": "Flip Flops",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.3725859820842743
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.36778733134269714
+     },
+     {
+      "articleType": "Ties",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.36228692531585693
+     },
+     {
+      "articleType": "Ties",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.3445832431316376
+     },
+     {
+      "articleType": "Jackets",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.3418688178062439
+     }
+    ],
+    "ms": 24.48050000020885,
+    "parsed": {
+     "articleType": [
+      "Jeans"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|balo du lịch màu đen": {
+    "ids": [
+     "39881",
+     "29269",
+     "9527",
+     "53365",
+     "53368",
+     "15666",
+     "30202",
+     "37692",
+     "24832",
+     "29065"
+    ],
+    "res": [
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6959776878356934
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6734563112258911
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.634750485420227
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.4704127609729767
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.4127800762653351
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.2945844233036041
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.6219006776809692
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.5836116671562195
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.5473312139511108
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.545939564704895
+     }
+    ],
+    "ms": 23.66289999918081,
+    "parsed": {
+     "articleType": [
+      "Backpacks"
+     ],
+     "gender": null,
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|ví da nữ màu nâu": {
+    "ids": [
+     "48141",
+     "48140",
+     "35905",
+     "38428",
+     "45280",
+     "48157",
+     "44253",
+     "58159",
+     "38475",
+     "48138"
+    ],
+    "res": [
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5194846391677856
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5160987973213196
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.40322375297546387
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5241479873657227
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.460007905960083
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Rose",
+      "cosine_score": 0.45430612564086914
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.44550442695617676
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.4452246427536011
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.43672680854797363
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.43308037519454956
+     }
+    ],
+    "ms": 24.280800000269664,
+    "parsed": {
+     "articleType": [
+      "Wallets"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Brown"
+     ]
+    }
+   },
+   "cfg_v5_11|áo sơ mi nam màu xanh dương": {
+    "ids": [
+     "9256",
+     "51431",
+     "17172",
+     "41392",
+     "33059",
+     "41598",
+     "33064",
+     "51408",
+     "7177",
+     "11083"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7536343336105347
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6586588025093079
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6525588631629944
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6353554725646973
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6279916763305664
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6234781742095947
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6092485189437866
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.60517418384552
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5608794689178467
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5411632657051086
+     }
+    ],
+    "ms": 54.48359999900276,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_11|ao so mi nam mau xanh": {
+    "ids": [
+     "9256",
+     "17172",
+     "26396",
+     "33059",
+     "51431",
+     "2098",
+     "19851",
+     "41392",
+     "51408",
+     "13764"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6939562559127808
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.652458906173706
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.6331384181976318
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.632742166519165
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5903208255767822
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5898893475532532
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Purple",
+      "cosine_score": 0.5894143581390381
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5870094299316406
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5758122205734253
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5743923187255859
+     }
+    ],
+    "ms": 36.731299998791656,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|giày thể thao chạy bộ nam màu đen": {
+    "ids": [
+     "32736",
+     "18657",
+     "3182",
+     "15729",
+     "4513",
+     "4480",
+     "24776",
+     "43339",
+     "34846",
+     "42181"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7253831624984741
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6634795069694519
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5416380167007446
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5030374526977539
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8220075368881226
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6631816029548645
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Bronze",
+      "cosine_score": 0.7564273476600647
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Charcoal",
+      "cosine_score": 0.6988046169281006
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.5540398359298706
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.5112591981887817
+     }
+    ],
+    "ms": 35.13800000109768,
+    "parsed": {
+     "articleType": [
+      "Sports Shoes"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|dam da hoi nu mau do sang trong": {
+    "ids": [
+     "59971",
+     "6874",
+     "59991",
+     "18735",
+     "32581",
+     "8485",
+     "58509",
+     "43514",
+     "57040",
+     "57998"
+    ],
+    "res": [
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Multi",
+      "cosine_score": 0.6648711562156677
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.6460045576095581
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Multi",
+      "cosine_score": 0.6360609531402588
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.5405782461166382
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.5267636775970459
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.49902039766311646
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Off White",
+      "cosine_score": 0.47002536058425903
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.38369303941726685
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3196173310279846
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.27972927689552307
+     }
+    ],
+    "ms": 28.226400001585716,
+    "parsed": {
+     "articleType": [
+      "Dresses"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Red"
+     ]
+    }
+   },
+   "cfg_v5_11|túi đeo chéo nam đựng ipad": {
+    "ids": [
+     "19911",
+     "38757",
+     "29074",
+     "29065",
+     "28918",
+     "25717",
+     "36048",
+     "51323",
+     "9527",
+     "35210"
+    ],
+    "res": [
+     {
+      "articleType": "Messenger Bag",
+      "gender": "Unisex",
+      "baseColour": "Grey",
+      "cosine_score": 0.5257058143615723
+     },
+     {
+      "articleType": "Waist Pouch",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.41679415106773376
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.4130507707595825
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.4110320806503296
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.36544522643089294
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Unisex",
+      "baseColour": "Khaki",
+      "cosine_score": 0.43547770380973816
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Mustard",
+      "cosine_score": 0.430751234292984
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Unisex",
+      "baseColour": "Grey",
+      "cosine_score": 0.4276149272918701
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.4270029067993164
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Red",
+      "cosine_score": 0.41626399755477905
+     }
+    ],
+    "ms": 27.103500000521308,
+    "parsed": {
+     "articleType": [
+      "Messenger Bag"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|quan tay nu mau den": {
+    "ids": [
+     "31222",
+     "32407",
+     "48099",
+     "27928",
+     "5766",
+     "41352",
+     "13339",
+     "27424",
+     "51500",
+     "30638"
+    ],
+    "res": [
+     {
+      "articleType": "Track Pants",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.732426643371582
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.43584534525871277
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.41680994629859924
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Beige",
+      "cosine_score": 0.36237335205078125
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4736599922180176
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.46535593271255493
+     },
+     {
+      "articleType": "Skirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.39992159605026245
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3697202801704407
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3524302542209625
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3425452411174774
+     }
+    ],
+    "ms": 28.357099999993807,
+    "parsed": {
+     "articleType": [
+      "Trousers"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|đồng hồ nam dây da": {
+    "ids": [
+     "40517",
+     "40515",
+     "46547",
+     "30052",
+     "37474",
+     "40562",
+     "29417",
+     "23269",
+     "54636",
+     "46734"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.7052547931671143
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.6517541408538818
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Off White",
+      "cosine_score": 0.6184899806976318
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5905075073242188
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5757418870925903
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5752290487289429
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5724173188209534
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5705568790435791
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.5673482418060303
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5654321312904358
+     }
+    ],
+    "ms": 25.667399999292684,
+    "parsed": {
+     "articleType": [
+      "Watches"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|dep quai hau nam": {
+    "ids": [
+     "23297",
+     "35587",
+     "12475",
+     "10300",
+     "9024",
+     "11945",
+     "37958",
+     "22894",
+     "20951",
+     "22249"
+    ],
+    "res": [
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.643996000289917
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.6432837247848511
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.6424297094345093
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.6157339215278625
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.6082713603973389
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5999047756195068
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5962625741958618
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5954195857048035
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5776574611663818
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5739327669143677
+     }
+    ],
+    "ms": 26.22209999935876,
+    "parsed": {
+     "articleType": [
+      "Sandals"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|áo thun nữ màu trắng": {
+    "ids": [
+     "7942",
+     "6600",
+     "19014",
+     "3932",
+     "42400",
+     "4314",
+     "22223",
+     "22228",
+     "31789",
+     "3686"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6997119188308716
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6870059967041016
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6059055328369141
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.49372395873069763
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.40320801734924316
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.47376590967178345
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Yellow",
+      "cosine_score": 0.5292693972587585
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Yellow",
+      "cosine_score": 0.525032103061676
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.511528730392456
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.5030006170272827
+     }
+    ],
+    "ms": 31.521599999905447,
+    "parsed": {
+     "articleType": [
+      "Tshirts"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "White"
+     ]
+    }
+   },
+   "cfg_v5_11|quan jean nam xanh": {
+    "ids": [
+     "56795",
+     "15671",
+     "9186",
+     "23455",
+     "30100",
+     "28799",
+     "28811",
+     "28804",
+     "11281",
+     "11310"
+    ],
+    "res": [
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.2790120244026184
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.22434136271476746
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.2212873101234436
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.2046201229095459
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.1995164453983307
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.17972980439662933
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.17870217561721802
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.1736869066953659
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.16588257253170013
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.17505279183387756
+     }
+    ],
+    "ms": 29.964500001369743,
+    "parsed": {
+     "articleType": [
+      "Jeans"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_11|balo du lịch màu đen": {
+    "ids": [
+     "39881",
+     "29269",
+     "9527",
+     "28918",
+     "53365",
+     "38427",
+     "53368",
+     "38757",
+     "31930",
+     "38435"
+    ],
+    "res": [
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6959776878356934
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6734563112258911
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.634750485420227
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.47130078077316284
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.4704127609729767
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4526415169239044
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.4127800762653351
+     },
+     {
+      "articleType": "Waist Pouch",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.3932424485683441
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.384387731552124
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.35559940338134766
+     }
+    ],
+    "ms": 32.3394000006374,
+    "parsed": {
+     "articleType": [
+      "Rucksacks"
+     ],
+     "gender": null,
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|ví da nữ màu nâu": {
+    "ids": [
+     "48141",
+     "48140",
+     "35905",
+     "45280",
+     "48157",
+     "44253",
+     "58159",
+     "38475",
+     "48138",
+     "48135"
+    ],
+    "res": [
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5194846391677856
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5160987973213196
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.40322375297546387
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.460007905960083
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Rose",
+      "cosine_score": 0.45430612564086914
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.44550442695617676
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.4452246427536011
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.43672680854797363
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.43308037519454956
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Teal",
+      "cosine_score": 0.40236642956733704
+     }
+    ],
+    "ms": 22.96810000007099,
+    "parsed": {
+     "articleType": [
+      "Wallets"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Brown"
+     ]
+    }
+   }
+  },
+  "cir": {
+   "cir_v1_05|57325|chuyển sang màu trắng": {
+    "ids": [
+     "5466",
+     "49967",
+     "24421",
+     "15238",
+     "53508",
+     "39634",
+     "5921",
+     "21663",
+     "1634",
+     "46802"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.09783808141946793
+     },
+     {
+      "articleType": "Briefs",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.09124623984098434
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.08482144773006439
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.08448880165815353
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.08030442893505096
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.07963862270116806
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.07915747165679932
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.07901663333177567
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.07860183715820312
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.07715500146150589
+     }
+    ],
+    "ms": 164.52660000140895
+   },
+   "cir_v1_05|43776|chuyển sang màu bạc": {
+    "ids": [
+     "13180",
+     "3373",
+     "38186",
+     "19019",
+     "34982",
+     "46004",
+     "14630",
+     "45999",
+     "34989",
+     "45989"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.08529894053936005
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.08388452231884003
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.08103647828102112
+     },
+     {
+      "articleType": "Heels",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.07757951319217682
+     },
+     {
+      "articleType": "Sarees",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.1182495728135109
+     },
+     {
+      "articleType": "Sarees",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.11479102075099945
+     },
+     {
+      "articleType": "Skirts",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.1145252138376236
+     },
+     {
+      "articleType": "Sarees",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.11400354653596878
+     },
+     {
+      "articleType": "Sarees",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.10738678276538849
+     },
+     {
+      "articleType": "Sarees",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.10689236223697662
+     }
+    ],
+    "ms": 28.318700000454555
+   },
+   "cir_v1_05|11442|đổi sang màu xám": {
+    "ids": [
+     "18961",
+     "15004",
+     "9154",
+     "22348",
+     "12049",
+     "16903",
+     "33326",
+     "28487",
+     "23136",
+     "2936"
+    ],
+    "res": [
+     {
+      "articleType": "Jackets",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.10633886605501175
+     },
+     {
+      "articleType": "Jackets",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.10403002053499222
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.10005192458629608
+     },
+     {
+      "articleType": "Sweaters",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.0993727371096611
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.09922203421592712
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.09274023771286011
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.0867990255355835
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.08628498017787933
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.12413419783115387
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Maroon",
+      "cosine_score": 0.1109493151307106
+     }
+    ],
+    "ms": 24.541799999497016
+   },
+   "cir_v1_05|31107|mẫu dành cho nam": {
+    "ids": [
+     "18476",
+     "34235",
+     "24061",
+     "28487",
+     "8398",
+     "11966",
+     "10826",
+     "58470",
+     "14299",
+     "48447"
+    ],
+    "res": [
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Yellow",
+      "cosine_score": 0.08931703865528107
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.08855366706848145
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.08726488053798676
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.08716906607151031
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.0863489881157875
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Yellow",
+      "cosine_score": 0.08590473979711533
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.08334779739379883
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Men",
+      "baseColour": "Multi",
+      "cosine_score": 0.08292332291603088
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.08292056620121002
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.0825275182723999
+     }
+    ],
+    "ms": 26.18599999914295
+   },
+   "cir_v1_05|11714|mẫu dành cho nam": {
+    "ids": [
+     "33064",
+     "16406",
+     "12944",
+     "22207",
+     "9250",
+     "41392",
+     "26126",
+     "28807",
+     "14667",
+     "13729"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.10671574622392654
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Maroon",
+      "cosine_score": 0.10459841787815094
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Yellow",
+      "cosine_score": 0.10341290384531021
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Pink",
+      "cosine_score": 0.10246169567108154
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.10195616632699966
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.10154446214437485
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.10003218054771423
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.0976744145154953
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.0970785841345787
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Pink",
+      "cosine_score": 0.09623327106237411
+     }
+    ],
+    "ms": 25.344499999846448
+   },
+   "cir_v1_05|14134|đổi sang cho nam": {
+    "ids": [
+     "39634",
+     "11957",
+     "24421",
+     "43371",
+     "35655",
+     "5466",
+     "17840",
+     "13980",
+     "18476",
+     "6131"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.08194661140441895
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.07612419128417969
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.0681866705417633
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.06767342984676361
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Beige",
+      "cosine_score": 0.06762529909610748
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.06650279462337494
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.06547553837299347
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.06504090130329132
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Yellow",
+      "cosine_score": 0.06489148736000061
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.06335096806287766
+     }
+    ],
+    "ms": 25.319099999251193
+   },
+   "cir_v1_07|57325|chuyển sang màu trắng": {
+    "ids": [
+     "53508",
+     "59084",
+     "21654",
+     "21663",
+     "51014",
+     "50965",
+     "50970",
+     "57329",
+     "56295",
+     "45100"
+    ],
+    "res": [
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7321887612342834
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.65865159034729
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6026090979576111
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6024400591850281
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.9451539516448975
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Lavender",
+      "cosine_score": 0.7559695243835449
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.7480640411376953
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.7294550538063049
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.7260603904724121
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.6932666301727295
+     }
+    ],
+    "ms": 27.147700000568875
+   },
+   "cir_v1_07|43776|chuyển sang màu bạc": {
+    "ids": [
+     "58051",
+     "31703",
+     "48680",
+     "43822",
+     "52854",
+     "52847",
+     "43794",
+     "58614",
+     "58112",
+     "52181"
+    ],
+    "res": [
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.8367087841033936
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.7995540499687195
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.7810978293418884
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.9564782977104187
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.9507027864456177
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.8969051837921143
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.8485134840011597
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Bronze",
+      "cosine_score": 0.8417272567749023
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.8033407926559448
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7934272289276123
+     }
+    ],
+    "ms": 25.703299999804585
+   },
+   "cir_v1_07|11442|đổi sang màu xám": {
+    "ids": [
+     "9154",
+     "8446",
+     "17850",
+     "13959",
+     "24549",
+     "41771",
+     "26864",
+     "32389",
+     "21141",
+     "18742"
+    ],
+    "res": [
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.9238122701644897
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.8921772837638855
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.6445838212966919
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.3144735097885132
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.9406557083129883
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.9405139088630676
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.9391493201255798
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.9313198924064636
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.9195749759674072
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.9187462329864502
+     }
+    ],
+    "ms": 27.699500000380795
+   },
+   "cir_v1_07|31107|mẫu dành cho nam": {
+    "ids": [
+     "26728",
+     "38584",
+     "16912",
+     "36248",
+     "14094",
+     "10460",
+     "15210",
+     "17203",
+     "19749",
+     "12602"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.8677363395690918
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.8663828372955322
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.8032710552215576
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.7794383764266968
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.5352962613105774
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.4713931679725647
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.4704253673553467
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.46559423208236694
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.32330024242401123
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Unisex",
+      "baseColour": "Green",
+      "cosine_score": 0.8686862587928772
+     }
+    ],
+    "ms": 27.74669999962498
+   },
+   "cir_v1_07|11714|mẫu dành cho nam": {
+    "ids": [
+     "51408",
+     "51431",
+     "17172",
+     "9256",
+     "7177",
+     "33064",
+     "41598",
+     "31661",
+     "13733",
+     "37787"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6353970766067505
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6310638189315796
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6237683296203613
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6171356439590454
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6169647574424744
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5992801785469055
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5795956254005432
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5769426822662354
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.575175404548645
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5744107961654663
+     }
+    ],
+    "ms": 37.59089999948628
+   },
+   "cir_v1_07|14134|đổi sang cho nam": {
+    "ids": [
+     "26256",
+     "26317",
+     "26260",
+     "40089",
+     "3481",
+     "30736",
+     "7456",
+     "1855",
+     "12884",
+     "4370"
+    ],
+    "res": [
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.339277982711792
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.31666457653045654
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.30032145977020264
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.18508663773536682
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.1553640365600586
+     },
+     {
+      "articleType": "Churidar",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.17668239772319794
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.21487957239151
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.20394524931907654
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.18161329627037048
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.1768338680267334
+     }
+    ],
+    "ms": 32.87309999905119
+   }
+  },
+  "i2i": {
+   "46884": {
+    "ids": [
+     "38530",
+     "20839",
+     "7813",
+     "47246",
+     "32495",
+     "13969",
+     "6417",
+     "4440",
+     "15882",
+     "38542"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Charcoal",
+      "cosine_score": 0.9327379465103149
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.9286108016967773
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.9216306805610657
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.9101777076721191
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9059988260269165
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9059199094772339
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Red",
+      "cosine_score": 0.9011402726173401
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Green",
+      "cosine_score": 0.9009145498275757
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8925735950469971
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.8905918002128601
+     }
+    ],
+    "ms": 307.2947999989992,
+    "q": {
+     "articleType": "Casual Shoes",
+     "gender": "Boys",
+     "baseColour": "Black"
+    }
+   },
+   "5419": {
+    "ids": [
+     "27646",
+     "2035",
+     "6064",
+     "48248",
+     "17614",
+     "6062",
+     "19159",
+     "18248",
+     "7479",
+     "17613"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.8003827333450317
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7820448279380798
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7787967324256897
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Boys",
+      "baseColour": "Black",
+      "cosine_score": 0.7750334739685059
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Boys",
+      "baseColour": "Black",
+      "cosine_score": 0.7407950162887573
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.740249514579773
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7276034355163574
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7022091150283813
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6914182305335999
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Boys",
+      "baseColour": "Red",
+      "cosine_score": 0.6632625460624695
+     }
+    ],
+    "ms": 102.5777000013477,
+    "q": {
+     "articleType": "Tshirts",
+     "gender": "Boys",
+     "baseColour": "Black"
+    }
+   },
+   "32318": {
+    "ids": [
+     "45903",
+     "29917",
+     "19256",
+     "46503",
+     "23269",
+     "31835",
+     "46440",
+     "46441",
+     "45168",
+     "33878"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.9531377553939819
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9470665454864502
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Steel",
+      "cosine_score": 0.9386886358261108
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9345946311950684
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9340068101882935
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9300705194473267
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9286864995956421
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9258334636688232
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.9236064553260803
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9230515360832214
+     }
+    ],
+    "ms": 73.68289999976696,
+    "q": {
+     "articleType": "Watches",
+     "gender": "Men",
+     "baseColour": "White"
+    }
+   },
+   "32012": {
+    "ids": [
+     "32009",
+     "32038",
+     "32156",
+     "29119",
+     "43562",
+     "32036",
+     "35246",
+     "51151",
+     "12436",
+     "58296"
+    ],
+    "res": [
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.8603188991546631
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.8515629172325134
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.8445113897323608
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7984012961387634
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.77303147315979
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.7698649168014526
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.7682510018348694
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.7660573720932007
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7419662475585938
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.7397193908691406
+     }
+    ],
+    "ms": 75.05330000094546,
+    "q": {
+     "articleType": "Socks",
+     "gender": "Men",
+     "baseColour": "Black"
+    }
+   },
+   "38166": {
+    "ids": [
+     "38186",
+     "16100",
+     "23786",
+     "16096",
+     "23788",
+     "29890",
+     "29128",
+     "51736",
+     "50206",
+     "21284"
+    ],
+    "res": [
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.9852181077003479
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Maroon",
+      "cosine_score": 0.9816960692405701
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.981513500213623
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.9809820652008057
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.9800728559494019
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.9784500598907471
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.9778225421905518
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.960284948348999
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.951093852519989
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Brown",
+      "cosine_score": 0.8903887867927551
+     }
+    ],
+    "ms": 58.01900000005844,
+    "q": {
+     "articleType": "Sunglasses",
+     "gender": "Women",
+     "baseColour": "White"
+    }
+   }
+  }
+ },
+ "vit-2": {
+  "hash_guard": {
+   "config": "5ceac0189763",
+   "manifest": "5ceac0189763",
+   "ok": true
+  },
+  "t2i": {
+   "cfg_v5_09|áo sơ mi nam màu xanh dương": {
+    "ids": [
+     "51431",
+     "12177",
+     "37787",
+     "13733",
+     "51408",
+     "12047",
+     "7177",
+     "41598",
+     "11083",
+     "41392"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.8089376091957092
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7725812196731567
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7702509164810181
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7516830563545227
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7475769519805908
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7269436120986938
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7212166786193848
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6966568231582642
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6795282959938049
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6626143455505371
+     }
+    ],
+    "ms": 26.55899999990652,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|ao so mi nam mau xanh": {
+    "ids": [
+     "10022",
+     "19394",
+     "5826",
+     "7520",
+     "19322",
+     "7011",
+     "9557",
+     "2207",
+     "14986",
+     "50939"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4972849488258362
+     },
+     {
+      "articleType": "Jackets",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.469618558883667
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.46288323402404785
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.45603251457214355
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.44784343242645264
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4386102855205536
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4369308352470398
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.41605034470558167
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.5112903118133545
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.49521321058273315
+     }
+    ],
+    "ms": 28.25010000015027,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|giày thể thao chạy bộ nam màu đen": {
+    "ids": [
+     "4513",
+     "18657",
+     "32736",
+     "4480",
+     "3182",
+     "15729",
+     "24450",
+     "7813",
+     "15882",
+     "13969"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8290108442306519
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7588508129119873
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7438616752624512
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7223290205001831
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.4170338213443756
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.4080430865287781
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.8136155605316162
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8117480278015137
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7891513705253601
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7859643697738647
+     }
+    ],
+    "ms": 40.08599999906437,
+    "parsed": {
+     "articleType": [
+      "Sports Shoes"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|dam da hoi nu mau do sang trong": {
+    "ids": [
+     "52488",
+     "52518",
+     "38431",
+     "53146",
+     "52303",
+     "25935",
+     "52513",
+     "31873",
+     "34970",
+     "47961"
+    ],
+    "res": [
+     {
+      "articleType": "Camisoles",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.3838713467121124
+     },
+     {
+      "articleType": "Baby Dolls",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.37663963437080383
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.28543221950531006
+     },
+     {
+      "articleType": "Heels",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.266685426235199
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.25217506289482117
+     },
+     {
+      "articleType": "Scarves",
+      "gender": "Women",
+      "baseColour": "Peach",
+      "cosine_score": 0.5483784675598145
+     },
+     {
+      "articleType": "Bath Robe",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.4582398533821106
+     },
+     {
+      "articleType": "Dupatta",
+      "gender": "Women",
+      "baseColour": "Orange",
+      "cosine_score": 0.4556451141834259
+     },
+     {
+      "articleType": "Stoles",
+      "gender": "Women",
+      "baseColour": "Off White",
+      "cosine_score": 0.44401079416275024
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.43063029646873474
+     }
+    ],
+    "ms": 24.92309999979625,
+    "parsed": {
+     "articleType": [
+      "Dresses"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Red"
+     ]
+    }
+   },
+   "cfg_v5_09|túi đeo chéo nam đựng ipad": {
+    "ids": [
+     "15665",
+     "25370",
+     "50192",
+     "28487",
+     "49979",
+     "32199",
+     "15819",
+     "7023",
+     "47271",
+     "48400"
+    ],
+    "res": [
+     {
+      "articleType": "Handbags",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.3851630687713623
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5894553661346436
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5777368545532227
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5635184049606323
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.5627226233482361
+     },
+     {
+      "articleType": "Kurtas",
+      "gender": "Men",
+      "baseColour": "Beige",
+      "cosine_score": 0.5589964985847473
+     },
+     {
+      "articleType": "Innerwear Vests",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5556324124336243
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Orange",
+      "cosine_score": 0.5550732016563416
+     },
+     {
+      "articleType": "Boxers",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.5458645820617676
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5321576595306396
+     }
+    ],
+    "ms": 25.001699999847915,
+    "parsed": {
+     "articleType": [
+      "Handbags"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|quan tay nu mau den": {
+    "ids": [
+     "51500",
+     "41352",
+     "32845",
+     "10336",
+     "46076",
+     "18521",
+     "27928",
+     "19646",
+     "47456",
+     "32859"
+    ],
+    "res": [
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.44572895765304565
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.41091620922088623
+     },
+     {
+      "articleType": "Flats",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.37372875213623047
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.36537593603134155
+     },
+     {
+      "articleType": "Flats",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.3592509329319
+     },
+     {
+      "articleType": "Sweatshirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.35782694816589355
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Beige",
+      "cosine_score": 0.3564615249633789
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.35422685742378235
+     },
+     {
+      "articleType": "Flip Flops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.35345929861068726
+     },
+     {
+      "articleType": "Heels",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.35105180740356445
+     }
+    ],
+    "ms": 25.599799999326933,
+    "parsed": {
+     "articleType": [
+      "Trousers"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|đồng hồ nam dây da": {
+    "ids": [
+     "46734",
+     "43181",
+     "46547",
+     "40515",
+     "16781",
+     "40517",
+     "21676",
+     "45012",
+     "23269",
+     "45268"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.6545424461364746
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Steel",
+      "cosine_score": 0.6538432836532593
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Off White",
+      "cosine_score": 0.5946803689002991
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5859009623527527
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.5847523212432861
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5843887329101562
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5683978796005249
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.5479875206947327
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5346710085868835
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Orange",
+      "cosine_score": 0.5292165279388428
+     }
+    ],
+    "ms": 32.21979999943869,
+    "parsed": {
+     "articleType": [
+      "Watches"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|dep quai hau nam": {
+    "ids": [
+     "20840",
+     "13980",
+     "22249",
+     "45581",
+     "11945",
+     "35587",
+     "22894",
+     "20865",
+     "9024",
+     "6146"
+    ],
+    "res": [
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Olive",
+      "cosine_score": 0.5447973608970642
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5350646376609802
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5233902335166931
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5180519819259644
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5171881318092346
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.49805110692977905
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.47572171688079834
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Unisex",
+      "baseColour": "Green",
+      "cosine_score": 0.4705148935317993
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.4632191061973572
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Unisex",
+      "baseColour": "Brown",
+      "cosine_score": 0.4608389139175415
+     }
+    ],
+    "ms": 26.105699998879572,
+    "parsed": {
+     "articleType": [
+      "Sandals"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_09|áo thun nữ màu trắng": {
+    "ids": [
+     "3932",
+     "7942",
+     "6600",
+     "19014",
+     "42400",
+     "5416",
+     "6592",
+     "13269",
+     "39722",
+     "4314"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.8031339645385742
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7998021841049194
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7951833605766296
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7625621557235718
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.47974759340286255
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Girls",
+      "baseColour": "White",
+      "cosine_score": 0.8319769501686096
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.8064347505569458
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7118569612503052
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.6750653982162476
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.6636424660682678
+     }
+    ],
+    "ms": 38.906000001588836,
+    "parsed": {
+     "articleType": [
+      "Tshirts"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "White"
+     ]
+    }
+   },
+   "cfg_v5_09|quan jean nam xanh": {
+    "ids": [
+     "28804",
+     "28811",
+     "11281",
+     "23455",
+     "15671",
+     "28799",
+     "56795",
+     "9186",
+     "30100",
+     "22249"
+    ],
+    "res": [
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4978587329387665
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.48380038142204285
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4829845130443573
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.48086684942245483
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.47154873609542847
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.470849871635437
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.467770516872406
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4554533064365387
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4473645091056824
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5314815044403076
+     }
+    ],
+    "ms": 60.036000000764034,
+    "parsed": {
+     "articleType": [
+      "Jeans"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_09|balo du lịch màu đen": {
+    "ids": [
+     "53365",
+     "9527",
+     "53368",
+     "39881",
+     "29269",
+     "15666",
+     "28918",
+     "19944",
+     "29065",
+     "38753"
+    ],
+    "res": [
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7201525568962097
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7187646627426147
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7167681455612183
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7060574293136597
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6951978206634521
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6941913962364197
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7349302768707275
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Blue",
+      "cosine_score": 0.7304484844207764
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.6774075031280518
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.6439839601516724
+     }
+    ],
+    "ms": 28.096800000639632,
+    "parsed": {
+     "articleType": [
+      "Backpacks"
+     ],
+     "gender": null,
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_09|ví da nữ màu nâu": {
+    "ids": [
+     "48140",
+     "48141",
+     "35905",
+     "38428",
+     "21811",
+     "38475",
+     "48138",
+     "7613",
+     "58159",
+     "36924"
+    ],
+    "res": [
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.8586951494216919
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.8313676118850708
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.7005071640014648
+     },
+     {
+      "articleType": "Clutches",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5971616506576538
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5797517895698547
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.5705973505973816
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.5580776333808899
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5539087057113647
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.5492401123046875
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.524116039276123
+     }
+    ],
+    "ms": 24.435699999230565,
+    "parsed": {
+     "articleType": [
+      "Wallets"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Brown"
+     ]
+    }
+   },
+   "cfg_v5_11|áo sơ mi nam màu xanh dương": {
+    "ids": [
+     "51431",
+     "12177",
+     "37787",
+     "13733",
+     "51408",
+     "12047",
+     "7177",
+     "41598",
+     "11083",
+     "41392"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.8089376091957092
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7725812196731567
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7702509164810181
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7516830563545227
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7475769519805908
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7269436120986938
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.7212166786193848
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6966568231582642
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6795282959938049
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6626143455505371
+     }
+    ],
+    "ms": 34.11509999932605,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_11|ao so mi nam mau xanh": {
+    "ids": [
+     "51431",
+     "6046",
+     "37787",
+     "37770",
+     "10807",
+     "11411",
+     "19199",
+     "12177",
+     "13764",
+     "25532"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.742258608341217
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.711988627910614
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6947572231292725
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.6836982369422913
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6666825413703918
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Olive",
+      "cosine_score": 0.664499044418335
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.6619622111320496
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6605907678604126
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.6545584201812744
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Purple",
+      "cosine_score": 0.6544319987297058
+     }
+    ],
+    "ms": 31.109199999264092,
+    "parsed": {
+     "articleType": [
+      "Shirts"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|giày thể thao chạy bộ nam màu đen": {
+    "ids": [
+     "18657",
+     "32736",
+     "4513",
+     "3182",
+     "15729",
+     "4480",
+     "38530",
+     "24776",
+     "26602",
+     "43339"
+    ],
+    "res": [
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7588508129119873
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7438616752624512
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8290108442306519
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.4170338213443756
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.4080430865287781
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7223290205001831
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Charcoal",
+      "cosine_score": 0.8128795027732849
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Bronze",
+      "cosine_score": 0.7094608545303345
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.6281464099884033
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Men",
+      "baseColour": "Charcoal",
+      "cosine_score": 0.6030899286270142
+     }
+    ],
+    "ms": 29.606000000057975,
+    "parsed": {
+     "articleType": [
+      "Sports Shoes"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|dam da hoi nu mau do sang trong": {
+    "ids": [
+     "6874",
+     "32581",
+     "8485",
+     "18735",
+     "59991",
+     "58509",
+     "57998",
+     "59971",
+     "48525",
+     "41563"
+    ],
+    "res": [
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.4475620687007904
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.37922242283821106
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.37831658124923706
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.37274685502052307
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Multi",
+      "cosine_score": 0.35393455624580383
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Off White",
+      "cosine_score": 0.3237873315811157
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.31664788722991943
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Multi",
+      "cosine_score": 0.3141733705997467
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.29925617575645447
+     },
+     {
+      "articleType": "Dresses",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.2931029796600342
+     }
+    ],
+    "ms": 26.952300000630203,
+    "parsed": {
+     "articleType": [
+      "Dresses"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Red"
+     ]
+    }
+   },
+   "cfg_v5_11|túi đeo chéo nam đựng ipad": {
+    "ids": [
+     "19911",
+     "38757",
+     "28918",
+     "15665",
+     "5253",
+     "36073",
+     "51323",
+     "36048",
+     "15666",
+     "53368"
+    ],
+    "res": [
+     {
+      "articleType": "Messenger Bag",
+      "gender": "Unisex",
+      "baseColour": "Grey",
+      "cosine_score": 0.3843415379524231
+     },
+     {
+      "articleType": "Waist Pouch",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.28793996572494507
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.24633775651454926
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.3851630687713623
+     },
+     {
+      "articleType": "Duffel Bag",
+      "gender": "Unisex",
+      "baseColour": "Grey",
+      "cosine_score": 0.3840939700603485
+     },
+     {
+      "articleType": "Duffel Bag",
+      "gender": "Unisex",
+      "baseColour": "Khaki",
+      "cosine_score": 0.31679394841194153
+     },
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Unisex",
+      "baseColour": "Grey",
+      "cosine_score": 0.2817595303058624
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Mustard",
+      "cosine_score": 0.2575169801712036
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.23175768554210663
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.18797606229782104
+     }
+    ],
+    "ms": 26.973599999109865,
+    "parsed": {
+     "articleType": [
+      "Messenger Bag"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|quan tay nu mau den": {
+    "ids": [
+     "32407",
+     "48099",
+     "27928",
+     "5766",
+     "31222",
+     "41352",
+     "30638",
+     "27424",
+     "13339",
+     "51500"
+    ],
+    "res": [
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.647967517375946
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.5711746215820312
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Women",
+      "baseColour": "Beige",
+      "cosine_score": 0.5388944745063782
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.7038459777832031
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.6717183589935303
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.5727514028549194
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.42106759548187256
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.41997119784355164
+     },
+     {
+      "articleType": "Skirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.4197525382041931
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.403853178024292
+     }
+    ],
+    "ms": 34.55720000056317,
+    "parsed": {
+     "articleType": [
+      "Trousers"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|đồng hồ nam dây da": {
+    "ids": [
+     "46734",
+     "43181",
+     "46547",
+     "40515",
+     "40517",
+     "21676",
+     "45012",
+     "23269",
+     "45268",
+     "30095"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.6545424461364746
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Steel",
+      "cosine_score": 0.6538432836532593
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Off White",
+      "cosine_score": 0.5946803689002991
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5859009623527527
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Cream",
+      "cosine_score": 0.5843887329101562
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5683978796005249
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.5479875206947327
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5346710085868835
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Orange",
+      "cosine_score": 0.5292165279388428
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5282728672027588
+     }
+    ],
+    "ms": 34.785899999405956,
+    "parsed": {
+     "articleType": [
+      "Watches"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|dep quai hau nam": {
+    "ids": [
+     "22249",
+     "20840",
+     "35587",
+     "10300",
+     "11945",
+     "13980",
+     "22894",
+     "12475",
+     "9024",
+     "23297"
+    ],
+    "res": [
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5463382005691528
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Olive",
+      "cosine_score": 0.5342516899108887
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5232820510864258
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5227235555648804
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5135219097137451
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5122635960578918
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.5104112029075623
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.5070610046386719
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Tan",
+      "cosine_score": 0.5008465051651001
+     },
+     {
+      "articleType": "Sandals",
+      "gender": "Men",
+      "baseColour": "Red",
+      "cosine_score": 0.5004309415817261
+     }
+    ],
+    "ms": 24.687600000106613,
+    "parsed": {
+     "articleType": [
+      "Sandals"
+     ],
+     "gender": "Men",
+     "baseColour": []
+    }
+   },
+   "cfg_v5_11|áo thun nữ màu trắng": {
+    "ids": [
+     "3932",
+     "7942",
+     "6600",
+     "19014",
+     "42400",
+     "4314",
+     "6592",
+     "12530",
+     "6258",
+     "25928"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.8031339645385742
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7998021841049194
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7951833605766296
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7625621557235718
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.47974759340286255
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Unisex",
+      "baseColour": "White",
+      "cosine_score": 0.6636424660682678
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.8064347505569458
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Blue",
+      "cosine_score": 0.5282248258590698
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.5164440870285034
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Yellow",
+      "cosine_score": 0.5154672861099243
+     }
+    ],
+    "ms": 32.26429999995162,
+    "parsed": {
+     "articleType": [
+      "Tshirts"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "White"
+     ]
+    }
+   },
+   "cfg_v5_11|quan jean nam xanh": {
+    "ids": [
+     "56795",
+     "15671",
+     "9186",
+     "11281",
+     "28811",
+     "23455",
+     "28804",
+     "28799",
+     "30100",
+     "11293"
+    ],
+    "res": [
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6516779661178589
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.636928915977478
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6367283463478088
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.635502815246582
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6352571249008179
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6231903433799744
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6178425550460815
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6173975467681885
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6071381568908691
+     },
+     {
+      "articleType": "Jeans",
+      "gender": "Men",
+      "baseColour": "nan",
+      "cosine_score": 0.6260970830917358
+     }
+    ],
+    "ms": 30.637099998784834,
+    "parsed": {
+     "articleType": [
+      "Jeans"
+     ],
+     "gender": "Men",
+     "baseColour": [
+      "Blue"
+     ]
+    }
+   },
+   "cfg_v5_11|balo du lịch màu đen": {
+    "ids": [
+     "28918",
+     "53365",
+     "9527",
+     "53368",
+     "39881",
+     "29269",
+     "15666",
+     "38753",
+     "25153",
+     "38757"
+    ],
+    "res": [
+     {
+      "articleType": "Laptop Bag",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.7349302768707275
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7201525568962097
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7187646627426147
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7167681455612183
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7060574293136597
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6951978206634521
+     },
+     {
+      "articleType": "Backpacks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.6941913962364197
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.6439839601516724
+     },
+     {
+      "articleType": "Handbags",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.542899489402771
+     },
+     {
+      "articleType": "Waist Pouch",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.5031812191009521
+     }
+    ],
+    "ms": 25.696000000607455,
+    "parsed": {
+     "articleType": [
+      "Rucksacks"
+     ],
+     "gender": null,
+     "baseColour": [
+      "Black"
+     ]
+    }
+   },
+   "cfg_v5_11|ví da nữ màu nâu": {
+    "ids": [
+     "48140",
+     "48141",
+     "35905",
+     "38475",
+     "48138",
+     "58159",
+     "45280",
+     "44253",
+     "48157",
+     "33398"
+    ],
+    "res": [
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.8586951494216919
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.8313676118850708
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.7005071640014648
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.5705973505973816
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.5580776333808899
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.5492401123046875
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.5084673166275024
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.5041866898536682
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Rose",
+      "cosine_score": 0.49757319688796997
+     },
+     {
+      "articleType": "Wallets",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.47769907116889954
+     }
+    ],
+    "ms": 28.76020000076096,
+    "parsed": {
+     "articleType": [
+      "Wallets"
+     ],
+     "gender": "Women",
+     "baseColour": [
+      "Brown"
+     ]
+    }
+   }
+  },
+  "cir": {
+   "cir_v1_05|57325|chuyển sang màu trắng": {
+    "ids": [
+     "52181",
+     "16538",
+     "2098",
+     "43776",
+     "13764",
+     "14667",
+     "52223",
+     "59084",
+     "53508",
+     "52165"
+    ],
+    "res": [
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.1059938445687294
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.09578685462474823
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.09180381894111633
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.08328362554311752
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.08225207030773163
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.07645910978317261
+     },
+     {
+      "articleType": "Necklace and Chains",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.0754459947347641
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.07460957765579224
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.07035662233829498
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.07033011317253113
+     }
+    ],
+    "ms": 28.672299999016104
+   },
+   "cir_v1_05|43776|chuyển sang màu bạc": {
+    "ids": [
+     "31703",
+     "48680",
+     "58051",
+     "52177",
+     "59512",
+     "48785",
+     "48788",
+     "58112",
+     "52181",
+     "58614"
+    ],
+    "res": [
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.13320790231227875
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.11998733878135681
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.11672721803188324
+     },
+     {
+      "articleType": "Ring",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.09136071801185608
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.0821215808391571
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.07709528505802155
+     },
+     {
+      "articleType": "Pendant",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.07414837926626205
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.13651977479457855
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.13185901939868927
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Bronze",
+      "cosine_score": 0.11441120505332947
+     }
+    ],
+    "ms": 25.700800000777235
+   },
+   "cir_v1_05|11442|đổi sang màu xám": {
+    "ids": [
+     "22588",
+     "8446",
+     "13959",
+     "15646",
+     "17850",
+     "12884",
+     "19721",
+     "31259",
+     "36251",
+     "6578"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.1233983188867569
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.1068074107170105
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.10623342543840408
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.10566850006580353
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.10320112109184265
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.0941823348402977
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.09167264401912689
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.09146521985530853
+     },
+     {
+      "articleType": "Night suits",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.09044937044382095
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.08966396003961563
+     }
+    ],
+    "ms": 27.302899999995134
+   },
+   "cir_v1_05|31107|mẫu dành cho nam": {
+    "ids": [
+     "36248",
+     "10460",
+     "26728",
+     "16912",
+     "15210",
+     "14094",
+     "38584",
+     "19749",
+     "58923",
+     "47271"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.09485749155282974
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08988957107067108
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08795838057994843
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08759749680757523
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.0866708904504776
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08583314716815948
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08568290621042252
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08563703298568726
+     },
+     {
+      "articleType": "Accessory Gift Set",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.08365249633789062
+     },
+     {
+      "articleType": "Boxers",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.08106706291437149
+     }
+    ],
+    "ms": 27.247699999861652
+   },
+   "cir_v1_05|11714|mẫu dành cho nam": {
+    "ids": [
+     "33067",
+     "13764",
+     "12047",
+     "37770",
+     "11083",
+     "16298",
+     "7177",
+     "33064",
+     "51408",
+     "41392"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.1516627073287964
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.14326676726341248
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.1401238739490509
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.13853999972343445
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.13708248734474182
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.13365432620048523
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.13127893209457397
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.1303999423980713
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.13039731979370117
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.12946292757987976
+     }
+    ],
+    "ms": 28.326499999820953
+   },
+   "cir_v1_05|14134|đổi sang cho nam": {
+    "ids": [
+     "31458",
+     "5453",
+     "26256",
+     "26317",
+     "28514",
+     "26260",
+     "3481",
+     "40046",
+     "18372",
+     "27622"
+    ],
+    "res": [
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.11714090406894684
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.11187893152236938
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.10635541379451752
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.10512678325176239
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.10507111251354218
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.10378172993659973
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.1019933819770813
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.09133626520633698
+     },
+     {
+      "articleType": "Trunk",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.08782601356506348
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.08242667466402054
+     }
+    ],
+    "ms": 27.453200000309153
+   },
+   "cir_v1_07|57325|chuyển sang màu trắng": {
+    "ids": [
+     "53508",
+     "59084",
+     "21654",
+     "21663",
+     "51014",
+     "57329",
+     "51010",
+     "56295",
+     "45100",
+     "50965"
+    ],
+    "res": [
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7423384785652161
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7243624925613403
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7220259308815002
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.7017202973365784
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.9526622891426086
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.7633353471755981
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Peach",
+      "cosine_score": 0.7614844441413879
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Purple",
+      "cosine_score": 0.7551204562187195
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.7510839700698853
+     },
+     {
+      "articleType": "Bra",
+      "gender": "Women",
+      "baseColour": "Lavender",
+      "cosine_score": 0.7504100799560547
+     }
+    ],
+    "ms": 27.7537999991182
+   },
+   "cir_v1_07|43776|chuyển sang màu bạc": {
+    "ids": [
+     "58051",
+     "48680",
+     "31703",
+     "43794",
+     "58112",
+     "52854",
+     "43822",
+     "58614",
+     "52181",
+     "52834"
+    ],
+    "res": [
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.9214366674423218
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.8753522038459778
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.7387057542800903
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.9591233730316162
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.905397891998291
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Green",
+      "cosine_score": 0.9014735221862793
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.8868181109428406
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Bronze",
+      "cosine_score": 0.8587905168533325
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "White",
+      "cosine_score": 0.847440242767334
+     },
+     {
+      "articleType": "Earrings",
+      "gender": "Women",
+      "baseColour": "Turquoise Blue",
+      "cosine_score": 0.8271113038063049
+     }
+    ],
+    "ms": 27.99349999986589
+   },
+   "cir_v1_07|11442|đổi sang màu xám": {
+    "ids": [
+     "9154",
+     "17850",
+     "13959",
+     "8446",
+     "57104",
+     "48518",
+     "43530",
+     "26953",
+     "37189",
+     "32578"
+    ],
+    "res": [
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.650385856628418
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.6031477451324463
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.4939408004283905
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Grey",
+      "cosine_score": 0.48202237486839294
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Red",
+      "cosine_score": 0.8618409633636475
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Maroon",
+      "cosine_score": 0.844577431678772
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Orange",
+      "cosine_score": 0.8033093810081482
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.7717843055725098
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.733296811580658
+     },
+     {
+      "articleType": "Tops",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.7202509641647339
+     }
+    ],
+    "ms": 35.55229999983567
+   },
+   "cir_v1_07|31107|mẫu dành cho nam": {
+    "ids": [
+     "16912",
+     "36248",
+     "26728",
+     "38584",
+     "14094",
+     "15210",
+     "10460",
+     "19749",
+     "17203",
+     "12592"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.926544725894928
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.9216363430023193
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.9078336358070374
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.889039933681488
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.6762694120407104
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.6386648416519165
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.6133644580841064
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.5647605061531067
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.4771144688129425
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Unisex",
+      "baseColour": "Green",
+      "cosine_score": 0.9657198786735535
+     }
+    ],
+    "ms": 33.91929999997956
+   },
+   "cir_v1_07|11714|mẫu dành cho nam": {
+    "ids": [
+     "41392",
+     "12047",
+     "51408",
+     "7177",
+     "37787",
+     "11083",
+     "17172",
+     "33064",
+     "31661",
+     "33059"
+    ],
+    "res": [
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6927463412284851
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.6088794469833374
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5793857574462891
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5688694715499878
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5579484105110168
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5075262784957886
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.5044530630111694
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.49165189266204834
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4387633800506592
+     },
+     {
+      "articleType": "Shirts",
+      "gender": "Men",
+      "baseColour": "Blue",
+      "cosine_score": 0.4225602149963379
+     }
+    ],
+    "ms": 41.0544000005757
+   },
+   "cir_v1_07|14134|đổi sang cho nam": {
+    "ids": [
+     "26256",
+     "26317",
+     "26260",
+     "3481",
+     "40089",
+     "5453",
+     "27622",
+     "31458",
+     "52529",
+     "14694"
+    ],
+    "res": [
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.7686331868171692
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.7685095071792603
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.7339041233062744
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.6361581087112427
+     },
+     {
+      "articleType": "Track Pants",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.5712765455245972
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5765434503555298
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.5397853255271912
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.4991241693496704
+     },
+     {
+      "articleType": "Shorts",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.3357072174549103
+     },
+     {
+      "articleType": "Trousers",
+      "gender": "Men",
+      "baseColour": "Green",
+      "cosine_score": 0.531268835067749
+     }
+    ],
+    "ms": 30.42979999918316
+   }
+  },
+  "i2i": {
+   "46884": {
+    "ids": [
+     "32495",
+     "15882",
+     "36467",
+     "35690",
+     "12895",
+     "15872",
+     "35670",
+     "35656",
+     "20839",
+     "17483"
+    ],
+    "res": [
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.8985737562179565
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.8920736312866211
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.883818507194519
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.866056501865387
+     },
+     {
+      "articleType": "Sports Shoes",
+      "gender": "Boys",
+      "baseColour": "Black",
+      "cosine_score": 0.8478068113327026
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Unisex",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.8460935354232788
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.8448584079742432
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.8408854007720947
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.8268235921859741
+     },
+     {
+      "articleType": "Casual Shoes",
+      "gender": "Men",
+      "baseColour": "Navy Blue",
+      "cosine_score": 0.8198052644729614
+     }
+    ],
+    "ms": 61.05120000029274,
+    "q": {
+     "articleType": "Casual Shoes",
+     "gender": "Boys",
+     "baseColour": "Black"
+    }
+   },
+   "5419": {
+    "ids": [
+     "48248",
+     "17614",
+     "19159",
+     "18248",
+     "10066",
+     "27646",
+     "6062",
+     "5189",
+     "20316",
+     "10030"
+    ],
+    "res": [
+     {
+      "articleType": "Tshirts",
+      "gender": "Boys",
+      "baseColour": "Black",
+      "cosine_score": 0.9661096930503845
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Boys",
+      "baseColour": "Black",
+      "cosine_score": 0.9649789333343506
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9358681440353394
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9291338920593262
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9232063293457031
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9209997057914734
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9196450710296631
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9167760610580444
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.8993505239486694
+     },
+     {
+      "articleType": "Tshirts",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.8936777114868164
+     }
+    ],
+    "ms": 101.02700000061304,
+    "q": {
+     "articleType": "Tshirts",
+     "gender": "Boys",
+     "baseColour": "Black"
+    }
+   },
+   "32318": {
+    "ids": [
+     "46503",
+     "54636",
+     "46440",
+     "28577",
+     "31820",
+     "45230",
+     "31835",
+     "40562",
+     "46441",
+     "29917"
+    ],
+    "res": [
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9689476490020752
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9671000242233276
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9605522155761719
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9534463882446289
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9513046741485596
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9475700259208679
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.944421112537384
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9441882371902466
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "Silver",
+      "cosine_score": 0.9434218406677246
+     },
+     {
+      "articleType": "Watches",
+      "gender": "Men",
+      "baseColour": "White",
+      "cosine_score": 0.9186009168624878
+     }
+    ],
+    "ms": 81.57829999981914,
+    "q": {
+     "articleType": "Watches",
+     "gender": "Men",
+     "baseColour": "White"
+    }
+   },
+   "32012": {
+    "ids": [
+     "32009",
+     "9361",
+     "51346",
+     "29119",
+     "32038",
+     "51151",
+     "43404",
+     "32156",
+     "37887",
+     "14607"
+    ],
+    "res": [
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Black",
+      "cosine_score": 0.9740297794342041
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.9557029604911804
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Charcoal",
+      "cosine_score": 0.9552972316741943
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.9536771774291992
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.9473047256469727
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Grey",
+      "cosine_score": 0.9289631247520447
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Multi",
+      "cosine_score": 0.9176095724105835
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Women",
+      "baseColour": "Black",
+      "cosine_score": 0.8869096040725708
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Unisex",
+      "baseColour": "Red",
+      "cosine_score": 0.8458583354949951
+     },
+     {
+      "articleType": "Socks",
+      "gender": "Men",
+      "baseColour": "Brown",
+      "cosine_score": 0.8382208347320557
+     }
+    ],
+    "ms": 77.6691999999457,
+    "q": {
+     "articleType": "Socks",
+     "gender": "Men",
+     "baseColour": "Black"
+    }
+   },
+   "38166": {
+    "ids": [
+     "51736",
+     "29890",
+     "16100",
+     "38234",
+     "21284",
+     "50206",
+     "38186",
+     "51715",
+     "28352",
+     "28174"
+    ],
+    "res": [
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Brown",
+      "cosine_score": 0.9826018810272217
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.8973208665847778
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Maroon",
+      "cosine_score": 0.8861716985702515
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Black",
+      "cosine_score": 0.7752300500869751
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Brown",
+      "cosine_score": 0.7726449370384216
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Pink",
+      "cosine_score": 0.7641247510910034
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Women",
+      "baseColour": "Silver",
+      "cosine_score": 0.7448649406433105
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Unisex",
+      "baseColour": "Purple",
+      "cosine_score": 0.7252461314201355
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Men",
+      "baseColour": "Bronze",
+      "cosine_score": 0.7229067087173462
+     },
+     {
+      "articleType": "Sunglasses",
+      "gender": "Men",
+      "baseColour": "Bronze",
+      "cosine_score": 0.7189984321594238
+     }
+    ],
+    "ms": 63.76839999938966,
+    "q": {
+     "articleType": "Sunglasses",
+     "gender": "Women",
+     "baseColour": "White"
+    }
+   }
+  }
+ }
+}

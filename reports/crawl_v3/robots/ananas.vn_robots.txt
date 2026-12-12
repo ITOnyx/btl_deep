@@ -1,0 +1,8 @@
+# Fetched from: https://ananas.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:05:53+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-agent: *
+Disallow: /wp-admin/
+Allow: /wp-admin/admin-ajax.php

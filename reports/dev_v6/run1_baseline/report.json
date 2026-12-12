@@ -1,0 +1,4626 @@
+{
+ "ui": [
+  {
+   "query": "túi xách màu đỏ",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 1.09 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "áo sơ mi nam màu xanh",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.27 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "váy hoa nữ",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.11 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "giày thể thao nam",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.10 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "đồng hồ nữ màu đen",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.04 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "ao so mi nam mau xanh",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.06 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  },
+  {
+   "query": "giay the thao nam",
+   "captions": [
+    "Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.",
+    "Tìm thấy 10 kết quả trong 0.15 giây",
+    "Tìm kiếm sản phẩm tương đồng từ hình ảnh.",
+    "Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.",
+    "Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa."
+   ],
+   "exceptions": [],
+   "errors": [],
+   "ok": true
+  }
+ ],
+ "service": [
+  {
+   "id": "h001",
+   "query": "áo thun nam màu trắng trơn cổ tròn",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 83.9,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "ao thun nam mau trang tron co tron"
+   },
+   "ok": true
+  },
+  {
+   "id": "h002",
+   "query": "ao thun nam trang",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 75.4,
+   "top1_match": true,
+   "hits_at10": 4,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "ao thun nam trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h003",
+   "query": "áo sơ mi nam trắng công sở đi làm",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 69.4,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Shirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "ao so mi nam trang cong so di lam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h004",
+   "query": "ao so mi nam trang dai tay",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 72.4,
+   "top1_match": true,
+   "hits_at10": 2,
+   "top3": [
+    [
+     "Shirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "White"
+    ],
+    [
+     "Kurtas",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "ao so mi nam trang dai tay"
+   },
+   "ok": true
+  },
+  {
+   "id": "h005",
+   "query": "áo polo nam màu xanh navy thể thao",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue",
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 63.6,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "Navy Blue"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Navy Blue"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Navy Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue"
+    ],
+    "normalized_query": "ao polo nam mau xanh navy the thao"
+   },
+   "ok": true
+  },
+  {
+   "id": "h006",
+   "query": "áo phông nam màu đen in họa tiết",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 50.5,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "ao phong nam mau den in hoa tiet"
+   },
+   "ok": true
+  },
+  {
+   "id": "h007",
+   "query": "ao phong den nam",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 68.5,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "ao phong den nam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h008",
+   "query": "áo thun nữ mùa hè màu hồng dễ thương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts",
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ]
+   },
+   "n": 10,
+   "ms": 106.3,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Tshirts",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Tshirts",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Tshirts",
+     "Women",
+     "Pink"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink"
+    ],
+    "normalized_query": "ao thun nu mua he mau hong de thuong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h009",
+   "query": "áo sơ mi nữ kẻ sọc màu xanh dương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts",
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 68.4,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Shirts",
+     "Women",
+     "Blue"
+    ],
+    [
+     "Shirts",
+     "Women",
+     "Blue"
+    ],
+    [
+     "Shirts",
+     "Women",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ],
+    "normalized_query": "ao so mi nu ke soc mau xanh duong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h010",
+   "query": "ao so mi nu cong so",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shirts",
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 126.6,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Tops",
+     "Women",
+     "Black"
+    ],
+    [
+     "Tops",
+     "Women",
+     "Black"
+    ],
+    [
+     "Sweaters",
+     "Women",
+     "Pink"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "ao so mi nu cong so"
+   },
+   "ok": true
+  },
+  {
+   "id": "h011",
+   "query": "áo khoác jacket nam màu đen có khóa kéo",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 91.3,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Sports Shoes",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Sports Shoes",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "ao khoac jacket nam mau den co khoa keo"
+   },
+   "ok": true
+  },
+  {
+   "id": "h012",
+   "query": "áo len cổ tròn nữ màu đỏ ấm áp",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweaters"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   },
+   "n": 10,
+   "ms": 75.4,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Heels",
+     "Women",
+     "Red"
+    ],
+    [
+     "Sweaters",
+     "Women",
+     "Magenta"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sweaters"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "ao len co tron nu mau do am ap"
+   },
+   "ok": true
+  },
+  {
+   "id": "h013",
+   "query": "ao len nu mau do",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sweaters"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   },
+   "n": 10,
+   "ms": 100.1,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Sweaters",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Sweaters",
+     "Women",
+     "Charcoal"
+    ],
+    [
+     "Sweaters",
+     "Women",
+     "Purple"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sweaters"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "ao len nu mau do"
+   },
+   "ok": true
+  },
+  {
+   "id": "h014",
+   "query": "áo hoodie nỉ nam màu xám",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sweatshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   },
+   "n": 10,
+   "ms": 55.1,
+   "top1_match": true,
+   "hits_at10": 2,
+   "top3": [
+    [
+     "Sweatshirts",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Sweatshirts",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Sweaters",
+     "Men",
+     "Grey"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sweatshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ],
+    "normalized_query": "ao hoodie ni nam mau xam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h015",
+   "query": "áo kiểu nữ sát nách màu vàng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Yellow"
+    ]
+   },
+   "n": 10,
+   "ms": 46.6,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Tshirts",
+     "Women",
+     "Yellow"
+    ],
+    [
+     "Tops",
+     "Women",
+     "Cream"
+    ],
+    [
+     "Tops",
+     "Women",
+     "Cream"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Yellow"
+    ],
+    "normalized_query": "ao kieu nu sat nach mau vang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h016",
+   "query": "áo blazer nam công sở lịch lãm màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Blazers",
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 64.7,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Shirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Innerwear Vests",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "ao blazer nam cong so lich lam mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h017",
+   "query": "ao blazer nam den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Blazers",
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 104.9,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Ties",
+     "Men",
+     "Black"
+    ],
+    [
+     "Rain Jacket",
+     "Men",
+     "Black"
+    ],
+    [
+     "Jackets",
+     "Men",
+     "Olive"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "ao blazer nam den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h018",
+   "query": "áo thun nam màu đỏ đô thể thao",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Red",
+     "Maroon"
+    ]
+   },
+   "n": 10,
+   "ms": 89.8,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "Maroon"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Maroon"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Maroon"
+    ],
+    "normalized_query": "ao thun nam mau do do the thao"
+   },
+   "ok": true
+  },
+  {
+   "id": "h019",
+   "query": "áo thun tay dài nam màu xám tiêu",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey",
+     "Grey Melange"
+    ]
+   },
+   "n": 10,
+   "ms": 55.7,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Tshirts",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Grey"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ],
+    "normalized_query": "ao thun tay dai nam mau xam tieu"
+   },
+   "ok": true
+  },
+  {
+   "id": "h020",
+   "query": "áo sơ mi nam cộc tay đi biển màu xanh lá",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Green"
+    ]
+   },
+   "n": 10,
+   "ms": 60.0,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Shirts",
+     "Men",
+     "Green"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "Green"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "Green"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Green"
+    ],
+    "normalized_query": "ao so mi nam coc tay di bien mau xanh la"
+   },
+   "ok": true
+  },
+  {
+   "id": "h021",
+   "query": "áo thun nữ form rộng màu trắng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts",
+     "Tops"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 60.1,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Tshirts",
+     "Women",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Women",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Women",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "ao thun nu form rong mau trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h022",
+   "query": "áo sơ mi nam caro tím trẻ trung",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Purple"
+    ]
+   },
+   "n": 10,
+   "ms": 59.8,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Shirts",
+     "Men",
+     "Purple"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "Purple"
+    ],
+    [
+     "Shirts",
+     "Men",
+     "Purple"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shirts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Purple"
+    ],
+    "normalized_query": "ao so mi nam caro tim tre trung"
+   },
+   "ok": true
+  },
+  {
+   "id": "h023",
+   "query": "áo sát nách thể thao nam tập gym",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Innerwear Vests",
+     "Tshirts"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 62.9,
+   "top1_match": false,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Kurtas",
+     "Men",
+     "Green"
+    ],
+    [
+     "Kurtas",
+     "Men",
+     "White"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "ao sat nach the thao nam tap gym"
+   },
+   "ok": true
+  },
+  {
+   "id": "h024",
+   "query": "áo khoác gió thể thao nam chống nước",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jackets",
+     "Rain Jacket"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 97.3,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Jackets",
+     "Men",
+     "Olive"
+    ],
+    [
+     "Jackets",
+     "Men",
+     "Maroon"
+    ],
+    [
+     "Jackets",
+     "Men",
+     "Grey"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jackets"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "ao khoac gio the thao nam chong nuoc"
+   },
+   "ok": true
+  },
+  {
+   "id": "h025",
+   "query": "áo thun bé trai in hình siêu nhân",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Boys",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 191.4,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Tshirts",
+     "Boys",
+     "Yellow"
+    ],
+    [
+     "Tshirts",
+     "Boys",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Boys",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Tshirts"
+    ],
+    "gender": "Boys",
+    "baseColour": [
+     "Beige"
+    ],
+    "normalized_query": "ao thun be trai in hinh sieu nhan"
+   },
+   "ok": true
+  },
+  {
+   "id": "h026",
+   "query": "quần jean nam ống đứng màu xanh dương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 61.8,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Jeans",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Jeans",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Jeans",
+     "Men",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ],
+    "normalized_query": "quan jean nam ong dung mau xanh duong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h027",
+   "query": "quan jean nam xanh",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 58.6,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue"
+    ],
+    "normalized_query": "quan jean nam xanh"
+   },
+   "ok": true
+  },
+  {
+   "id": "h028",
+   "query": "quần bò nam rách gối cá tính",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Blue",
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 63.6,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Jeans",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Jeans",
+     "Men",
+     "Black"
+    ],
+    [
+     "Jeans",
+     "Men",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "quan bo nam rach goi ca tinh"
+   },
+   "ok": true
+  },
+  {
+   "id": "h029",
+   "query": "quần tây nam đi làm công sở màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 56.6,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Trousers",
+     "Men",
+     "Black"
+    ],
+    [
+     "Track Pants",
+     "Men",
+     "Black"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "quan tay nam di lam cong so mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h030",
+   "query": "quan tay nam cong so mau den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 57.7,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Ties",
+     "Men",
+     "Black"
+    ],
+    [
+     "Handbags",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "quan tay nam cong so mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h031",
+   "query": "quần short nam đi biển mùa hè thoáng mát",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 60.2,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Shorts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Shorts",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Shorts",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "quan short nam di bien mua he thoang mat"
+   },
+   "ok": true
+  },
+  {
+   "id": "h032",
+   "query": "quan short nam mau trang",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 67.9,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Shorts",
+     "Men",
+     "White"
+    ],
+    [
+     "Shorts",
+     "Men",
+     "Olive"
+    ],
+    [
+     "Churidar",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Shorts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "quan short nam mau trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h033",
+   "query": "quần jogger thể thao bo gấu màu xám",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Track Pants"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Grey"
+    ]
+   },
+   "n": 10,
+   "ms": 76.0,
+   "top1_match": false,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Track Pants",
+     "Women",
+     "Grey"
+    ],
+    [
+     "Track Pants",
+     "Men",
+     "Grey"
+    ],
+    [
+     "Track Pants",
+     "Men",
+     "Grey"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Track Pants"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Grey"
+    ],
+    "normalized_query": "quan jogger the thao bo gau mau xam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h034",
+   "query": "quần legging nữ ôm sát màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Leggings",
+     "Tights"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 71.8,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Track Pants",
+     "Women",
+     "Black"
+    ],
+    [
+     "Shorts",
+     "Women",
+     "Black"
+    ],
+    [
+     "Shorts",
+     "Women",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "quan legging nu om sat mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h035",
+   "query": "quan legging nu den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Leggings",
+     "Tights"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 70.4,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Shorts",
+     "Women",
+     "Black"
+    ],
+    [
+     "Socks",
+     "Women",
+     "Black"
+    ],
+    [
+     "Jeans",
+     "Women",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "quan legging nu den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h036",
+   "query": "chân váy chữ a dáng ngắn màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 57.0,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Skirts",
+     "Women",
+     "Black"
+    ],
+    [
+     "Skirts",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Skirts",
+     "Girls",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "chan vay chu a dang ngan mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h037",
+   "query": "chân váy xòe hoa nhí dễ thương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 55.7,
+   "top1_match": false,
+   "hits_at10": 2,
+   "top3": [
+    [
+     "Skirts",
+     "Girls",
+     "Red"
+    ],
+    [
+     "Skirts",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Skirts",
+     "Women",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Skirts"
+    ],
+    "gender": null,
+    "baseColour": [],
+    "normalized_query": "chan vay xoe hoa nhi de thuong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h038",
+   "query": "váy đầm dự tiệc sang trọng màu đỏ",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   },
+   "n": 10,
+   "ms": 78.1,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Dresses",
+     "Women",
+     "Multi"
+    ],
+    [
+     "Dresses",
+     "Women",
+     "Multi"
+    ],
+    [
+     "Dresses",
+     "Girls",
+     "Pink"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "vay dam du tiec sang trong mau do"
+   },
+   "ok": true
+  },
+  {
+   "id": "h039",
+   "query": "dam du tiec mau do",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   },
+   "n": 10,
+   "ms": 59.2,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Caps",
+     "Men",
+     "Red"
+    ],
+    [
+     "Clutches",
+     "Women",
+     "Red"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "dam du tiec mau do"
+   },
+   "ok": true
+  },
+  {
+   "id": "h040",
+   "query": "đầm suông dạo phố mùa hè màu trắng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 72.8,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Dresses",
+     "Women",
+     "White"
+    ],
+    [
+     "Dresses",
+     "Women",
+     "Off White"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Dresses"
+    ],
+    "gender": null,
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "dam suong dao pho mua he mau trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h041",
+   "query": "quần kaki nam màu be dáng ôm",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Trousers"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Beige",
+     "Khaki"
+    ]
+   },
+   "n": 10,
+   "ms": 199.4,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Trousers",
+     "Men",
+     "Beige"
+    ],
+    [
+     "Trousers",
+     "Men",
+     "Beige"
+    ],
+    [
+     "Trousers",
+     "Men",
+     "Khaki"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Men",
+    "baseColour": [
+     "Beige",
+     "Khaki"
+    ],
+    "normalized_query": "quan kaki nam mau be dang om"
+   },
+   "ok": true
+  },
+  {
+   "id": "h042",
+   "query": "quần lót boxer nam co giãn tốt",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Boxers",
+     "Trunk"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 60.5,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Briefs",
+     "Men",
+     "Olive"
+    ],
+    [
+     "Briefs",
+     "Men",
+     "Black"
+    ],
+    [
+     "Briefs",
+     "Men",
+     "Olive"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "quan lot boxer nam co gian tot"
+   },
+   "ok": true
+  },
+  {
+   "id": "h043",
+   "query": "bộ đồ ngủ mặc nhà nữ dễ thương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Night suits",
+     "Nightdress"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 67.9,
+   "top1_match": false,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Baby Dolls",
+     "Women",
+     "Red"
+    ],
+    [
+     "Pendant",
+     "Women",
+     "Red"
+    ],
+    [
+     "Watches",
+     "Women",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "bo do ngu mac nha nu de thuong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h044",
+   "query": "quần jean nữ cạp cao ống loe",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 40.7,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Jeans",
+     "Women",
+     "Blue"
+    ],
+    [
+     "Jeans",
+     "Women",
+     "Blue"
+    ],
+    [
+     "Jeans",
+     "Women",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Jeans"
+    ],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "quan jean nu cap cao ong loe"
+   },
+   "ok": true
+  },
+  {
+   "id": "h045",
+   "query": "áo liền quần jumpsuit nữ thanh lịch",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Jumpsuit"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 53.2,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Tops",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Tops",
+     "Women",
+     "Purple"
+    ],
+    [
+     "Tops",
+     "Women",
+     "Grey"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "ao lien quan jumpsuit nu thanh lich"
+   },
+   "ok": true
+  },
+  {
+   "id": "h046",
+   "query": "giày thể thao nam chạy bộ màu trắng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 59.4,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Sports Shoes",
+     "Men",
+     "White"
+    ],
+    [
+     "Sports Shoes",
+     "Unisex",
+     "White"
+    ],
+    [
+     "Sports Shoes",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "giay the thao nam chay bo mau trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h047",
+   "query": "giay the thao nam trang",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 72.2,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Sports Shoes",
+     "Men",
+     "White"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "White"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "giay the thao nam trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h048",
+   "query": "giày sneaker nam cổ thấp màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes",
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 55.1,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Men",
+     "Black"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "Black"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "giay sneaker nam co thap mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h049",
+   "query": "giày tây nam da bóng buộc dây công sở",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Formal Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black",
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 51.7,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Formal Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "giay tay nam da bong buoc day cong so"
+   },
+   "ok": true
+  },
+  {
+   "id": "h050",
+   "query": "giay tay nam da bo mau nau",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Formal Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 58.1,
+   "top1_match": true,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Formal Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ],
+    "normalized_query": "giay tay nam da bo mau nau"
+   },
+   "ok": true
+  },
+  {
+   "id": "h051",
+   "query": "giày lười nam da mềm màu nâu",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 57.5,
+   "top1_match": true,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Brown"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ],
+    "normalized_query": "giay luoi nam da mem mau nau"
+   },
+   "ok": true
+  },
+  {
+   "id": "h052",
+   "query": "giày cao gót nữ mũi nhọn màu đen 7cm",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 57.4,
+   "top1_match": true,
+   "hits_at10": 4,
+   "top3": [
+    [
+     "Heels",
+     "Women",
+     "Black"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Black"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "giay cao got nu mui nhon mau den 7cm"
+   },
+   "ok": true
+  },
+  {
+   "id": "h053",
+   "query": "giay cao got nu mau den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 59.2,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Heels",
+     "Women",
+     "Black"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Beige"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "giay cao got nu mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h054",
+   "query": "giày cao gót nữ dự tiệc màu đỏ quyến rũ",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ]
+   },
+   "n": 10,
+   "ms": 61.0,
+   "top1_match": true,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Heels",
+     "Women",
+     "Red"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Red"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Heels"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "giay cao got nu du tiec mau do quyen ru"
+   },
+   "ok": true
+  },
+  {
+   "id": "h055",
+   "query": "giày búp bê đế bệt nữ màu kem",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Cream",
+     "Beige",
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 53.3,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Flats",
+     "Women",
+     "Purple"
+    ],
+    [
+     "Flats",
+     "Women",
+     "Black"
+    ],
+    [
+     "Flats",
+     "Women",
+     "Copper"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Off White",
+     "Beige"
+    ],
+    "normalized_query": "giay bup be de bet nu mau kem"
+   },
+   "ok": true
+  },
+  {
+   "id": "h056",
+   "query": "giay bup be de bet nu",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 50.4,
+   "top1_match": false,
+   "hits_at10": 6,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Women",
+     "Beige"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Beige"
+    ],
+    [
+     "Flats",
+     "Women",
+     "Yellow"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Flats"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Beige"
+    ],
+    "normalized_query": "giay bup be de bet nu"
+   },
+   "ok": true
+  },
+  {
+   "id": "h057",
+   "query": "dép quai hậu sandal nam đi học đi chơi",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 52.1,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Sandals",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Sandals",
+     "Unisex",
+     "Navy Blue"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dep quai hau sandal nam di hoc di choi"
+   },
+   "ok": true
+  },
+  {
+   "id": "h058",
+   "query": "sandal nữ quai mảnh màu trắng thanh lịch",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 53.5,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Nightdress",
+     "Women",
+     "Off White"
+    ],
+    [
+     "Tshirts",
+     "Women",
+     "White"
+    ],
+    [
+     "Tops",
+     "Women",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "sandal nu quai manh mau trang thanh lich"
+   },
+   "ok": true
+  },
+  {
+   "id": "h059",
+   "query": "dép kẹp xỏ ngón đi biển mùa hè",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": "Unisex",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 57.8,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Flip Flops",
+     "Women",
+     "Black"
+    ],
+    [
+     "Flip Flops",
+     "Unisex",
+     "Purple"
+    ],
+    [
+     "Flip Flops",
+     "Unisex",
+     "Purple"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Flip Flops"
+    ],
+    "gender": null,
+    "baseColour": [],
+    "normalized_query": "dep kep xo ngon di bien mua he"
+   },
+   "ok": true
+  },
+  {
+   "id": "h060",
+   "query": "giày thể thao nữ tập aerobic màu tím",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple"
+    ]
+   },
+   "n": 10,
+   "ms": 50.9,
+   "top1_match": true,
+   "hits_at10": 6,
+   "top3": [
+    [
+     "Sports Shoes",
+     "Women",
+     "Purple"
+    ],
+    [
+     "Sports Shoes",
+     "Women",
+     "Purple"
+    ],
+    [
+     "Sports Shoes",
+     "Women",
+     "Purple"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple"
+    ],
+    "normalized_query": "giay the thao nu tap aerobic mau tim"
+   },
+   "ok": true
+  },
+  {
+   "id": "h061",
+   "query": "giày vải nam cổ thấp màu xanh navy",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue",
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 57.7,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Men",
+     "Navy Blue"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "Navy Blue"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "Navy Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Casual Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue"
+    ],
+    "normalized_query": "giay vai nam co thap mau xanh navy"
+   },
+   "ok": true
+  },
+  {
+   "id": "h062",
+   "query": "giày bốt da nữ cổ thấp cá tính",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Booties"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black",
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 61.0,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Sports Shoes",
+     "Women",
+     "Sea Green"
+    ],
+    [
+     "Heels",
+     "Women",
+     "White"
+    ],
+    [
+     "Heels",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "giay bot da nu co thap ca tinh"
+   },
+   "ok": true
+  },
+  {
+   "id": "h063",
+   "query": "dep sandal nam quai dan",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sports Sandals",
+     "Sandals"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 56.6,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Sandals",
+     "Men",
+     "Olive"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Red"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sandals"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dep sandal nam quai dan"
+   },
+   "ok": true
+  },
+  {
+   "id": "h064",
+   "query": "giày đá bóng sân cỏ nhân tạo nam",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sports Shoes"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 54.1,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Formal Shoes",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Tan"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "giay da bong san co nhan tao nam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h065",
+   "query": "tất vớ cổ ngắn thể thao nam màu trắng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Socks"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 53.6,
+   "top1_match": true,
+   "hits_at10": 4,
+   "top3": [
+    [
+     "Socks",
+     "Men",
+     "White"
+    ],
+    [
+     "Socks",
+     "Men",
+     "White"
+    ],
+    [
+     "Socks",
+     "Men",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Socks"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "tat vo co ngan the thao nam mau trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h066",
+   "query": "balo đựng laptop chống sốc đi học màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks",
+     "Laptop Bag"
+    ],
+    "gender": "Unisex",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 48.3,
+   "top1_match": true,
+   "hits_at10": 6,
+   "top3": [
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "balo dung laptop chong soc di hoc mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h067",
+   "query": "balo laptop chong nuoc mau den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Backpacks",
+     "Laptop Bag"
+    ],
+    "gender": "Unisex",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 31.7,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "balo laptop chong nuoc mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h068",
+   "query": "balo du lịch dã ngoại màu xanh dương",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Backpacks",
+     "Rucksacks"
+    ],
+    "gender": "Unisex",
+    "baseColour": [
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 30.1,
+   "top1_match": true,
+   "hits_at10": 9,
+   "top3": [
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ],
+    [
+     "Backpacks",
+     "Unisex",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Backpacks"
+    ],
+    "gender": null,
+    "baseColour": [
+     "Blue"
+    ],
+    "normalized_query": "balo du lich da ngoai mau xanh duong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h069",
+   "query": "túi xách tay nữ da thật màu nâu sang trọng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 28.2,
+   "top1_match": true,
+   "hits_at10": 8,
+   "top3": [
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Brown"
+    ],
+    "normalized_query": "tui xach tay nu da that mau nau sang trong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h070",
+   "query": "tui xach nu da mau nau",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 23.3,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Brown"
+    ],
+    "normalized_query": "tui xach nu da mau nau"
+   },
+   "ok": true
+  },
+  {
+   "id": "h071",
+   "query": "túi đeo chéo nữ nhỏ gọn đi chơi dạo phố",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags",
+     "Messenger Bag"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 28.4,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Handbags",
+     "Women",
+     "Maroon"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Purple"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "tui deo cheo nu nho gon di choi dao pho"
+   },
+   "ok": true
+  },
+  {
+   "id": "h072",
+   "query": "ví da nam bỏ túi nhỏ gọn màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 26.2,
+   "top1_match": true,
+   "hits_at10": 6,
+   "top3": [
+    [
+     "Wallets",
+     "Men",
+     "Black"
+    ],
+    [
+     "Wallets",
+     "Men",
+     "Black"
+    ],
+    [
+     "Wallets",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "vi da nam bo tui nho gon mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h073",
+   "query": "vi da nam mau den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 28.4,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Rain Jacket",
+     "Men",
+     "Black"
+    ],
+    [
+     "Ties",
+     "Men",
+     "Black"
+    ],
+    [
+     "Tshirts",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "vi da nam mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h074",
+   "query": "bóp tiền nam da bò màu nâu gập đôi",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ]
+   },
+   "n": 10,
+   "ms": 29.1,
+   "top1_match": true,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Wallets",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Cufflinks",
+     "Men",
+     "Brown"
+    ],
+    [
+     "Accessory Gift Set",
+     "Men",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown"
+    ],
+    "normalized_query": "bop tien nam da bo mau nau gap doi"
+   },
+   "ok": true
+  },
+  {
+   "id": "h075",
+   "query": "ví cầm tay nữ dự tiệc sang chảnh clutch",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Clutches",
+     "Wallets"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 31.6,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Wallets",
+     "Women",
+     "Red"
+    ],
+    [
+     "Wallets",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Wallets",
+     "Women",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Orange"
+    ],
+    "normalized_query": "vi cam tay nu du tiec sang chanh clutch"
+   },
+   "ok": true
+  },
+  {
+   "id": "h076",
+   "query": "vi cam tay nu du tiec",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Clutches",
+     "Wallets"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 28.6,
+   "top1_match": false,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Dupatta",
+     "Women",
+     "Orange"
+    ],
+    [
+     "Wallets",
+     "Women",
+     "Black"
+    ],
+    [
+     "Wallets",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Wallets"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Orange"
+    ],
+    "normalized_query": "vi cam tay nu du tiec"
+   },
+   "ok": true
+  },
+  {
+   "id": "h077",
+   "query": "túi đeo chéo nam đựng ipad thể thao",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Messenger Bag"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 27.4,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Handbags",
+     "Unisex",
+     "Khaki"
+    ],
+    [
+     "Handbags",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Innerwear Vests",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "tui deo cheo nam dung ipad the thao"
+   },
+   "ok": true
+  },
+  {
+   "id": "h078",
+   "query": "túi trống thể thao tập gym đựng đồ",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Duffel Bag"
+    ],
+    "gender": "Unisex",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 28.0,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Socks",
+     "Unisex",
+     "Red"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Red"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": null,
+    "baseColour": [
+     "Red"
+    ],
+    "normalized_query": "tui trong the thao tap gym dung do"
+   },
+   "ok": true
+  },
+  {
+   "id": "h079",
+   "query": "túi xách công sở nữ màu đen đựng tài liệu",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.7,
+   "top1_match": true,
+   "hits_at10": 4,
+   "top3": [
+    [
+     "Handbags",
+     "Women",
+     "Black"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Black"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Handbags"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "tui xach cong so nu mau den dung tai lieu"
+   },
+   "ok": true
+  },
+  {
+   "id": "h080",
+   "query": "túi bao tử đeo hông cá tính",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Waist Pouch"
+    ],
+    "gender": "Unisex",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 27.3,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Mobile Pouch",
+     "Unisex",
+     "Pink"
+    ],
+    [
+     "Handbags",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Sunglasses",
+     "Women",
+     "Pink"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": null,
+    "baseColour": [
+     "Pink"
+    ],
+    "normalized_query": "tui bao tu deo hong ca tinh"
+   },
+   "ok": true
+  },
+  {
+   "id": "h081",
+   "query": "đồng hồ đeo tay nam mặt tròn dây da màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 35.6,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Watches",
+     "Men",
+     "Black"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Black"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "dong ho deo tay nam mat tron day da mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h082",
+   "query": "dong ho nam day da mau den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 28.0,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Casual Shoes",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "dong ho nam day da mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h083",
+   "query": "đồng hồ nam kim loại thép không gỉ màu bạc",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Silver",
+     "Steel"
+    ]
+   },
+   "n": 10,
+   "ms": 30.0,
+   "top1_match": true,
+   "hits_at10": 6,
+   "top3": [
+    [
+     "Watches",
+     "Men",
+     "Silver"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Silver"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Silver"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Silver"
+    ],
+    "normalized_query": "dong ho nam kim loai thep khong gi mau bac"
+   },
+   "ok": true
+  },
+  {
+   "id": "h084",
+   "query": "dong ho nam day kim loai",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Silver",
+     "Steel"
+    ]
+   },
+   "n": 10,
+   "ms": 27.9,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Sandals",
+     "Men",
+     "Tan"
+    ],
+    [
+     "Casual Shoes",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Sandals",
+     "Men",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dong ho nam day kim loai"
+   },
+   "ok": true
+  },
+  {
+   "id": "h085",
+   "query": "đồng hồ nữ mặt nhỏ dây kim loại màu vàng hồng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Gold",
+     "Silver",
+     "Pink"
+    ]
+   },
+   "n": 10,
+   "ms": 28.3,
+   "top1_match": true,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Watches",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Watches",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Watches",
+     "Women",
+     "Red"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Pink",
+     "Yellow"
+    ],
+    "normalized_query": "dong ho nu mat nho day kim loai mau vang hong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h086",
+   "query": "dong ho nu mau trang thanh lich",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ]
+   },
+   "n": 10,
+   "ms": 27.6,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Heels",
+     "Women",
+     "White"
+    ],
+    [
+     "Heels",
+     "Women",
+     "White"
+    ],
+    [
+     "Sandals",
+     "Unisex",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White"
+    ],
+    "normalized_query": "dong ho nu mau trang thanh lich"
+   },
+   "ok": true
+  },
+  {
+   "id": "h087",
+   "query": "đồng hồ nam phong cách thể thao chống nước",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 28.1,
+   "top1_match": false,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Watches",
+     "Men",
+     "White"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Black"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Off White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dong ho nam phong cach the thao chong nuoc"
+   },
+   "ok": true
+  },
+  {
+   "id": "h088",
+   "query": "đồng hồ thời trang nữ mặt số đính đá màu bạc",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Silver"
+    ]
+   },
+   "n": 10,
+   "ms": 28.0,
+   "top1_match": false,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Watches",
+     "Women",
+     "White"
+    ],
+    [
+     "Watches",
+     "Unisex",
+     "White"
+    ],
+    [
+     "Watches",
+     "Women",
+     "Silver"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "White",
+     "Silver"
+    ],
+    "normalized_query": "dong ho thoi trang nu mat so dinh da mau bac"
+   },
+   "ok": true
+  },
+  {
+   "id": "h089",
+   "query": "đồng hồ nam mặt vuông dây cao su",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.0,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Watches",
+     "Men",
+     "Cream"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Cream"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Off White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dong ho nam mat vuong day cao su"
+   },
+   "ok": true
+  },
+  {
+   "id": "h090",
+   "query": "đồng hồ công sở nam thanh lịch sang trọng",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 26.5,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Watches",
+     "Men",
+     "Off White"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Black"
+    ],
+    [
+     "Watches",
+     "Men",
+     "Cream"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Watches"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "dong ho cong so nam thanh lich sang trong"
+   },
+   "ok": true
+  },
+  {
+   "id": "h091",
+   "query": "kính râm nam phi công mắt đen thời trang",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.1,
+   "top1_match": true,
+   "hits_at10": 8,
+   "top3": [
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "White",
+     "Black"
+    ],
+    "normalized_query": "kinh ram nam phi cong mat den thoi trang"
+   },
+   "ok": true
+  },
+  {
+   "id": "h092",
+   "query": "kinh ram nam den",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.9,
+   "top1_match": true,
+   "hits_at10": 7,
+   "top3": [
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Sunglasses",
+     "Unisex",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "kinh ram nam den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h093",
+   "query": "kính mát nữ mắt mèo sành điệu",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 27.8,
+   "top1_match": true,
+   "hits_at10": 10,
+   "top3": [
+    [
+     "Sunglasses",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Sunglasses",
+     "Women",
+     "Brown"
+    ],
+    [
+     "Sunglasses",
+     "Women",
+     "White"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Sunglasses"
+    ],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "kinh mat nu mat meo sanh dieu"
+   },
+   "ok": true
+  },
+  {
+   "id": "h094",
+   "query": "thắt lưng da nam khóa kim màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.5,
+   "top1_match": true,
+   "hits_at10": 5,
+   "top3": [
+    [
+     "Belts",
+     "Men",
+     "Black"
+    ],
+    [
+     "Belts",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Belts",
+     "Men",
+     "Black"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "that lung da nam khoa kim mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h095",
+   "query": "day nit nam da bo",
+   "diacritics": false,
+   "spec": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Brown",
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 27.5,
+   "top1_match": false,
+   "hits_at10": 0,
+   "top3": [
+    [
+     "Jackets",
+     "Men",
+     "Olive"
+    ],
+    [
+     "Cufflinks",
+     "Men",
+     "Copper"
+    ],
+    [
+     "Cufflinks",
+     "Men",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Belts"
+    ],
+    "gender": "Men",
+    "baseColour": [],
+    "normalized_query": "day nit nam da bo"
+   },
+   "ok": true
+  },
+  {
+   "id": "h096",
+   "query": "cà vạt nam lụa tơ tằm màu xanh navy lịch lãm",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Ties"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue",
+     "Blue"
+    ]
+   },
+   "n": 10,
+   "ms": 29.0,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Ties",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Ties",
+     "Men",
+     "Blue"
+    ],
+    [
+     "Ties",
+     "Men",
+     "Blue"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Ties"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Navy Blue"
+    ],
+    "normalized_query": "ca vat nam lua to tam mau xanh navy lich lam"
+   },
+   "ok": true
+  },
+  {
+   "id": "h097",
+   "query": "mũ lưỡi trai thể thao nam màu đen",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Caps"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ]
+   },
+   "n": 10,
+   "ms": 29.8,
+   "top1_match": true,
+   "hits_at10": 2,
+   "top3": [
+    [
+     "Caps",
+     "Unisex",
+     "Black"
+    ],
+    [
+     "Caps",
+     "Men",
+     "Black"
+    ],
+    [
+     "Caps",
+     "Unisex",
+     "Orange"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Caps"
+    ],
+    "gender": "Men",
+    "baseColour": [
+     "Black"
+    ],
+    "normalized_query": "mu luoi trai the thao nam mau den"
+   },
+   "ok": true
+  },
+  {
+   "id": "h098",
+   "query": "khăn quàng cổ len mùa đông ấm áp cho nữ",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Scarves",
+     "Mufflers"
+    ],
+    "gender": "Women",
+    "baseColour": []
+   },
+   "n": 10,
+   "ms": 29.7,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Scarves",
+     "Women",
+     "Grey"
+    ],
+    [
+     "Scarves",
+     "Women",
+     "Pink"
+    ],
+    [
+     "Scarves",
+     "Women",
+     "Brown"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Scarves"
+    ],
+    "gender": "Women",
+    "baseColour": [],
+    "normalized_query": "khan quang co len mua dong am ap cho nu"
+   },
+   "ok": true
+  },
+  {
+   "id": "h099",
+   "query": "bông tai bạc nữ hình tròn đính đá lấp lánh",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Earrings"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Silver"
+    ]
+   },
+   "n": 10,
+   "ms": 29.1,
+   "top1_match": false,
+   "hits_at10": 1,
+   "top3": [
+    [
+     "Pendant",
+     "Women",
+     "Silver"
+    ],
+    [
+     "Mobile Pouch",
+     "Women",
+     "Silver"
+    ],
+    [
+     "Sunglasses",
+     "Women",
+     "Silver"
+    ]
+   ],
+   "parsed": {
+    "articleType": [],
+    "gender": "Women",
+    "baseColour": [
+     "Silver"
+    ],
+    "normalized_query": "bong tai bac nu hinh tron dinh da lap lanh"
+   },
+   "ok": true
+  },
+  {
+   "id": "h100",
+   "query": "dây chuyền bạc nữ mặt trái tim tinh tế",
+   "diacritics": true,
+   "spec": {
+    "articleType": [
+     "Necklace and Chains",
+     "Pendant"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Silver"
+    ]
+   },
+   "n": 10,
+   "ms": 27.1,
+   "top1_match": true,
+   "hits_at10": 3,
+   "top3": [
+    [
+     "Pendant",
+     "Women",
+     "Silver"
+    ],
+    [
+     "Pendant",
+     "Women",
+     "Silver"
+    ],
+    [
+     "Pendant",
+     "Women",
+     "Silver"
+    ]
+   ],
+   "parsed": {
+    "articleType": [
+     "Pendant"
+    ],
+    "gender": "Women",
+    "baseColour": [
+     "Purple",
+     "Silver"
+    ],
+    "normalized_query": "day chuyen bac nu mat trai tim tinh te"
+   },
+   "ok": true
+  }
+ ],
+ "errors": [],
+ "ui_boot_exceptions": [],
+ "ui_boot_errors": []
+}

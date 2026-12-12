@@ -1,0 +1,9 @@
+# Fetched from: https://dincox.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:01+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# we use Shopify as our ecommerce platform
+
+User-agent: *
+Disallow: /

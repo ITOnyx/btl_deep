@@ -1,0 +1,82 @@
+{
+  "cr3_003272": {
+    "raw_caption": "Product type: Hair dryer, Gender: Male, Main colour: Black, Style: Modern and sleek.",
+    "cleaned_caption": "Product type: Hair dryer, Gender: Male, Main colour: Black, Style: Modern and sleek.",
+    "latency_sec": 4.163,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002755": {
+    "raw_caption": "Product type: Hinge, gender: Male, main colour: Silver, style: Modern.",
+    "cleaned_caption": "Product type: Hinge, gender: Male, main colour: Silver, style: Modern.",
+    "latency_sec": 2.535,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002790": {
+    "raw_caption": "Product type: Đôi hình ảnh, giai đoạn, ảnh hình động của đôi",
+    "cleaned_caption": "Product type: Đôi hình ảnh, giai đoạn, ảnh hình động của đôi",
+    "latency_sec": 5.06,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002772": {
+    "raw_caption": "Product type: Blouse\nGender: Female\nMain colour: White\nStyle: Classic",
+    "cleaned_caption": "Product type: Blouse\nGender: Female\nMain colour: White\nStyle: Classic",
+    "latency_sec": 2.383,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002741": {
+    "raw_caption": "Product type: Clothing, Gender: Male, Main colour: Blue, Style: Casual",
+    "cleaned_caption": "Product type: Clothing, Gender: Male, Main colour: Blue, Style: Casual",
+    "latency_sec": 2.486,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002919": {
+    "raw_caption": "Product type: Pant hàng, Gender: Học, Main colour: Đữa đậu, Style: Động bồn.",
+    "cleaned_caption": "Product type: Pant hàng, Gender: Học, Main colour: Đữa đậu, Style: Động bồn.",
+    "latency_sec": 5.042,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003120": {
+    "raw_caption": "Product type: Đánh giá, Gender: Họ, Main colour: Đánh giá, Style: Đánh giá",
+    "cleaned_caption": "Product type: Đánh giá, Gender: Họ, Main colour: Đánh giá, Style: Đánh giá",
+    "latency_sec": 3.867,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002805": {
+    "raw_caption": "Product type: Pant\nGender: Học\nMain colour: Đữa đậu\nStyle: Cửa sổ",
+    "cleaned_caption": "Product type: Pant\nGender: Học\nMain colour: Đữa đậu\nStyle: Cửa sổ",
+    "latency_sec": 4.453,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002841": {
+    "raw_caption": "Product type: Hàng thị, Gender: Nhập, Main colour: Nhập, Style: Đông",
+    "cleaned_caption": "Product type: Hàng thị, Gender: Nhập, Main colour: Nhập, Style: Đông",
+    "latency_sec": 4.343,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003289": {
+    "raw_caption": "Product type: Laptops, gender: Male, main colour: Black, style: Leather.",
+    "cleaned_caption": "Product type: Laptops, gender: Male, main colour: Black, style: Leather.",
+    "latency_sec": 2.507,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  }
+}

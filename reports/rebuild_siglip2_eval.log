@@ -1,0 +1,49 @@
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 8/888 [00:00<00:12, 67.78it/s]Loading weights:   2%|▏         | 15/888 [00:00<00:15, 55.69it/s]Loading weights:   2%|▏         | 21/888 [00:00<00:23, 36.86it/s]Loading weights:   3%|▎         | 26/888 [00:00<00:29, 29.17it/s]Loading weights:   3%|▎         | 31/888 [00:00<00:26, 32.38it/s]Loading weights:   4%|▍         | 35/888 [00:01<00:33, 25.36it/s]Loading weights:   4%|▍         | 38/888 [00:01<00:34, 24.83it/s]Loading weights:   5%|▍         | 42/888 [00:01<00:33, 25.48it/s]Loading weights:   6%|▌         | 53/888 [00:01<00:19, 42.66it/s]Loading weights:   7%|▋         | 59/888 [00:01<00:24, 33.47it/s]Loading weights:   7%|▋         | 66/888 [00:01<00:20, 39.69it/s]Loading weights:   8%|▊         | 71/888 [00:02<00:25, 32.59it/s]Loading weights:   9%|▊         | 76/888 [00:02<00:25, 32.02it/s]Loading weights:   9%|▉         | 80/888 [00:02<00:24, 32.81it/s]Loading weights:  11%|█         | 97/888 [00:02<00:14, 52.93it/s]Loading weights:  12%|█▏        | 103/888 [00:02<00:17, 44.00it/s]Loading weights:  12%|█▏        | 109/888 [00:02<00:18, 42.38it/s]Loading weights:  13%|█▎        | 114/888 [00:03<00:18, 41.88it/s]Loading weights:  13%|█▎        | 119/888 [00:03<00:22, 33.84it/s]Loading weights:  14%|█▍        | 123/888 [00:03<00:26, 28.89it/s]Loading weights:  14%|█▍        | 127/888 [00:03<00:27, 27.50it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 239.24it/s]
+[crawl_v2_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\crawl_v2_gallery
+[crawl_v2_gallery] 1600/10057 đã lưu phần part_000000.npy  (2s, mã hóa 0, dùng lại 1600)
+[crawl_v2_gallery] 3200/10057 đã lưu phần part_001600.npy  (2s, mã hóa 0, dùng lại 3200)
+[crawl_v2_gallery] 4800/10057 đã lưu phần part_003200.npy  (2s, mã hóa 0, dùng lại 4800)
+[crawl_v2_gallery] 6400/10057 đã lưu phần part_004800.npy  (2s, mã hóa 0, dùng lại 6400)
+[crawl_v2_gallery] 8000/10057 đã lưu phần part_006400.npy  (2s, mã hóa 0, dùng lại 8000)
+[crawl_v2_gallery] 9600/10057 đã lưu phần part_008000.npy  (2s, mã hóa 0, dùng lại 9600)
+[crawl_v2_gallery] 10057/10057 đã lưu phần part_009600.npy  (2s, mã hóa 0, dùng lại 10057)
+[crawl_v2_gallery] xong 10057 vector trong 4s
+[crawl_v3_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\crawl_v3_gallery
+[crawl_v3_gallery] 1600/3587 đã lưu phần part_000000.npy  (164s, mã hóa 1600, dùng lại 0)
+D:\Kì 7\Hoc_sau_ver4\.venv_siglip2\Lib\site-packages\PIL\Image.py:1136: UserWarning: Palette images with Transparency expressed in bytes should be converted to RGBA images
+  warnings.warn(
+[crawl_v3_gallery] 3200/3587 đã lưu phần part_001600.npy  (339s, mã hóa 3200, dùng lại 0)
+[crawl_v3_gallery] 3587/3587 đã lưu phần part_003200.npy  (363s, mã hóa 3587, dùng lại 0)
+[crawl_v3_gallery] xong 3587 vector trong 365s
+[merged_test_gallery] đã sao lưu -> D:\Kì 7\Hoc_sau_ver4\index\_backup_vit2\merged_test_gallery
+Traceback (most recent call last):
+  File "D:\Kì 7\Hoc_sau_ver4\scripts\rebuild_indexes_for_checkpoint.py", line 149, in <module>
+    main()
+  File "D:\Kì 7\Hoc_sau_ver4\scripts\rebuild_indexes_for_checkpoint.py", line 145, in main
+    rebuild(name, model, pre, device, ckpt_hash, args.backup_tag, args.batch, pool)
+  File "D:\Kì 7\Hoc_sau_ver4\scripts\rebuild_indexes_for_checkpoint.py", line 87, in rebuild
+    imgs = list(pool.map(lambda j: pre.load_image(ROOT / _key(rows[j]["path"])), js))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kì 7\Hoc_sau_ver4\scripts\rebuild_indexes_for_checkpoint.py", line 87, in <lambda>
+    imgs = list(pool.map(lambda j: pre.load_image(ROOT / _key(rows[j]["path"])), js))
+                                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Kì 7\Hoc_sau_ver4\src\preprocess\pipeline.py", line 52, in load_image
+    raise FileNotFoundError(f"Không tìm thấy tệp ảnh tại: {path_str}")
+FileNotFoundError: Không tìm thấy tệp ảnh tại: D:\Download\Hoc_sau_ver4_merged_dataset\Hoc_sau_ver4\data\merged_dataset\images\fashion_28092.jpg
+EXIT 1

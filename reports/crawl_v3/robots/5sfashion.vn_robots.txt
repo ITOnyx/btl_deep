@@ -1,0 +1,7 @@
+# Fetched from: https://5sfashion.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:01:28+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-agent: *
+Disallow:

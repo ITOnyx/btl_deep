@@ -1,0 +1,474 @@
++ cd $'/d/K\303\254 7/Hoc_sau_ver4'
++ export HF_HUB_OFFLINE=1 PYTHONIOENCODING=utf-8
++ HF_HUB_OFFLINE=1
++ PYTHONIOENCODING=utf-8
++ V=.venv_siglip2/Scripts/python.exe
++ SP=/c/Users/nguye/AppData/Local/Programs/Python/Python312/python.exe
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30
++ grep -q CHAIN_DONE reports/hoan_thien/logs/p4_gpu_chain.log
++ grep -q Traceback reports/hoan_thien/logs/p4_gpu_chain.log
++ sleep 30

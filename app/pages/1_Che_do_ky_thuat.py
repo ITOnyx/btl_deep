@@ -7,6 +7,8 @@ from __future__ import annotations
 
 import streamlit as st
 
+from app.auth import require_role
+
 from app.components.sidebar import render_sidebar
 from app.engine_service import DEFAULT_CIR_CONFIG, DEFAULT_T2I_CONFIG
 from app.query_log import default_log_path, read_log, summarize
@@ -63,6 +65,7 @@ def _system_tab(meta: dict, gallery: str) -> None:
 
 def render_tech_page() -> None:
     inject_base_css()
+    require_role("admin")
     st.title("Chế độ kỹ thuật")
     st.caption("Giao diện cho người chấm/đánh giá: 4 luồng riêng, điểm thô, mã sản phẩm, cấu hình. "
                "Trang người dùng ở địa chỉ gốc của ứng dụng.")

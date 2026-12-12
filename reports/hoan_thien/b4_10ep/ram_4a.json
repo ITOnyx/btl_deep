@@ -1,0 +1,81 @@
+{
+  "encode__B4": {
+    "step": "encode",
+    "code": "B4",
+    "loaded_model": true,
+    "encoded_keys": [
+      "f200k_t2i_en",
+      "f200k_t2i_vi",
+      "fiq_dress_en",
+      "fiq_dress_combiner_en",
+      "fiq_dress_vi",
+      "fiq_dress_combiner_vi",
+      "fiq_shirt_en",
+      "fiq_shirt_combiner_en",
+      "fiq_shirt_vi",
+      "fiq_shirt_combiner_vi",
+      "fiq_toptee_en",
+      "fiq_toptee_combiner_en",
+      "fiq_toptee_vi",
+      "fiq_toptee_combiner_vi"
+    ],
+    "skipped_keys": [],
+    "seconds": 301.45,
+    "vram_peak_allocated_gb": 2.266,
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "transformers": "5.25.0",
+    "ram": {
+      "backend": "win32_K32GetProcessMemoryInfo",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 5.33,
+      "ram_avail_after_gb": 6.5,
+      "n_samples": 590,
+      "peak_sampled_gb": {
+        "working_set": 6.708,
+        "private": 11.442
+      },
+      "end_gb": {
+        "working_set": 1.251,
+        "private": 2.61
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 7.032,
+        "PeakPagefileUsage_private": 11.442
+      }
+    },
+    "measured_at": "2026-12-06T15:17:33"
+  },
+  "eval__B4": {
+    "step": "eval_from_cache",
+    "codes": [
+      "B4"
+    ],
+    "datasets": [
+      "fashion200k",
+      "fashioniq"
+    ],
+    "loaded_model": false,
+    "seconds": 33.07,
+    "python": "D:\\Kì 7\\Hoc_sau_ver4\\.venv_siglip2\\Scripts\\python.exe",
+    "ram": {
+      "backend": "win32_K32GetProcessMemoryInfo",
+      "interval_s": 0.5,
+      "ram_avail_before_gb": 7.78,
+      "ram_avail_after_gb": 7.68,
+      "n_samples": 66,
+      "peak_sampled_gb": {
+        "working_set": 0.752,
+        "private": 2.463
+      },
+      "end_gb": {
+        "working_set": 0.067,
+        "private": 1.774
+      },
+      "peak_os_gb": {
+        "PeakWorkingSetSize": 0.754,
+        "PeakPagefileUsage_private": 2.463
+      }
+    },
+    "measured_at": "2026-12-06T15:19:01"
+  }
+}

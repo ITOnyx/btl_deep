@@ -33,6 +33,10 @@ BRANDS_PATH = ROOT / "src" / "brands_v2.json"
 # Mẹo hiện trên lưới khi câu chữ không có từ chỉ loại sản phẩm mà parser nhận ra (B2, đợt 03c). Chỉ là gợi ý,
 # lưới kết quả vẫn hiện (tỷ lệ gắn cờ nhầm trên câu thời trang > 2%: reports/hoan_thien/data/out_of_domain_rates.json).
 TYPE_TIP = "Mẹo: thêm loại sản phẩm (áo, quần, váy, giày, túi…) để kết quả sát hơn."
+# Câu chữ không nêu loại sản phẩm thời trang VÀ không nêu thương hiệu (show_type_tip) -> ẩn lưới, hiện câu này
+# kèm nút "Vẫn xem kết quả" (giống luồng ảnh không phải thời trang). Ví dụ: "tai nghe laptop", "tủ lạnh".
+TEXT_NOT_FOUND_MSG = ("Không tìm thấy sản phẩm phù hợp. Cửa hàng chỉ có sản phẩm thời trang "
+                      "(áo, quần, váy, giày, túi, đồng hồ…); hãy thử gõ thêm loại sản phẩm.")
 
 # Số ứng viên lấy mỗi lần tìm; lọc và "Xem thêm" chỉ thao tác trên danh sách này.
 # Chốt 100 (04/12/2026): K lớn nhất có p95 < 200 ms ở các luồng mà K=10 đã < 200 ms, kho mặc định, câu crawl_v2_dev
@@ -42,6 +46,9 @@ PAGE_STEP = 20  # số thẻ hiện thêm mỗi lần bấm "Xem thêm"
 # Ảnh→Ảnh: lấy dư vài kết quả để sau khi bỏ ảnh truy vấn / ảnh gần trùng (V7) vẫn đủ K_UI,
 # nhưng không vượt giới hạn top_k của engine (MAX_TOP_K = 100): với K_UI = 100 có thể hiện ít hơn 100 vài sản phẩm.
 I2I_EXTRA = 5
+# Mỗi thương hiệu hiện tối đa BRAND_CAP sản phẩm (giữ nguyên thứ hạng) để một thương hiệu không chiếm hết lưới.
+# Sản phẩm không rõ thương hiệu không bị giới hạn.
+BRAND_CAP = 10
 
 T2I, I2I, CIR_UPLOAD, SIMILAR, CIR_CATALOG = "text_to_image", "image_to_image", "cir_upload", "similar", "cir_catalog"
 _METHOD = {
@@ -85,6 +92,20 @@ def split_query_match(results: List[Dict[str, Any]], cutoff: float = NEAR_DUPLIC
     dups = [r for r in results if float(r.get("cosine_score", 0.0)) >= cutoff]
     rest = [r for r in results if float(r.get("cosine_score", 0.0)) < cutoff]
     return rest, (dups[0] if dups else None)
+
+
+def cap_per_brand(results: List[Dict[str, Any]], cap: int = BRAND_CAP) -> List[Dict[str, Any]]:
+    """Giữ tối đa `cap` sản phẩm đầu tiên của mỗi thương hiệu, không đổi thứ tự."""
+    seen: Dict[str, int] = {}
+    kept = []
+    for r in results:
+        b = str(r.get("brand") or "").strip().casefold()
+        if b:
+            seen[b] = seen.get(b, 0) + 1
+            if seen[b] > cap:
+                continue
+        kept.append(r)
+    return kept
 
 
 def norm_for_match(text: Any) -> str:
@@ -230,7 +251,7 @@ def run_search(service: Any, plan: SearchPlan, image: Any = None, *, gallery: Op
         # engine tự suy luận ảnh bằng đúng ngưỡng đó; domain None = top-1 dưới ngưỡng
         inf = parsed.get("upload_inference")
         out.image_not_fashion = bool(inf is not None and inf.get("domain") is None)
-    out.results = out.results[: plan.display_k]
+    out.results = cap_per_brand(out.results)[: plan.display_k]
     for i, r in enumerate(out.results, start=1):
         r["rank"] = i
     return out

@@ -1,0 +1,77 @@
+# .context — Tóm tắt repo Hoc_sau_ver4 (cập nhật 03/12/2026)
+
+## Đề tài
+SigLIP + Dense Captioning cho tra cứu sản phẩm thời trang TMĐT tiếng Việt.
+4 luồng: Text→Ảnh, Ảnh→Ảnh, CIR Catalog (ảnh catalog + câu chỉnh sửa), CIR Upload.
+Chỉ tiêu (docs/context.md, config.yaml `targets`): Recall@10 ≥ 0.85, T2I mAP ≥ 0.75, p95 < 200 ms/query.
+Báo cáo: Recall@1/5/10, mAP.
+
+## Mô hình hiện dùng
+- SigLIP2 `google/siglip2-so400m-patch16-256`, checkpoint `data/checkpoints_siglip2/best_model.pt`
+  (SHA-256 `2a67b15f...`, train trên Colab, giữ epoch 33/43). Vector 1152 chiều, L2-norm.
+  Text: max_length 64, chữ thường, tokenizer Gemma. Ảnh: resize 256×256 BILINEAR.
+- Cần transformers ≥ 4.49 → chạy bằng `.venv_siglip2`. Python hệ thống (transformers 4.46) chỉ chạy được vit-2.
+- Bản cũ: vit-2 (`data/checkpoints_siglip-vit-2`, `5ceac018...`, `config.yaml.bak_vit2`, `index/_backup_vit2/`),
+  vit-1 (`e2f82fee...`, `config.yaml.bak_vit1`, `index/_backup_vit1/`).
+- Huấn luyện lại chỉ làm trên Colab (notebooks/*_vit2/3/4.ipynb); repo cục bộ không train (Luật 1, `allow_training: false`).
+
+## Luật dự án (.agents/AGENTS.md)
+1. Không train/sửa checkpoint cục bộ; cải tiến ở tầng suy luận (parser, lexicon, rerank, index).
+2. Không xóa vĩnh viễn: chuyển vào `data/_quarantine/<lý_do>/` + ghi `reports/quarantine_log.csv`.
+3. Chỉ ghi vào: src/, app/, reports/, eval/, index/ (thư mục mới), data/catalog/, scripts/, config.yaml, README_run.md.
+   Chỉ đọc: notebooks/, docs/, checkpoint, index_v*/, catalog.parquet.
+4. Một đường tiền xử lý duy nhất (`src/preprocess/pipeline.py`); parity check 200 ảnh, cosine min ≥ 0.999.
+5. InternVL2-2B là mô hình caption chính; Vintern-1B-v3.5 chỉ bổ trợ, số liệu tách riêng.
+6. Hash Guard: SHA-256 checkpoint trong config.yaml phải khớp `manifest.json` của index, lệch → từ chối nạp.
+7. Số liệu thật từ script, kèm commit + seed 42; không đổi định nghĩa/bộ test sau khi xem kết quả.
+
+## Cấu trúc mã
+- `app/` — Streamlit UI. `main.py` (DEFAULT_GALLERY), `engine_service.py` (AppSearchService, Hash Guard,
+  danh sách cấu hình, DEFAULT_T2I_CONFIG/DEFAULT_CIR_CONFIG), `tabs/` (4 luồng), `components/`,
+  `desktop.py` (cửa sổ pywebview), `i18n_vi.py`.
+- `src/model/siglip_model.py` — nạp checkpoint, HighlyEffectiveSigLIP, UpgradedAttentionCIRCombiner, kiểm hash.
+- `src/preprocess/pipeline.py` — SigLIPPreprocessor dùng chung.
+- `src/serve/` — `search_engine.py` (ECommerceSearchEngine), parser v1/v2/v3 (`parser_v3.py` đang dùng),
+  `vn_text.py` (bỏ/khôi phục dấu), `taxonomy.py`, `cir_enhancer.py`, `colour_profile.py` (màu đo trên ảnh),
+  `query_rewriter.py`, `template_cache.py`.
+- `src/index/` — dựng FAISS `IndexHNSWFlat` (M=32, efC=200, efS=128) + manifest.
+- `src/caption/` — sinh/ghép caption InternVL2-2B (+Vintern).
+- `src/crawl/` — crawler các thương hiệu Việt (v2/v3/v4), dedup, gán nhãn taxonomy.
+- `src/eval/` — metrics, gt, canonical_eval, locked_final_definitions, latency, parity/sanity check, dev_v6.
+- `src/data/` — dựng catalog, lọc chất lượng ảnh, nhãn.
+- `scripts/` — dựng gallery/index, chạy đánh giá (`run_report_eval_*`, `run_crawl_v2_eval.py`,
+  `eval_checkpoint_gallery.py`, `rebuild_indexes_for_checkpoint.py`), vẽ hình (`plot_*`), tạo shortcut.
+- `tests/` — pytest theo pha (phase1…phase6, prompt14*), `pytest.ini`.
+
+## Cấu hình suy luận (app/engine_service.py)
+- T2I: `cfg_v5_12`, `cfg_v5_11` (mặc định), `cfg_v5_10`, `cfg_v5_09` (số chính thức Pha 5c), `cfg_v5_01`, `model_only`.
+- CIR: `cir_v1_08` (mặc định, = v1_07 + màu đo trên ảnh, ưu tiên màu ×2), `cir_v1_07`, `cir_v1_06`, `cir_v1_05`, `cir_v1_01`.
+- v5_12 / v1_08 cần `index/<gallery>/colour_profile.npy`; thiếu thì chỉ dùng nhãn màu.
+- Script đánh giá truyền `config_id` tường minh, không phụ thuộc mặc định.
+
+## Dữ liệu & gallery
+- Nguồn: Kaggle fashion-dataset, Shopping100k, crawl thương hiệu Việt (crawl_v2 = "bộ crawl đầu tiên",
+  crawl_v3 = "bộ crawl mới", crawl_v4). Catalog: `data/catalog/catalog.parquet`.
+- `index/`: reference_gallery (38.646, chứa ảnh train → lạc quan), test_gallery (1.290), val_gallery,
+  crawl_v2*_gallery, crawl_v3_gallery, crawl_v4_gallery, merged_test_gallery,
+  reference_plus_crawl_v4_s100k_gallery (~110.700, mặc định app, CHỈ để demo).
+- Đánh giá cho báo cáo chỉ trên bộ crawl ngoài dữ liệu train (crawl_v2 dev/test, crawl_v3).
+  Bộ truy vấn/cặp CIR đóng băng ở `eval/` kèm `.sha256`.
+- Các gallery đánh giá ngoài 5 gallery app có thể vẫn là vector vit-2 → Hash Guard chặn với config SigLIP2.
+
+## Kết quả & báo cáo
+- `reports/` — kết quả theo pha và theo lần chạy (crawl_v2_eval/siglip2, crawl_v3_eval/siglip2, best_config_eval,
+  compare_vit1_vit2, ...). Mỗi lần chạy có `summary.json` + `per_query.csv`.
+- `bao_cao/` — báo cáo Word/PDF, slide, tài liệu ôn bảo vệ. `docs/BAO_CAO_PIPELINE.md` — bản markdown cũ (số vit-2).
+- `docs/PROJECT.md` đã cũ (mô tả siglip-base 768-d), đừng dựa vào.
+
+## Chạy
+- App: `Chay_ung_dung.bat` hoặc
+  `.venv_siglip2\Scripts\python -m streamlit run app/main.py --server.port 8501 --server.address 127.0.0.1`
+- Shortcut desktop: `scripts/create_desktop_shortcut.ps1` (cần pywebview 5.4). Log: `%LOCALAPPDATA%\FashionSearch\logs\`.
+- Test: `pytest` tại gốc repo.
+- Chi tiết: `README_run.md` (một số dòng còn ghi gallery/CIR mặc định cũ; code là nguồn đúng).
+
+## Môi trường
+Windows 11, RTX 2050 4 GB, Python 3.12, torch 2.6 cu124, faiss-cpu, Streamlit. Seed 42.
+Dữ liệu lớn, checkpoint, index, *.npy, *.parquet bị .gitignore.

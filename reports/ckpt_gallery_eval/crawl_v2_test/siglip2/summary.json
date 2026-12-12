@@ -1,0 +1,56 @@
+{
+  "tag": "siglip2",
+  "checkpoint": "D:\\Download\\best_model.pt",
+  "checkpoint_sha256": "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a",
+  "gallery": "crawl_v2_test_gallery",
+  "n_gallery": 6926,
+  "n_queries": 250,
+  "k": 10,
+  "search": "exact cosine (model_only, no rerank)",
+  "app_index_parity": null,
+  "slices": {
+    "all": {
+      "r1": 0.612,
+      "r5": 0.844,
+      "r10": 0.888,
+      "ap10": 0.4424,
+      "type_p10": 0.7008,
+      "gender_p10": 0.8629,
+      "colour_p10": 0.5033,
+      "dom_err10": 0.0496,
+      "n": 250
+    },
+    "template": {
+      "r1": 0.52,
+      "r5": 0.7867,
+      "r10": 0.84,
+      "ap10": 0.3499,
+      "type_p10": 0.7713,
+      "gender_p10": 0.8629,
+      "colour_p10": 0.5033,
+      "dom_err10": 0.0147,
+      "n": 150
+    },
+    "title": {
+      "r1": 0.75,
+      "r5": 0.93,
+      "r10": 0.96,
+      "ap10": 0.581,
+      "type_p10": 0.595,
+      "dom_err10": 0.102,
+      "n": 100
+    },
+    "unaccented": {
+      "r1": 0.4583,
+      "r5": 0.7292,
+      "r10": 0.7917,
+      "ap10": 0.2929,
+      "type_p10": 0.6875,
+      "gender_p10": 0.8205,
+      "colour_p10": 0.5049,
+      "dom_err10": 0.0167,
+      "n": 48
+    }
+  },
+  "minutes": 21.1
+}

@@ -1,0 +1,258 @@
+{
+  "timestamp_utc": "2026-11-26T04:46:25+00:00",
+  "git_head": "0d7982a4ef4a601e43931038d4539ef02ee04644",
+  "mode": "full",
+  "elapsed_sec": 1806.1,
+  "user_agent": "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)",
+  "n_records": 4535,
+  "n_pass": 4374,
+  "pass_by_source": {
+    "ivymoda_v3": 500,
+    "matkinhshady": 7,
+    "chautfifth": 61,
+    "teelab": 153,
+    "watchstore": 350,
+    "dottie": 100,
+    "rabity": 77,
+    "yame": 308,
+    "coolmate": 600,
+    "cardina": 600,
+    "pantio": 700,
+    "oldsailor": 450,
+    "bitis": 218,
+    "aristino": 250
+  },
+  "label_status": {
+    "ok": 4066,
+    "needs_review": 308
+  },
+  "per_source_stats": [
+    {
+      "source": "matkinhshady",
+      "target_pass": 20,
+      "already_pass": 0,
+      "new_pass": 7,
+      "started": 1795666579.902891,
+      "halted": "",
+      "elapsed": 97.5,
+      "drop": {}
+    },
+    {
+      "source": "teelab",
+      "target_pass": 160,
+      "already_pass": 0,
+      "new_pass": 153,
+      "started": 1795666579.8762927,
+      "halted": "",
+      "elapsed": 168.7,
+      "drop": {
+        "blurry": 12
+      }
+    },
+    {
+      "source": "chautfifth",
+      "target_pass": 80,
+      "already_pass": 0,
+      "new_pass": 61,
+      "started": 1795666579.8792872,
+      "halted": "",
+      "elapsed": 217.6,
+      "drop": {
+        "blurry": 2
+      }
+    },
+    {
+      "source": "rabity",
+      "target_pass": 110,
+      "already_pass": 0,
+      "new_pass": 77,
+      "started": 1795666579.8993595,
+      "halted": "",
+      "elapsed": 311.1,
+      "drop": {
+        "blurry": 2
+      }
+    },
+    {
+      "source": "dottie",
+      "target_pass": 100,
+      "already_pass": 0,
+      "new_pass": 100,
+      "started": 1795666579.8762927,
+      "halted": "",
+      "elapsed": 520.2,
+      "drop": {}
+    },
+    {
+      "source": "ivymoda_v3",
+      "target_pass": 500,
+      "already_pass": 0,
+      "new_pass": 500,
+      "started": 1795666579.8832896,
+      "halted": "",
+      "elapsed": 643.0,
+      "drop": {
+        "blurry": 59,
+        "out_of_scope": 6
+      }
+    },
+    {
+      "source": "bitis",
+      "target_pass": 220,
+      "already_pass": 0,
+      "new_pass": 218,
+      "started": 1795666579.8953648,
+      "halted": "",
+      "elapsed": 707.2,
+      "drop": {}
+    },
+    {
+      "source": "coolmate",
+      "target_pass": 600,
+      "already_pass": 0,
+      "new_pass": 600,
+      "started": 1795666579.88029,
+      "halted": "",
+      "elapsed": 734.2,
+      "drop": {
+        "blurry": 13,
+        "banner_url_keyword": 10,
+        "out_of_scope": 5
+      }
+    },
+    {
+      "source": "aristino",
+      "target_pass": 250,
+      "already_pass": 0,
+      "new_pass": 250,
+      "started": 1795666579.8909504,
+      "halted": "",
+      "elapsed": 812.4,
+      "drop": {
+        "blurry": 1
+      }
+    },
+    {
+      "source": "watchstore",
+      "target_pass": 350,
+      "already_pass": 0,
+      "new_pass": 350,
+      "started": 1795666579.8869376,
+      "halted": "",
+      "elapsed": 823.2,
+      "drop": {
+        "blurry": 3
+      }
+    },
+    {
+      "source": "yame",
+      "target_pass": 500,
+      "already_pass": 0,
+      "new_pass": 308,
+      "started": 1795666579.8812888,
+      "halted": "",
+      "elapsed": 1201.6,
+      "drop": {
+        "out_of_scope": 19,
+        "blurry": 14,
+        "banner": 6
+      }
+    },
+    {
+      "source": "oldsailor",
+      "target_pass": 450,
+      "already_pass": 0,
+      "new_pass": 450,
+      "started": 1795666579.8752913,
+      "halted": "",
+      "elapsed": 1220.1,
+      "drop": {
+        "banner": 4
+      }
+    },
+    {
+      "source": "cardina",
+      "target_pass": 600,
+      "already_pass": 0,
+      "new_pass": 600,
+      "started": 1795666579.8742917,
+      "halted": "",
+      "elapsed": 1694.4,
+      "drop": {
+        "out_of_scope": 2,
+        "banner": 2
+      }
+    },
+    {
+      "source": "pantio",
+      "target_pass": 700,
+      "already_pass": 0,
+      "new_pass": 700,
+      "started": 1795666579.8722832,
+      "halted": "",
+      "elapsed": 1805.9,
+      "drop": {
+        "banner": 1
+      }
+    }
+  ],
+  "config": {
+    "seed": 42,
+    "user_agent": "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)",
+    "max_req_per_sec_per_domain": 1.0,
+    "max_concurrent_per_domain": 2,
+    "max_domain_workers": 16,
+    "timeout_sec": 15,
+    "max_retries": 3,
+    "backoff_factor": 1.5,
+    "one_image_per_product": true,
+    "preserve_raw_bytes": true,
+    "exclude_url_sources": [
+      "data/crawl_v2/raw_crawled.jsonl",
+      "data/external_test/raw_crawled.jsonl"
+    ],
+    "paths": {
+      "data_dir": "data/crawl_v3",
+      "images_dir": "data/crawl_v3/images",
+      "quarantine_dir": "data/crawl_v3/_quarantine",
+      "raw_state_file": "data/crawl_v3/raw_crawled.jsonl",
+      "reports_dir": "reports/crawl_v3",
+      "robots_dir": "reports/crawl_v3/robots",
+      "crawl_log_csv": "reports/crawl_v3/crawl_log.csv",
+      "quarantine_log_csv": "reports/crawl_v3/quarantine_log.csv",
+      "metadata_csv": "reports/crawl_v3/metadata.csv",
+      "metadata_jsonl": "reports/crawl_v3/metadata.jsonl",
+      "run_manifest_json": "reports/crawl_v3/run_manifest.json"
+    },
+    "quality_filter": {
+      "min_short_side": 224,
+      "blur_laplacian_threshold": 12.0,
+      "phash_hamming_threshold": 1,
+      "cross_phash_hamming_threshold": 4
+    },
+    "quotas": {
+      "pilot_per_source": 8,
+      "per_source": {
+        "pantio": 700,
+        "cardina": 600,
+        "oldsailor": 450,
+        "teelab": 160,
+        "dottie": 100,
+        "chautfifth": 80,
+        "coolmate": 600,
+        "yame": 500,
+        "ivymoda_v3": 500,
+        "watchstore": 350,
+        "aristino": 250,
+        "bitis": 220,
+        "rabity": 110,
+        "matkinhshady": 20
+      }
+    },
+    "crawl_v2_split": {
+      "dev_fraction": 0.3,
+      "dev_list_path": "eval/crawl_v2_dev_split.json",
+      "test_list_path": "eval/crawl_v2_test_split.json"
+    }
+  }
+}

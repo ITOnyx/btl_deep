@@ -98,6 +98,20 @@ _USER_CSS = f"""
 }}
 .u-detail-rows {{ font-size: 16px; line-height: 1.9; margin: 0.4rem 0 0.8rem 0; }}
 .u-rank {{ font-size: 13px; color: {TEXT_MUTED}; }}
+/* ---------- trang kết quả kiểu sàn thương mại ---------- */
+.u-page-title {{ font-size: 26px; font-weight: 700; color: {TEXT}; margin: 14px 0 6px 0;
+    padding-bottom: 10px; border-bottom: 1px solid {BORDER}; }}
+.u-count {{ font-size: 16px; color: {TEXT_MUTED}; }}
+.u-side-head {{ font-size: 16px; font-weight: 600; color: {TEXT}; margin: 14px 0 4px 0;
+    padding-top: 10px; border-top: 1px solid {BORDER}; }}
+[class*="st-key-u_side_"] [data-testid="stCheckbox"] label p {{ font-size: 15px; color: {TEXT_MUTED}; }}
+[class*="st-key-u_side_"] [data-testid="stVerticalBlock"] {{ gap: 0.15rem; }}
+[class*="st-key-ucard_"] {{ background: #fff; border: 1px solid transparent; border-radius: 10px; padding: 6px;
+    transition: box-shadow .15s ease; }}
+[class*="st-key-ucard_"]:hover {{ box-shadow: 0 4px 14px rgba(31,35,40,.12); border-color: {BORDER}; }}
+.u-price {{ font-size: 18px; font-weight: 700; color: #C2410C; margin: 2px 0; }}
+.st-key-u_search_form [data-testid="stFormSubmitButton"] button {{ min-height: 48px; font-weight: 600; }}
+
 .u-tip {{ font-size: 15px; color: {TEXT_MUTED}; background: {BG_SOFT}; border-radius: 6px; padding: 6px 10px; margin: 2px 0 6px 0; }}
 .u-main-head {{ margin-top: 2px; }}
 

@@ -1,0 +1,97 @@
+=== STEP build B0 fashioniq (18:25:16)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B0 đã xong — bỏ qua
+=== STEP build B0 fashion200k (18:25:27)
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 8/888 [00:00<00:16, 54.58it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:12, 67.63it/s]Loading weights:   3%|▎         | 24/888 [00:00<00:15, 54.13it/s]Loading weights:   3%|▎         | 30/888 [00:00<00:23, 36.56it/s]Loading weights:   4%|▍         | 35/888 [00:00<00:25, 33.03it/s]Loading weights:   4%|▍         | 39/888 [00:01<00:29, 28.63it/s]Loading weights:   5%|▍         | 43/888 [00:01<00:36, 23.44it/s]Loading weights:   6%|▌         | 51/888 [00:01<00:31, 26.41it/s]Loading weights:   6%|▋         | 57/888 [00:01<00:27, 30.43it/s]Loading weights:   7%|▋         | 61/888 [00:01<00:28, 29.49it/s]Loading weights:   8%|▊         | 74/888 [00:02<00:17, 46.04it/s]Loading weights:   9%|▉         | 80/888 [00:02<00:18, 43.82it/s]Loading weights:  10%|▉         | 85/888 [00:02<00:22, 35.60it/s]Loading weights:  10%|█         | 91/888 [00:02<00:21, 36.45it/s]Loading weights:  11%|█         | 95/888 [00:02<00:24, 33.04it/s]Loading weights:  11%|█▏        | 100/888 [00:02<00:23, 34.25it/s]Loading weights:  12%|█▏        | 105/888 [00:03<00:24, 32.23it/s]Loading weights:  98%|█████████▊| 869/888 [00:03<00:00, 1601.89it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 284.45it/s] 
+    bench_fashion200k_B0: 2048/29786 ảnh, 91s
+    bench_fashion200k_B0: 4096/29786 ảnh, 190s
+    bench_fashion200k_B0: 6144/29786 ảnh, 309s
+    bench_fashion200k_B0: 8192/29786 ảnh, 431s
+    bench_fashion200k_B0: 10240/29786 ảnh, 551s
+    bench_fashion200k_B0: 12288/29786 ảnh, 674s
+    bench_fashion200k_B0: 14336/29786 ảnh, 794s
+    bench_fashion200k_B0: 16384/29786 ảnh, 912s
+    bench_fashion200k_B0: 18432/29786 ảnh, 1034s
+    bench_fashion200k_B0: 20480/29786 ảnh, 1154s
+    bench_fashion200k_B0: 22528/29786 ảnh, 1277s
+    bench_fashion200k_B0: 24576/29786 ảnh, 1389s
+    bench_fashion200k_B0: 26624/29786 ảnh, 1491s
+    bench_fashion200k_B0: 28672/29786 ảnh, 1591s
+    bench_fashion200k_B0: 29786/29786 ảnh, 1646s
+bench_fashion200k_B0 29786 1646s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
+=== STEP build B1 fashioniq (18:53:26)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B1 đã xong — bỏ qua
+=== STEP build B1 fashion200k (18:53:37)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashion200k_B1 đã xong — bỏ qua
+=== STEP build B2 fashioniq (18:53:47)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B2 đã xong — bỏ qua
+=== STEP build B2 fashion200k (18:53:57)
+=== RESUME 2026-12-04 19:28:45 (đường nạp low_mem)
+=== STEP build B0 fashioniq (19:28:45)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B0 đã xong — bỏ qua
+=== STEP build B0 fashion200k (19:28:56)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashion200k_B0 đã xong — bỏ qua
+=== STEP build B1 fashioniq (19:29:06)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B1 đã xong — bỏ qua
+=== STEP build B1 fashion200k (19:29:16)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashion200k_B1 đã xong — bỏ qua
+=== STEP build B2 fashioniq (19:29:27)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B2 đã xong — bỏ qua
+=== STEP build B2 fashion200k (19:29:34)
+    bench_fashion200k_B2: 2048/29786 ảnh, 105s
+    bench_fashion200k_B2: 4096/29786 ảnh, 218s
+    bench_fashion200k_B2: 6144/29786 ảnh, 335s
+    bench_fashion200k_B2: 8192/29786 ảnh, 453s
+    bench_fashion200k_B2: 10240/29786 ảnh, 573s
+    bench_fashion200k_B2: 12288/29786 ảnh, 693s
+    bench_fashion200k_B2: 14336/29786 ảnh, 812s
+    bench_fashion200k_B2: 16384/29786 ảnh, 938s
+    bench_fashion200k_B2: 18432/29786 ảnh, 1063s
+    bench_fashion200k_B2: 20480/29786 ảnh, 1185s
+    bench_fashion200k_B2: 22528/29786 ảnh, 1292s
+    bench_fashion200k_B2: 24576/29786 ảnh, 1397s
+    bench_fashion200k_B2: 26624/29786 ảnh, 1502s
+    bench_fashion200k_B2: 28672/29786 ảnh, 1604s
+    bench_fashion200k_B2: 29786/29786 ảnh, 1660s
+bench_fashion200k_B2 29786 1660s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
+=== STEP build B3 fashioniq (19:57:40)
+D:\Kì 7\Hoc_sau_ver4\index\bench_fashioniq_B3 đã xong — bỏ qua
+=== STEP build B3 fashion200k (19:57:48)
+    bench_fashion200k_B3: 2048/29786 ảnh, 99s
+    bench_fashion200k_B3: 4096/29786 ảnh, 201s
+    bench_fashion200k_B3: 6144/29786 ảnh, 302s
+    bench_fashion200k_B3: 8192/29786 ảnh, 404s
+    bench_fashion200k_B3: 10240/29786 ảnh, 505s
+    bench_fashion200k_B3: 12288/29786 ảnh, 607s
+    bench_fashion200k_B3: 14336/29786 ảnh, 707s
+    bench_fashion200k_B3: 16384/29786 ảnh, 807s
+    bench_fashion200k_B3: 18432/29786 ảnh, 909s
+    bench_fashion200k_B3: 20480/29786 ảnh, 1009s
+    bench_fashion200k_B3: 22528/29786 ảnh, 1111s
+    bench_fashion200k_B3: 24576/29786 ảnh, 1211s
+    bench_fashion200k_B3: 26624/29786 ảnh, 1313s
+    bench_fashion200k_B3: 28672/29786 ảnh, 1414s
+    bench_fashion200k_B3: 29786/29786 ảnh, 1470s
+bench_fashion200k_B3 29786 1470s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
+=== STEP sanity (20:22:42)
+bench_fashion200k_B0 100/100 explained
+bench_fashion200k_B1 100/100 explained
+bench_fashion200k_B2 100/100 explained
+bench_fashion200k_B3 100/100 explained
+dress 98/100 explained
+shirt 98/100 explained
+toptee 100/100 explained
+dress 98/100 explained
+shirt 98/100 explained
+toptee 100/100 explained
+dress 98/100 explained
+shirt 98/100 explained
+toptee 100/100 explained
+dress 98/100 explained
+shirt 98/100 explained
+toptee 100/100 explained
+=== STEP eval B1 fashioniq (20:22:46)
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   6%|▌         | 55/888 [00:00<00:01, 456.42it/s]Loading weights:  11%|█▏        | 101/888 [00:00<00:03, 243.53it/s]Loading weights:  15%|█▍        | 131/888 [00:00<00:03, 229.22it/s]Loading weights:  18%|█▊        | 157/888 [00:00<00:03, 214.72it/s]Loading weights:  20%|██        | 180/888 [00:00<00:03, 178.55it/s]Loading weights:  22%|██▏       | 199/888 [00:01<00:04, 157.95it/s]Loading weights:  24%|██▍       | 216/888 [00:01<00:04, 155.28it/s]Loading weights:  27%|██▋       | 240/888 [00:01<00:03, 169.09it/s]Loading weights:  29%|██▉       | 260/888 [00:01<00:03, 164.79it/s]Loading weights:  31%|███▏      | 278/888 [00:01<00:03, 156.25it/s]Loading weights:  33%|███▎      | 294/888 [00:01<00:04, 147.32it/s]Loading weights:  35%|███▍      | 309/888 [00:01<00:04, 143.82it/s]Loading weights:  37%|███▋      | 328/888 [00:01<00:03, 154.73it/s]Loading weights:  39%|███▊      | 344/888 [00:01<00:03, 149.53it/s]Loading weights:  41%|████      | 360/888 [00:02<00:03, 134.25it/s]Loading weights:  42%|████▏     | 374/888 [00:02<00:04, 127.75it/s]Loading weights:  44%|████▍     | 395/888 [00:02<00:03, 147.03it/s]Loading weights:  46%|████▋     | 411/888 [00:02<00:04, 116.90it/s]Loading weights:  50%|████▉     | 442/888 [00:02<00:02, 153.86it/s]Loading weights:  52%|█████▏    | 464/888 [00:02<00:02, 163.79it/s]Loading weights:  55%|█████▍    | 488/888 [00:02<00:02, 181.82it/s]Loading weights:  57%|█████▋    | 508/888 [00:03<00:02, 153.35it/s]Loading weights:  59%|█████▉    | 525/888 [00:03<00:02, 149.71it/s]Loading weights:  61%|██████    | 541/888 [00:03<00:02, 133.53it/s]Loading weights:  63%|██████▎   | 559/888 [00:03<00:02, 128.52it/s]Loading weights:  65%|██████▌   | 579/888 [00:03<00:02, 144.44it/s]Loading weights:  67%|██████▋   | 598/888 [00:03<00:02, 138.54it/s]Loading weights:  70%|██████▉   | 621/888 [00:03<00:01, 141.97it/s]Loading weights:  72%|███████▏  | 636/888 [00:04<00:01, 141.00it/s]Loading weights:  73%|███████▎  | 651/888 [00:04<00:01, 133.66it/s]Loading weights:  76%|███████▌  | 673/888 [00:04<00:01, 141.83it/s]Loading weights:  78%|███████▊  | 689/888 [00:04<00:01, 139.21it/s]Loading weights:  79%|███████▉  | 703/888 [00:04<00:01, 110.61it/s]Loading weights:  82%|████████▏ | 731/888 [00:04<00:01, 132.57it/s]Loading weights:  84%|████████▍ | 745/888 [00:04<00:01, 125.68it/s]Loading weights:  87%|████████▋ | 776/888 [00:05<00:00, 144.18it/s]Loading weights:  90%|████████▉ | 799/888 [00:05<00:00, 150.23it/s]Loading weights:  92%|█████████▏| 815/888 [00:05<00:00, 135.73it/s]Loading weights:  94%|█████████▎| 831/888 [00:05<00:00, 133.98it/s]Loading weights:  97%|█████████▋| 861/888 [00:05<00:00, 172.17it/s]Loading weights:  99%|█████████▉| 880/888 [00:05<00:00, 160.33it/s]Loading weights: 100%|██████████| 888/888 [00:05<00:00, 154.88it/s]

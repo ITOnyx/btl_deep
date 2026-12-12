@@ -1,0 +1,111 @@
+# Fetched from: https://canifa.com/robots.txt
+# Timestamp (UTC): 2026-11-26T04:01:32+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# File: ROBOTS.TXT
+# Made for CANIFA.com - Patterns of Life
+# (C) 2025 By CNF's SEO Team - Get high ranking and MORE traffic...
+
+User-agent: *
+
+Disallow: /shopcart  
+Disallow: /checkout   
+Disallow: /customer
+Disallow: /customer/*
+Disallow: /don-hang   
+Disallow: /ma-uu-dai   
+Disallow: /my-account-cpoint   
+Disallow: /so-dia-chi    
+Disallow: /the-thanh-vien    
+Disallow: /yeu-thich 
+Disallow: /da-xem    
+Disallow: /search
+Disallow: /dist
+Disallow: /catalog/product
+Disallow: /catalog/category
+
+# Disallow Index
+Disallow: /index.php/blog/
+Disallow: /catalog/seo_sitemap/category/
+Disallow: /catalogsearch/result/
+
+# Filter
+Disallow: */filter/*
+
+# Directories
+Disallow: /404/
+Disallow: /app/
+Disallow: /cgi-bin/
+Disallow: /downloader/
+Disallow: /includes/
+Disallow: /js/
+Disallow: /lib/
+Disallow: /magento/
+
+Disallow: /media/
+Disallow: /pkginfo/
+Disallow: /report/
+Disallow: /skin/
+Disallow: /stats/
+Disallow: /var/
+
+# Paths (clean URLs)
+Disallow: /catalog/product_compare/
+Disallow: /catalogsearch/
+Disallow: /checkout/
+Disallow: /control/
+Disallow: /contacts/
+Disallow: /customer/
+Disallow: /customize/
+Disallow: /newsletter/
+Disallow: /poll/
+Disallow: /review/
+Disallow: /sendfriend/
+Disallow: /tag/
+Disallow: /wishlist/
+Disallow: /*price-
+Disallow: /*dir=
+Disallow: /*order=
+Disallow: /*limit=
+Disallow: /*from_store=
+Disallow: /*quicview
+Disallow: /*ajax
+Disallow: /*phone
+Disallow: /*popupletter
+Disallow: /*mode=
+
+Disallow: /api/
+Disallow: /author/
+Disallow: /*?mastercolor=
+
+Disallow: /*?cat=
+Disallow: /*?q=
+Disallow: /*?80=
+Disallow: /*?size=
+Disallow: /?filter_by=
+
+# Files
+Disallow: /cron.php
+Disallow: /cron.sh
+Disallow: /error_log
+Disallow: /install.php
+Disallow: /LICENSE.html
+Disallow: /LICENSE.txt
+Disallow: /LICENSE_AFL.txt
+Disallow: /STATUS.txt
+Disallow: /RELEASE_NOTES.txt
+Disallow: /api.php
+Disallow: /cron.php
+Disallow: /cron.sh
+Disallow: /get.php
+Disallow: /install.php
+
+# Paths (no clean URLs)
+Disallow: /*.js$
+Disallow: /*.css$
+Disallow: /*.php$
+Disallow: /*?p=*&
+Disallow: /*?SID=
+
+Sitemap: https://canifa.com/sitemap.xml

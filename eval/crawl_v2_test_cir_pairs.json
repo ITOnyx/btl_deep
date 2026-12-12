@@ -1,0 +1,4801 @@
+{
+ "source_gallery": "index/crawl_v2_test_gallery",
+ "seed": 42,
+ "gallery_id_map_sha256": "3e257ca2c3f2bd5ac0988a698eb6248e88bec3e67cb07820d69f4a329d0b13f6",
+ "pairs": [
+  {
+   "id": "cv2t_c000",
+   "ref_product_id": "cr2_000312",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000096",
+    "cr2_000618",
+    "cr2_001937",
+    "cr2_001946",
+    "cr2_002048",
+    "cr2_002071",
+    "cr2_002353",
+    "cr2_002738",
+    "cr2_002740",
+    "cr2_002761",
+    "cr2_002851",
+    "cr2_002860",
+    "cr2_002901",
+    "cr2_002921",
+    "cr2_003027"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c001",
+   "ref_product_id": "cr2_006447",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xám",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_006114",
+    "cr2_006571",
+    "cr2_006577"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c002",
+   "ref_product_id": "cr2_001272",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau kem",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_003411",
+    "cr2_008571",
+    "cr2_008828",
+    "cr2_009125",
+    "cr2_009194",
+    "cr2_009289",
+    "cr2_009380"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c003",
+   "ref_product_id": "cr2_003768",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu hồng",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_000041",
+    "cr2_000065",
+    "cr2_000068",
+    "cr2_001454",
+    "cr2_001465",
+    "cr2_001935",
+    "cr2_002531",
+    "cr2_003434",
+    "cr2_003492",
+    "cr2_003942",
+    "cr2_004012",
+    "cr2_004036",
+    "cr2_004076",
+    "cr2_004280",
+    "cr2_004404",
+    "cr2_004638",
+    "cr2_004903",
+    "cr2_005099",
+    "cr2_005320",
+    "cr2_007653",
+    "cr2_009197",
+    "cr2_009202"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv2t_c004",
+   "ref_product_id": "cr2_000741",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_002260",
+    "cr2_002324",
+    "cr2_003123"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c005",
+   "ref_product_id": "cr2_006678",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Yellow"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu trắng ngà",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Off White"
+   },
+   "gt_product_ids": [
+    "cr2_005408",
+    "cr2_005728",
+    "cr2_006321",
+    "cr2_007069",
+    "cr2_007084"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c006",
+   "ref_product_id": "cr2_009290",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_002620",
+    "cr2_003484",
+    "cr2_003585",
+    "cr2_003666",
+    "cr2_004682",
+    "cr2_004935"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c007",
+   "ref_product_id": "cr2_007994",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000535",
+    "cr2_001776",
+    "cr2_009460"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c008",
+   "ref_product_id": "cr2_005612",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_004580",
+    "cr2_004699",
+    "cr2_004715",
+    "cr2_004720",
+    "cr2_004773",
+    "cr2_004781",
+    "cr2_004789",
+    "cr2_004846",
+    "cr2_004870",
+    "cr2_004880",
+    "cr2_004897",
+    "cr2_004916",
+    "cr2_004925",
+    "cr2_004970",
+    "cr2_004993",
+    "cr2_005042",
+    "cr2_005077",
+    "cr2_005113",
+    "cr2_005158",
+    "cr2_005204",
+    "cr2_005220",
+    "cr2_005228",
+    "cr2_005252",
+    "cr2_005298",
+    "cr2_005358",
+    "cr2_005368",
+    "cr2_005393",
+    "cr2_005441",
+    "cr2_005452",
+    "cr2_005461",
+    "cr2_005469",
+    "cr2_005532",
+    "cr2_005615",
+    "cr2_005632",
+    "cr2_007296",
+    "cr2_009552",
+    "cr2_010413",
+    "cr2_010802",
+    "cr2_011288"
+   ],
+   "n_gt": 39
+  },
+  {
+   "id": "cv2t_c009",
+   "ref_product_id": "cr2_001977",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_001108",
+    "cr2_001433",
+    "cr2_002196",
+    "cr2_003365",
+    "cr2_003457",
+    "cr2_003569"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c010",
+   "ref_product_id": "cr2_000138",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000005",
+    "cr2_000121",
+    "cr2_000597",
+    "cr2_000639",
+    "cr2_000696",
+    "cr2_000710",
+    "cr2_000923",
+    "cr2_001417",
+    "cr2_001515",
+    "cr2_001549",
+    "cr2_001938",
+    "cr2_002012",
+    "cr2_002027",
+    "cr2_002074",
+    "cr2_002082",
+    "cr2_003372",
+    "cr2_003448",
+    "cr2_003466",
+    "cr2_003474",
+    "cr2_003621"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c011",
+   "ref_product_id": "cr2_007256",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_002286",
+    "cr2_002893",
+    "cr2_003868",
+    "cr2_005133",
+    "cr2_008417",
+    "cr2_008724",
+    "cr2_008753"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c012",
+   "ref_product_id": "cr2_003721",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_000244",
+    "cr2_000368",
+    "cr2_000559",
+    "cr2_000681",
+    "cr2_000729",
+    "cr2_001040",
+    "cr2_001214",
+    "cr2_001248",
+    "cr2_001621",
+    "cr2_001973",
+    "cr2_002105"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv2t_c013",
+   "ref_product_id": "cr2_009396",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau nau",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_000362",
+    "cr2_000556",
+    "cr2_000986",
+    "cr2_001445",
+    "cr2_002133",
+    "cr2_002188",
+    "cr2_002232",
+    "cr2_002578",
+    "cr2_002689",
+    "cr2_003119",
+    "cr2_003379",
+    "cr2_007360",
+    "cr2_009372",
+    "cr2_009639",
+    "cr2_009709",
+    "cr2_009820",
+    "cr2_010098",
+    "cr2_010126",
+    "cr2_010209",
+    "cr2_010266",
+    "cr2_010350",
+    "cr2_010410",
+    "cr2_011238",
+    "cr2_011410",
+    "cr2_011538",
+    "cr2_011552"
+   ],
+   "n_gt": 26
+  },
+  {
+   "id": "cv2t_c014",
+   "ref_product_id": "cr2_006416",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_005926",
+    "cr2_006360",
+    "cr2_006412",
+    "cr2_006484",
+    "cr2_006540",
+    "cr2_006560",
+    "cr2_006728"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c015",
+   "ref_product_id": "cr2_007786",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau xanh duong",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_007607",
+    "cr2_007737",
+    "cr2_007854",
+    "cr2_008065",
+    "cr2_008267",
+    "cr2_008289"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c016",
+   "ref_product_id": "cr2_003177",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_003813",
+    "cr2_005907",
+    "cr2_006226",
+    "cr2_007057",
+    "cr2_007170",
+    "cr2_007207",
+    "cr2_007856"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c017",
+   "ref_product_id": "cr2_009604",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000112",
+    "cr2_000116",
+    "cr2_000234",
+    "cr2_000343",
+    "cr2_000377",
+    "cr2_000409",
+    "cr2_000476",
+    "cr2_000544",
+    "cr2_000565",
+    "cr2_000582",
+    "cr2_000607",
+    "cr2_000715",
+    "cr2_000762",
+    "cr2_000777",
+    "cr2_000838",
+    "cr2_000853",
+    "cr2_000890",
+    "cr2_000919",
+    "cr2_000975",
+    "cr2_001261",
+    "cr2_001273",
+    "cr2_001300",
+    "cr2_001377",
+    "cr2_001421",
+    "cr2_001430",
+    "cr2_001443",
+    "cr2_001453",
+    "cr2_001471",
+    "cr2_001492",
+    "cr2_001511",
+    "cr2_001535",
+    "cr2_001545",
+    "cr2_001597",
+    "cr2_001625",
+    "cr2_001638",
+    "cr2_001670",
+    "cr2_001708",
+    "cr2_001751",
+    "cr2_001802",
+    "cr2_001822",
+    "cr2_001834",
+    "cr2_001847",
+    "cr2_001855",
+    "cr2_001915",
+    "cr2_001932",
+    "cr2_001957",
+    "cr2_001960",
+    "cr2_001965",
+    "cr2_007572",
+    "cr2_007610",
+    "cr2_007624",
+    "cr2_007759",
+    "cr2_007793",
+    "cr2_007801",
+    "cr2_007818",
+    "cr2_007824",
+    "cr2_007829",
+    "cr2_007835",
+    "cr2_007878",
+    "cr2_007884",
+    "cr2_007890",
+    "cr2_007973",
+    "cr2_008003",
+    "cr2_008009",
+    "cr2_008091",
+    "cr2_008157",
+    "cr2_008160",
+    "cr2_008211",
+    "cr2_008235",
+    "cr2_008247",
+    "cr2_008272",
+    "cr2_008276",
+    "cr2_008299",
+    "cr2_008310",
+    "cr2_008407",
+    "cr2_008413",
+    "cr2_008434",
+    "cr2_008653",
+    "cr2_008722",
+    "cr2_008793",
+    "cr2_008797",
+    "cr2_008862",
+    "cr2_008871",
+    "cr2_008874",
+    "cr2_008877",
+    "cr2_008931",
+    "cr2_008934",
+    "cr2_008953",
+    "cr2_008968",
+    "cr2_009124",
+    "cr2_009166",
+    "cr2_009174",
+    "cr2_009193",
+    "cr2_009269",
+    "cr2_009329",
+    "cr2_009345",
+    "cr2_009369",
+    "cr2_009381",
+    "cr2_009386",
+    "cr2_009390",
+    "cr2_009391",
+    "cr2_009399",
+    "cr2_009401",
+    "cr2_009421",
+    "cr2_009426",
+    "cr2_009427",
+    "cr2_009432",
+    "cr2_009505",
+    "cr2_009511",
+    "cr2_009521",
+    "cr2_009523",
+    "cr2_009525",
+    "cr2_009767",
+    "cr2_009890",
+    "cr2_009968",
+    "cr2_010044",
+    "cr2_010356",
+    "cr2_010387",
+    "cr2_011312",
+    "cr2_011567",
+    "cr2_011606"
+   ],
+   "n_gt": 121
+  },
+  {
+   "id": "cv2t_c018",
+   "ref_product_id": "cr2_011506",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000263",
+    "cr2_000460",
+    "cr2_000505",
+    "cr2_000634",
+    "cr2_001021",
+    "cr2_001313",
+    "cr2_001402",
+    "cr2_001556",
+    "cr2_001713",
+    "cr2_002638",
+    "cr2_008129",
+    "cr2_008625",
+    "cr2_008964",
+    "cr2_009043",
+    "cr2_009210",
+    "cr2_009312",
+    "cr2_009492",
+    "cr2_009527",
+    "cr2_009532",
+    "cr2_009533",
+    "cr2_009585",
+    "cr2_009847",
+    "cr2_009881",
+    "cr2_010033",
+    "cr2_010080",
+    "cr2_010280",
+    "cr2_010303",
+    "cr2_010385",
+    "cr2_011240",
+    "cr2_011264"
+   ],
+   "n_gt": 30
+  },
+  {
+   "id": "cv2t_c019",
+   "ref_product_id": "cr2_007627",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Khaki"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh navy",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Navy Blue"
+   },
+   "gt_product_ids": [
+    "cr2_001022",
+    "cr2_004962",
+    "cr2_007348",
+    "cr2_007576"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c020",
+   "ref_product_id": "cr2_000076",
+   "ref_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Off White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_001427",
+    "cr2_002982",
+    "cr2_003271",
+    "cr2_004987",
+    "cr2_005156"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c021",
+   "ref_product_id": "cr2_002183",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_002391",
+    "cr2_002776",
+    "cr2_003228",
+    "cr2_003234",
+    "cr2_003524",
+    "cr2_003544",
+    "cr2_009048",
+    "cr2_009118",
+    "cr2_009315",
+    "cr2_009323",
+    "cr2_009439"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv2t_c022",
+   "ref_product_id": "cr2_007081",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Skin"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_005741",
+    "cr2_005897",
+    "cr2_007265",
+    "cr2_007282"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c023",
+   "ref_product_id": "cr2_001003",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau hong",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_000450",
+    "cr2_001047",
+    "cr2_001553",
+    "cr2_001922",
+    "cr2_003069"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c024",
+   "ref_product_id": "cr2_000354",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_000138",
+    "cr2_000612",
+    "cr2_000741",
+    "cr2_000795",
+    "cr2_001068",
+    "cr2_001200",
+    "cr2_001233",
+    "cr2_001399",
+    "cr2_001487",
+    "cr2_001527",
+    "cr2_001878",
+    "cr2_001983",
+    "cr2_002050",
+    "cr2_002054",
+    "cr2_002088",
+    "cr2_002111",
+    "cr2_003349",
+    "cr2_003390",
+    "cr2_003584"
+   ],
+   "n_gt": 19
+  },
+  {
+   "id": "cv2t_c025",
+   "ref_product_id": "cr2_004483",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_001571",
+    "cr2_003473",
+    "cr2_003564",
+    "cr2_004649",
+    "cr2_005230",
+    "cr2_005583"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c026",
+   "ref_product_id": "cr2_006561",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu hồng",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_006131",
+    "cr2_006233",
+    "cr2_006376",
+    "cr2_006414"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c027",
+   "ref_product_id": "cr2_006568",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_001223",
+    "cr2_001361",
+    "cr2_002369",
+    "cr2_005624",
+    "cr2_005642",
+    "cr2_005660",
+    "cr2_005702",
+    "cr2_005703",
+    "cr2_005758",
+    "cr2_005776",
+    "cr2_005789",
+    "cr2_005826",
+    "cr2_005832",
+    "cr2_005844",
+    "cr2_005866",
+    "cr2_005902",
+    "cr2_005903",
+    "cr2_005949",
+    "cr2_005961",
+    "cr2_005968"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c028",
+   "ref_product_id": "cr2_001442",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Bronze"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000091",
+    "cr2_000307",
+    "cr2_000340",
+    "cr2_000407",
+    "cr2_000499",
+    "cr2_000640",
+    "cr2_000645",
+    "cr2_000728",
+    "cr2_000809",
+    "cr2_000845",
+    "cr2_000877",
+    "cr2_000906",
+    "cr2_001371",
+    "cr2_001701",
+    "cr2_001720",
+    "cr2_001724",
+    "cr2_001808",
+    "cr2_001859",
+    "cr2_001914",
+    "cr2_002265",
+    "cr2_002486",
+    "cr2_002587",
+    "cr2_002651",
+    "cr2_002682",
+    "cr2_002922",
+    "cr2_002952",
+    "cr2_003032",
+    "cr2_003074",
+    "cr2_003097",
+    "cr2_003122",
+    "cr2_003152",
+    "cr2_003288",
+    "cr2_003451",
+    "cr2_003531",
+    "cr2_003556",
+    "cr2_003789",
+    "cr2_003891",
+    "cr2_003983",
+    "cr2_004073",
+    "cr2_004093",
+    "cr2_004195",
+    "cr2_004213",
+    "cr2_004371",
+    "cr2_004461",
+    "cr2_004531",
+    "cr2_004555",
+    "cr2_004584",
+    "cr2_004619",
+    "cr2_004654",
+    "cr2_004663",
+    "cr2_004696",
+    "cr2_004709",
+    "cr2_004719",
+    "cr2_004734",
+    "cr2_004873",
+    "cr2_004900",
+    "cr2_004928",
+    "cr2_004964",
+    "cr2_004991",
+    "cr2_005053",
+    "cr2_005071",
+    "cr2_005089",
+    "cr2_005107",
+    "cr2_005135",
+    "cr2_005145",
+    "cr2_005153",
+    "cr2_005246",
+    "cr2_005247",
+    "cr2_005270",
+    "cr2_005276",
+    "cr2_005287",
+    "cr2_005311",
+    "cr2_005376",
+    "cr2_005394",
+    "cr2_005421",
+    "cr2_005436",
+    "cr2_005502",
+    "cr2_005510",
+    "cr2_005567",
+    "cr2_005604",
+    "cr2_005607"
+   ],
+   "n_gt": 81
+  },
+  {
+   "id": "cv2t_c029",
+   "ref_product_id": "cr2_000869",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau be",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr2_001026",
+    "cr2_002492",
+    "cr2_003783",
+    "cr2_003922",
+    "cr2_003930",
+    "cr2_003973",
+    "cr2_004020",
+    "cr2_010258",
+    "cr2_011470"
+   ],
+   "n_gt": 9
+  },
+  {
+   "id": "cv2t_c030",
+   "ref_product_id": "cr2_006645",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh lá",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_006108",
+    "cr2_006221",
+    "cr2_006282",
+    "cr2_006347"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c031",
+   "ref_product_id": "cr2_002430",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau cam",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Orange"
+   },
+   "gt_product_ids": [
+    "cr2_001595",
+    "cr2_001812",
+    "cr2_001872",
+    "cr2_002157",
+    "cr2_002233",
+    "cr2_002259",
+    "cr2_002663",
+    "cr2_002697",
+    "cr2_002802",
+    "cr2_002812",
+    "cr2_002947"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv2t_c032",
+   "ref_product_id": "cr2_005523",
+   "ref_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu hồng",
+   "target_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_000086",
+    "cr2_000656",
+    "cr2_000751",
+    "cr2_001349",
+    "cr2_001432",
+    "cr2_002180",
+    "cr2_003345",
+    "cr2_004189",
+    "cr2_004203",
+    "cr2_004345",
+    "cr2_004459",
+    "cr2_004577",
+    "cr2_004774",
+    "cr2_004816",
+    "cr2_005475"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c033",
+   "ref_product_id": "cr2_004534",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh lá",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_001446",
+    "cr2_002686",
+    "cr2_003659",
+    "cr2_008158",
+    "cr2_008951",
+    "cr2_009191",
+    "cr2_009383"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c034",
+   "ref_product_id": "cr2_003128",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau tim",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_003954",
+    "cr2_006917",
+    "cr2_008456",
+    "cr2_008512",
+    "cr2_008664",
+    "cr2_008679"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c035",
+   "ref_product_id": "cr2_007113",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Skin"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau tim",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_006056",
+    "cr2_006172",
+    "cr2_006796"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c036",
+   "ref_product_id": "cr2_003379",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000101",
+    "cr2_000181",
+    "cr2_000707",
+    "cr2_000917",
+    "cr2_001331",
+    "cr2_001759",
+    "cr2_001784",
+    "cr2_002055",
+    "cr2_002058",
+    "cr2_002104",
+    "cr2_002120",
+    "cr2_002155",
+    "cr2_002254",
+    "cr2_002321",
+    "cr2_002436",
+    "cr2_002451",
+    "cr2_002495",
+    "cr2_002552",
+    "cr2_002732",
+    "cr2_002742",
+    "cr2_002825",
+    "cr2_002843",
+    "cr2_002865",
+    "cr2_002907",
+    "cr2_002917",
+    "cr2_003139",
+    "cr2_003304",
+    "cr2_003317",
+    "cr2_003339",
+    "cr2_003420",
+    "cr2_003487",
+    "cr2_003496",
+    "cr2_003510",
+    "cr2_003542",
+    "cr2_003581",
+    "cr2_003582",
+    "cr2_007415",
+    "cr2_008352",
+    "cr2_008371",
+    "cr2_008713",
+    "cr2_008787",
+    "cr2_008790",
+    "cr2_009001",
+    "cr2_009082",
+    "cr2_009141",
+    "cr2_009145",
+    "cr2_009181",
+    "cr2_009252",
+    "cr2_009256",
+    "cr2_009304",
+    "cr2_009336",
+    "cr2_009374",
+    "cr2_009384",
+    "cr2_009408",
+    "cr2_009431",
+    "cr2_009433",
+    "cr2_009448",
+    "cr2_009471",
+    "cr2_009530",
+    "cr2_009542",
+    "cr2_009600",
+    "cr2_009795",
+    "cr2_010270",
+    "cr2_010424",
+    "cr2_011224",
+    "cr2_011258",
+    "cr2_011333",
+    "cr2_011404",
+    "cr2_011575",
+    "cr2_011618"
+   ],
+   "n_gt": 70
+  },
+  {
+   "id": "cv2t_c037",
+   "ref_product_id": "cr2_003346",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000391",
+    "cr2_002310",
+    "cr2_004883",
+    "cr2_005279"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c038",
+   "ref_product_id": "cr2_002513",
+   "ref_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu nâu",
+   "target_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_011325",
+    "cr2_011414",
+    "cr2_011510"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c039",
+   "ref_product_id": "cr2_002495",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr2_000126",
+    "cr2_000187",
+    "cr2_000191",
+    "cr2_000270",
+    "cr2_001052",
+    "cr2_001187",
+    "cr2_001873",
+    "cr2_002117",
+    "cr2_002126",
+    "cr2_002150",
+    "cr2_002329",
+    "cr2_002414",
+    "cr2_002467",
+    "cr2_002852",
+    "cr2_002891",
+    "cr2_002950",
+    "cr2_003011",
+    "cr2_003179",
+    "cr2_003285",
+    "cr2_003406",
+    "cr2_003504",
+    "cr2_003539",
+    "cr2_008151",
+    "cr2_008296",
+    "cr2_008991",
+    "cr2_009088",
+    "cr2_009106",
+    "cr2_009169",
+    "cr2_009200",
+    "cr2_009303",
+    "cr2_009416",
+    "cr2_009429",
+    "cr2_009441",
+    "cr2_009447",
+    "cr2_009453",
+    "cr2_009467",
+    "cr2_009537",
+    "cr2_009940",
+    "cr2_010396",
+    "cr2_011248",
+    "cr2_011280",
+    "cr2_011290"
+   ],
+   "n_gt": 42
+  },
+  {
+   "id": "cv2t_c040",
+   "ref_product_id": "cr2_002679",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau do",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_000294",
+    "cr2_002014",
+    "cr2_002090",
+    "cr2_002174",
+    "cr2_002753",
+    "cr2_002806",
+    "cr2_002940",
+    "cr2_003053",
+    "cr2_003188",
+    "cr2_003223",
+    "cr2_003445",
+    "cr2_003471",
+    "cr2_009142",
+    "cr2_009317",
+    "cr2_009365",
+    "cr2_009436",
+    "cr2_009457",
+    "cr2_010254",
+    "cr2_010288",
+    "cr2_011536"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c041",
+   "ref_product_id": "cr2_008975",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000040",
+    "cr2_001596",
+    "cr2_001986",
+    "cr2_002110",
+    "cr2_002227",
+    "cr2_002261",
+    "cr2_002439",
+    "cr2_002525"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv2t_c042",
+   "ref_product_id": "cr2_000225",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Burgundy"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau tim",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_000490",
+    "cr2_000501",
+    "cr2_000794",
+    "cr2_001703",
+    "cr2_001976",
+    "cr2_002100"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c043",
+   "ref_product_id": "cr2_005779",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_005796",
+    "cr2_005882",
+    "cr2_006116"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c044",
+   "ref_product_id": "cr2_003887",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_003825",
+    "cr2_003834",
+    "cr2_003951",
+    "cr2_003955",
+    "cr2_004120",
+    "cr2_004350"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c045",
+   "ref_product_id": "cr2_001549",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_000058",
+    "cr2_000982",
+    "cr2_001023",
+    "cr2_001138",
+    "cr2_001559",
+    "cr2_001648",
+    "cr2_001735",
+    "cr2_001745",
+    "cr2_003340",
+    "cr2_003416",
+    "cr2_003491",
+    "cr2_003500"
+   ],
+   "n_gt": 12
+  },
+  {
+   "id": "cv2t_c046",
+   "ref_product_id": "cr2_001481",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000705",
+    "cr2_003128",
+    "cr2_003136",
+    "cr2_003144",
+    "cr2_003155",
+    "cr2_003159",
+    "cr2_003165",
+    "cr2_003177",
+    "cr2_003184",
+    "cr2_003206",
+    "cr2_003210",
+    "cr2_003215",
+    "cr2_003232",
+    "cr2_003242",
+    "cr2_003264",
+    "cr2_003284",
+    "cr2_003316",
+    "cr2_003336",
+    "cr2_003342",
+    "cr2_003354",
+    "cr2_003415",
+    "cr2_003443",
+    "cr2_003450",
+    "cr2_003490",
+    "cr2_003507",
+    "cr2_003522",
+    "cr2_003550",
+    "cr2_003594",
+    "cr2_003641",
+    "cr2_003657",
+    "cr2_003678",
+    "cr2_003682",
+    "cr2_003708",
+    "cr2_003716",
+    "cr2_003733",
+    "cr2_003752",
+    "cr2_003766",
+    "cr2_003797",
+    "cr2_003828",
+    "cr2_003831",
+    "cr2_003835",
+    "cr2_003845",
+    "cr2_003852",
+    "cr2_003862",
+    "cr2_003875",
+    "cr2_003881",
+    "cr2_003890",
+    "cr2_003917",
+    "cr2_003928",
+    "cr2_003941",
+    "cr2_003946",
+    "cr2_003962",
+    "cr2_004052",
+    "cr2_004209",
+    "cr2_004224",
+    "cr2_004450",
+    "cr2_005056",
+    "cr2_005175",
+    "cr2_005183",
+    "cr2_005214",
+    "cr2_005242",
+    "cr2_005257",
+    "cr2_005341",
+    "cr2_005584",
+    "cr2_005603",
+    "cr2_005781",
+    "cr2_005870",
+    "cr2_005875",
+    "cr2_005880",
+    "cr2_006047",
+    "cr2_006205",
+    "cr2_006343",
+    "cr2_006562",
+    "cr2_006942",
+    "cr2_006987",
+    "cr2_006998",
+    "cr2_007108",
+    "cr2_007382",
+    "cr2_007400",
+    "cr2_007529",
+    "cr2_007560",
+    "cr2_007719",
+    "cr2_007751",
+    "cr2_007872",
+    "cr2_008135",
+    "cr2_008326",
+    "cr2_008387",
+    "cr2_008544",
+    "cr2_008550",
+    "cr2_008618",
+    "cr2_008692",
+    "cr2_008911",
+    "cr2_008965",
+    "cr2_008973",
+    "cr2_009010",
+    "cr2_009054",
+    "cr2_009086",
+    "cr2_009116",
+    "cr2_009128",
+    "cr2_009151",
+    "cr2_009180",
+    "cr2_009244",
+    "cr2_009263"
+   ],
+   "n_gt": 103
+  },
+  {
+   "id": "cv2t_c047",
+   "ref_product_id": "cr2_003204",
+   "ref_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu vàng kim",
+   "target_attrs": {
+    "articleType": "Heels",
+    "gender": "Women",
+    "baseColour": "Gold"
+   },
+   "gt_product_ids": [
+    "cr2_002522",
+    "cr2_003389",
+    "cr2_004318"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c048",
+   "ref_product_id": "cr2_006162",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_006058",
+    "cr2_006071",
+    "cr2_006076",
+    "cr2_006185",
+    "cr2_006274",
+    "cr2_006295",
+    "cr2_006313",
+    "cr2_006340",
+    "cr2_006420",
+    "cr2_006461",
+    "cr2_006498",
+    "cr2_006559",
+    "cr2_006565",
+    "cr2_006583",
+    "cr2_006633"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c049",
+   "ref_product_id": "cr2_001205",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau trang",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000112",
+    "cr2_000116",
+    "cr2_000234",
+    "cr2_000343",
+    "cr2_000377",
+    "cr2_000409",
+    "cr2_000476",
+    "cr2_000544",
+    "cr2_000565",
+    "cr2_000582",
+    "cr2_000607",
+    "cr2_000715",
+    "cr2_000762",
+    "cr2_000777",
+    "cr2_000838",
+    "cr2_000853",
+    "cr2_000890",
+    "cr2_000919",
+    "cr2_000975",
+    "cr2_001261",
+    "cr2_001273",
+    "cr2_001300",
+    "cr2_001377",
+    "cr2_001421",
+    "cr2_001430",
+    "cr2_001443",
+    "cr2_001453",
+    "cr2_001471",
+    "cr2_001492",
+    "cr2_001511",
+    "cr2_001535",
+    "cr2_001545",
+    "cr2_001597",
+    "cr2_001625",
+    "cr2_001638",
+    "cr2_001670",
+    "cr2_001708",
+    "cr2_001751",
+    "cr2_001802",
+    "cr2_001822",
+    "cr2_001834",
+    "cr2_001847",
+    "cr2_001855",
+    "cr2_001915",
+    "cr2_001932",
+    "cr2_001957",
+    "cr2_001960",
+    "cr2_001965",
+    "cr2_007572",
+    "cr2_007610",
+    "cr2_007624",
+    "cr2_007759",
+    "cr2_007793",
+    "cr2_007801",
+    "cr2_007818",
+    "cr2_007824",
+    "cr2_007829",
+    "cr2_007835",
+    "cr2_007878",
+    "cr2_007884",
+    "cr2_007890",
+    "cr2_007973",
+    "cr2_008003",
+    "cr2_008009",
+    "cr2_008091",
+    "cr2_008157",
+    "cr2_008160",
+    "cr2_008211",
+    "cr2_008235",
+    "cr2_008247",
+    "cr2_008272",
+    "cr2_008276",
+    "cr2_008299",
+    "cr2_008310",
+    "cr2_008407",
+    "cr2_008413",
+    "cr2_008434",
+    "cr2_008653",
+    "cr2_008722",
+    "cr2_008793",
+    "cr2_008797",
+    "cr2_008862",
+    "cr2_008871",
+    "cr2_008874",
+    "cr2_008877",
+    "cr2_008931",
+    "cr2_008934",
+    "cr2_008953",
+    "cr2_008968",
+    "cr2_009124",
+    "cr2_009166",
+    "cr2_009174",
+    "cr2_009193",
+    "cr2_009269",
+    "cr2_009329",
+    "cr2_009345",
+    "cr2_009369",
+    "cr2_009381",
+    "cr2_009386",
+    "cr2_009390",
+    "cr2_009391",
+    "cr2_009399",
+    "cr2_009401",
+    "cr2_009421",
+    "cr2_009426",
+    "cr2_009427",
+    "cr2_009432",
+    "cr2_009505",
+    "cr2_009511",
+    "cr2_009521",
+    "cr2_009523",
+    "cr2_009525",
+    "cr2_009767",
+    "cr2_009890",
+    "cr2_009968",
+    "cr2_010044",
+    "cr2_010356",
+    "cr2_010387",
+    "cr2_011312",
+    "cr2_011567",
+    "cr2_011606"
+   ],
+   "n_gt": 121
+  },
+  {
+   "id": "cv2t_c050",
+   "ref_product_id": "cr2_004863",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000535",
+    "cr2_001776",
+    "cr2_009460"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c051",
+   "ref_product_id": "cr2_001848",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000101",
+    "cr2_000181",
+    "cr2_000707",
+    "cr2_000917",
+    "cr2_001331",
+    "cr2_001759",
+    "cr2_001784",
+    "cr2_002055",
+    "cr2_002058",
+    "cr2_002104",
+    "cr2_002120",
+    "cr2_002155",
+    "cr2_002254",
+    "cr2_002321",
+    "cr2_002436",
+    "cr2_002451",
+    "cr2_002495",
+    "cr2_002552",
+    "cr2_002732",
+    "cr2_002742",
+    "cr2_002825",
+    "cr2_002843",
+    "cr2_002865",
+    "cr2_002907",
+    "cr2_002917",
+    "cr2_003139",
+    "cr2_003304",
+    "cr2_003317",
+    "cr2_003339",
+    "cr2_003420",
+    "cr2_003487",
+    "cr2_003496",
+    "cr2_003510",
+    "cr2_003542",
+    "cr2_003581",
+    "cr2_003582",
+    "cr2_007415",
+    "cr2_008352",
+    "cr2_008371",
+    "cr2_008713",
+    "cr2_008787",
+    "cr2_008790",
+    "cr2_009001",
+    "cr2_009082",
+    "cr2_009141",
+    "cr2_009145",
+    "cr2_009181",
+    "cr2_009252",
+    "cr2_009256",
+    "cr2_009304",
+    "cr2_009336",
+    "cr2_009374",
+    "cr2_009384",
+    "cr2_009408",
+    "cr2_009431",
+    "cr2_009433",
+    "cr2_009448",
+    "cr2_009471",
+    "cr2_009530",
+    "cr2_009542",
+    "cr2_009600",
+    "cr2_009795",
+    "cr2_010270",
+    "cr2_010424",
+    "cr2_011224",
+    "cr2_011258",
+    "cr2_011333",
+    "cr2_011404",
+    "cr2_011575",
+    "cr2_011618"
+   ],
+   "n_gt": 70
+  },
+  {
+   "id": "cv2t_c052",
+   "ref_product_id": "cr2_005511",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau hong",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_005541",
+    "cr2_006119",
+    "cr2_006499",
+    "cr2_006591",
+    "cr2_006681",
+    "cr2_007032"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c053",
+   "ref_product_id": "cr2_006321",
+   "ref_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Off White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu hồng",
+   "target_attrs": {
+    "articleType": "Dresses",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_005541",
+    "cr2_006119",
+    "cr2_006499",
+    "cr2_006591",
+    "cr2_006681",
+    "cr2_007032"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c054",
+   "ref_product_id": "cr2_007756",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_000066",
+    "cr2_000481",
+    "cr2_000602",
+    "cr2_000680",
+    "cr2_000941",
+    "cr2_000987",
+    "cr2_001491",
+    "cr2_001562",
+    "cr2_001566",
+    "cr2_001617",
+    "cr2_001716",
+    "cr2_001741",
+    "cr2_001757",
+    "cr2_002000",
+    "cr2_002010",
+    "cr2_002375",
+    "cr2_002399",
+    "cr2_002464",
+    "cr2_002674",
+    "cr2_002730",
+    "cr2_003071"
+   ],
+   "n_gt": 21
+  },
+  {
+   "id": "cv2t_c055",
+   "ref_product_id": "cr2_000022",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Off White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu tím",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_000490",
+    "cr2_000501",
+    "cr2_000794",
+    "cr2_001703",
+    "cr2_001976",
+    "cr2_002100"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c056",
+   "ref_product_id": "cr2_001740",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nam",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_000671",
+    "cr2_000881",
+    "cr2_001125",
+    "cr2_001271",
+    "cr2_001630",
+    "cr2_001894",
+    "cr2_001919",
+    "cr2_002141",
+    "cr2_007771",
+    "cr2_008365",
+    "cr2_009083",
+    "cr2_009287",
+    "cr2_009366",
+    "cr2_010336",
+    "cr2_011355",
+    "cr2_011634"
+   ],
+   "n_gt": 16
+  },
+  {
+   "id": "cv2t_c057",
+   "ref_product_id": "cr2_003931",
+   "ref_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu kaki",
+   "target_attrs": {
+    "articleType": "Skirts",
+    "gender": "Women",
+    "baseColour": "Khaki"
+   },
+   "gt_product_ids": [
+    "cr2_007365",
+    "cr2_007430",
+    "cr2_007527",
+    "cr2_007573",
+    "cr2_007627",
+    "cr2_007716",
+    "cr2_007830",
+    "cr2_007885",
+    "cr2_007905",
+    "cr2_007997",
+    "cr2_008022",
+    "cr2_008084",
+    "cr2_008086",
+    "cr2_008143",
+    "cr2_008146",
+    "cr2_008174",
+    "cr2_008178",
+    "cr2_008226",
+    "cr2_008228",
+    "cr2_008230",
+    "cr2_008358",
+    "cr2_008360"
+   ],
+   "n_gt": 22
+  },
+  {
+   "id": "cv2t_c058",
+   "ref_product_id": "cr2_004882",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giong vay nhung mau xanh la",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_004742",
+    "cr2_004955",
+    "cr2_005185",
+    "cr2_005403",
+    "cr2_005600"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c059",
+   "ref_product_id": "cr2_010802",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000345",
+    "cr2_000620",
+    "cr2_000843",
+    "cr2_004604",
+    "cr2_004621",
+    "cr2_004639",
+    "cr2_004657",
+    "cr2_004675",
+    "cr2_004681",
+    "cr2_004729",
+    "cr2_004808",
+    "cr2_004830",
+    "cr2_004952",
+    "cr2_004961",
+    "cr2_004988",
+    "cr2_005000",
+    "cr2_005026",
+    "cr2_005048",
+    "cr2_005051",
+    "cr2_005078",
+    "cr2_005086",
+    "cr2_005132",
+    "cr2_005168",
+    "cr2_005178",
+    "cr2_005188",
+    "cr2_005197",
+    "cr2_005322",
+    "cr2_005349",
+    "cr2_005359",
+    "cr2_005442",
+    "cr2_005478",
+    "cr2_005571",
+    "cr2_005578",
+    "cr2_005588",
+    "cr2_005688",
+    "cr2_009588",
+    "cr2_009764",
+    "cr2_010307",
+    "cr2_010736",
+    "cr2_010740",
+    "cr2_010762",
+    "cr2_010771",
+    "cr2_010783",
+    "cr2_010790",
+    "cr2_010799",
+    "cr2_010805",
+    "cr2_011214",
+    "cr2_011382",
+    "cr2_011408",
+    "cr2_011448"
+   ],
+   "n_gt": 50
+  },
+  {
+   "id": "cv2t_c060",
+   "ref_product_id": "cr2_003868",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_004030",
+    "cr2_004402",
+    "cr2_005254",
+    "cr2_005262",
+    "cr2_007135",
+    "cr2_007144",
+    "cr2_007155",
+    "cr2_007161",
+    "cr2_007168",
+    "cr2_007254",
+    "cr2_007256",
+    "cr2_007260",
+    "cr2_007278",
+    "cr2_007285",
+    "cr2_007302",
+    "cr2_007316",
+    "cr2_008450"
+   ],
+   "n_gt": 17
+  },
+  {
+   "id": "cv2t_c061",
+   "ref_product_id": "cr2_002092",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_002391",
+    "cr2_002776",
+    "cr2_003228",
+    "cr2_003234",
+    "cr2_003524",
+    "cr2_003544",
+    "cr2_009048",
+    "cr2_009118",
+    "cr2_009315",
+    "cr2_009323",
+    "cr2_009439"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv2t_c062",
+   "ref_product_id": "cr2_008157",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000944",
+    "cr2_001080",
+    "cr2_001083",
+    "cr2_001375",
+    "cr2_004015"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c063",
+   "ref_product_id": "cr2_004058",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nu",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000091",
+    "cr2_000307",
+    "cr2_000340",
+    "cr2_000407",
+    "cr2_000499",
+    "cr2_000640",
+    "cr2_000645",
+    "cr2_000728",
+    "cr2_000809",
+    "cr2_000845",
+    "cr2_000877",
+    "cr2_000906",
+    "cr2_001371",
+    "cr2_001701",
+    "cr2_001720",
+    "cr2_001724",
+    "cr2_001808",
+    "cr2_001859",
+    "cr2_001914",
+    "cr2_002265",
+    "cr2_002486",
+    "cr2_002587",
+    "cr2_002651",
+    "cr2_002682",
+    "cr2_002922",
+    "cr2_002952",
+    "cr2_003032",
+    "cr2_003074",
+    "cr2_003097",
+    "cr2_003122",
+    "cr2_003152",
+    "cr2_003288",
+    "cr2_003451",
+    "cr2_003531",
+    "cr2_003556",
+    "cr2_003789",
+    "cr2_003891",
+    "cr2_003983",
+    "cr2_004073",
+    "cr2_004093",
+    "cr2_004195",
+    "cr2_004213",
+    "cr2_004371",
+    "cr2_004461",
+    "cr2_004531",
+    "cr2_004555",
+    "cr2_004584",
+    "cr2_004619",
+    "cr2_004654",
+    "cr2_004663",
+    "cr2_004696",
+    "cr2_004709",
+    "cr2_004719",
+    "cr2_004734",
+    "cr2_004873",
+    "cr2_004900",
+    "cr2_004928",
+    "cr2_004964",
+    "cr2_004991",
+    "cr2_005053",
+    "cr2_005071",
+    "cr2_005089",
+    "cr2_005107",
+    "cr2_005135",
+    "cr2_005145",
+    "cr2_005153",
+    "cr2_005246",
+    "cr2_005247",
+    "cr2_005270",
+    "cr2_005276",
+    "cr2_005287",
+    "cr2_005311",
+    "cr2_005376",
+    "cr2_005394",
+    "cr2_005421",
+    "cr2_005436",
+    "cr2_005502",
+    "cr2_005510",
+    "cr2_005567",
+    "cr2_005604",
+    "cr2_005607"
+   ],
+   "n_gt": 81
+  },
+  {
+   "id": "cv2t_c064",
+   "ref_product_id": "cr2_005584",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu bạc",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Silver"
+   },
+   "gt_product_ids": [
+    "cr2_003579",
+    "cr2_004017",
+    "cr2_004232",
+    "cr2_005039",
+    "cr2_005836",
+    "cr2_006345",
+    "cr2_007198",
+    "cr2_007555",
+    "cr2_007815",
+    "cr2_008043",
+    "cr2_008092",
+    "cr2_008187",
+    "cr2_008426",
+    "cr2_008488",
+    "cr2_008962",
+    "cr2_008998",
+    "cr2_009150",
+    "cr2_009161"
+   ],
+   "n_gt": 18
+  },
+  {
+   "id": "cv2t_c065",
+   "ref_product_id": "cr2_000681",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_003064",
+    "cr2_003147",
+    "cr2_003168",
+    "cr2_003217",
+    "cr2_003258",
+    "cr2_003721"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c066",
+   "ref_product_id": "cr2_005279",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000474",
+    "cr2_003192",
+    "cr2_003320",
+    "cr2_003521",
+    "cr2_003972",
+    "cr2_004138",
+    "cr2_004583",
+    "cr2_004966",
+    "cr2_005029",
+    "cr2_005244",
+    "cr2_005439"
+   ],
+   "n_gt": 11
+  },
+  {
+   "id": "cv2t_c067",
+   "ref_product_id": "cr2_004012",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau kem",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_003411",
+    "cr2_008571",
+    "cr2_008828",
+    "cr2_009125",
+    "cr2_009194",
+    "cr2_009289",
+    "cr2_009380"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c068",
+   "ref_product_id": "cr2_005148",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mau danh cho nam",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000535",
+    "cr2_001776",
+    "cr2_009460"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c069",
+   "ref_product_id": "cr2_009530",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu hồng",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_003030",
+    "cr2_010277",
+    "cr2_011426"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c070",
+   "ref_product_id": "cr2_008874",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu hồng",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Pink"
+   },
+   "gt_product_ids": [
+    "cr2_008938",
+    "cr2_008949",
+    "cr2_009207",
+    "cr2_011276",
+    "cr2_011532"
+   ],
+   "n_gt": 5
+  },
+  {
+   "id": "cv2t_c071",
+   "ref_product_id": "cr2_009331",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000153",
+    "cr2_000185",
+    "cr2_000195",
+    "cr2_000248",
+    "cr2_000327",
+    "cr2_000379",
+    "cr2_000463",
+    "cr2_000524",
+    "cr2_000858",
+    "cr2_001095",
+    "cr2_001155",
+    "cr2_001319",
+    "cr2_001499",
+    "cr2_001636",
+    "cr2_001655",
+    "cr2_001883",
+    "cr2_002005",
+    "cr2_002046",
+    "cr2_002199",
+    "cr2_002207",
+    "cr2_002244",
+    "cr2_002320",
+    "cr2_002378",
+    "cr2_002610",
+    "cr2_002670",
+    "cr2_002690",
+    "cr2_002722",
+    "cr2_002799",
+    "cr2_002817",
+    "cr2_002832",
+    "cr2_003103",
+    "cr2_003203",
+    "cr2_003277",
+    "cr2_003296",
+    "cr2_003360",
+    "cr2_003387",
+    "cr2_003537",
+    "cr2_008288",
+    "cr2_008377",
+    "cr2_009029",
+    "cr2_009092",
+    "cr2_009266",
+    "cr2_009290",
+    "cr2_009352",
+    "cr2_009396",
+    "cr2_009444",
+    "cr2_009450",
+    "cr2_009461",
+    "cr2_009550",
+    "cr2_009562",
+    "cr2_009567",
+    "cr2_009607",
+    "cr2_009645",
+    "cr2_009650",
+    "cr2_009676",
+    "cr2_009689",
+    "cr2_009699",
+    "cr2_009805",
+    "cr2_009856",
+    "cr2_010093",
+    "cr2_010157",
+    "cr2_010173",
+    "cr2_010181",
+    "cr2_010223",
+    "cr2_010313",
+    "cr2_011246",
+    "cr2_011256",
+    "cr2_011302",
+    "cr2_011320",
+    "cr2_011422",
+    "cr2_011458",
+    "cr2_011658",
+    "cr2_011665",
+    "cr2_011677"
+   ],
+   "n_gt": 74
+  },
+  {
+   "id": "cv2t_c072",
+   "ref_product_id": "cr2_000153",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_002620",
+    "cr2_003484",
+    "cr2_003585",
+    "cr2_003666",
+    "cr2_004682",
+    "cr2_004935"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c073",
+   "ref_product_id": "cr2_011452",
+   "ref_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Jeans",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_011325",
+    "cr2_011414",
+    "cr2_011510"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c074",
+   "ref_product_id": "cr2_002817",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu be",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr2_000126",
+    "cr2_000187",
+    "cr2_000191",
+    "cr2_000270",
+    "cr2_001052",
+    "cr2_001187",
+    "cr2_001873",
+    "cr2_002117",
+    "cr2_002126",
+    "cr2_002150",
+    "cr2_002329",
+    "cr2_002414",
+    "cr2_002467",
+    "cr2_002852",
+    "cr2_002891",
+    "cr2_002950",
+    "cr2_003011",
+    "cr2_003179",
+    "cr2_003285",
+    "cr2_003406",
+    "cr2_003504",
+    "cr2_003539",
+    "cr2_008151",
+    "cr2_008296",
+    "cr2_008991",
+    "cr2_009088",
+    "cr2_009106",
+    "cr2_009169",
+    "cr2_009200",
+    "cr2_009303",
+    "cr2_009416",
+    "cr2_009429",
+    "cr2_009441",
+    "cr2_009447",
+    "cr2_009453",
+    "cr2_009467",
+    "cr2_009537",
+    "cr2_009940",
+    "cr2_010396",
+    "cr2_011248",
+    "cr2_011280",
+    "cr2_011290"
+   ],
+   "n_gt": 42
+  },
+  {
+   "id": "cv2t_c075",
+   "ref_product_id": "cr2_004184",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_004005",
+    "cr2_004051",
+    "cr2_004083",
+    "cr2_004317"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c076",
+   "ref_product_id": "cr2_003860",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh lá",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_003064",
+    "cr2_003147",
+    "cr2_003168",
+    "cr2_003217",
+    "cr2_003258",
+    "cr2_003721"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c077",
+   "ref_product_id": "cr2_009283",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000040",
+    "cr2_001596",
+    "cr2_001986",
+    "cr2_002110",
+    "cr2_002227",
+    "cr2_002261",
+    "cr2_002439",
+    "cr2_002525"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv2t_c078",
+   "ref_product_id": "cr2_001134",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu nâu",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_000331",
+    "cr2_000590",
+    "cr2_000928",
+    "cr2_001369",
+    "cr2_001463",
+    "cr2_001470",
+    "cr2_001647",
+    "cr2_001746",
+    "cr2_001790",
+    "cr2_001820",
+    "cr2_001863",
+    "cr2_001901",
+    "cr2_001955",
+    "cr2_001988",
+    "cr2_002091",
+    "cr2_002187",
+    "cr2_002241",
+    "cr2_002334",
+    "cr2_002348",
+    "cr2_002361",
+    "cr2_002372",
+    "cr2_002472",
+    "cr2_002547",
+    "cr2_002632",
+    "cr2_002708",
+    "cr2_002772",
+    "cr2_003057"
+   ],
+   "n_gt": 27
+  },
+  {
+   "id": "cv2t_c079",
+   "ref_product_id": "cr2_009921",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu be",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "gt_product_ids": [
+    "cr2_000189",
+    "cr2_005804",
+    "cr2_005852",
+    "cr2_005867",
+    "cr2_005900",
+    "cr2_005915",
+    "cr2_005921",
+    "cr2_005945",
+    "cr2_005970",
+    "cr2_005998",
+    "cr2_006028",
+    "cr2_006048",
+    "cr2_006068",
+    "cr2_006091",
+    "cr2_006112",
+    "cr2_006220",
+    "cr2_006257",
+    "cr2_006262",
+    "cr2_006268",
+    "cr2_006272"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c080",
+   "ref_product_id": "cr2_002324",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_002271",
+    "cr2_002425",
+    "cr2_002656",
+    "cr2_002717",
+    "cr2_002767",
+    "cr2_002801",
+    "cr2_002996",
+    "cr2_003095",
+    "cr2_003138",
+    "cr2_003183",
+    "cr2_003187",
+    "cr2_003198",
+    "cr2_003270",
+    "cr2_003676",
+    "cr2_003772",
+    "cr2_003784",
+    "cr2_003822",
+    "cr2_003854",
+    "cr2_003860",
+    "cr2_003871",
+    "cr2_003884",
+    "cr2_003899",
+    "cr2_003912",
+    "cr2_003920"
+   ],
+   "n_gt": 24
+  },
+  {
+   "id": "cv2t_c081",
+   "ref_product_id": "cr2_009452",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000153",
+    "cr2_000185",
+    "cr2_000195",
+    "cr2_000248",
+    "cr2_000327",
+    "cr2_000379",
+    "cr2_000463",
+    "cr2_000524",
+    "cr2_000858",
+    "cr2_001095",
+    "cr2_001155",
+    "cr2_001319",
+    "cr2_001499",
+    "cr2_001636",
+    "cr2_001655",
+    "cr2_001883",
+    "cr2_002005",
+    "cr2_002046",
+    "cr2_002199",
+    "cr2_002207",
+    "cr2_002244",
+    "cr2_002320",
+    "cr2_002378",
+    "cr2_002610",
+    "cr2_002670",
+    "cr2_002690",
+    "cr2_002722",
+    "cr2_002799",
+    "cr2_002817",
+    "cr2_002832",
+    "cr2_003103",
+    "cr2_003203",
+    "cr2_003277",
+    "cr2_003296",
+    "cr2_003360",
+    "cr2_003387",
+    "cr2_003537",
+    "cr2_008288",
+    "cr2_008377",
+    "cr2_009029",
+    "cr2_009092",
+    "cr2_009266",
+    "cr2_009290",
+    "cr2_009352",
+    "cr2_009396",
+    "cr2_009444",
+    "cr2_009450",
+    "cr2_009461",
+    "cr2_009550",
+    "cr2_009562",
+    "cr2_009567",
+    "cr2_009607",
+    "cr2_009645",
+    "cr2_009650",
+    "cr2_009676",
+    "cr2_009689",
+    "cr2_009699",
+    "cr2_009805",
+    "cr2_009856",
+    "cr2_010093",
+    "cr2_010157",
+    "cr2_010173",
+    "cr2_010181",
+    "cr2_010223",
+    "cr2_010313",
+    "cr2_011246",
+    "cr2_011256",
+    "cr2_011302",
+    "cr2_011320",
+    "cr2_011422",
+    "cr2_011458",
+    "cr2_011658",
+    "cr2_011665",
+    "cr2_011677"
+   ],
+   "n_gt": 74
+  },
+  {
+   "id": "cv2t_c082",
+   "ref_product_id": "cr2_002869",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh lá",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_003064",
+    "cr2_003147",
+    "cr2_003168",
+    "cr2_003217",
+    "cr2_003258",
+    "cr2_003721"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c083",
+   "ref_product_id": "cr2_006255",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu xám",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_006114",
+    "cr2_006571",
+    "cr2_006577"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c084",
+   "ref_product_id": "cr2_004988",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_005381",
+    "cr2_005606",
+    "cr2_005677",
+    "cr2_010076",
+    "cr2_010768",
+    "cr2_011327",
+    "cr2_011370",
+    "cr2_011504",
+    "cr2_011562",
+    "cr2_011671"
+   ],
+   "n_gt": 10
+  },
+  {
+   "id": "cv2t_c085",
+   "ref_product_id": "cr2_003025",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xám",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_002373",
+    "cr2_002856",
+    "cr2_003082",
+    "cr2_003167",
+    "cr2_003173",
+    "cr2_003180",
+    "cr2_003190",
+    "cr2_003319",
+    "cr2_003684",
+    "cr2_003688",
+    "cr2_003717",
+    "cr2_003775",
+    "cr2_003829",
+    "cr2_003865",
+    "cr2_003934"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c086",
+   "ref_product_id": "cr2_002483",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Off White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đen",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000091",
+    "cr2_000307",
+    "cr2_000340",
+    "cr2_000407",
+    "cr2_000499",
+    "cr2_000640",
+    "cr2_000645",
+    "cr2_000728",
+    "cr2_000809",
+    "cr2_000845",
+    "cr2_000877",
+    "cr2_000906",
+    "cr2_001371",
+    "cr2_001701",
+    "cr2_001720",
+    "cr2_001724",
+    "cr2_001808",
+    "cr2_001859",
+    "cr2_001914",
+    "cr2_002265",
+    "cr2_002486",
+    "cr2_002587",
+    "cr2_002651",
+    "cr2_002682",
+    "cr2_002922",
+    "cr2_002952",
+    "cr2_003032",
+    "cr2_003074",
+    "cr2_003097",
+    "cr2_003122",
+    "cr2_003152",
+    "cr2_003288",
+    "cr2_003451",
+    "cr2_003531",
+    "cr2_003556",
+    "cr2_003789",
+    "cr2_003891",
+    "cr2_003983",
+    "cr2_004073",
+    "cr2_004093",
+    "cr2_004195",
+    "cr2_004213",
+    "cr2_004371",
+    "cr2_004461",
+    "cr2_004531",
+    "cr2_004555",
+    "cr2_004584",
+    "cr2_004619",
+    "cr2_004654",
+    "cr2_004663",
+    "cr2_004696",
+    "cr2_004709",
+    "cr2_004719",
+    "cr2_004734",
+    "cr2_004873",
+    "cr2_004900",
+    "cr2_004928",
+    "cr2_004964",
+    "cr2_004991",
+    "cr2_005053",
+    "cr2_005071",
+    "cr2_005089",
+    "cr2_005107",
+    "cr2_005135",
+    "cr2_005145",
+    "cr2_005153",
+    "cr2_005246",
+    "cr2_005247",
+    "cr2_005270",
+    "cr2_005276",
+    "cr2_005287",
+    "cr2_005311",
+    "cr2_005376",
+    "cr2_005394",
+    "cr2_005421",
+    "cr2_005436",
+    "cr2_005502",
+    "cr2_005510",
+    "cr2_005567",
+    "cr2_005604",
+    "cr2_005607"
+   ],
+   "n_gt": 81
+  },
+  {
+   "id": "cv2t_c087",
+   "ref_product_id": "cr2_009197",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000865",
+    "cr2_001053",
+    "cr2_001305"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c088",
+   "ref_product_id": "cr2_005703",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nu",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_006082",
+    "cr2_006137",
+    "cr2_006157",
+    "cr2_006173",
+    "cr2_006179",
+    "cr2_006206",
+    "cr2_006227",
+    "cr2_006251",
+    "cr2_006266",
+    "cr2_006301",
+    "cr2_006305",
+    "cr2_006309",
+    "cr2_006327",
+    "cr2_006364",
+    "cr2_006399",
+    "cr2_006448",
+    "cr2_006454",
+    "cr2_006467",
+    "cr2_006480",
+    "cr2_006487",
+    "cr2_006518",
+    "cr2_006535",
+    "cr2_006541",
+    "cr2_006561",
+    "cr2_006568",
+    "cr2_006574",
+    "cr2_006598",
+    "cr2_006612",
+    "cr2_006627",
+    "cr2_006645",
+    "cr2_008313"
+   ],
+   "n_gt": 31
+  },
+  {
+   "id": "cv2t_c089",
+   "ref_product_id": "cr2_005870",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhưng cho nam",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000007",
+    "cr2_000017",
+    "cr2_000051",
+    "cr2_000100",
+    "cr2_000105",
+    "cr2_000110",
+    "cr2_000128",
+    "cr2_000131",
+    "cr2_000226",
+    "cr2_000236",
+    "cr2_000240",
+    "cr2_000252",
+    "cr2_000282",
+    "cr2_000296",
+    "cr2_000312",
+    "cr2_000349",
+    "cr2_000415",
+    "cr2_000433",
+    "cr2_000466",
+    "cr2_000496",
+    "cr2_000509",
+    "cr2_000526",
+    "cr2_000547",
+    "cr2_000560",
+    "cr2_000675",
+    "cr2_000692",
+    "cr2_000720",
+    "cr2_000735",
+    "cr2_000746",
+    "cr2_000786",
+    "cr2_000816",
+    "cr2_000833",
+    "cr2_000850",
+    "cr2_000862",
+    "cr2_000876",
+    "cr2_000972",
+    "cr2_001003",
+    "cr2_001018",
+    "cr2_001030",
+    "cr2_001085",
+    "cr2_001122",
+    "cr2_001134",
+    "cr2_001195",
+    "cr2_001211",
+    "cr2_001429",
+    "cr2_001441",
+    "cr2_001469",
+    "cr2_001481",
+    "cr2_001486",
+    "cr2_001510",
+    "cr2_001521",
+    "cr2_001572",
+    "cr2_001580",
+    "cr2_001583",
+    "cr2_001605",
+    "cr2_001650",
+    "cr2_001675",
+    "cr2_001727",
+    "cr2_001771",
+    "cr2_001856",
+    "cr2_001971",
+    "cr2_001980",
+    "cr2_002030",
+    "cr2_002068",
+    "cr2_002086",
+    "cr2_002101",
+    "cr2_002129",
+    "cr2_002139",
+    "cr2_002202",
+    "cr2_002248",
+    "cr2_002269",
+    "cr2_002297",
+    "cr2_002316",
+    "cr2_002386",
+    "cr2_002390",
+    "cr2_002395",
+    "cr2_002410",
+    "cr2_002430",
+    "cr2_002445",
+    "cr2_002455",
+    "cr2_002508",
+    "cr2_002520",
+    "cr2_002563",
+    "cr2_002594",
+    "cr2_002614",
+    "cr2_002627",
+    "cr2_002642",
+    "cr2_002710",
+    "cr2_002720",
+    "cr2_002797",
+    "cr2_002866",
+    "cr2_002870",
+    "cr2_002879",
+    "cr2_002883",
+    "cr2_002908",
+    "cr2_002925",
+    "cr2_002928",
+    "cr2_002986",
+    "cr2_002989",
+    "cr2_002999",
+    "cr2_003023",
+    "cr2_003038",
+    "cr2_003041",
+    "cr2_003049",
+    "cr2_003059",
+    "cr2_003079",
+    "cr2_003109"
+   ],
+   "n_gt": 107
+  },
+  {
+   "id": "cv2t_c090",
+   "ref_product_id": "cr2_001661",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_007894",
+    "cr2_008647",
+    "cr2_009055"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c091",
+   "ref_product_id": "cr2_004213",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mau danh cho nam",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_003958",
+    "cr2_003977",
+    "cr2_003993",
+    "cr2_003994",
+    "cr2_004014",
+    "cr2_004023",
+    "cr2_004058",
+    "cr2_004110",
+    "cr2_004166",
+    "cr2_004192",
+    "cr2_004212",
+    "cr2_004221",
+    "cr2_004269",
+    "cr2_004286",
+    "cr2_004298",
+    "cr2_004324",
+    "cr2_004326",
+    "cr2_004362",
+    "cr2_004398",
+    "cr2_008620"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c092",
+   "ref_product_id": "cr2_002226",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xám",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_000066",
+    "cr2_000481",
+    "cr2_000602",
+    "cr2_000680",
+    "cr2_000941",
+    "cr2_000987",
+    "cr2_001491",
+    "cr2_001562",
+    "cr2_001566",
+    "cr2_001617",
+    "cr2_001716",
+    "cr2_001741",
+    "cr2_001757",
+    "cr2_002000",
+    "cr2_002010",
+    "cr2_002375",
+    "cr2_002399",
+    "cr2_002464",
+    "cr2_002674",
+    "cr2_002730",
+    "cr2_003071"
+   ],
+   "n_gt": 21
+  },
+  {
+   "id": "cv2t_c093",
+   "ref_product_id": "cr2_007666",
+   "ref_attrs": {
+    "articleType": "Messenger Bag",
+    "gender": "Men",
+    "baseColour": "Purple"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu đen",
+   "target_attrs": {
+    "articleType": "Messenger Bag",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_008634",
+    "cr2_008699",
+    "cr2_011206",
+    "cr2_011359",
+    "cr2_011388",
+    "cr2_011524",
+    "cr2_011598"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c094",
+   "ref_product_id": "cr2_004947",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000865",
+    "cr2_001053",
+    "cr2_001305"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c095",
+   "ref_product_id": "cr2_002141",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau xanh duong",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000038",
+    "cr2_000055",
+    "cr2_000069",
+    "cr2_000092",
+    "cr2_000125",
+    "cr2_000129",
+    "cr2_000245",
+    "cr2_000298",
+    "cr2_000308",
+    "cr2_000360",
+    "cr2_000444",
+    "cr2_000491",
+    "cr2_000521",
+    "cr2_000638",
+    "cr2_000666",
+    "cr2_000686",
+    "cr2_000700",
+    "cr2_000749",
+    "cr2_000868",
+    "cr2_000878",
+    "cr2_000947",
+    "cr2_000961",
+    "cr2_001072",
+    "cr2_001102",
+    "cr2_001128",
+    "cr2_001143",
+    "cr2_001205",
+    "cr2_001237",
+    "cr2_001252",
+    "cr2_001263",
+    "cr2_001286",
+    "cr2_001339",
+    "cr2_001396",
+    "cr2_001585",
+    "cr2_001607",
+    "cr2_001619",
+    "cr2_001649",
+    "cr2_001658",
+    "cr2_001683",
+    "cr2_001697",
+    "cr2_001719",
+    "cr2_001781",
+    "cr2_001811",
+    "cr2_001875",
+    "cr2_001950",
+    "cr2_001952",
+    "cr2_002197",
+    "cr2_002335",
+    "cr2_002727",
+    "cr2_007600",
+    "cr2_007606",
+    "cr2_007636",
+    "cr2_007642",
+    "cr2_007782",
+    "cr2_007805",
+    "cr2_007811",
+    "cr2_007867",
+    "cr2_007873",
+    "cr2_007904",
+    "cr2_007910",
+    "cr2_007931",
+    "cr2_007937",
+    "cr2_007947",
+    "cr2_007959",
+    "cr2_007998",
+    "cr2_008041",
+    "cr2_008107",
+    "cr2_008112",
+    "cr2_008183",
+    "cr2_008316",
+    "cr2_008449",
+    "cr2_008464",
+    "cr2_008492",
+    "cr2_008551",
+    "cr2_008588",
+    "cr2_008694",
+    "cr2_008806",
+    "cr2_008820",
+    "cr2_008823",
+    "cr2_008827",
+    "cr2_008833",
+    "cr2_008838",
+    "cr2_008847",
+    "cr2_008850",
+    "cr2_008864",
+    "cr2_008870",
+    "cr2_008882",
+    "cr2_008885",
+    "cr2_008888",
+    "cr2_008893",
+    "cr2_008902",
+    "cr2_008909",
+    "cr2_008916",
+    "cr2_008922",
+    "cr2_008923",
+    "cr2_008926",
+    "cr2_008937",
+    "cr2_008944",
+    "cr2_008952",
+    "cr2_008956",
+    "cr2_008971",
+    "cr2_008975",
+    "cr2_008999",
+    "cr2_009005",
+    "cr2_009013",
+    "cr2_009058",
+    "cr2_009068",
+    "cr2_009101",
+    "cr2_009109",
+    "cr2_009119",
+    "cr2_009149",
+    "cr2_009153",
+    "cr2_009159",
+    "cr2_009163",
+    "cr2_009186",
+    "cr2_009190",
+    "cr2_009203",
+    "cr2_009204",
+    "cr2_009223",
+    "cr2_009227",
+    "cr2_009231",
+    "cr2_009259",
+    "cr2_009274",
+    "cr2_009283",
+    "cr2_009295",
+    "cr2_009306",
+    "cr2_009309",
+    "cr2_009341",
+    "cr2_009350",
+    "cr2_009367",
+    "cr2_009371",
+    "cr2_009403",
+    "cr2_009414",
+    "cr2_009423",
+    "cr2_009500",
+    "cr2_009506",
+    "cr2_009510",
+    "cr2_009519",
+    "cr2_009522",
+    "cr2_009604",
+    "cr2_009778",
+    "cr2_009926",
+    "cr2_009951",
+    "cr2_010218",
+    "cr2_011361",
+    "cr2_011506"
+   ],
+   "n_gt": 146
+  },
+  {
+   "id": "cv2t_c096",
+   "ref_product_id": "cr2_002497",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu đỏ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_000810",
+    "cr2_001673",
+    "cr2_002415"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c097",
+   "ref_product_id": "cr2_005036",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu đỏ",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "gt_product_ids": [
+    "cr2_004520",
+    "cr2_004882",
+    "cr2_004919",
+    "cr2_005194",
+    "cr2_005420",
+    "cr2_005489"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c098",
+   "ref_product_id": "cr2_001055",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "nhung cho nu",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_002271",
+    "cr2_002425",
+    "cr2_002656",
+    "cr2_002717",
+    "cr2_002767",
+    "cr2_002801",
+    "cr2_002996",
+    "cr2_003095",
+    "cr2_003138",
+    "cr2_003183",
+    "cr2_003187",
+    "cr2_003198",
+    "cr2_003270",
+    "cr2_003676",
+    "cr2_003772",
+    "cr2_003784",
+    "cr2_003822",
+    "cr2_003854",
+    "cr2_003860",
+    "cr2_003871",
+    "cr2_003884",
+    "cr2_003899",
+    "cr2_003912",
+    "cr2_003920"
+   ],
+   "n_gt": 24
+  },
+  {
+   "id": "cv2t_c099",
+   "ref_product_id": "cr2_005132",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xám",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_001381",
+    "cr2_001526",
+    "cr2_004586",
+    "cr2_004613",
+    "cr2_004630",
+    "cr2_004706",
+    "cr2_004746",
+    "cr2_004755",
+    "cr2_004824",
+    "cr2_004943",
+    "cr2_005001",
+    "cr2_005010",
+    "cr2_005017",
+    "cr2_005024",
+    "cr2_005059",
+    "cr2_005141",
+    "cr2_005143",
+    "cr2_005151",
+    "cr2_005157",
+    "cr2_005238",
+    "cr2_005305",
+    "cr2_005308",
+    "cr2_005321",
+    "cr2_005372",
+    "cr2_005398",
+    "cr2_005414",
+    "cr2_005423",
+    "cr2_005468",
+    "cr2_005542",
+    "cr2_005620",
+    "cr2_005651",
+    "cr2_007305",
+    "cr2_007480",
+    "cr2_010757",
+    "cr2_010786",
+    "cr2_010793",
+    "cr2_011482",
+    "cr2_011660"
+   ],
+   "n_gt": 38
+  },
+  {
+   "id": "cv2t_c100",
+   "ref_product_id": "cr2_005781",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "phiên bản nam",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "gt_product_ids": [
+    "cr2_000007",
+    "cr2_000017",
+    "cr2_000051",
+    "cr2_000100",
+    "cr2_000105",
+    "cr2_000110",
+    "cr2_000128",
+    "cr2_000131",
+    "cr2_000226",
+    "cr2_000236",
+    "cr2_000240",
+    "cr2_000252",
+    "cr2_000282",
+    "cr2_000296",
+    "cr2_000312",
+    "cr2_000349",
+    "cr2_000415",
+    "cr2_000433",
+    "cr2_000466",
+    "cr2_000496",
+    "cr2_000509",
+    "cr2_000526",
+    "cr2_000547",
+    "cr2_000560",
+    "cr2_000675",
+    "cr2_000692",
+    "cr2_000720",
+    "cr2_000735",
+    "cr2_000746",
+    "cr2_000786",
+    "cr2_000816",
+    "cr2_000833",
+    "cr2_000850",
+    "cr2_000862",
+    "cr2_000876",
+    "cr2_000972",
+    "cr2_001003",
+    "cr2_001018",
+    "cr2_001030",
+    "cr2_001085",
+    "cr2_001122",
+    "cr2_001134",
+    "cr2_001195",
+    "cr2_001211",
+    "cr2_001429",
+    "cr2_001441",
+    "cr2_001469",
+    "cr2_001481",
+    "cr2_001486",
+    "cr2_001510",
+    "cr2_001521",
+    "cr2_001572",
+    "cr2_001580",
+    "cr2_001583",
+    "cr2_001605",
+    "cr2_001650",
+    "cr2_001675",
+    "cr2_001727",
+    "cr2_001771",
+    "cr2_001856",
+    "cr2_001971",
+    "cr2_001980",
+    "cr2_002030",
+    "cr2_002068",
+    "cr2_002086",
+    "cr2_002101",
+    "cr2_002129",
+    "cr2_002139",
+    "cr2_002202",
+    "cr2_002248",
+    "cr2_002269",
+    "cr2_002297",
+    "cr2_002316",
+    "cr2_002386",
+    "cr2_002390",
+    "cr2_002395",
+    "cr2_002410",
+    "cr2_002430",
+    "cr2_002445",
+    "cr2_002455",
+    "cr2_002508",
+    "cr2_002520",
+    "cr2_002563",
+    "cr2_002594",
+    "cr2_002614",
+    "cr2_002627",
+    "cr2_002642",
+    "cr2_002710",
+    "cr2_002720",
+    "cr2_002797",
+    "cr2_002866",
+    "cr2_002870",
+    "cr2_002879",
+    "cr2_002883",
+    "cr2_002908",
+    "cr2_002925",
+    "cr2_002928",
+    "cr2_002986",
+    "cr2_002989",
+    "cr2_002999",
+    "cr2_003023",
+    "cr2_003038",
+    "cr2_003041",
+    "cr2_003049",
+    "cr2_003059",
+    "cr2_003079",
+    "cr2_003109"
+   ],
+   "n_gt": 107
+  },
+  {
+   "id": "cv2t_c101",
+   "ref_product_id": "cr2_005867",
+   "ref_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu nâu",
+   "target_attrs": {
+    "articleType": "Shorts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_002374",
+    "cr2_005822",
+    "cr2_006134",
+    "cr2_010084",
+    "cr2_011192",
+    "cr2_011365"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c102",
+   "ref_product_id": "cr2_005015",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau tim",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_005473",
+    "cr2_005484",
+    "cr2_005574"
+   ],
+   "n_gt": 3
+  },
+  {
+   "id": "cv2t_c103",
+   "ref_product_id": "cr2_001837",
+   "ref_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "Pink"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Jackets",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_002944",
+    "cr2_003330",
+    "cr2_004399",
+    "cr2_004406",
+    "cr2_004462",
+    "cr2_004743",
+    "cr2_004839"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c104",
+   "ref_product_id": "cr2_003933",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu tím",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Purple"
+   },
+   "gt_product_ids": [
+    "cr2_003954",
+    "cr2_006917",
+    "cr2_008456",
+    "cr2_008512",
+    "cr2_008664",
+    "cr2_008679"
+   ],
+   "n_gt": 6
+  },
+  {
+   "id": "cv2t_c105",
+   "ref_product_id": "cr2_000566",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhung mau nau",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_000362",
+    "cr2_000556",
+    "cr2_000986",
+    "cr2_001445",
+    "cr2_002133",
+    "cr2_002188",
+    "cr2_002232",
+    "cr2_002578",
+    "cr2_002689",
+    "cr2_003119",
+    "cr2_003379",
+    "cr2_007360",
+    "cr2_009372",
+    "cr2_009639",
+    "cr2_009709",
+    "cr2_009820",
+    "cr2_010098",
+    "cr2_010126",
+    "cr2_010209",
+    "cr2_010266",
+    "cr2_010350",
+    "cr2_010410",
+    "cr2_011238",
+    "cr2_011410",
+    "cr2_011538",
+    "cr2_011552"
+   ],
+   "n_gt": 26
+  },
+  {
+   "id": "cv2t_c106",
+   "ref_product_id": "cr2_003583",
+   "ref_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "Gold"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu trắng",
+   "target_attrs": {
+    "articleType": "Sandals",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_001009",
+    "cr2_001657",
+    "cr2_001819",
+    "cr2_001962",
+    "cr2_002276",
+    "cr2_002714",
+    "cr2_003231",
+    "cr2_003512",
+    "cr2_003753",
+    "cr2_004510",
+    "cr2_004692",
+    "cr2_004972",
+    "cr2_004980",
+    "cr2_005063",
+    "cr2_005235",
+    "cr2_005302",
+    "cr2_005429",
+    "cr2_005495",
+    "cr2_005538"
+   ],
+   "n_gt": 19
+  },
+  {
+   "id": "cv2t_c107",
+   "ref_product_id": "cr2_006574",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu kem",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Women",
+    "baseColour": "Cream"
+   },
+   "gt_product_ids": [
+    "cr2_006058",
+    "cr2_006071",
+    "cr2_006076",
+    "cr2_006185",
+    "cr2_006274",
+    "cr2_006295",
+    "cr2_006313",
+    "cr2_006340",
+    "cr2_006420",
+    "cr2_006461",
+    "cr2_006498",
+    "cr2_006559",
+    "cr2_006565",
+    "cr2_006583",
+    "cr2_006633"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c108",
+   "ref_product_id": "cr2_008712",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh dương",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_004030",
+    "cr2_004402",
+    "cr2_005254",
+    "cr2_005262",
+    "cr2_007135",
+    "cr2_007144",
+    "cr2_007155",
+    "cr2_007161",
+    "cr2_007168",
+    "cr2_007254",
+    "cr2_007256",
+    "cr2_007260",
+    "cr2_007278",
+    "cr2_007285",
+    "cr2_007302",
+    "cr2_007316",
+    "cr2_008450"
+   ],
+   "n_gt": 17
+  },
+  {
+   "id": "cv2t_c109",
+   "ref_product_id": "cr2_011671",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu xanh lá",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Men",
+    "baseColour": "Green"
+   },
+   "gt_product_ids": [
+    "cr2_009579",
+    "cr2_009729",
+    "cr2_009959",
+    "cr2_010214"
+   ],
+   "n_gt": 4
+  },
+  {
+   "id": "cv2t_c110",
+   "ref_product_id": "cr2_008724",
+   "ref_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Trousers",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_004030",
+    "cr2_004402",
+    "cr2_005254",
+    "cr2_005262",
+    "cr2_007135",
+    "cr2_007144",
+    "cr2_007155",
+    "cr2_007161",
+    "cr2_007168",
+    "cr2_007254",
+    "cr2_007256",
+    "cr2_007260",
+    "cr2_007278",
+    "cr2_007285",
+    "cr2_007302",
+    "cr2_007316",
+    "cr2_008450"
+   ],
+   "n_gt": 17
+  },
+  {
+   "id": "cv2t_c111",
+   "ref_product_id": "cr2_003041",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Black"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau xanh duong",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000096",
+    "cr2_000618",
+    "cr2_001937",
+    "cr2_001946",
+    "cr2_002048",
+    "cr2_002071",
+    "cr2_002353",
+    "cr2_002738",
+    "cr2_002740",
+    "cr2_002761",
+    "cr2_002851",
+    "cr2_002860",
+    "cr2_002901",
+    "cr2_002921",
+    "cr2_003027"
+   ],
+   "n_gt": 15
+  },
+  {
+   "id": "cv2t_c112",
+   "ref_product_id": "cr2_008951",
+   "ref_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Green"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh dương",
+   "target_attrs": {
+    "articleType": "Handbags",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000029",
+    "cr2_000059",
+    "cr2_000925",
+    "cr2_000989",
+    "cr2_001032",
+    "cr2_001178",
+    "cr2_001477",
+    "cr2_001795",
+    "cr2_002060",
+    "cr2_002583",
+    "cr2_002647",
+    "cr2_002676",
+    "cr2_002842",
+    "cr2_003819",
+    "cr2_003900",
+    "cr2_003909",
+    "cr2_003945",
+    "cr2_004055",
+    "cr2_004114",
+    "cr2_004537",
+    "cr2_004567",
+    "cr2_004581",
+    "cr2_004701",
+    "cr2_004798",
+    "cr2_004821",
+    "cr2_004854",
+    "cr2_005121",
+    "cr2_005264",
+    "cr2_005307",
+    "cr2_005449",
+    "cr2_008110"
+   ],
+   "n_gt": 31
+  },
+  {
+   "id": "cv2t_c113",
+   "ref_product_id": "cr2_000308",
+   "ref_attrs": {
+    "articleType": "Shirts",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mẫu dành cho nữ",
+   "target_attrs": {
+    "articleType": "Shirts",
+    "gender": "Women",
+    "baseColour": "Blue"
+   },
+   "gt_product_ids": [
+    "cr2_000040",
+    "cr2_001596",
+    "cr2_001986",
+    "cr2_002110",
+    "cr2_002227",
+    "cr2_002261",
+    "cr2_002439",
+    "cr2_002525"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv2t_c114",
+   "ref_product_id": "cr2_003046",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "changed_attr": "gender",
+   "modifier_vi": "mau danh cho nam",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_000005",
+    "cr2_000121",
+    "cr2_000597",
+    "cr2_000639",
+    "cr2_000696",
+    "cr2_000710",
+    "cr2_000923",
+    "cr2_001417",
+    "cr2_001515",
+    "cr2_001549",
+    "cr2_001938",
+    "cr2_002012",
+    "cr2_002027",
+    "cr2_002074",
+    "cr2_002082",
+    "cr2_003372",
+    "cr2_003448",
+    "cr2_003466",
+    "cr2_003474",
+    "cr2_003621"
+   ],
+   "n_gt": 20
+  },
+  {
+   "id": "cv2t_c115",
+   "ref_product_id": "cr2_006529",
+   "ref_attrs": {
+    "articleType": "Boxers",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "doi sang mau xam",
+   "target_attrs": {
+    "articleType": "Boxers",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "gt_product_ids": [
+    "cr2_001343",
+    "cr2_002716",
+    "cr2_006356",
+    "cr2_006365",
+    "cr2_006423",
+    "cr2_006452",
+    "cr2_006503"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c116",
+   "ref_product_id": "cr2_007856",
+   "ref_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "Red"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "nhưng màu trắng",
+   "target_attrs": {
+    "articleType": "Sunglasses",
+    "gender": "Women",
+    "baseColour": "White"
+   },
+   "gt_product_ids": [
+    "cr2_003664",
+    "cr2_003926",
+    "cr2_005745",
+    "cr2_006054",
+    "cr2_006073",
+    "cr2_008772",
+    "cr2_009327"
+   ],
+   "n_gt": 7
+  },
+  {
+   "id": "cv2t_c117",
+   "ref_product_id": "cr2_000231",
+   "ref_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Blue"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Sports Shoes",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_000138",
+    "cr2_000612",
+    "cr2_000741",
+    "cr2_000795",
+    "cr2_001068",
+    "cr2_001200",
+    "cr2_001233",
+    "cr2_001399",
+    "cr2_001487",
+    "cr2_001527",
+    "cr2_001878",
+    "cr2_001983",
+    "cr2_002050",
+    "cr2_002054",
+    "cr2_002088",
+    "cr2_002111",
+    "cr2_003349",
+    "cr2_003390",
+    "cr2_003584"
+   ],
+   "n_gt": 19
+  },
+  {
+   "id": "cv2t_c118",
+   "ref_product_id": "cr2_000498",
+   "ref_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Beige"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "giống vậy nhưng màu nâu",
+   "target_attrs": {
+    "articleType": "Flip Flops",
+    "gender": "Men",
+    "baseColour": "Brown"
+   },
+   "gt_product_ids": [
+    "cr2_005654",
+    "cr2_005679",
+    "cr2_005716",
+    "cr2_005884",
+    "cr2_005912",
+    "cr2_005928",
+    "cr2_005944",
+    "cr2_005956"
+   ],
+   "n_gt": 8
+  },
+  {
+   "id": "cv2t_c119",
+   "ref_product_id": "cr2_010333",
+   "ref_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Grey"
+   },
+   "changed_attr": "baseColour",
+   "modifier_vi": "đổi sang màu xanh rêu",
+   "target_attrs": {
+    "articleType": "Tshirts",
+    "gender": "Men",
+    "baseColour": "Olive"
+   },
+   "gt_product_ids": [
+    "cr2_002391",
+    "cr2_002776",
+    "cr2_003228",
+    "cr2_003234",
+    "cr2_003524",
+    "cr2_003544",
+    "cr2_009048",
+    "cr2_009118",
+    "cr2_009315",
+    "cr2_009323",
+    "cr2_009439"
+   ],
+   "n_gt": 11
+  }
+ ]
+}

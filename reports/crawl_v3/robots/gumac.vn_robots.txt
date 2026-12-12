@@ -1,0 +1,13 @@
+# Fetched from: https://gumac.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:01:29+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-agent: *
+Disallow: /tim-kiem*
+Disallow: /dang-nhap?redirect=*
+Disallow: /gio-hang
+Disallow: /SmartSearch/Index
+Disallow: /search*
+
+Sitemap: https://gumac.vn/sitemap.xml

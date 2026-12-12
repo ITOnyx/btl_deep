@@ -1,0 +1,243 @@
+{
+ "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+ "n_gallery": 1290,
+ "depth": 100,
+ "hubness": {
+  "model_only_app": {
+   "skewness": 3.6393,
+   "max_appearances": 21,
+   "n_zero_items": 629,
+   "zero_ratio": 0.4876,
+   "robin_hood_index": 0.5245,
+   "top5_counts": [
+    21,
+    17,
+    16,
+    14,
+    13
+   ]
+  },
+  "cfg_v5_09_app": {
+   "skewness": 2.3776,
+   "max_appearances": 13,
+   "n_zero_items": 502,
+   "zero_ratio": 0.3891,
+   "robin_hood_index": 0.4371,
+   "top5_counts": [
+    13,
+    12,
+    10,
+    10,
+    9
+   ]
+  },
+  "model_only_exact": {
+   "skewness": 3.6393,
+   "max_appearances": 21,
+   "n_zero_items": 629,
+   "zero_ratio": 0.4876,
+   "robin_hood_index": 0.5245,
+   "top5_counts": [
+    21,
+    17,
+    16,
+    14,
+    13
+   ],
+   "r10": {
+    "mean": 0.5629,
+    "ci95": [
+     0.4768,
+     0.649
+    ]
+   },
+   "mAP": {
+    "mean": 0.2986,
+    "ci95": [
+     0.2455,
+     0.3566
+    ]
+   }
+  },
+  "model_only_mean_centering": {
+   "skewness": 3.3938,
+   "max_appearances": 18,
+   "n_zero_items": 630,
+   "zero_ratio": 0.4884,
+   "robin_hood_index": 0.5244,
+   "top5_counts": [
+    18,
+    17,
+    16,
+    15,
+    14
+   ],
+   "r10": {
+    "mean": 0.5629,
+    "ci95": [
+     0.4768,
+     0.649
+    ]
+   },
+   "mAP": {
+    "mean": 0.3024,
+    "ci95": [
+     0.2489,
+     0.3593
+    ]
+   }
+  },
+  "mean_centering_minus_exact": {
+   "r10": {
+    "mean_a": 0.5629,
+    "mean_b": 0.5629,
+    "diff_b_minus_a": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0
+   },
+   "ap": {
+    "mean_a": 0.2986,
+    "mean_b": 0.3024,
+    "diff_b_minus_a": 0.0038,
+    "ci_low": 0.0006,
+    "ci_high": 0.008
+   }
+  }
+ },
+ "cir_upload_breakdown": {
+  "cir_v1_05": {
+   "stage1_disk_jpeg_decode": {
+    "mean": 47.15,
+    "p50": 36.73,
+    "p95": 97.23
+   },
+   "stage2_resize_processor": {
+    "mean": 88.05,
+    "p50": 64.59,
+    "p95": 180.39
+   },
+   "stage3_vision_tower_forward": {
+    "mean": 71.07,
+    "p50": 57.08,
+    "p95": 149.72
+   },
+   "stage4_text_tower_and_parser": {
+    "mean": 63.09,
+    "p50": 51.34,
+    "p95": 134.56
+   },
+   "stage5_combiner_forward": {
+    "mean": 5.85,
+    "p50": 4.79,
+    "p95": 12.79
+   },
+   "stage6_rank_rest": {
+    "mean": 9.87,
+    "p50": 7.99,
+    "p95": 18.29
+   },
+   "total_disk_instrumented": {
+    "mean": 285.08,
+    "p50": 253.23,
+    "p95": 592.78,
+    "p99": 1065.18
+   },
+   "n": 360
+  },
+  "cir_v1_07": {
+   "stage1_disk_jpeg_decode": {
+    "mean": 47.91,
+    "p50": 35.69,
+    "p95": 92.73
+   },
+   "stage2_resize_processor": {
+    "mean": 90.06,
+    "p50": 73.76,
+    "p95": 162.14
+   },
+   "stage3_vision_tower_forward": {
+    "mean": 71.18,
+    "p50": 64.83,
+    "p95": 115.26
+   },
+   "stage4_text_tower_and_parser": {
+    "mean": 5.14,
+    "p50": 4.89,
+    "p95": 7.8
+   },
+   "stage5_combiner_forward": {
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "stage6_rank_rest": {
+    "mean": 14.29,
+    "p50": 13.34,
+    "p95": 26.7
+   },
+   "total_disk_instrumented": {
+    "mean": 228.58,
+    "p50": 200.05,
+    "p95": 384.89,
+    "p99": 567.88
+   },
+   "n": 360
+  },
+  "note": "Đo trên đường đọc đĩa (Image.open + convert) + search_cir_upload, top_k=10, 20 khởi động, 3 lượt x 120 cặp cir_eval_test; có torch.cuda.synchronize quanh mỗi giai đoạn nên tổng cao hơn một chút so với latency.json; stage6 = tổng trừ các giai đoạn đo được (HNSW, xếp hạng, dự đoán taxonomy, loại ảnh trùng, dựng kết quả)."
+ },
+ "caption_eval": {
+  "summaries": {
+   "config_A_internvl2_only": {
+    "n_queries": 1290,
+    "recall@1": 0.0007751937984496124,
+    "recall@5": 0.0031007751937984496,
+    "recall@10": 0.007751937984496124,
+    "mAP": 0.0058147506537801616
+   },
+   "config_B_internvl2_plus_aux": {
+    "n_queries": 1290,
+    "recall@1": 0.10310077519379846,
+    "recall@5": 0.28449612403100777,
+    "recall@10": 0.39689922480620154,
+    "mAP": 0.19995986860577913
+   },
+   "config_C_vintern_ref": {
+    "n_queries": 1290,
+    "recall@1": 0.017829457364341085,
+    "recall@5": 0.059689922480620154,
+    "recall@10": 0.10232558139534884,
+    "mAP": 0.049660209447277684
+   }
+  },
+  "bootstrap_95ci_B_vs_A": {
+   "recall@1": {
+    "mean_a": 0.0007751937984496124,
+    "mean_b": 0.10310077519379846,
+    "diff_b_minus_a": 0.10232558139534884,
+    "ci_low": 0.08527131782945736,
+    "ci_high": 0.11937984496124031
+   },
+   "recall@5": {
+    "mean_a": 0.0031007751937984496,
+    "mean_b": 0.28449612403100777,
+    "diff_b_minus_a": 0.2813953488372093,
+    "ci_low": 0.25813953488372093,
+    "ci_high": 0.30465116279069765
+   },
+   "recall@10": {
+    "mean_a": 0.007751937984496124,
+    "mean_b": 0.39689922480620154,
+    "diff_b_minus_a": 0.3891472868217054,
+    "ci_low": 0.3627906976744186,
+    "ci_high": 0.4170542635658915
+   },
+   "ap": {
+    "mean_a": 0.0058147506537801616,
+    "mean_b": 0.19995986860577913,
+    "diff_b_minus_a": 0.194145117951999,
+    "ci_low": 0.17838346247394976,
+    "ci_high": 0.20983471893431319
+   }
+  }
+ }
+}

@@ -1,0 +1,14 @@
+# Fetched from: https://loza.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:06+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# See http://www.robotstxt.org/robotstxt.html
+# for documentation on how to use the robots.txt file
+# To ban all spiders from the entire site
+# uncomment the next two lines:
+
+User-agent: *
+Disallow:
+
+Sitemap: https://loza.vn/root_sitemaps.xml

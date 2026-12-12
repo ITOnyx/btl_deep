@@ -32,6 +32,10 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
             type=["jpg", "jpeg", "png", "webp"],
             key="i2i_file_uploader",
         )
+        if st.toggle("Chụp ảnh bằng camera", key="i2i_cam_on"):
+            shot = st.camera_input("Chụp ảnh sản phẩm", key="i2i_camera")
+            if uploaded_file is None and shot is not None:
+                uploaded_file = shot  # ảnh chụp đi cùng đường kiểm tra với ảnh tải lên
         use_sample = st.checkbox("Dùng ảnh mẫu từ gallery", value=False, key="i2i_use_sample")
         if use_sample:
             sample_ids = ["15970", "1855", "7990", "25947"]

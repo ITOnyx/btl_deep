@@ -1,0 +1,736 @@
+{
+ "t2i_examples": [
+  {
+   "query": "áo thun nam màu xám mặc mùa hè",
+   "n_rel": 15,
+   "top10": [
+    {
+     "hang": 1,
+     "item": "10463",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 2,
+     "item": "4757",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 3,
+     "item": "15646",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 4,
+     "item": "14299",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 5,
+     "item": "6578",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 6,
+     "item": "7456",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 7,
+     "item": "4370",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 8,
+     "item": "12884",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 9,
+     "item": "19582",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    },
+    {
+     "hang": 10,
+     "item": "31259",
+     "attr": "Tshirts/Men/Grey",
+     "dung": 1
+    }
+   ],
+   "steps": [
+    {
+     "hang": 1,
+     "so_dung_den_day": 1,
+     "precision": 1.0
+    },
+    {
+     "hang": 2,
+     "so_dung_den_day": 2,
+     "precision": 1.0
+    },
+    {
+     "hang": 3,
+     "so_dung_den_day": 3,
+     "precision": 1.0
+    },
+    {
+     "hang": 4,
+     "so_dung_den_day": 4,
+     "precision": 1.0
+    },
+    {
+     "hang": 5,
+     "so_dung_den_day": 5,
+     "precision": 1.0
+    },
+    {
+     "hang": 6,
+     "so_dung_den_day": 6,
+     "precision": 1.0
+    },
+    {
+     "hang": 7,
+     "so_dung_den_day": 7,
+     "precision": 1.0
+    },
+    {
+     "hang": 8,
+     "so_dung_den_day": 8,
+     "precision": 1.0
+    },
+    {
+     "hang": 9,
+     "so_dung_den_day": 9,
+     "precision": 1.0
+    },
+    {
+     "hang": 10,
+     "so_dung_den_day": 10,
+     "precision": 1.0
+    },
+    {
+     "hang": 11,
+     "so_dung_den_day": 11,
+     "precision": 1.0
+    },
+    {
+     "hang": 12,
+     "so_dung_den_day": 12,
+     "precision": 1.0
+    },
+    {
+     "hang": 13,
+     "so_dung_den_day": 13,
+     "precision": 1.0
+    },
+    {
+     "hang": 14,
+     "so_dung_den_day": 14,
+     "precision": 1.0
+    }
+   ],
+   "sum_precision": 14.0,
+   "ap": 0.9333,
+   "r1": 1,
+   "r5": 1,
+   "r10": 1,
+   "cluster": "Tshirts__Men__Grey",
+   "dia": "full"
+  },
+  {
+   "query": "giày màu be",
+   "n_rel": 5,
+   "top10": [
+    {
+     "hang": 1,
+     "item": "17671",
+     "attr": "Heels/Women/Beige",
+     "dung": 0
+    },
+    {
+     "hang": 2,
+     "item": "58817",
+     "attr": "Casual Shoes/Women/Beige",
+     "dung": 1
+    },
+    {
+     "hang": 3,
+     "item": "33530",
+     "attr": "Casual Shoes/Women/Beige",
+     "dung": 1
+    },
+    {
+     "hang": 4,
+     "item": "17711",
+     "attr": "Casual Shoes/Unisex/Beige",
+     "dung": 1
+    },
+    {
+     "hang": 5,
+     "item": "23858",
+     "attr": "Sports Shoes/Men/Beige",
+     "dung": 0
+    },
+    {
+     "hang": 6,
+     "item": "4018",
+     "attr": "Casual Shoes/Men/Beige",
+     "dung": 1
+    },
+    {
+     "hang": 7,
+     "item": "35655",
+     "attr": "Casual Shoes/Men/Beige",
+     "dung": 1
+    },
+    {
+     "hang": 8,
+     "item": "49593",
+     "attr": "Heels/Women/White",
+     "dung": 0
+    },
+    {
+     "hang": 9,
+     "item": "50172",
+     "attr": "Flats/Women/Green",
+     "dung": 0
+    },
+    {
+     "hang": 10,
+     "item": "56956",
+     "attr": "Heels/Women/Metallic",
+     "dung": 0
+    }
+   ],
+   "steps": [
+    {
+     "hang": 2,
+     "so_dung_den_day": 1,
+     "precision": 0.5
+    },
+    {
+     "hang": 3,
+     "so_dung_den_day": 2,
+     "precision": 0.6667
+    },
+    {
+     "hang": 4,
+     "so_dung_den_day": 3,
+     "precision": 0.75
+    },
+    {
+     "hang": 6,
+     "so_dung_den_day": 4,
+     "precision": 0.6667
+    },
+    {
+     "hang": 7,
+     "so_dung_den_day": 5,
+     "precision": 0.7143
+    }
+   ],
+   "sum_precision": 3.2977,
+   "ap": 0.6595,
+   "r1": 0,
+   "r5": 1,
+   "r10": 1,
+   "cluster": "Casual Shoes__None__Beige",
+   "dia": "full"
+  },
+  {
+   "query": "so mi trang nam mac thuong ngay",
+   "n_rel": 16,
+   "top10": [
+    {
+     "hang": 1,
+     "item": "39412",
+     "attr": "Shirts/Men/Orange",
+     "dung": 0
+    },
+    {
+     "hang": 2,
+     "item": "37771",
+     "attr": "Shirts/Men/Yellow",
+     "dung": 0
+    },
+    {
+     "hang": 3,
+     "item": "2127",
+     "attr": "Shirts/Men/Red",
+     "dung": 0
+    },
+    {
+     "hang": 4,
+     "item": "6046",
+     "attr": "Shirts/Men/Green",
+     "dung": 0
+    },
+    {
+     "hang": 5,
+     "item": "13329",
+     "attr": "Shirts/Men/White",
+     "dung": 1
+    },
+    {
+     "hang": 6,
+     "item": "9479",
+     "attr": "Shirts/Men/Green",
+     "dung": 0
+    },
+    {
+     "hang": 7,
+     "item": "41392",
+     "attr": "Shirts/Men/Blue",
+     "dung": 0
+    },
+    {
+     "hang": 8,
+     "item": "22207",
+     "attr": "Shirts/Men/Pink",
+     "dung": 0
+    },
+    {
+     "hang": 9,
+     "item": "37770",
+     "attr": "Shirts/Men/Green",
+     "dung": 0
+    },
+    {
+     "hang": 10,
+     "item": "31661",
+     "attr": "Shirts/Men/Blue",
+     "dung": 0
+    }
+   ],
+   "steps": [
+    {
+     "hang": 5,
+     "so_dung_den_day": 1,
+     "precision": 0.2
+    },
+    {
+     "hang": 13,
+     "so_dung_den_day": 2,
+     "precision": 0.1538
+    },
+    {
+     "hang": 19,
+     "so_dung_den_day": 3,
+     "precision": 0.1579
+    },
+    {
+     "hang": 20,
+     "so_dung_den_day": 4,
+     "precision": 0.2
+    }
+   ],
+   "sum_precision": 0.7117,
+   "ap": 0.0445,
+   "r1": 0,
+   "r5": 1,
+   "r10": 1,
+   "cluster": "Shirts__Men__White",
+   "dia": "none"
+  }
+ ],
+ "boot_demo": [
+  {
+   "lan": 1,
+   "so_cau_dung": 136,
+   "r1": 0.9007,
+   "vi_du_chi_so_boc": [
+    13,
+    116,
+    98,
+    66,
+    65,
+    129,
+    12,
+    105,
+    30,
+    14,
+    79,
+    147
+   ],
+   "so_cau_khong_duoc_boc": 61
+  },
+  {
+   "lan": 2,
+   "so_cau_dung": 142,
+   "r1": 0.9404,
+   "vi_du_chi_so_boc": [
+    42,
+    138,
+    44,
+    65,
+    99,
+    19,
+    84,
+    76,
+    118,
+    150,
+    100,
+    61
+   ],
+   "so_cau_khong_duoc_boc": 55
+  },
+  {
+   "lan": 3,
+   "so_cau_dung": 135,
+   "r1": 0.894,
+   "vi_du_chi_so_boc": [
+    1,
+    135,
+    81,
+    21,
+    45,
+    83,
+    47,
+    16,
+    100,
+    101,
+    17,
+    42
+   ],
+   "so_cau_khong_duoc_boc": 54
+  },
+  {
+   "lan": 4,
+   "so_cau_dung": 135,
+   "r1": 0.894,
+   "vi_du_chi_so_boc": [
+    3,
+    90,
+    83,
+    22,
+    95,
+    126,
+    15,
+    109,
+    21,
+    113,
+    63,
+    0
+   ],
+   "so_cau_khong_duoc_boc": 55
+  },
+  {
+   "lan": 5,
+   "so_cau_dung": 139,
+   "r1": 0.9205,
+   "vi_du_chi_so_boc": [
+    124,
+    80,
+    48,
+    77,
+    146,
+    129,
+    125,
+    69,
+    118,
+    58,
+    103,
+    96
+   ],
+   "so_cau_khong_duoc_boc": 54
+  }
+ ],
+ "boot": {
+  "n": 151,
+  "so_dung": 138,
+  "r1": 0.9139,
+  "p2_5": 0.8675,
+  "p97_5": 0.9536,
+  "min": 0.8344,
+  "max": 0.9735,
+  "hist": {
+   "0.8344": 1,
+   "0.8411": 2,
+   "0.8477": 2,
+   "0.8543": 8,
+   "0.8609": 4,
+   "0.8675": 10,
+   "0.8742": 34,
+   "0.8808": 51,
+   "0.8874": 39,
+   "0.8940": 80,
+   "0.9007": 95,
+   "0.9073": 91,
+   "0.9139": 127,
+   "0.9205": 101,
+   "0.9272": 102,
+   "0.9338": 79,
+   "0.9404": 74,
+   "0.9470": 51,
+   "0.9536": 27,
+   "0.9603": 17,
+   "0.9669": 4,
+   "0.9735": 1
+  }
+ },
+ "cir_example": {
+  "ref": "57325",
+  "ref_attrs": {
+   "articleType": "Bra",
+   "gender": "Women",
+   "baseColour": "Grey"
+  },
+  "modifier": "chuyển sang màu trắng",
+  "target": {
+   "articleType": "Bra",
+   "gender": "Women",
+   "baseColour": "White"
+  },
+  "n_gt": 4,
+  "top10": [
+   {
+    "hang": 1,
+    "item": "53508",
+    "attr": "Bra/Women/White",
+    "dung": 1
+   },
+   {
+    "hang": 2,
+    "item": "59084",
+    "attr": "Bra/Women/White",
+    "dung": 1
+   },
+   {
+    "hang": 3,
+    "item": "21654",
+    "attr": "Bra/Women/White",
+    "dung": 1
+   },
+   {
+    "hang": 4,
+    "item": "21663",
+    "attr": "Bra/Women/White",
+    "dung": 1
+   },
+   {
+    "hang": 5,
+    "item": "51014",
+    "attr": "Bra/Women/Grey",
+    "dung": 0
+   },
+   {
+    "hang": 6,
+    "item": "57329",
+    "attr": "Bra/Women/Pink",
+    "dung": 0
+   },
+   {
+    "hang": 7,
+    "item": "51010",
+    "attr": "Bra/Women/Peach",
+    "dung": 0
+   },
+   {
+    "hang": 8,
+    "item": "56295",
+    "attr": "Bra/Women/Purple",
+    "dung": 0
+   },
+   {
+    "hang": 9,
+    "item": "45100",
+    "attr": "Bra/Women/Pink",
+    "dung": 0
+   },
+   {
+    "hang": 10,
+    "item": "50965",
+    "attr": "Bra/Women/Lavender",
+    "dung": 0
+   }
+  ],
+  "ap": 1.0,
+  "hits10": 4
+ },
+ "i2i_example": {
+  "item": "42029",
+  "attr": "Sports Shoes/Women/Purple",
+  "n_gt": 5,
+  "self_rank1": true,
+  "top10": [
+   {
+    "hang": 1,
+    "item": "4543",
+    "attr": "Sports Shoes/Women/Purple",
+    "dung": 1
+   },
+   {
+    "hang": 2,
+    "item": "22710",
+    "attr": "Sports Shoes/Women/Purple",
+    "dung": 1
+   },
+   {
+    "hang": 3,
+    "item": "4571",
+    "attr": "Sports Shoes/Women/Purple",
+    "dung": 1
+   },
+   {
+    "hang": 4,
+    "item": "46086",
+    "attr": "Sports Shoes/Women/Lavender",
+    "dung": 0
+   },
+   {
+    "hang": 5,
+    "item": "9056",
+    "attr": "Sports Shoes/Women/Purple",
+    "dung": 1
+   },
+   {
+    "hang": 6,
+    "item": "42994",
+    "attr": "Sports Shoes/Women/Purple",
+    "dung": 1
+   },
+   {
+    "hang": 7,
+    "item": "33838",
+    "attr": "Sports Shoes/Women/Pink",
+    "dung": 0
+   },
+   {
+    "hang": 8,
+    "item": "36137",
+    "attr": "Sports Shoes/Women/Pink",
+    "dung": 0
+   },
+   {
+    "hang": 9,
+    "item": "3373",
+    "attr": "Sports Shoes/Women/Silver",
+    "dung": 0
+   },
+   {
+    "hang": 10,
+    "item": "21471",
+    "attr": "Casual Shoes/Women/Purple",
+    "dung": 0
+   }
+  ],
+  "ap": 0.9267
+ },
+ "latency_demo": {
+  "values": [
+   29.74,
+   29.66,
+   28.1,
+   33.14,
+   28.64,
+   26.9,
+   27.98,
+   28.68,
+   41.88,
+   34.62,
+   38.83,
+   29.75,
+   27.52,
+   28.43,
+   29.75,
+   24.54,
+   24.2,
+   28.16,
+   26.87,
+   31.41,
+   25.21,
+   30.47,
+   28.12,
+   33.34,
+   29.28
+  ],
+  "sorted": [
+   24.2,
+   24.54,
+   25.21,
+   26.87,
+   26.9,
+   27.52,
+   27.98,
+   28.1,
+   28.12,
+   28.16,
+   28.43,
+   28.64,
+   28.68,
+   29.28,
+   29.66,
+   29.74,
+   29.75,
+   29.75,
+   30.47,
+   31.41,
+   33.14,
+   33.34,
+   34.62,
+   38.83,
+   41.88
+  ],
+  "p50": 28.68,
+  "p95": 37.99,
+  "p99": 41.15
+ },
+ "crawl_rows": [
+  {
+   "stream": "t2i",
+   "config": "cfg_v5_11",
+   "id": "cv2_t000",
+   "kind": "template",
+   "query": "giày cao gót nữ",
+   "spec": "{\"articleType\": [\"Heels\"], \"gender\": \"Women\"}",
+   "R@10": "1.0",
+   "AP@10": "1.0",
+   "type_P@10": "1.0",
+   "gender_P@10": "1.0",
+   "colour_P@10": "",
+   "dom_err@10": "0.0",
+   "ms": "44.1",
+   "top3": "Heels/Women/Pink;Heels/Women/Pink;Heels/Women/Black"
+  },
+  {
+   "stream": "t2i",
+   "config": "cfg_v5_11",
+   "id": "cv2_t001",
+   "kind": "template",
+   "query": "quần short nam màu nâu",
+   "spec": "{\"articleType\": [\"Shorts\"], \"gender\": \"Men\", \"baseColour\": [\"Brown\"]}",
+   "R@10": "1.0",
+   "AP@10": "1.0",
+   "type_P@10": "1.0",
+   "gender_P@10": "1.0",
+   "colour_P@10": "0.9",
+   "dom_err@10": "0.0",
+   "ms": "42.5",
+   "top3": "Shorts/Men/Brown;Shorts/Men/Brown;Shorts/Men/Brown"
+  },
+  {
+   "stream": "t2i",
+   "config": "cfg_v5_11",
+   "id": "cv2_t005",
+   "kind": "template",
+   "query": "ca vat cho nam mau xanh duong",
+   "spec": "{\"articleType\": [\"Ties\"], \"gender\": \"Men\", \"baseColour\": [\"Blue\"]}",
+   "R@10": "1.0",
+   "AP@10": "1.0",
+   "type_P@10": "1.0",
+   "gender_P@10": "1.0",
+   "colour_P@10": "1.0",
+   "dom_err@10": "0.0",
+   "ms": "26.3",
+   "top3": "Ties/Men/Blue;Ties/Men/Blue;Ties/Men/Blue"
+  }
+ ]
+}

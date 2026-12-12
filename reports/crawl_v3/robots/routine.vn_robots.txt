@@ -1,0 +1,23 @@
+# Fetched from: https://routine.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:01:27+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-Agent: *
+Disallow: /check-out
+Disallow: /order-checkout
+Disallow: /split-order-checkout
+Disallow: /reset-password
+Disallow: /preview-order-keep-and-try
+Disallow: /preview-order-pickup
+Disallow: /preview-order
+Disallow: /order-tracking
+Disallow: /order-success*
+Disallow: /order-return
+Disallow: /order-failed
+Disallow: /check-out-keep-and-try
+Disallow: /check-out-click-collect
+Disallow: /api
+Disallow: /order-exchange
+
+Sitemap: https://routine.vn/sitemap.xml

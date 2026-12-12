@@ -13,8 +13,11 @@ from __future__ import annotations
 
 from collections import Counter
 import functools
+import gc
 import io
 import json
+import logging
+import os
 from pathlib import Path
 import time
 from typing import Any, Dict, List, Optional, Tuple, Union
@@ -229,6 +232,15 @@ _THRESH_KEY = "siglip2" if "siglip2" in str(checkpoint_settings()["model_name"])
 FASHION_MIN_TOP1_COSINE_BY_GALLERY, FASHION_MIN_TOP1_COSINE = _FASHION_MIN_TOP1[_THRESH_KEY]
 
 
+logger = logging.getLogger(__name__)
+
+
+def _load_cfg() -> Dict[str, Any]:
+    """config.yaml ở gốc dự án (chỉ để đọc lựa chọn bộ chạy mô hình)."""
+    with open(Path(__file__).resolve().parents[1] / "config.yaml", encoding="utf-8") as f:
+        return yaml.safe_load(f) or {}
+
+
 _MODEL_CACHE: Dict[Tuple[str, str, str], Tuple[SigLIPPreprocessor, Any]] = {}
 
 
@@ -238,8 +250,25 @@ def _shared_model(ckpt_path: str, expected_hash: str, device: str) -> Tuple[SigL
     key = (ckpt_path, expected_hash, device)
     if key not in _MODEL_CACHE:
         pre = SigLIPPreprocessor(device=device)
-        model = load_siglip_model(checkpoint_path=ckpt_path, expected_hash=expected_hash,
-                                  device=device, fp16=(device == "cuda"))
+        model = None
+        backend = os.environ.get("APP_ENCODER_BACKEND") or _load_cfg().get("app", {}).get("encoder_backend", "pytorch")
+        if device == "cuda" and str(backend) == "tensorrt":
+            from src.model.trt_backend import attach_tensorrt, engines_available
+            why = engines_available(expected_hash)
+            if why is None:
+                try:
+                    # nạp trên CPU (Hash Guard vẫn chạy), hai tháp mã hóa được thay bằng engine TensorRT
+                    model = attach_tensorrt(load_siglip_model(checkpoint_path=ckpt_path, expected_hash=expected_hash,
+                                                              device="cpu", fp16=True))
+                except Exception:  # noqa: BLE001 — lỗi TensorRT không được làm hỏng app: quay về PyTorch
+                    logger.exception("Không chạy được TensorRT, quay về PyTorch")
+                    model = None
+                    gc.collect(); torch.cuda.empty_cache()
+            else:
+                logger.warning("Không dùng TensorRT: %s; chạy PyTorch", why)
+        if model is None:
+            model = load_siglip_model(checkpoint_path=ckpt_path, expected_hash=expected_hash,
+                                      device=device, fp16=(device == "cuda"))
         _MODEL_CACHE[key] = (pre, model)
     return _MODEL_CACHE[key]
 

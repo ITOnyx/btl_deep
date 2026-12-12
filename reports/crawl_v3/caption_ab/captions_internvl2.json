@@ -1,0 +1,2402 @@
+{
+  "cr3_003272": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.865,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002755": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.943,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002790": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.87,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002772": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.813,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002741": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.786,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002919": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.515,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003120": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.701,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002805": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.831,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002841": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.763,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003289": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.868,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003193": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.999,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001206": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.184,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001228": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.952,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003285": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.08,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002329": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.092,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002877": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.187,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002366": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.783,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002976": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.342,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001650": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.932,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001977": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.112,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001600": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.166,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002361": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.758,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000267": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.254,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001731": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.331,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002634": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.467,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002533": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.343,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002351": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.31,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002864": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.407,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001525": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.633,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001507": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.833,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001526": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.487,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002421": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.461,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001808": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.582,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001436": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.668,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002876": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.575,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002514": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.609,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002550": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.872,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002510": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.779,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002686": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.421,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002499": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.427,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002785": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.632,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002727": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.38,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002740": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.512,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002565": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.776,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000282": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.499,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002951": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.56,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000599": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.691,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002915": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.748,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002986": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.763,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002639": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.738,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004385": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.57,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003393": {
+    "raw_caption": "The image shows a pair of navy blue boxer briefs with the brand name \"EVERMORE\" prominently displayed on the waistband. The briefs appear to be new and unworn, with no visible signs of wear or damage.",
+    "cleaned_caption": "The image shows a pair of navy blue boxer briefs with the brand name \"EVERMORE\" prominently displayed on the waistband. The briefs appear to be new and unworn, with no visible signs of wear or damage.",
+    "latency_sec": 5.732,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003482": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.527,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003981": {
+    "raw_caption": "Cần thiết làm việc để thông tin chi tiết ngắn gọn, súc tích",
+    "cleaned_caption": "Cần thiết làm việc để thông tin chi tiết ngắn gọn, súc tích",
+    "latency_sec": 5.394,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004368": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.484,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003124": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.516,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000740": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.483,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003774": {
+    "raw_caption": "The image depicts a woman standing in front of a traditional Vietnamese market. She is wearing a long, red dress with a white border and a white apron. The dress is knee-length and has a straight cut. She is smiling and",
+    "cleaned_caption": "The image depicts a woman standing in front of a traditional Vietnamese market. She is wearing a long, red dress with a white border and a white apron. The dress is knee-length and has a straight cut. She is smiling and",
+    "latency_sec": 5.682,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004284": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.543,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004330": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.45,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004311": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.47,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002518": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.436,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002624": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.578,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003659": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.363,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003243": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.685,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003840": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.412,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004401": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.476,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004189": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.472,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004002": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.382,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004342": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.45,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001827": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.638,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003601": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.544,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003543": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.573,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001537": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.625,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003474": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.533,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001258": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.57,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000013": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.769,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004125": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.575,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004121": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.521,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004093": {
+    "raw_caption": "Những điểm được chọn để trình sau đó là:\n\n1. Thông tin phâ",
+    "cleaned_caption": "Những điểm được chọn để trình sau đó là:\n\n1. Thông tin phâ",
+    "latency_sec": 5.443,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004253": {
+    "raw_caption": "Nhận được đưa đến một mô tả ngắn gọn, đ�",
+    "cleaned_caption": "Nhận được đưa đến một mô tả ngắn gọn, đ�",
+    "latency_sec": 5.426,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004255": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.53,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001782": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.464,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002409": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.475,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003710": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.604,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004185": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.912,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001119": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.503,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004313": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.813,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004233": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.703,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004276": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.133,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003812": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.618,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003560": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.26,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002977": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.438,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000043": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.46,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000259": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.316,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000326": {
+    "raw_caption": "Mô tả ngắn gọn gần 25-45 từ, súc tích sản phẩm thờ",
+    "cleaned_caption": "Mô tả ngắn gọn gần 25-45 từ, súc tích sản phẩm thờ",
+    "latency_sec": 7.809,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000056": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.894,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000852": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.757,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000367": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.888,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000653": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.507,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000074": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.187,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000466": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.793,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002597": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.312,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003077": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.189,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001916": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.333,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002062": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.649,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001963": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.727,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000534": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.55,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000871": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.962,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001182": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.526,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002067": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.008,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002144": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.533,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002896": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.397,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001233": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.196,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002501": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.62,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001826": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.667,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001575": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.851,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002357": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.621,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002491": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.833,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002531": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.626,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001362": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.755,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001544": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.238,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002111": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.005,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002883": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.515,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001839": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.946,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000177": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.066,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001217": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.091,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001037": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.007,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002193": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.126,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001830": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.607,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002594": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.823,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001688": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.822,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002096": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 8.8,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000421": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.641,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003058": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.991,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000651": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.671,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000366": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.311,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001173": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.062,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000999": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.238,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002660": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.289,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002229": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.789,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002912": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.333,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001642": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.447,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000444": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.491,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002326": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.802,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001449": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.065,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001742": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.801,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002078": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.059,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002053": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.336,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001690": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.003,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002254": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.425,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000900": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.329,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001545": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.052,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000872": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.542,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001114": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.418,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001165": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.214,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001917": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.418,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001411": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.382,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001712": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.525,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001316": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 8.13,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001985": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.825,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001568": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.051,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001268": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.021,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001456": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.931,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001837": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.256,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001859": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.144,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002434": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.785,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002628": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.068,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000079": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.969,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000485": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.5,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002512": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.129,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002560": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.54,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001999": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.372,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002003": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 8.231,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002054": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.847,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002293": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.006,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000742": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.833,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000839": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.776,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000003": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.966,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000081": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.867,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002481": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.541,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000892": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.51,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003422": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.746,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002137": {
+    "raw_caption": "The image shows a navy blue suit jacket with a classic collar and a single-button closure. The suit jacket is displayed against a white background, and there is a small anchor logo at the top center of the image. The suit jacket is labeled",
+    "cleaned_caption": "The image shows a navy blue suit jacket with a classic collar and a single-button closure. The suit jacket is displayed against a white background, and there is a small anchor logo at the top center of the image. The suit jacket is labeled",
+    "latency_sec": 7.451,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003418": {
+    "raw_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "cleaned_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "latency_sec": 7.408,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003460": {
+    "raw_caption": "The image shows a pair of men's underwear, specifically a pair of gray boxer briefs. The design is simple and classic, with a small logo at the top center. The underwear is presented in two sizes: M (medium)",
+    "cleaned_caption": "The image shows a pair of men's underwear, specifically a pair of gray boxer briefs. The design is simple and classic, with a small logo at the top center. The underwear is presented in two sizes: M (medium)",
+    "latency_sec": 7.52,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003599": {
+    "raw_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "cleaned_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "latency_sec": 7.732,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003614": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.548,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000628": {
+    "raw_caption": "The image shows a black polo shirt with a classic design. The shirt has a collar, a button-up front, and short sleeves. The size range indicated on the shirt is from 2XL to 5XL. The shirt is",
+    "cleaned_caption": "The image shows a black polo shirt with a classic design. The shirt has a collar, a button-up front, and short sleeves. The size range indicated on the shirt is from 2XL to 5XL. The shirt is",
+    "latency_sec": 8.188,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003580": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.064,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003607": {
+    "raw_caption": "The image shows a hooded sweatshirt with a hood and a zipper. The hood is a light blue color. The sweatshirt has a size label \"AKGR46001\" at the bottom center. The size range is indicated on",
+    "cleaned_caption": "The image shows a hooded sweatshirt with a hood and a zipper. The hood is a light blue color. The sweatshirt has a size label \"AKGR46001\" at the bottom center. The size range is indicated on",
+    "latency_sec": 7.113,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003628": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.436,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003643": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.88,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002197": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 7.098,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003385": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.942,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002459": {
+    "raw_caption": "The image shows a white short-sleeved shirt with a collar. The shirt is designed for men and has a size range from M to 5XL. The design is by \"Old Sailor.\" The shirt features a button-down front",
+    "cleaned_caption": "The image shows a white short-sleeved shirt with a collar. The shirt is designed for men and has a size range from M to 5XL. The design is by \"Old Sailor.\" The shirt features a button-down front",
+    "latency_sec": 7.591,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003340": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.343,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002430": {
+    "raw_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "cleaned_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "latency_sec": 5.72,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003848": {
+    "raw_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "cleaned_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "latency_sec": 6.144,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003633": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.063,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003709": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.733,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003466": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.756,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003612": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.865,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003676": {
+    "raw_caption": "The image shows a black hoodie with a hood and a drawstring. The hoodie is displayed against a white background. To the left of the hoodie, there is a color palette with five different colors: black, white, gray",
+    "cleaned_caption": "The image shows a black hoodie with a hood and a drawstring. The hoodie is displayed against a white background. To the left of the hoodie, there is a color palette with five different colors: black, white, gray",
+    "latency_sec": 5.775,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003637": {
+    "raw_caption": "Các điểm đấu để thể hiện được đổi để có",
+    "cleaned_caption": "Các điểm đấu để thể hiện được đổi để có",
+    "latency_sec": 5.757,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003675": {
+    "raw_caption": "Các điểm đấu của mô tả ngắn gọn gần 25-45 t�",
+    "cleaned_caption": "Các điểm đấu của mô tả ngắn gọn gần 25-45 t�",
+    "latency_sec": 5.824,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002094": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.774,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003751": {
+    "raw_caption": "Mô tả ngắn gọn gồm độc nhất 25-45 từ, để th�",
+    "cleaned_caption": "Mô tả ngắn gọn gồm độc nhất 25-45 từ, để th�",
+    "latency_sec": 5.603,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001889": {
+    "raw_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "cleaned_caption": "Các mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình b�",
+    "latency_sec": 5.828,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003836": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.547,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000108": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.602,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001795": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.798,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002796": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.535,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004320": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.667,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001951": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.738,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004479": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.709,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004530": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.783,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004260": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.439,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003752": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.699,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004033": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.741,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004335": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.521,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004079": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.492,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004511": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.773,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002390": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.513,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002586": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.768,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000317": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.041,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002450": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.742,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004429": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.815,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001199": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.955,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002598": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.598,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_004316": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.599,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002918": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.939,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001058": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.874,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001301": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.656,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000963": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.213,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001174": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.639,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001235": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.665,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001205": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.911,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001027": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.624,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000452": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.715,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000791": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.713,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001251": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.643,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001320": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.621,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001123": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.79,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000991": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.597,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000992": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.564,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001084": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.834,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001092": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.53,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001329": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.724,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000122": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.64,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000318": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.994,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000473": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.815,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000778": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.737,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000773": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.808,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000577": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.999,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000501": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.695,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000793": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.625,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000280": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.017,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000765": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.493,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000447": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.513,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000306": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.148,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000825": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.552,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000418": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.561,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000454": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.775,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000180": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.783,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000397": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.587,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000739": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.907,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001583": {
+    "raw_caption": "Ngoại trình ngắn gọn, súc tích sản phẩm thời trang trong hình bằ",
+    "cleaned_caption": "Ngoại trình ngắn gọn, súc tích sản phẩm thời trang trong hình bằ",
+    "latency_sec": 5.739,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002190": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.662,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001439": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.088,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001867": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.643,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003578": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.608,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001308": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.867,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001284": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.736,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000101": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.769,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001662": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.907,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001113": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.751,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000870": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.698,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000725": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.644,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003572": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.595,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001550": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.677,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001160": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.708,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001337": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.484,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_002865": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.644,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001518": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.554,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001542": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.726,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000037": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.925,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000147": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.55,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003216": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.463,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_003332": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 6.092,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000618": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.873,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001781": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.584,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001059": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.786,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001348": {
+    "raw_caption": "Các người được đưa đến trong hình bằng tiếng Việt (khoả",
+    "cleaned_caption": "Các người được đưa đến trong hình bằng tiếng Việt (khoả",
+    "latency_sec": 5.575,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000237": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.756,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000756": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.951,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001588": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.596,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001253": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.633,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_001483": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.73,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  },
+  "cr3_000921": {
+    "raw_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "cleaned_caption": "Mô tả ngắn gọn, súc tích sản phẩm thời trang trong hình bằng",
+    "latency_sec": 5.63,
+    "model_id": "OpenGVLab/InternVL2-2B",
+    "revision": "e4f6747bd20f139e637642c6a058c6bd00b36919",
+    "seed": 42
+  }
+}

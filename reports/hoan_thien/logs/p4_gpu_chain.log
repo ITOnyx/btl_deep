@@ -1,0 +1,88 @@
++ cd $'/d/K\303\254 7/Hoc_sau_ver4'
++ export HF_HUB_OFFLINE=1 PYTHONIOENCODING=utf-8
++ HF_HUB_OFFLINE=1
++ PYTHONIOENCODING=utf-8
++ V=.venv_siglip2/Scripts/python.exe
++ SP=/c/Users/nguye/AppData/Local/Programs/Python/Python312/python.exe
++ .venv_siglip2/Scripts/python.exe scripts/p4_parity.py --codes B0 B1 --bench-images C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt --out reports/hoan_thien/data/bench_parity_bench_venv.json
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:37, 23.40it/s]Loading weights:   1%|          | 7/888 [00:00<00:59, 14.69it/s]Loading weights:   1%|          | 10/888 [00:00<00:49, 17.86it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:45, 19.08it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:40, 21.27it/s]Loading weights:   2%|▏         | 21/888 [00:01<00:42, 20.35it/s]Loading weights:   3%|▎         | 24/888 [00:01<00:41, 20.58it/s]Loading weights:   3%|▎         | 27/888 [00:01<00:49, 17.40it/s]Loading weights:   3%|▎         | 29/888 [00:01<00:50, 17.09it/s]Loading weights:   3%|▎         | 31/888 [00:01<01:05, 13.12it/s]Loading weights:   4%|▎         | 33/888 [00:02<01:08, 12.51it/s]Loading weights:   4%|▍         | 36/888 [00:02<00:56, 14.98it/s]Loading weights:   4%|▍         | 38/888 [00:02<01:02, 13.52it/s]Loading weights:   5%|▌         | 48/888 [00:02<00:32, 26.00it/s]Loading weights:   6%|▌         | 51/888 [00:02<00:35, 23.30it/s]Loading weights:   6%|▌         | 54/888 [00:02<00:36, 22.61it/s]Loading weights:   6%|▋         | 57/888 [00:03<00:44, 18.52it/s]Loading weights:   7%|▋         | 59/888 [00:03<00:49, 16.82it/s]Loading weights:   7%|▋         | 63/888 [00:03<00:45, 18.02it/s]Loading weights:  12%|█▏        | 103/888 [00:03<00:09, 85.78it/s]Loading weights:  13%|█▎        | 115/888 [00:04<00:17, 44.52it/s]Loading weights:  14%|█▍        | 124/888 [00:04<00:18, 40.96it/s]Loading weights:  15%|█▍        | 131/888 [00:04<00:20, 36.62it/s]Loading weights:  16%|█▌        | 143/888 [00:04<00:16, 45.07it/s]Loading weights:  17%|█▋        | 150/888 [00:05<00:15, 46.24it/s]Loading weights: 100%|██████████| 888/888 [00:05<00:00, 174.95it/s]
+B0 {"bench_batch16_vs_batch1": {"source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt", "n": 200, "min_cos": 0.999787, "mean_cos": 0.999994, "n_below_0_999": 0, "n_below_0_99": 0}, "seconds": 43.0}
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 3/888 [00:00<00:32, 27.14it/s]Loading weights:   1%|          | 6/888 [00:00<00:34, 25.60it/s]Loading weights:   1%|          | 9/888 [00:00<00:32, 27.25it/s]Loading weights:   1%|▏         | 12/888 [00:00<00:32, 26.84it/s]Loading weights:   2%|▏         | 15/888 [00:00<00:59, 14.63it/s]Loading weights:   2%|▏         | 21/888 [00:00<00:37, 23.25it/s]Loading weights:   3%|▎         | 25/888 [00:01<00:47, 18.32it/s]Loading weights:   3%|▎         | 28/888 [00:01<00:53, 16.19it/s]Loading weights:   3%|▎         | 31/888 [00:01<00:54, 15.67it/s]Loading weights:   4%|▎         | 33/888 [00:01<01:01, 14.01it/s]Loading weights:   4%|▍         | 36/888 [00:02<00:52, 16.12it/s]Loading weights:   4%|▍         | 38/888 [00:02<00:50, 16.79it/s]Loading weights:   5%|▍         | 40/888 [00:02<01:03, 13.31it/s]Loading weights:   5%|▍         | 42/888 [00:02<01:08, 12.37it/s]Loading weights:   5%|▍         | 44/888 [00:02<01:12, 11.66it/s]Loading weights:   5%|▌         | 46/888 [00:02<01:16, 10.95it/s]Loading weights:   5%|▌         | 48/888 [00:03<01:29,  9.38it/s]Loading weights:   6%|▌         | 51/888 [00:03<01:07, 12.36it/s]Loading weights:   6%|▌         | 53/888 [00:03<01:06, 12.52it/s]Loading weights:   6%|▌         | 55/888 [00:03<01:09, 11.95it/s]Loading weights:   6%|▋         | 57/888 [00:03<01:16, 10.83it/s]Loading weights:   7%|▋         | 60/888 [00:04<01:06, 12.45it/s]Loading weights:   7%|▋         | 64/888 [00:04<00:56, 14.57it/s]Loading weights:   7%|▋         | 66/888 [00:04<00:59, 13.91it/s]Loading weights:   8%|▊         | 68/888 [00:04<01:00, 13.46it/s]Loading weights:   8%|▊         | 73/888 [00:04<00:40, 20.28it/s]Loading weights:   9%|▊         | 77/888 [00:04<00:39, 20.30it/s]Loading weights:   9%|▉         | 80/888 [00:05<01:00, 13.35it/s]Loading weights:  10%|▉         | 88/888 [00:05<00:35, 22.61it/s]Loading weights:  10%|█         | 92/888 [00:05<00:39, 20.34it/s]Loading weights:  11%|█         | 95/888 [00:06<00:44, 18.02it/s]Loading weights:  11%|█         | 98/888 [00:06<00:43, 18.33it/s]Loading weights:  11%|█▏        | 101/888 [00:06<00:40, 19.31it/s]Loading weights:  12%|█▏        | 104/888 [00:06<00:40, 19.58it/s]Loading weights:  13%|█▎        | 113/888 [00:06<00:26, 29.52it/s]Loading weights:  74%|███████▍  | 656/888 [00:06<00:00, 1110.92it/s]Loading weights: 100%|██████████| 888/888 [00:06<00:00, 131.77it/s] 
+B1 {"vs_stored_index": {"index": "index/crawl_v2_test_gallery", "n": 200, "min_cos": 0.999951, "mean_cos": 0.999999, "n_below_0_999": 0, "n_below_0_99": 0, "pass": true}, "bench_batch16_vs_batch1": {"source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt", "n": 200, "min_cos": 0.999603, "mean_cos": 0.999978, "n_below_0_999": 0, "n_below_0_99": 0}, "seconds": 80.3}
++ /c/Users/nguye/AppData/Local/Programs/Python/Python312/python.exe scripts/p4_parity.py --codes B2 B3 --bench-images C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt --out reports/hoan_thien/data/bench_parity_bench_sys.json
+B2 {"vs_stored_index": {"index": "index/_backup_vit2/crawl_v2_test_gallery", "n": 200, "min_cos": 0.999985, "mean_cos": 1.0, "n_below_0_999": 0, "n_below_0_99": 0, "pass": true}, "bench_batch16_vs_batch1": {"source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt", "n": 200, "min_cos": 0.999725, "mean_cos": 0.999984, "n_below_0_999": 0, "n_below_0_99": 0}, "seconds": 59.7}
+B3 {"bench_batch16_vs_batch1": {"source": "C:/Users/nguye/AppData/Local/Temp/claude/s/926647611067/scratchpad/fiq_ok_paths.txt", "n": 200, "min_cos": 0.999822, "mean_cos": 0.999993, "n_below_0_999": 0, "n_below_0_99": 0}, "seconds": 24.0}
++ for c in B1 B0
++ .venv_siglip2/Scripts/python.exe scripts/p4_build_bench_index.py --code B1 --dataset fashioniq
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 5/888 [00:00<00:19, 46.30it/s]Loading weights:   1%|          | 10/888 [00:00<00:29, 30.17it/s]Loading weights:   2%|▏         | 14/888 [00:00<00:42, 20.52it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:55, 15.72it/s]Loading weights:   2%|▏         | 19/888 [00:01<00:54, 15.94it/s]Loading weights:   2%|▏         | 22/888 [00:01<00:50, 17.04it/s]Loading weights:   3%|▎         | 31/888 [00:01<00:27, 31.13it/s]Loading weights:   4%|▍         | 35/888 [00:01<00:29, 28.82it/s]Loading weights:   5%|▍         | 41/888 [00:01<00:29, 28.84it/s]Loading weights:   5%|▌         | 45/888 [00:01<00:31, 26.44it/s]Loading weights:   5%|▌         | 48/888 [00:02<00:42, 19.57it/s]Loading weights:   6%|▌         | 51/888 [00:02<00:50, 16.42it/s]Loading weights:   6%|▌         | 53/888 [00:02<00:51, 16.07it/s]Loading weights:   6%|▌         | 55/888 [00:02<00:51, 16.22it/s]Loading weights:   7%|▋         | 66/888 [00:02<00:24, 33.05it/s]Loading weights:   8%|▊         | 70/888 [00:02<00:27, 29.35it/s]Loading weights:   8%|▊         | 75/888 [00:03<00:27, 29.27it/s]Loading weights:  10%|▉         | 86/888 [00:03<00:19, 42.21it/s]Loading weights:  10%|█         | 91/888 [00:03<00:20, 38.63it/s]Loading weights:  11%|█         | 96/888 [00:03<00:25, 30.74it/s]Loading weights:  11%|█▏        | 100/888 [00:03<00:25, 31.46it/s]Loading weights:  12%|█▏        | 104/888 [00:04<00:49, 15.87it/s]Loading weights: 100%|██████████| 888/888 [00:04<00:00, 197.14it/s]
+    ảnh 16/3653
+    ảnh 3216/3653
+dress 3653 217s {'self_query_rank1': '97/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/6182
+    ảnh 3216/6182
+shirt 6182 351s {'self_query_rank1': '99/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/5261
+    ảnh 3216/5261
+toptee 5261 265s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
++ for c in B1 B0
++ .venv_siglip2/Scripts/python.exe scripts/p4_build_bench_index.py --code B0 --dataset fashioniq
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 3/888 [00:00<01:04, 13.67it/s]Loading weights:   1%|          | 5/888 [00:00<01:34,  9.38it/s]Loading weights:   1%|          | 11/888 [00:00<00:45, 19.44it/s]Loading weights:   2%|▏         | 16/888 [00:00<00:33, 26.09it/s]Loading weights:   2%|▏         | 20/888 [00:00<00:31, 27.17it/s]Loading weights:   3%|▎         | 24/888 [00:01<00:34, 25.23it/s]Loading weights:   3%|▎         | 27/888 [00:01<00:40, 21.01it/s]Loading weights:   4%|▎         | 32/888 [00:01<00:34, 25.04it/s]Loading weights:   4%|▍         | 35/888 [00:01<00:33, 25.24it/s]Loading weights:   5%|▍         | 42/888 [00:01<00:24, 34.57it/s]Loading weights:   5%|▌         | 46/888 [00:01<00:26, 32.24it/s]Loading weights:   6%|▌         | 50/888 [00:01<00:26, 31.83it/s]Loading weights:   6%|▌         | 54/888 [00:02<00:27, 30.20it/s]Loading weights:   7%|▋         | 61/888 [00:02<00:21, 38.53it/s]Loading weights:   7%|▋         | 66/888 [00:02<00:25, 32.63it/s]Loading weights:   8%|▊         | 70/888 [00:02<00:27, 29.90it/s]Loading weights:   9%|▉         | 80/888 [00:02<00:18, 43.99it/s]Loading weights:  10%|█         | 89/888 [00:02<00:14, 54.06it/s]Loading weights:  11%|█         | 96/888 [00:03<00:18, 42.02it/s]Loading weights:  11%|█▏        | 102/888 [00:03<00:28, 27.87it/s]Loading weights:  12%|█▏        | 107/888 [00:03<00:25, 30.38it/s]Loading weights:  13%|█▎        | 112/888 [00:03<00:25, 30.67it/s]Loading weights:  13%|█▎        | 118/888 [00:03<00:21, 35.78it/s]Loading weights:  65%|██████▍   | 576/888 [00:03<00:00, 971.63it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 224.69it/s]
+    ảnh 16/3653
+    ảnh 3216/3653
+dress 3653 169s {'self_query_rank1': '97/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/6182
+    ảnh 3216/6182
+shirt 6182 296s {'self_query_rank1': '99/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/5261
+    ảnh 3216/5261
+toptee 5261 248s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
++ for c in B2 B3
++ /c/Users/nguye/AppData/Local/Programs/Python/Python312/python.exe scripts/p4_build_bench_index.py --code B2 --dataset fashioniq
+    ảnh 16/3653
+    ảnh 3216/3653
+dress 3653 171s {'self_query_rank1': '97/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/6182
+    ảnh 3216/6182
+shirt 6182 297s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
+    ảnh 16/5261
+    ảnh 3216/5261
+toptee 5261 253s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
++ for c in B2 B3
++ /c/Users/nguye/AppData/Local/Programs/Python/Python312/python.exe scripts/p4_build_bench_index.py --code B3 --dataset fashioniq
+    ảnh 16/3653
+    ảnh 3216/3653
+dress 3653 170s {'self_query_rank1': '97/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': False}
+    ảnh 16/6182
+    ảnh 3216/6182
+shirt 6182 298s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
+    ảnh 16/5261
+    ảnh 3216/5261
+toptee 5261 252s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
++ '[' -f data/public_benchmarks/fashion200k/download_summary.json ']'
++ for c in B1 B0
++ .venv_siglip2/Scripts/python.exe scripts/p4_build_bench_index.py --code B1 --dataset fashion200k
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:22, 38.81it/s]Loading weights:   1%|          | 8/888 [00:00<00:22, 38.56it/s]Loading weights:   1%|▏         | 12/888 [00:00<00:29, 30.13it/s]Loading weights:   2%|▏         | 18/888 [00:00<00:25, 33.87it/s]Loading weights:   3%|▎         | 23/888 [00:00<00:22, 38.41it/s]Loading weights:   3%|▎         | 28/888 [00:00<00:21, 40.82it/s]Loading weights:   4%|▎         | 33/888 [00:00<00:22, 37.99it/s]Loading weights:   4%|▍         | 37/888 [00:01<00:24, 35.04it/s]Loading weights:   6%|▌         | 50/888 [00:01<00:15, 53.44it/s]Loading weights:   6%|▋         | 56/888 [00:01<00:18, 44.75it/s]Loading weights:   8%|▊         | 71/888 [00:01<00:12, 66.11it/s]Loading weights:   9%|▉         | 79/888 [00:01<00:14, 54.54it/s]Loading weights:  10%|▉         | 86/888 [00:01<00:18, 44.50it/s]Loading weights:  10%|█         | 92/888 [00:02<00:17, 45.23it/s]Loading weights:  12%|█▏        | 103/888 [00:02<00:14, 52.66it/s]Loading weights:  12%|█▏        | 109/888 [00:02<00:20, 37.76it/s]Loading weights:  13%|█▎        | 119/888 [00:02<00:19, 40.45it/s]Loading weights:  14%|█▍        | 124/888 [00:03<00:24, 31.07it/s]Loading weights:  14%|█▍        | 128/888 [00:03<00:25, 30.24it/s]Loading weights:  16%|█▌        | 141/888 [00:03<00:17, 43.42it/s]Loading weights:  16%|█▋        | 146/888 [00:03<00:19, 37.94it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 246.25it/s]
+    ảnh 16/29786
+    ảnh 3216/29786
+    ảnh 6416/29786
+    ảnh 9616/29786
+    ảnh 12816/29786
+    ảnh 16016/29786
+    ảnh 19216/29786
+    ảnh 22416/29786
+    ảnh 25616/29786
+    ảnh 28816/29786
+bench_fashion200k_B1 29786 1719s {'self_query_rank1': '100/100', 'self_query_min_cos': 1.0, 'norm_min': 1.0, 'norm_max': 1.0, 'pass': True}
++ for c in B1 B0
++ .venv_siglip2/Scripts/python.exe scripts/p4_build_bench_index.py --code B0 --dataset fashion200k
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 3/888 [00:00<00:44, 20.09it/s]Loading weights:   1%|          | 6/888 [00:00<00:49, 17.76it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:35, 24.70it/s]Loading weights:   2%|▏         | 18/888 [00:00<00:28, 30.36it/s]Loading weights:   3%|▎         | 28/888 [00:00<00:21, 40.49it/s]Loading weights:   4%|▎         | 33/888 [00:00<00:20, 42.48it/s]Loading weights:   4%|▍         | 38/888 [00:01<00:22, 38.29it/s]Loading weights:   5%|▍         | 42/888 [00:01<00:28, 29.27it/s]Loading weights:   6%|▌         | 49/888 [00:01<00:26, 31.34it/s]Loading weights:   6%|▌         | 53/888 [00:01<00:37, 22.00it/s]Loading weights:   6%|▋         | 57/888 [00:02<00:33, 24.65it/s]Loading weights:   7%|▋         | 61/888 [00:02<00:46, 17.67it/s]Loading weights:   7%|▋         | 64/888 [00:02<00:42, 19.35it/s]Loading weights:   8%|▊         | 71/888 [00:02<00:31, 25.90it/s]Loading weights:  10%|▉         | 85/888 [00:02<00:17, 45.59it/s]Loading weights:  10%|█         | 91/888 [00:03<00:27, 28.89it/s]Loading weights:  11%|█         | 96/888 [00:03<00:29, 26.47it/s]Loading weights:  11%|█▏        | 100/888 [00:03<00:35, 22.44it/s]Loading weights:  12%|█▎        | 111/888 [00:03<00:26, 29.02it/s]Loading weights: 100%|██████████| 888/888 [00:04<00:00, 219.55it/s]

@@ -1,0 +1,95 @@
+# Fetched from: https://elise.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:01:29+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+ 
+User-agent: *
+Disallow: /cart
+Disallow: /checkout
+Disallow: /customer
+Disallow: /account
+Disallow: /my-account
+Disallow: /account-information
+Disallow: /orders
+Disallow: /wishlist
+Disallow: /store
+Disallow: /giftcard
+Disallow: /order-history
+Disallow: /recaptcha
+Disallow: /address-book
+Disallow: /vat-info
+Disallow: /promotions
+Disallow: /notifications
+Disallow: /payment
+Disallow: /warranty
+Disallow: /sign-in?
+Disallow: /loyalty
+Disallow: /order-confirmation
+Disallow: /rest/
+Disallow: /api/
+Disallow: /__sw.js
+Disallow: /service-worker.js
+Disallow: /sw.js
+Disallow: /loadable-stats.json
+Disallow: /hot
+Disallow: /sockjs-node/
+Disallow: /404/
+Disallow: /app/
+Disallow: /cgi-bin/
+Disallow: /downloader/
+Disallow: /errors/
+Disallow: /includes/
+Disallow: /magento/
+Disallow: /pkginfo/
+Disallow: /report/
+Disallow: /scripts/
+Disallow: /shell/
+Disallow: /stats/
+Disallow: /var/
+Disallow: /index.php/
+Disallow: /catalog/product_compare/
+Disallow: /catalog/category/view/
+Disallow: /catalog/product/view/
+Disallow: /catalogsearch/
+Disallow: /checkout/
+Disallow: /control/
+Disallow: /customer/
+Disallow: /customize/
+Disallow: /newsletter/
+Disallow: /poll/
+Disallow: /mwp/
+Disallow: /sendfriend/
+Disallow: /tag/
+Disallow: /wishlist/
+Disallow: /catalog/product/gallery/
+Disallow: /get-discount/
+Disallow: /cron.php
+Disallow: /cron.sh
+Disallow: /error_log
+Disallow: /install.php
+Disallow: /LICENSE.html
+Disallow: /LICENSE.txt
+Disallow: /LICENSE_AFL.txt
+Disallow: /STATUS.txt
+Disallow: /*.php$
+Disallow: /*?SID=
+Disallow: /*?redirect=
+Disallow: /*?brand=
+Disallow: /*?price=
+Disallow: /*?color=
+Disallow: /*?size=
+Disallow: /*?dir=
+Disallow: /*?order=
+Disallow: /*?pattern=
+Disallow: /*?material=
+Disallow: /search
+Disallow: /search/results
+Disallow: /catalogsearch
+Disallow: /catalogsearch/
+Sitemap: https://elise.vn/media/sitemap.xml
+
+User-agent: Googlebot
+Disallow:
+User-agent: Googlebot-image
+Disallow:

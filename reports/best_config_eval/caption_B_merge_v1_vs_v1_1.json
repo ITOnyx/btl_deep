@@ -1,0 +1,35 @@
+{
+  "old": {
+    "recall@1": 0.1031,
+    "recall@5": 0.2845,
+    "recall@10": 0.3969,
+    "mAP": 0.2
+  },
+  "new": {
+    "recall@1": 0.1147,
+    "recall@5": 0.3031,
+    "recall@10": 0.4233,
+    "mAP": 0.2147
+  },
+  "new_minus_old_recall@1": {
+    "mean_a": 0.1031,
+    "mean_b": 0.1147,
+    "diff_b_minus_a": 0.0116,
+    "ci_low": 0.0031,
+    "ci_high": 0.0202
+  },
+  "new_minus_old_recall@10": {
+    "mean_a": 0.3969,
+    "mean_b": 0.4233,
+    "diff_b_minus_a": 0.0264,
+    "ci_low": 0.014,
+    "ci_high": 0.0388
+  },
+  "new_minus_old_ap": {
+    "mean_a": 0.2,
+    "mean_b": 0.2147,
+    "diff_b_minus_a": 0.0147,
+    "ci_low": 0.0086,
+    "ci_high": 0.0209
+  }
+}

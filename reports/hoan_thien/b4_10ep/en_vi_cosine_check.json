@@ -1,0 +1,30 @@
+{
+  "B4": {
+    "n": 9853,
+    "en_vs_vi_v1_mean": 0.6306,
+    "en_vs_vi_v1_std": 0.141,
+    "en_vs_vi_v2_mean": 0.6728,
+    "en_vs_vi_v2_std": 0.1179
+  },
+  "B0": {
+    "n": 9853,
+    "en_vs_vi_v1_mean": 0.7122,
+    "en_vs_vi_v1_std": 0.0853,
+    "en_vs_vi_v2_mean": 0.733,
+    "en_vs_vi_v2_std": 0.0736
+  },
+  "B1": {
+    "n": 9853,
+    "en_vs_vi_v1_mean": 0.6345,
+    "en_vs_vi_v1_std": 0.1441,
+    "en_vs_vi_v2_mean": 0.6736,
+    "en_vs_vi_v2_std": 0.1279
+  },
+  "B2": {
+    "n": 9853,
+    "en_vs_vi_v1_mean": 0.404,
+    "en_vs_vi_v1_std": 0.148,
+    "en_vs_vi_v2_mean": 0.3972,
+    "en_vs_vi_v2_std": 0.1482
+  }
+}

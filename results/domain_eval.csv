@@ -1,0 +1,101 @@
+stream,query,target_domain,cfg_09_dom_err,cfg_10_dom_err,cfg_09_col_hit,cfg_10_col_hit,cfg_09_joint,cfg_10_joint,cfg_10_k
+Text->Image,áo sơ mi nam màu xanh,Quần áo,0.0,0.0,1.0,1.0,1.0,1.0,10
+Text->Image,ao so mi nam mau xanh,Quần áo,0.7,0.0,1.0,1.0,0.3,1.0,10
+Text->Image,áo thun nam màu vàng,Quần áo,0.0,0.0,0.5,0.5,0.5,0.5,10
+Text->Image,ao thun nu mau do,Quần áo,0.0,0.0,0.1,0.1,0.1,0.1,10
+Text->Image,áo khoác nam màu đen,Quần áo,0.1,0.0,0.4,0.3,0.3,0.3,10
+Text->Image,áo len nữ màu trắng,Quần áo,0.0,0.0,0.5,0.5,0.5,0.5,10
+Text->Image,quần jean nam màu xanh,Quần áo,0.0,0.0,0.9,0.9,0.9,0.9,10
+Text->Image,quan tay nam mau xam,Quần áo,0.6,0.0,1.0,0.6,0.4,0.6,10
+Text->Image,quần short nữ màu đen,Quần áo,0.2,0.0,0.7,0.6,0.5,0.6,10
+Text->Image,chân váy nữ màu đen,Quần áo,0.2,0.0,0.9,0.8,0.7,0.8,10
+Text->Image,váy liền nữ màu hồng,Quần áo,0.0,0.0,0.5,0.4,0.5,0.4,10
+Text->Image,vay hoa nu,Quần áo,0.2,0.0,1.0,1.0,0.8,1.0,10
+Text->Image,áo lót nữ màu đỏ,Quần áo,0.1,0.0,1.0,0.9,0.9,0.9,10
+Text->Image,quần lót nam màu đen,Quần áo,0.0,0.0,0.1,0.1,0.1,0.1,10
+Text->Image,đồ bơi nữ màu xanh,Quần áo,0.4,0.0,1.0,0.2,0.6,0.2,10
+Text->Image,giày thể thao nam màu trắng,Giày dép,0.0,0.0,1.0,0.9,1.0,0.9,10
+Text->Image,giay the thao nam,Giày dép,0.0,0.0,1.0,1.0,1.0,1.0,10
+Text->Image,giày thường nam màu nâu,Giày dép,0.0,0.0,0.6,0.5,0.6,0.5,10
+Text->Image,giày tây nam màu đen,Giày dép,0.0,0.0,1.0,0.5,1.0,0.5,10
+Text->Image,giày cao gót nữ màu đỏ,Giày dép,0.0,0.0,0.7,0.5,0.7,0.5,10
+Text->Image,giay bup be nu mau be,Giày dép,0.0,0.0,0.4,0.1,0.4,0.1,10
+Text->Image,sandal nữ màu đen,Giày dép,0.9,0.0,1.0,0.8,0.1,0.8,10
+Text->Image,dép xỏ ngón nam màu xanh,Giày dép,0.0,0.0,0.4,0.3,0.4,0.3,10
+Text->Image,túi xách nữ màu đỏ,Túi & Ví,0.0,0.0,0.4,0.4,0.4,0.4,10
+Text->Image,tui xach nu mau vang,Túi & Ví,0.0,0.0,0.3,0.3,0.3,0.3,10
+Text->Image,túi xách màu đen,Túi & Ví,0.0,0.0,0.5,0.6,0.5,0.6,10
+Text->Image,balo nam màu đen,Túi & Ví,0.0,0.0,0.6,0.6,0.6,0.6,10
+Text->Image,balo nữ màu hồng,Túi & Ví,0.1,0.0,0.1,0.0,0.0,0.0,10
+Text->Image,ví cầm tay nữ màu đỏ,Túi & Ví,0.0,0.0,0.1,0.1,0.1,0.1,10
+Text->Image,ví nam màu nâu,Túi & Ví,0.5,0.0,0.8,0.3,0.3,0.3,10
+Text->Image,đồng hồ nam màu đen,Đồng hồ,0.0,0.0,1.0,1.0,1.0,1.0,10
+Text->Image,dong ho nu mau den,Đồng hồ,1.0,0.0,0.6,0.0,0.0,0.0,0
+Text->Image,đồng hồ nữ màu vàng,Đồng hồ,0.0,0.0,0.1,0.1,0.1,0.1,10
+Text->Image,đồng hồ màu bạc,Đồng hồ,0.0,0.0,1.0,1.0,1.0,1.0,10
+Text->Image,vòng tay nữ màu bạc,Trang sức,0.2,0.0,1.0,0.8,0.8,0.8,10
+Text->Image,bông tai nữ màu vàng,Trang sức,0.9,0.0,0.1,0.0,0.1,0.0,10
+Text->Image,dây chuyền nữ màu bạc,Trang sức,0.0,0.0,0.8,0.8,0.8,0.8,10
+Text->Image,nhẫn nữ màu vàng,Trang sức,0.9,0.0,0.0,0.0,0.0,0.0,10
+Text->Image,kính mát nam màu đen,Kính mắt,0.0,0.0,0.8,0.8,0.8,0.8,10
+Text->Image,kinh mat nu mau nau,Kính mắt,0.5,0.0,0.7,0.2,0.2,0.2,10
+Text->Image,kính mát unisex màu đen,Kính mắt,0.0,0.0,0.7,0.7,0.7,0.7,10
+Text->Image,thắt lưng nam màu nâu,Phụ kiện thời trang,0.0,0.0,0.3,0.3,0.3,0.3,10
+Text->Image,cà vạt nam màu đỏ,Phụ kiện thời trang,0.8,0.0,0.9,0.1,0.1,0.1,10
+Text->Image,mũ lưỡi trai nam màu đen,Phụ kiện thời trang,0.0,0.0,0.3,0.2,0.3,0.2,10
+Text->Image,khăn choàng nữ màu hồng,Phụ kiện thời trang,0.6,0.0,0.7,0.1,0.1,0.1,10
+Text->Image,tất nam màu xám,Phụ kiện thời trang,0.0,0.0,0.3,0.3,0.3,0.3,10
+Text->Image,nước hoa nam,Chăm sóc cá nhân,1.0,0.0,1.0,0.0,0.0,0.0,0
+Text->Image,nuoc hoa nu,Chăm sóc cá nhân,1.0,0.0,1.0,0.0,0.0,0.0,0
+Text->Image,son môi nữ màu đỏ,Chăm sóc cá nhân,1.0,0.0,1.0,0.0,0.0,0.0,0
+Text->Image,sơn móng tay nữ màu hồng,Chăm sóc cá nhân,1.0,0.0,1.0,0.0,0.0,0.0,0
+CIR Catalog,#2207 + nhưng màu đen,Quần áo,0.4,0.0,1.0,1.0,0.6,1.0,10
+CIR Catalog,#4742 + nhưng cho nữ,Giày dép,0.1,0.0,1.0,1.0,0.9,1.0,10
+CIR Catalog,#34888 + nhưng màu xanh dương,Túi & Ví,0.9,0.0,0.8,0.1,0.1,0.1,10
+CIR Catalog,#45144 + nhưng màu đen,Đồng hồ,0.9,0.0,1.0,0.9,0.1,0.9,10
+CIR Catalog,#46151 + nhưng màu đen,Trang sức,0.9,0.0,0.0,0.1,0.0,0.1,10
+CIR Catalog,#8670 + nhưng màu trắng,Kính mắt,0.8,0.0,1.0,0.0,0.2,0.0,10
+CIR Catalog,#14635 + nhưng màu vàng,Phụ kiện thời trang,1.0,0.0,0.2,0.0,0.0,0.0,10
+CIR Catalog,#5141 + nhưng màu xanh dương,Quần áo,0.3,0.0,1.0,0.3,0.7,0.3,10
+CIR Catalog,#22710 + nhưng màu vàng,Giày dép,0.7,0.0,0.8,0.1,0.3,0.1,10
+CIR Catalog,#34765 + nhưng màu trắng,Túi & Ví,0.8,0.0,0.3,0.1,0.1,0.1,10
+CIR Catalog,#45924 + nhưng màu hồng,Đồng hồ,0.9,0.0,0.7,0.2,0.1,0.2,10
+CIR Catalog,#48785 + nhưng cho nữ,Trang sức,0.9,0.0,1.0,1.0,0.1,1.0,10
+CIR Catalog,#51684 + nhưng màu vàng,Kính mắt,0.6,0.0,0.5,0.0,0.0,0.0,10
+CIR Catalog,#34970 + nhưng màu trắng,Phụ kiện thời trang,0.8,0.0,0.4,0.0,0.0,0.0,10
+CIR Catalog,#57998 + nhưng cho nữ,Quần áo,0.8,0.0,1.0,1.0,0.2,1.0,10
+CIR Catalog,#47456 + nhưng màu xanh dương,Giày dép,0.3,0.0,0.6,0.2,0.5,0.2,10
+CIR Catalog,#44253 + nhưng màu đen,Túi & Ví,0.0,0.0,1.0,0.5,1.0,0.5,10
+CIR Catalog,#37474 + nhưng màu trắng,Đồng hồ,0.1,0.0,1.0,1.0,0.9,1.0,10
+CIR Catalog,#48577 + nhưng cho nam,Trang sức,0.9,0.0,1.0,1.0,0.1,1.0,5
+CIR Catalog,#8705 + nhưng cho nam,Kính mắt,0.1,0.0,1.0,1.0,0.9,1.0,10
+CIR Catalog,#35246 + nhưng cho nữ,Phụ kiện thời trang,1.0,0.0,1.0,1.0,0.0,1.0,10
+CIR Catalog,#43530 + nhưng màu hồng,Quần áo,0.4,0.0,1.0,0.5,0.6,0.5,10
+CIR Catalog,#10746 + nhưng màu trắng,Giày dép,0.6,0.0,1.0,0.2,0.4,0.2,10
+CIR Catalog,#58253 + nhưng cho nữ,Túi & Ví,0.0,0.0,1.0,1.0,1.0,1.0,10
+CIR Catalog,#38022 + nhưng cho nam,Đồng hồ,0.1,0.0,1.0,1.0,0.9,1.0,10
+CIR Catalog,#48785 + nhưng màu xanh dương,Trang sức,1.0,0.0,0.7,0.0,0.0,0.0,4
+CIR Catalog,#28352 + nhưng màu đen,Kính mắt,0.2,0.0,1.0,0.8,0.8,0.8,10
+CIR Catalog,#43562 + nhưng màu xanh dương,Phụ kiện thời trang,0.9,0.0,0.2,0.1,0.0,0.1,10
+CIR Catalog,#10826 + nhưng màu đen,Quần áo,0.2,0.0,1.0,1.0,0.8,1.0,10
+CIR Catalog,#22710 + nhưng màu đen,Giày dép,0.7,0.0,1.0,0.3,0.3,0.3,10
+CIR Catalog,#6553 + nhưng cho nữ,Túi & Ví,0.5,0.0,1.0,1.0,0.5,1.0,10
+CIR Catalog,#54636 + nhưng cho nam,Đồng hồ,0.1,0.0,1.0,1.0,0.9,1.0,10
+CIR Catalog,#52847 + nhưng cho nam,Trang sức,1.0,0.0,1.0,1.0,0.0,1.0,1
+CIR Catalog,#38234 + nhưng màu xanh dương,Kính mắt,0.8,0.0,1.0,0.0,0.2,0.0,10
+CIR Catalog,#36348 + nhưng cho nữ,Phụ kiện thời trang,0.8,0.0,1.0,1.0,0.2,1.0,10
+CIR Catalog,#11544 + nhưng màu đỏ,Quần áo,0.0,0.0,0.9,0.1,0.9,0.1,10
+CIR Catalog,#15901 + nhưng màu đỏ,Giày dép,0.4,0.0,1.0,0.1,0.6,0.1,10
+CIR Catalog,#51958 + nhưng màu trắng,Túi & Ví,0.3,0.0,0.3,0.1,0.1,0.1,10
+CIR Catalog,#39018 + nhưng màu xanh dương,Đồng hồ,0.5,0.0,0.5,0.3,0.2,0.3,10
+CIR Catalog,#46151 + nhưng cho nam,Trang sức,1.0,0.0,1.0,1.0,0.0,1.0,3
+CIR Catalog,#58535 + nhưng màu vàng,Kính mắt,0.3,0.0,0.2,0.0,0.0,0.0,10
+CIR Catalog,#32004 + nhưng màu vàng,Phụ kiện thời trang,1.0,0.0,0.9,0.0,0.0,0.0,10
+CIR Catalog,#2098 + nhưng màu trắng,Quần áo,0.0,0.0,1.0,1.0,1.0,1.0,10
+CIR Catalog,#4117 + nhưng màu đen,Giày dép,0.3,0.0,1.0,0.7,0.7,0.7,10
+CIR Catalog,#38475 + nhưng cho nam,Túi & Ví,0.0,0.0,1.0,1.0,1.0,1.0,10
+CIR Catalog,#4664 + nhưng màu hồng,Đồng hồ,0.9,0.0,0.8,0.1,0.1,0.1,10
+CIR Catalog,#52177 + nhưng màu hồng,Trang sức,0.9,0.0,0.8,0.0,0.0,0.0,10
+CIR Catalog,#51736 + nhưng cho nữ,Kính mắt,0.0,0.0,1.0,1.0,1.0,1.0,10
+CIR Catalog,#58296 + nhưng màu xanh dương,Phụ kiện thời trang,0.7,0.0,0.4,0.0,0.0,0.0,10
+CIR Catalog,#27587 + nhưng cho nữ,Quần áo,0.6,0.0,1.0,1.0,0.4,1.0,10

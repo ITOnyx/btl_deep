@@ -1,0 +1,481 @@
+﻿stream,config,id,kind,query,R@10,AP@10,gender_P@10,colour_P@10,dom_err@10,ms
+cir,cir_v1_01,cv3_c000,baseColour,cr3_001698 + nhưng màu xanh navy,0.0,0.0,0.9,0.0,0.0,128.8
+cir,cir_v1_01,cv3_c001,baseColour,cr3_000215 + giong vay nhung mau den,0.0,0.0,0.7,0.5,1.0,24.5
+cir,cir_v1_01,cv3_c002,baseColour,cr3_003754 + đổi sang màu đen,0.0,0.0,0.7,0.0,0.0,24.2
+cir,cir_v1_01,cv3_c003,gender,cr3_003279 + mau danh cho nu,0.0,0.0,0.1,0.5,0.0,26.4
+cir,cir_v1_01,cv3_c004,baseColour,cr3_000605 + đổi sang màu trắng,0.0,0.0,0.3,0.1,1.0,28.8
+cir,cir_v1_01,cv3_c005,baseColour,cr3_000552 + giống vậy nhưng màu màu da,0.0,0.0,0.4,0.0,0.1,25.9
+cir,cir_v1_01,cv3_c006,baseColour,cr3_003184 + giong vay nhung mau hong,0.0,0.0,0.3,0.0,0.0,24.0
+cir,cir_v1_01,cv3_c007,baseColour,cr3_003854 + giống vậy nhưng màu trắng,1.0,0.0125,0.8,0.3,0.0,24.7
+cir,cir_v1_01,cv3_c008,baseColour,cr3_002985 + nhưng màu đen,0.0,0.0,0.7,0.9,0.1,24.8
+cir,cir_v1_01,cv3_c009,gender,cr3_004101 + phiên bản nam,0.0,0.0,1.0,0.0,0.0,25.6
+cir,cir_v1_01,cv3_c010,baseColour,cr3_002973 + giống vậy nhưng màu đỏ,0.0,0.0,1.0,0.0,0.0,55.3
+cir,cir_v1_01,cv3_c011,baseColour,cr3_003436 + doi sang mau kaki,0.0,0.0,0.9,0.0,0.0,51.8
+cir,cir_v1_01,cv3_c012,gender,cr3_001156 + nhưng cho nữ,0.0,0.0,0.3,0.2,0.0,40.1
+cir,cir_v1_01,cv3_c013,baseColour,cr3_001164 + giống vậy nhưng màu cam,0.0,0.0,0.6,0.0,0.0,29.5
+cir,cir_v1_01,cv3_c014,baseColour,cr3_000048 + đổi sang màu xanh navy,1.0,0.02,0.9,0.2,0.0,23.7
+cir,cir_v1_01,cv3_c015,baseColour,cr3_003232 + nhưng màu đỏ,0.0,0.0,0.6,0.1,0.0,22.7
+cir,cir_v1_01,cv3_c016,gender,cr3_003359 + nhưng cho nam,0.0,0.0,0.4,0.0,0.0,22.5
+cir,cir_v1_01,cv3_c017,baseColour,cr3_002088 + nhưng màu xanh dương,0.0,0.0,0.9,0.0,0.0,24.0
+cir,cir_v1_01,cv3_c018,baseColour,cr3_002186 + đổi sang màu nâu,0.0,0.0,0.2,0.4,0.0,28.4
+cir,cir_v1_01,cv3_c019,baseColour,cr3_001206 + đổi sang màu đỏ,0.0,0.0,1.0,0.0,0.0,26.5
+cir,cir_v1_01,cv3_c020,baseColour,cr3_001117 + doi sang mau trang,0.0,0.0,1.0,0.0,0.0,30.4
+cir,cir_v1_01,cv3_c021,gender,cr3_001125 + phien ban nu,0.0,0.0,0.0,0.0,0.0,26.8
+cir,cir_v1_01,cv3_c022,baseColour,cr3_004227 + nhưng màu tím,0.0,0.0,0.5,0.0,0.0,27.7
+cir,cir_v1_01,cv3_c023,gender,cr3_004012 + phien ban nam,0.0,0.0,0.8,0.0,0.0,24.1
+cir,cir_v1_01,cv3_c024,gender,cr3_001414 + nhưng cho nữ,0.0,0.0,0.5,0.1,0.0,28.3
+cir,cir_v1_01,cv3_c025,baseColour,cr3_003888 + nhưng màu xanh navy,0.0,0.0,0.3,0.0,0.0,30.2
+cir,cir_v1_01,cv3_c026,baseColour,cr3_001446 + giống vậy nhưng màu xanh dương,1.0,0.0333,0.7,0.1,0.0,27.1
+cir,cir_v1_01,cv3_c027,gender,cr3_004282 + phiên bản nam,0.0,0.0,0.9,0.0,0.0,26.8
+cir,cir_v1_01,cv3_c028,gender,cr3_001175 + phiên bản nữ,0.0,0.0,0.0,0.1,0.1,28.3
+cir,cir_v1_01,cv3_c029,gender,cr3_004397 + nhung cho nam,0.0,0.0,1.0,0.0,0.0,25.2
+cir,cir_v1_01,cv3_c030,baseColour,cr3_001461 + giong vay nhung mau den,0.0,0.0,1.0,0.0,0.0,24.4
+cir,cir_v1_01,cv3_c031,baseColour,cr3_003685 + đổi sang màu nâu,0.0,0.0,0.7,0.1,0.0,23.2
+cir,cir_v1_01,cv3_c032,gender,cr3_004182 + mẫu dành cho nam,0.0,0.0,1.0,0.0,0.0,27.0
+cir,cir_v1_01,cv3_c033,baseColour,cr3_001078 + giống vậy nhưng màu đỏ,0.0,0.0,1.0,0.0,0.0,23.7
+cir,cir_v1_01,cv3_c034,baseColour,cr3_003558 + giống vậy nhưng màu nâu,1.0,0.0333,1.0,0.1,0.0,22.8
+cir,cir_v1_01,cv3_c035,gender,cr3_003910 + phiên bản nữ,0.0,0.0,0.0,0.0,0.0,23.6
+cir,cir_v1_01,cv3_c036,baseColour,cr3_003981 + nhung mau hong,1.0,0.1111,1.0,0.1,0.0,26.2
+cir,cir_v1_01,cv3_c037,gender,cr3_001467 + mẫu dành cho nam,0.0,0.0,0.7,0.1,1.0,24.2
+cir,cir_v1_01,cv3_c038,baseColour,cr3_003897 + giong vay nhung mau hong,0.0,0.0,0.7,0.0,0.0,23.7
+cir,cir_v1_01,cv3_c039,baseColour,cr3_002463 + giong vay nhung mau be,0.0,0.0,0.4,0.0,0.9,27.8
+cir,cir_v1_01,cv3_c040,gender,cr3_000942 + nhưng cho nữ,0.0,0.0,0.5,0.3,0.0,25.2
+cir,cir_v1_01,cv3_c041,baseColour,cr3_004175 + đổi sang màu be,0.0,0.0,0.6,0.0,0.0,22.6
+cir,cir_v1_01,cv3_c042,baseColour,cr3_000255 + đổi sang màu đen,0.0,0.0,0.6,0.0,0.0,25.0
+cir,cir_v1_01,cv3_c043,baseColour,cr3_000981 + đổi sang màu đỏ,0.0,0.0,0.6,0.0,0.0,28.3
+cir,cir_v1_01,cv3_c044,baseColour,cr3_001456 + đổi sang màu trắng,0.0,0.0,0.6,0.2,0.0,29.8
+cir,cir_v1_01,cv3_c045,gender,cr3_001396 + nhưng cho nữ,0.0,0.0,0.8,0.2,0.0,27.8
+cir,cir_v1_01,cv3_c046,gender,cr3_004409 + nhưng cho nam,0.0,0.0,0.9,0.0,0.0,30.0
+cir,cir_v1_01,cv3_c047,baseColour,cr3_004313 + đổi sang màu đỏ,0.0,0.0,0.1,0.0,0.0,26.6
+cir,cir_v1_01,cv3_c048,gender,cr3_004085 + nhưng cho nam,0.0,0.0,0.9,0.0,0.0,33.3
+cir,cir_v1_01,cv3_c049,baseColour,cr3_002182 + giống vậy nhưng màu be,0.0,0.0,0.2,0.0,0.0,27.4
+cir,cir_v1_01,cv3_c050,baseColour,cr3_001895 + đổi sang màu kem,0.0,0.0,0.6,0.1,0.0,24.3
+cir,cir_v1_01,cv3_c051,baseColour,cr3_002557 + đổi sang màu đen,0.0,0.0,1.0,0.0,0.0,25.4
+cir,cir_v1_01,cv3_c052,baseColour,cr3_002636 + giống vậy nhưng màu nâu,0.0,0.0,0.7,0.0,0.0,28.1
+cir,cir_v1_01,cv3_c053,gender,cr3_003802 + phiên bản nữ,0.0,0.0,0.0,0.1,0.0,23.5
+cir,cir_v1_01,cv3_c054,baseColour,cr3_001850 + nhưng màu xanh dương,0.0,0.0,0.8,0.2,0.0,27.9
+cir,cir_v1_01,cv3_c055,baseColour,cr3_003291 + giống vậy nhưng màu hồng,0.0,0.0,0.7,0.0,0.1,26.4
+cir,cir_v1_01,cv3_c056,baseColour,cr3_003798 + giống vậy nhưng màu cam,0.0,0.0,0.0,0.0,0.0,27.0
+cir,cir_v1_01,cv3_c057,baseColour,cr3_003060 + nhưng màu xanh dương,0.0,0.0,0.7,0.0,0.0,23.9
+cir,cir_v1_01,cv3_c058,baseColour,cr3_001762 + đổi sang màu đen,0.0,0.0,0.7,0.0,0.0,23.3
+cir,cir_v1_01,cv3_c059,baseColour,cr3_002005 + nhưng màu kem,0.0,0.0,0.6,0.0,0.1,24.3
+cir,cir_v1_01,cv3_c060,baseColour,cr3_003983 + giống vậy nhưng màu trắng,1.0,0.02,0.9,0.1,0.0,22.6
+cir,cir_v1_01,cv3_c061,baseColour,cr3_003329 + đổi sang màu đỏ,0.0,0.0,0.9,0.1,0.1,23.5
+cir,cir_v1_01,cv3_c062,baseColour,cr3_003695 + đổi sang màu xanh dương,0.0,0.0,0.4,0.0,0.0,22.6
+cir,cir_v1_01,cv3_c063,baseColour,cr3_001294 + đổi sang màu xanh navy,0.0,0.0,0.2,0.1,0.0,24.1
+cir,cir_v1_01,cv3_c064,baseColour,cr3_003529 + nhưng màu đỏ,0.0,0.0,0.9,0.0,0.0,24.6
+cir,cir_v1_01,cv3_c065,baseColour,cr3_003651 + nhưng màu xám,0.0,0.0,0.5,0.0,0.2,24.1
+cir,cir_v1_01,cv3_c066,gender,cr3_001165 + mẫu dành cho nam,1.0,0.025,0.9,0.2,0.0,23.0
+cir,cir_v1_01,cv3_c067,baseColour,cr3_003850 + đổi sang màu xám,0.0,0.0,0.5,0.0,0.0,23.8
+cir,cir_v1_01,cv3_c068,baseColour,cr3_003469 + đổi sang màu cam,0.0,0.0,1.0,0.0,0.0,23.7
+cir,cir_v1_01,cv3_c069,baseColour,cr3_003410 + nhung mau be,0.0,0.0,0.8,0.0,0.0,25.4
+cir,cir_v1_01,cv3_c070,baseColour,cr3_003244 + nhung mau do,0.0,0.0,0.9,0.0,0.0,24.3
+cir,cir_v1_01,cv3_c071,baseColour,cr3_003032 + doi sang mau xanh navy,0.0,0.0,0.6,0.0,0.0,26.1
+cir,cir_v1_01,cv3_c072,baseColour,cr3_003139 + giống vậy nhưng màu kem,0.0,0.0,1.0,0.0,0.0,29.0
+cir,cir_v1_01,cv3_c073,baseColour,cr3_003234 + nhưng màu xanh lá,1.0,0.1,0.9,0.1,0.0,25.7
+cir,cir_v1_01,cv3_c074,baseColour,cr3_000002 + giống vậy nhưng màu be,0.0,0.0,0.0,0.0,1.0,26.5
+cir,cir_v1_01,cv3_c075,baseColour,cr3_004013 + nhưng màu xanh dương,0.0,0.0,0.5,0.3,0.0,27.2
+cir,cir_v1_01,cv3_c076,baseColour,cr3_001985 + đổi sang màu đen,0.0,0.0,0.8,0.1,0.0,26.1
+cir,cir_v1_01,cv3_c077,baseColour,cr3_003434 + nhưng màu be,0.0,0.0,0.9,0.1,0.0,24.6
+cir,cir_v1_01,cv3_c078,gender,cr3_002453 + phiên bản nữ,0.0,0.0,0.2,0.1,0.0,28.1
+cir,cir_v1_01,cv3_c079,gender,cr3_000253 + mẫu dành cho nữ,0.0,0.0,0.5,0.1,1.0,29.2
+cir,cir_v1_01,cv3_c080,baseColour,cr3_003036 + giong vay nhung mau xam,0.0,0.0,0.7,0.1,0.0,23.5
+cir,cir_v1_01,cv3_c081,gender,cr3_002647 + phiên bản nữ,0.0,0.0,0.1,0.1,0.0,23.8
+cir,cir_v1_01,cv3_c082,gender,cr3_001107 + mẫu dành cho nữ,0.0,0.0,0.0,0.3,0.2,25.2
+cir,cir_v1_01,cv3_c083,baseColour,cr3_003922 + giống vậy nhưng màu be,0.0,0.0,0.9,0.0,0.0,24.4
+cir,cir_v1_01,cv3_c084,baseColour,cr3_003994 + giống vậy nhưng màu be,0.0,0.0,0.4,0.0,0.0,25.8
+cir,cir_v1_01,cv3_c085,baseColour,cr3_002456 + đổi sang màu xanh dương,1.0,0.0533,1.0,0.2,0.0,24.3
+cir,cir_v1_01,cv3_c086,baseColour,cr3_004254 + nhưng màu kem,0.0,0.0,0.2,0.0,0.0,27.2
+cir,cir_v1_01,cv3_c087,gender,cr3_003548 + phiên bản nữ,1.0,0.12,0.3,0.4,0.0,28.0
+cir,cir_v1_01,cv3_c088,baseColour,cr3_000757 + nhung mau hong,0.0,0.0,0.2,0.0,0.0,25.4
+cir,cir_v1_01,cv3_c089,baseColour,cr3_002179 + giống vậy nhưng màu nâu,1.0,0.0143,1.0,0.1,0.0,25.2
+cir,cir_v1_01,cv3_c090,baseColour,cr3_001550 + giong vay nhung mau xam,0.0,0.0,0.3,0.0,0.0,23.8
+cir,cir_v1_01,cv3_c091,baseColour,cr3_003551 + nhưng màu kem,0.0,0.0,0.2,0.1,0.0,26.5
+cir,cir_v1_01,cv3_c092,baseColour,cr3_002514 + đổi sang màu trắng,0.0,0.0,0.0,0.1,1.0,25.2
+cir,cir_v1_01,cv3_c093,gender,cr3_004249 + nhưng cho nam,1.0,0.0143,1.0,0.3,0.0,28.1
+cir,cir_v1_01,cv3_c094,gender,cr3_003197 + mẫu dành cho nữ,0.0,0.0,0.1,0.1,0.1,34.4
+cir,cir_v1_01,cv3_c095,gender,cr3_000134 + nhưng cho nữ,0.0,0.0,0.1,0.3,0.0,27.1
+cir,cir_v1_01,cv3_c096,baseColour,cr3_004011 + đổi sang màu đỏ,0.0,0.0,1.0,0.1,0.0,28.0
+cir,cir_v1_01,cv3_c097,baseColour,cr3_004038 + nhưng màu xanh dương,0.0,0.0,0.1,0.4,0.0,32.9
+cir,cir_v1_01,cv3_c098,gender,cr3_001086 + nhung cho nam,1.0,0.1969,0.9,0.7,0.0,31.6
+cir,cir_v1_01,cv3_c099,gender,cr3_003061 + mẫu dành cho nam,0.0,0.0,0.9,0.2,0.0,37.2
+cir,cir_v1_01,cv3_c100,baseColour,cr3_001503 + đổi sang màu xanh navy,0.0,0.0,0.2,0.0,0.0,27.2
+cir,cir_v1_01,cv3_c101,baseColour,cr3_001472 + giống vậy nhưng màu hồng,0.0,0.0,0.7,0.0,0.0,29.1
+cir,cir_v1_01,cv3_c102,gender,cr3_002478 + nhưng cho nữ,1.0,0.0208,0.1,0.1,0.0,22.8
+cir,cir_v1_01,cv3_c103,gender,cr3_001622 + mẫu dành cho nữ,0.0,0.0,0.5,0.0,0.0,22.4
+cir,cir_v1_01,cv3_c104,baseColour,cr3_001380 + giống vậy nhưng màu đỏ,0.0,0.0,0.8,0.0,0.0,23.0
+cir,cir_v1_01,cv3_c105,baseColour,cr3_000035 + nhung mau kem,0.0,0.0,0.8,0.0,0.0,23.6
+cir,cir_v1_01,cv3_c106,baseColour,cr3_004386 + đổi sang màu đen,0.0,0.0,0.8,0.0,0.0,24.1
+cir,cir_v1_01,cv3_c107,gender,cr3_001474 + phiên bản nữ,0.0,0.0,0.0,0.3,0.0,25.9
+cir,cir_v1_01,cv3_c108,gender,cr3_002882 + phien ban nu,0.0,0.0,0.1,0.3,0.0,25.0
+cir,cir_v1_01,cv3_c109,baseColour,cr3_004210 + giống vậy nhưng màu xanh navy,0.0,0.0,0.4,0.1,0.0,27.5
+cir,cir_v1_01,cv3_c110,baseColour,cr3_002894 + nhưng màu xanh dương,1.0,0.0125,0.5,0.2,0.0,30.7
+cir,cir_v1_01,cv3_c111,baseColour,cr3_003980 + giống vậy nhưng màu xanh navy,0.0,0.0,0.2,0.1,0.0,25.3
+cir,cir_v1_01,cv3_c112,baseColour,cr3_004406 + đổi sang màu đen,0.0,0.0,0.7,0.1,0.0,24.5
+cir,cir_v1_01,cv3_c113,gender,cr3_001791 + nhưng cho nữ,0.0,0.0,0.8,0.1,0.0,28.3
+cir,cir_v1_01,cv3_c114,baseColour,cr3_002472 + đổi sang màu xanh dương,1.0,0.1333,1.0,0.2,0.0,24.9
+cir,cir_v1_01,cv3_c115,gender,cr3_001325 + mẫu dành cho nữ,0.0,0.0,0.3,0.0,0.0,28.3
+cir,cir_v1_01,cv3_c116,baseColour,cr3_004345 + nhưng màu nâu,0.0,0.0,1.0,0.1,0.0,23.7
+cir,cir_v1_01,cv3_c117,gender,cr3_000098 + nhung cho nam,0.0,0.0,0.8,0.0,0.0,25.9
+cir,cir_v1_01,cv3_c118,baseColour,cr3_003719 + nhung mau do,0.0,0.0,0.2,0.0,0.0,25.3
+cir,cir_v1_01,cv3_c119,baseColour,cr3_001717 + giống vậy nhưng màu be,1.0,0.0125,1.0,0.1,0.0,28.8
+cir,cir_v1_05,cv3_c000,baseColour,cr3_001698 + nhưng màu xanh navy,0.0,0.0,0.7,0.6,0.0,25.5
+cir,cir_v1_05,cv3_c001,baseColour,cr3_000215 + giong vay nhung mau den,0.0,0.0,0.7,1.0,1.0,25.5
+cir,cir_v1_05,cv3_c002,baseColour,cr3_003754 + đổi sang màu đen,0.0,0.0,0.9,0.8,0.0,25.4
+cir,cir_v1_05,cv3_c003,gender,cr3_003279 + mau danh cho nu,0.0,0.0,1.0,0.3,0.0,26.2
+cir,cir_v1_05,cv3_c004,baseColour,cr3_000605 + đổi sang màu trắng,0.0,0.0,0.3,0.4,1.0,28.9
+cir,cir_v1_05,cv3_c005,baseColour,cr3_000552 + giống vậy nhưng màu màu da,0.0,0.0,0.2,0.0,0.0,28.3
+cir,cir_v1_05,cv3_c006,baseColour,cr3_003184 + giong vay nhung mau hong,0.0,0.0,1.0,0.0,0.0,25.8
+cir,cir_v1_05,cv3_c007,baseColour,cr3_003854 + giống vậy nhưng màu trắng,1.0,0.0333,0.5,0.5,0.0,28.0
+cir,cir_v1_05,cv3_c008,baseColour,cr3_002985 + nhưng màu đen,0.0,0.0,0.7,1.0,0.0,26.9
+cir,cir_v1_05,cv3_c009,gender,cr3_004101 + phiên bản nam,0.0,0.0,1.0,0.0,0.0,27.8
+cir,cir_v1_05,cv3_c010,baseColour,cr3_002973 + giống vậy nhưng màu đỏ,1.0,0.275,0.9,0.4,0.0,26.9
+cir,cir_v1_05,cv3_c011,baseColour,cr3_003436 + doi sang mau kaki,1.0,0.1167,0.9,0.5,0.0,33.4
+cir,cir_v1_05,cv3_c012,gender,cr3_001156 + nhưng cho nữ,1.0,0.0111,1.0,0.1,0.0,24.9
+cir,cir_v1_05,cv3_c013,baseColour,cr3_001164 + giống vậy nhưng màu cam,0.0,0.0,0.0,0.2,0.0,25.4
+cir,cir_v1_05,cv3_c014,baseColour,cr3_000048 + đổi sang màu xanh navy,1.0,0.15,0.7,0.6,0.0,25.0
+cir,cir_v1_05,cv3_c015,baseColour,cr3_003232 + nhưng màu đỏ,0.0,0.0,0.6,0.1,0.0,26.4
+cir,cir_v1_05,cv3_c016,gender,cr3_003359 + nhưng cho nam,0.0,0.0,1.0,0.0,0.0,24.4
+cir,cir_v1_05,cv3_c017,baseColour,cr3_002088 + nhưng màu xanh dương,1.0,0.6485,0.9,1.0,0.0,27.0
+cir,cir_v1_05,cv3_c018,baseColour,cr3_002186 + đổi sang màu nâu,1.0,0.0125,0.4,0.9,0.0,24.9
+cir,cir_v1_05,cv3_c019,baseColour,cr3_001206 + đổi sang màu đỏ,1.0,0.3333,1.0,0.3,0.0,28.5
+cir,cir_v1_05,cv3_c020,baseColour,cr3_001117 + doi sang mau trang,1.0,0.4,0.8,0.6,0.0,53.8
+cir,cir_v1_05,cv3_c021,gender,cr3_001125 + phien ban nu,0.0,0.0,0.7,0.0,0.1,49.2
+cir,cir_v1_05,cv3_c022,baseColour,cr3_004227 + nhưng màu tím,0.0,0.0,0.6,0.1,0.0,45.5
+cir,cir_v1_05,cv3_c023,gender,cr3_004012 + phien ban nam,0.0,0.0,1.0,0.0,0.0,25.7
+cir,cir_v1_05,cv3_c024,gender,cr3_001414 + nhưng cho nữ,0.0,0.0,1.0,0.2,0.0,25.5
+cir,cir_v1_05,cv3_c025,baseColour,cr3_003888 + nhưng màu xanh navy,1.0,0.1,0.4,0.2,0.0,29.4
+cir,cir_v1_05,cv3_c026,baseColour,cr3_001446 + giống vậy nhưng màu xanh dương,1.0,0.7904,1.0,1.0,0.0,29.4
+cir,cir_v1_05,cv3_c027,gender,cr3_004282 + phiên bản nam,0.0,0.0,1.0,0.0,0.0,31.4
+cir,cir_v1_05,cv3_c028,gender,cr3_001175 + phiên bản nữ,0.0,0.0,0.3,0.1,0.0,23.3
+cir,cir_v1_05,cv3_c029,gender,cr3_004397 + nhung cho nam,0.0,0.0,1.0,0.0,0.0,24.1
+cir,cir_v1_05,cv3_c030,baseColour,cr3_001461 + giong vay nhung mau den,1.0,1.0,1.0,1.0,0.0,28.3
+cir,cir_v1_05,cv3_c031,baseColour,cr3_003685 + đổi sang màu nâu,0.0,0.0,0.7,1.0,0.0,29.1
+cir,cir_v1_05,cv3_c032,gender,cr3_004182 + mẫu dành cho nam,0.0,0.0,1.0,0.0,0.0,29.5
+cir,cir_v1_05,cv3_c033,baseColour,cr3_001078 + giống vậy nhưng màu đỏ,0.0,0.0,1.0,0.0,0.0,33.2
+cir,cir_v1_05,cv3_c034,baseColour,cr3_003558 + giống vậy nhưng màu nâu,1.0,0.2,0.9,0.1,0.0,29.9
+cir,cir_v1_05,cv3_c035,gender,cr3_003910 + phiên bản nữ,0.0,0.0,1.0,0.0,0.0,25.6
+cir,cir_v1_05,cv3_c036,baseColour,cr3_003981 + nhung mau hong,1.0,0.3333,0.9,0.6,0.0,29.9
+cir,cir_v1_05,cv3_c037,gender,cr3_001467 + mẫu dành cho nam,0.0,0.0,1.0,0.1,1.0,25.7
+cir,cir_v1_05,cv3_c038,baseColour,cr3_003897 + giong vay nhung mau hong,0.0,0.0,1.0,0.2,0.0,29.1
+cir,cir_v1_05,cv3_c039,baseColour,cr3_002463 + giong vay nhung mau be,0.0,0.0,0.0,0.0,1.0,36.2
+cir,cir_v1_05,cv3_c040,gender,cr3_000942 + nhưng cho nữ,0.0,0.0,1.0,0.3,0.0,30.5
+cir,cir_v1_05,cv3_c041,baseColour,cr3_004175 + đổi sang màu be,0.0,0.0,0.7,0.1,0.0,38.2
+cir,cir_v1_05,cv3_c042,baseColour,cr3_000255 + đổi sang màu đen,1.0,0.0333,1.0,1.0,0.0,41.9
+cir,cir_v1_05,cv3_c043,baseColour,cr3_000981 + đổi sang màu đỏ,0.0,0.0,0.7,0.6,0.0,30.9
+cir,cir_v1_05,cv3_c044,baseColour,cr3_001456 + đổi sang màu trắng,0.0,0.0,0.8,0.6,0.0,26.3
+cir,cir_v1_05,cv3_c045,gender,cr3_001396 + nhưng cho nữ,0.0,0.0,1.0,0.2,0.0,28.8
+cir,cir_v1_05,cv3_c046,gender,cr3_004409 + nhưng cho nam,0.0,0.0,1.0,0.0,0.0,24.5
+cir,cir_v1_05,cv3_c047,baseColour,cr3_004313 + đổi sang màu đỏ,0.0,0.0,0.1,0.5,0.0,27.5
+cir,cir_v1_05,cv3_c048,gender,cr3_004085 + nhưng cho nam,0.0,0.0,1.0,0.0,0.0,27.9
+cir,cir_v1_05,cv3_c049,baseColour,cr3_002182 + giống vậy nhưng màu be,1.0,0.1667,0.9,0.1,0.0,31.4
+cir,cir_v1_05,cv3_c050,baseColour,cr3_001895 + đổi sang màu kem,0.0,0.0,0.6,0.1,0.0,27.4
+cir,cir_v1_05,cv3_c051,baseColour,cr3_002557 + đổi sang màu đen,1.0,0.5498,1.0,1.0,0.0,29.4
+cir,cir_v1_05,cv3_c052,baseColour,cr3_002636 + giống vậy nhưng màu nâu,1.0,0.4,0.8,0.4,0.0,26.8
+cir,cir_v1_05,cv3_c053,gender,cr3_003802 + phiên bản nữ,0.0,0.0,1.0,0.3,0.0,31.8
+cir,cir_v1_05,cv3_c054,baseColour,cr3_001850 + nhưng màu xanh dương,1.0,0.1012,0.6,1.0,0.0,30.4
+cir,cir_v1_05,cv3_c055,baseColour,cr3_003291 + giống vậy nhưng màu hồng,1.0,0.1,0.8,0.1,0.0,37.4
+cir,cir_v1_05,cv3_c056,baseColour,cr3_003798 + giống vậy nhưng màu cam,0.0,0.0,0.8,0.0,0.0,25.1
+cir,cir_v1_05,cv3_c057,baseColour,cr3_003060 + nhưng màu xanh dương,0.0,0.0,0.4,0.7,0.0,25.9
+cir,cir_v1_05,cv3_c058,baseColour,cr3_001762 + đổi sang màu đen,0.0,0.0,0.8,0.3,0.0,50.0
+cir,cir_v1_05,cv3_c059,baseColour,cr3_002005 + nhưng màu kem,0.0,0.0,0.6,0.0,0.1,26.0
+cir,cir_v1_05,cv3_c060,baseColour,cr3_003983 + giống vậy nhưng màu trắng,1.0,0.0833,0.9,0.5,0.0,28.4
+cir,cir_v1_05,cv3_c061,baseColour,cr3_003329 + đổi sang màu đỏ,1.0,0.05,0.9,0.4,0.1,25.4
+cir,cir_v1_05,cv3_c062,baseColour,cr3_003695 + đổi sang màu xanh dương,1.0,0.1086,0.6,1.0,0.0,26.6
+cir,cir_v1_05,cv3_c063,baseColour,cr3_001294 + đổi sang màu xanh navy,0.0,0.0,0.4,0.7,0.0,29.1
+cir,cir_v1_05,cv3_c064,baseColour,cr3_003529 + nhưng màu đỏ,0.0,0.0,0.7,0.5,0.0,35.3
+cir,cir_v1_05,cv3_c065,baseColour,cr3_003651 + nhưng màu xám,1.0,0.0333,1.0,1.0,0.5,33.0
+cir,cir_v1_05,cv3_c066,gender,cr3_001165 + mẫu dành cho nam,1.0,0.0333,1.0,0.1,0.0,33.5
+cir,cir_v1_05,cv3_c067,baseColour,cr3_003850 + đổi sang màu xám,1.0,0.5,0.7,0.6,0.0,25.1
+cir,cir_v1_05,cv3_c068,baseColour,cr3_003469 + đổi sang màu cam,1.0,0.1111,1.0,0.1,0.0,24.9
+cir,cir_v1_05,cv3_c069,baseColour,cr3_003410 + nhung mau be,0.0,0.0,0.8,0.3,0.0,26.8
+cir,cir_v1_05,cv3_c070,baseColour,cr3_003244 + nhung mau do,0.0,0.0,0.9,0.0,0.0,26.0
+cir,cir_v1_05,cv3_c071,baseColour,cr3_003032 + doi sang mau xanh navy,0.0,0.0,0.7,0.1,0.0,27.1
+cir,cir_v1_05,cv3_c072,baseColour,cr3_003139 + giống vậy nhưng màu kem,0.0,0.0,1.0,0.0,0.0,28.9
+cir,cir_v1_05,cv3_c073,baseColour,cr3_003234 + nhưng màu xanh lá,1.0,0.8,1.0,0.8,0.0,35.9
+cir,cir_v1_05,cv3_c074,baseColour,cr3_000002 + giống vậy nhưng màu be,0.0,0.0,0.4,0.3,1.0,24.9
+cir,cir_v1_05,cv3_c075,baseColour,cr3_004013 + nhưng màu xanh dương,0.0,0.0,0.9,1.0,0.0,27.1
+cir,cir_v1_05,cv3_c076,baseColour,cr3_001985 + đổi sang màu đen,1.0,0.02,0.9,0.7,0.0,26.0
+cir,cir_v1_05,cv3_c077,baseColour,cr3_003434 + nhưng màu be,1.0,0.1,0.8,0.4,0.0,25.4
+cir,cir_v1_05,cv3_c078,gender,cr3_002453 + phiên bản nữ,1.0,0.0143,1.0,0.2,0.0,24.8
+cir,cir_v1_05,cv3_c079,gender,cr3_000253 + mẫu dành cho nữ,0.0,0.0,1.0,0.3,1.0,30.7
+cir,cir_v1_05,cv3_c080,baseColour,cr3_003036 + giong vay nhung mau xam,0.0,0.0,0.5,0.5,0.0,29.7
+cir,cir_v1_05,cv3_c081,gender,cr3_002647 + phiên bản nữ,0.0,0.0,0.4,0.1,0.0,35.4
+cir,cir_v1_05,cv3_c082,gender,cr3_001107 + mẫu dành cho nữ,0.0,0.0,1.0,0.1,0.0,23.7
+cir,cir_v1_05,cv3_c083,baseColour,cr3_003922 + giống vậy nhưng màu be,0.0,0.0,0.9,0.1,0.0,30.7
+cir,cir_v1_05,cv3_c084,baseColour,cr3_003994 + giống vậy nhưng màu be,1.0,0.125,0.4,0.2,0.0,25.6
+cir,cir_v1_05,cv3_c085,baseColour,cr3_002456 + đổi sang màu xanh dương,1.0,0.6365,0.7,1.0,0.0,24.6
+cir,cir_v1_05,cv3_c086,baseColour,cr3_004254 + nhưng màu kem,0.0,0.0,0.2,0.0,0.0,24.8
+cir,cir_v1_05,cv3_c087,gender,cr3_003548 + phiên bản nữ,1.0,0.2095,1.0,0.4,0.0,27.5
+cir,cir_v1_05,cv3_c088,baseColour,cr3_000757 + nhung mau hong,0.0,0.0,0.2,0.1,0.0,27.8
+cir,cir_v1_05,cv3_c089,baseColour,cr3_002179 + giống vậy nhưng màu nâu,1.0,0.34,0.6,0.8,0.0,26.0
+cir,cir_v1_05,cv3_c090,baseColour,cr3_001550 + giong vay nhung mau xam,0.0,0.0,0.3,0.3,0.0,24.5
+cir,cir_v1_05,cv3_c091,baseColour,cr3_003551 + nhưng màu kem,0.0,0.0,0.2,0.1,0.0,23.7
+cir,cir_v1_05,cv3_c092,baseColour,cr3_002514 + đổi sang màu trắng,0.0,0.0,0.0,1.0,1.0,28.2
+cir,cir_v1_05,cv3_c093,gender,cr3_004249 + nhưng cho nam,1.0,0.0143,1.0,0.3,0.0,34.8
+cir,cir_v1_05,cv3_c094,gender,cr3_003197 + mẫu dành cho nữ,0.0,0.0,1.0,0.4,0.0,26.4
+cir,cir_v1_05,cv3_c095,gender,cr3_000134 + nhưng cho nữ,0.0,0.0,1.0,0.2,0.0,40.7
+cir,cir_v1_05,cv3_c096,baseColour,cr3_004011 + đổi sang màu đỏ,1.0,0.0167,1.0,0.9,0.0,34.9
+cir,cir_v1_05,cv3_c097,baseColour,cr3_004038 + nhưng màu xanh dương,0.0,0.0,0.0,1.0,0.0,65.6
+cir,cir_v1_05,cv3_c098,gender,cr3_001086 + nhung cho nam,1.0,0.2134,1.0,0.8,0.0,28.9
+cir,cir_v1_05,cv3_c099,gender,cr3_003061 + mẫu dành cho nam,0.0,0.0,1.0,0.2,0.0,47.5
+cir,cir_v1_05,cv3_c100,baseColour,cr3_001503 + đổi sang màu xanh navy,0.0,0.0,0.5,0.8,0.0,35.5
+cir,cir_v1_05,cv3_c101,baseColour,cr3_001472 + giống vậy nhưng màu hồng,0.0,0.0,0.4,0.3,0.0,29.1
+cir,cir_v1_05,cv3_c102,gender,cr3_002478 + nhưng cho nữ,1.0,0.1667,1.0,0.1,0.0,28.5
+cir,cir_v1_05,cv3_c103,gender,cr3_001622 + mẫu dành cho nữ,0.0,0.0,1.0,0.0,0.0,26.5
+cir,cir_v1_05,cv3_c104,baseColour,cr3_001380 + giống vậy nhưng màu đỏ,0.0,0.0,0.0,0.1,0.0,29.3
+cir,cir_v1_05,cv3_c105,baseColour,cr3_000035 + nhung mau kem,0.0,0.0,0.8,0.0,0.0,28.0
+cir,cir_v1_05,cv3_c106,baseColour,cr3_004386 + đổi sang màu đen,0.0,0.0,0.7,1.0,0.0,27.9
+cir,cir_v1_05,cv3_c107,gender,cr3_001474 + phiên bản nữ,1.0,0.0278,1.0,0.1,0.0,26.7
+cir,cir_v1_05,cv3_c108,gender,cr3_002882 + phien ban nu,0.0,0.0,0.6,0.0,0.0,28.4
+cir,cir_v1_05,cv3_c109,baseColour,cr3_004210 + giống vậy nhưng màu xanh navy,0.0,0.0,0.7,0.2,0.0,24.5
+cir,cir_v1_05,cv3_c110,baseColour,cr3_002894 + nhưng màu xanh dương,1.0,0.1595,0.5,1.0,0.0,25.8
+cir,cir_v1_05,cv3_c111,baseColour,cr3_003980 + giống vậy nhưng màu xanh navy,0.0,0.0,0.2,0.6,0.0,28.1
+cir,cir_v1_05,cv3_c112,baseColour,cr3_004406 + đổi sang màu đen,0.0,0.0,1.0,0.9,0.0,30.7
+cir,cir_v1_05,cv3_c113,gender,cr3_001791 + nhưng cho nữ,1.0,0.0111,1.0,0.2,0.0,30.0
+cir,cir_v1_05,cv3_c114,baseColour,cr3_002472 + đổi sang màu xanh dương,1.0,0.5,0.8,1.0,0.0,33.3
+cir,cir_v1_05,cv3_c115,gender,cr3_001325 + mẫu dành cho nữ,0.0,0.0,1.0,0.1,0.0,25.2
+cir,cir_v1_05,cv3_c116,baseColour,cr3_004345 + nhưng màu nâu,1.0,0.0278,0.9,1.0,0.0,29.1
+cir,cir_v1_05,cv3_c117,gender,cr3_000098 + nhung cho nam,0.0,0.0,1.0,0.0,0.0,31.1
+cir,cir_v1_05,cv3_c118,baseColour,cr3_003719 + nhung mau do,1.0,0.3,0.5,0.3,0.0,33.1
+cir,cir_v1_05,cv3_c119,baseColour,cr3_001717 + giống vậy nhưng màu be,1.0,0.2267,0.9,0.5,0.0,31.2
+cir,cir_v1_07,cv3_c000,baseColour,cr3_001698 + nhưng màu xanh navy,1.0,1.0,1.0,0.4,0.0,17.1
+cir,cir_v1_07,cv3_c001,baseColour,cr3_000215 + giong vay nhung mau den,1.0,1.0,0.8,0.7,0.0,6.8
+cir,cir_v1_07,cv3_c002,baseColour,cr3_003754 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,10.4
+cir,cir_v1_07,cv3_c003,gender,cr3_003279 + mau danh cho nu,1.0,1.0,1.0,1.0,0.0,6.9
+cir,cir_v1_07,cv3_c004,baseColour,cr3_000605 + đổi sang màu trắng,1.0,1.0,1.0,0.4,0.0,4.8
+cir,cir_v1_07,cv3_c005,baseColour,cr3_000552 + giống vậy nhưng màu màu da,0.0,0.0,1.0,0.0,0.0,8.9
+cir,cir_v1_07,cv3_c006,baseColour,cr3_003184 + giong vay nhung mau hong,1.0,0.8129,0.8,0.8,0.0,9.8
+cir,cir_v1_07,cv3_c007,baseColour,cr3_003854 + giống vậy nhưng màu trắng,1.0,0.7571,1.0,1.0,0.0,14.7
+cir,cir_v1_07,cv3_c008,baseColour,cr3_002985 + nhưng màu đen,1.0,0.2765,1.0,1.0,0.0,11.7
+cir,cir_v1_07,cv3_c009,gender,cr3_004101 + phiên bản nam,1.0,0.75,1.0,0.3,0.0,10.3
+cir,cir_v1_07,cv3_c010,baseColour,cr3_002973 + giống vậy nhưng màu đỏ,1.0,1.0,1.0,1.0,0.0,16.9
+cir,cir_v1_07,cv3_c011,baseColour,cr3_003436 + doi sang mau kaki,1.0,1.0,1.0,1.0,0.0,11.3
+cir,cir_v1_07,cv3_c012,gender,cr3_001156 + nhưng cho nữ,1.0,0.9,1.0,1.0,0.0,17.8
+cir,cir_v1_07,cv3_c013,baseColour,cr3_001164 + giống vậy nhưng màu cam,1.0,0.2698,1.0,0.3,0.0,18.6
+cir,cir_v1_07,cv3_c014,baseColour,cr3_000048 + đổi sang màu xanh navy,1.0,1.0,1.0,1.0,0.0,13.7
+cir,cir_v1_07,cv3_c015,baseColour,cr3_003232 + nhưng màu đỏ,1.0,1.0,1.0,0.6,0.0,10.6
+cir,cir_v1_07,cv3_c016,gender,cr3_003359 + nhưng cho nam,1.0,1.0,1.0,0.4,0.0,15.4
+cir,cir_v1_07,cv3_c017,baseColour,cr3_002088 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,19.4
+cir,cir_v1_07,cv3_c018,baseColour,cr3_002186 + đổi sang màu nâu,1.0,1.0,1.0,1.0,0.0,13.4
+cir,cir_v1_07,cv3_c019,baseColour,cr3_001206 + đổi sang màu đỏ,1.0,0.9667,1.0,0.5,0.0,16.7
+cir,cir_v1_07,cv3_c020,baseColour,cr3_001117 + doi sang mau trang,1.0,1.0,1.0,1.0,0.0,16.2
+cir,cir_v1_07,cv3_c021,gender,cr3_001125 + phien ban nu,1.0,1.0,1.0,1.0,0.0,16.5
+cir,cir_v1_07,cv3_c022,baseColour,cr3_004227 + nhưng màu tím,1.0,1.0,1.0,0.3,0.0,12.6
+cir,cir_v1_07,cv3_c023,gender,cr3_004012 + phien ban nam,1.0,1.0,1.0,1.0,0.0,9.1
+cir,cir_v1_07,cv3_c024,gender,cr3_001414 + nhưng cho nữ,1.0,1.0,1.0,0.3,0.0,20.9
+cir,cir_v1_07,cv3_c025,baseColour,cr3_003888 + nhưng màu xanh navy,1.0,0.9,1.0,0.9,0.0,18.0
+cir,cir_v1_07,cv3_c026,baseColour,cr3_001446 + giống vậy nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,14.4
+cir,cir_v1_07,cv3_c027,gender,cr3_004282 + phiên bản nam,1.0,1.0,1.0,0.4,0.0,15.2
+cir,cir_v1_07,cv3_c028,gender,cr3_001175 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,10.2
+cir,cir_v1_07,cv3_c029,gender,cr3_004397 + nhung cho nam,1.0,1.0,1.0,1.0,0.0,9.7
+cir,cir_v1_07,cv3_c030,baseColour,cr3_001461 + giong vay nhung mau den,1.0,1.0,1.0,1.0,0.0,11.3
+cir,cir_v1_07,cv3_c031,baseColour,cr3_003685 + đổi sang màu nâu,1.0,1.0,1.0,1.0,0.0,14.7
+cir,cir_v1_07,cv3_c032,gender,cr3_004182 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,26.5
+cir,cir_v1_07,cv3_c033,baseColour,cr3_001078 + giống vậy nhưng màu đỏ,1.0,0.9667,1.0,0.5,0.0,26.2
+cir,cir_v1_07,cv3_c034,baseColour,cr3_003558 + giống vậy nhưng màu nâu,1.0,1.0,1.0,0.5,0.0,23.9
+cir,cir_v1_07,cv3_c035,gender,cr3_003910 + phiên bản nữ,1.0,0.9,1.0,1.0,0.0,29.5
+cir,cir_v1_07,cv3_c036,baseColour,cr3_003981 + nhung mau hong,1.0,1.0,0.8,0.5,0.0,12.5
+cir,cir_v1_07,cv3_c037,gender,cr3_001467 + mẫu dành cho nam,1.0,1.0,1.0,0.9,0.0,7.7
+cir,cir_v1_07,cv3_c038,baseColour,cr3_003897 + giong vay nhung mau hong,1.0,0.9167,0.9,0.4,0.0,12.0
+cir,cir_v1_07,cv3_c039,baseColour,cr3_002463 + giong vay nhung mau be,1.0,1.0,0.7,0.7,0.0,6.3
+cir,cir_v1_07,cv3_c040,gender,cr3_000942 + nhưng cho nữ,1.0,0.9583,1.0,0.9,0.0,11.8
+cir,cir_v1_07,cv3_c041,baseColour,cr3_004175 + đổi sang màu be,1.0,1.0,1.0,0.9,0.0,11.2
+cir,cir_v1_07,cv3_c042,baseColour,cr3_000255 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,11.4
+cir,cir_v1_07,cv3_c043,baseColour,cr3_000981 + đổi sang màu đỏ,1.0,1.0,1.0,0.6,0.0,11.1
+cir,cir_v1_07,cv3_c044,baseColour,cr3_001456 + đổi sang màu trắng,1.0,1.0,1.0,1.0,0.0,21.8
+cir,cir_v1_07,cv3_c045,gender,cr3_001396 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,17.3
+cir,cir_v1_07,cv3_c046,gender,cr3_004409 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,17.3
+cir,cir_v1_07,cv3_c047,baseColour,cr3_004313 + đổi sang màu đỏ,1.0,1.0,1.0,0.5,0.0,11.2
+cir,cir_v1_07,cv3_c048,gender,cr3_004085 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,11.4
+cir,cir_v1_07,cv3_c049,baseColour,cr3_002182 + giống vậy nhưng màu be,1.0,1.0,1.0,0.6,0.0,13.6
+cir,cir_v1_07,cv3_c050,baseColour,cr3_001895 + đổi sang màu kem,0.0,0.0,1.0,0.0,0.0,7.5
+cir,cir_v1_07,cv3_c051,baseColour,cr3_002557 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,8.8
+cir,cir_v1_07,cv3_c052,baseColour,cr3_002636 + giống vậy nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,7.6
+cir,cir_v1_07,cv3_c053,gender,cr3_003802 + phiên bản nữ,1.0,0.8889,1.0,1.0,0.0,15.8
+cir,cir_v1_07,cv3_c054,baseColour,cr3_001850 + nhưng màu xanh dương,1.0,0.8521,1.0,1.0,0.0,11.1
+cir,cir_v1_07,cv3_c055,baseColour,cr3_003291 + giống vậy nhưng màu hồng,1.0,1.0,1.0,1.0,0.0,10.1
+cir,cir_v1_07,cv3_c056,baseColour,cr3_003798 + giống vậy nhưng màu cam,1.0,1.0,1.0,0.5,0.0,7.6
+cir,cir_v1_07,cv3_c057,baseColour,cr3_003060 + nhưng màu xanh dương,1.0,0.89,0.9,1.0,0.0,6.1
+cir,cir_v1_07,cv3_c058,baseColour,cr3_001762 + đổi sang màu đen,1.0,0.8789,1.0,1.0,0.0,6.4
+cir,cir_v1_07,cv3_c059,baseColour,cr3_002005 + nhưng màu kem,1.0,0.02,1.0,0.1,0.0,10.7
+cir,cir_v1_07,cv3_c060,baseColour,cr3_003983 + giống vậy nhưng màu trắng,1.0,1.0,1.0,1.0,0.0,7.0
+cir,cir_v1_07,cv3_c061,baseColour,cr3_003329 + đổi sang màu đỏ,1.0,1.0,1.0,0.5,0.0,10.8
+cir,cir_v1_07,cv3_c062,baseColour,cr3_003695 + đổi sang màu xanh dương,1.0,0.7571,1.0,1.0,0.0,9.0
+cir,cir_v1_07,cv3_c063,baseColour,cr3_001294 + đổi sang màu xanh navy,1.0,1.0,1.0,0.3,0.0,9.7
+cir,cir_v1_07,cv3_c064,baseColour,cr3_003529 + nhưng màu đỏ,1.0,1.0,1.0,0.7,0.0,9.7
+cir,cir_v1_07,cv3_c065,baseColour,cr3_003651 + nhưng màu xám,1.0,1.0,1.0,1.0,0.0,14.3
+cir,cir_v1_07,cv3_c066,gender,cr3_001165 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,13.7
+cir,cir_v1_07,cv3_c067,baseColour,cr3_003850 + đổi sang màu xám,1.0,1.0,1.0,1.0,0.0,18.2
+cir,cir_v1_07,cv3_c068,baseColour,cr3_003469 + đổi sang màu cam,1.0,1.0,1.0,0.9,0.0,11.0
+cir,cir_v1_07,cv3_c069,baseColour,cr3_003410 + nhung mau be,1.0,1.0,1.0,0.6,0.0,5.5
+cir,cir_v1_07,cv3_c070,baseColour,cr3_003244 + nhung mau do,1.0,1.0,0.9,0.5,0.0,8.3
+cir,cir_v1_07,cv3_c071,baseColour,cr3_003032 + doi sang mau xanh navy,1.0,1.0,1.0,0.6,0.0,11.0
+cir,cir_v1_07,cv3_c072,baseColour,cr3_003139 + giống vậy nhưng màu kem,0.0,0.0,1.0,0.0,0.0,9.3
+cir,cir_v1_07,cv3_c073,baseColour,cr3_003234 + nhưng màu xanh lá,1.0,1.0,1.0,1.0,0.0,10.4
+cir,cir_v1_07,cv3_c074,baseColour,cr3_000002 + giống vậy nhưng màu be,1.0,1.0,0.9,0.6,0.0,9.4
+cir,cir_v1_07,cv3_c075,baseColour,cr3_004013 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,17.4
+cir,cir_v1_07,cv3_c076,baseColour,cr3_001985 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,7.4
+cir,cir_v1_07,cv3_c077,baseColour,cr3_003434 + nhưng màu be,1.0,1.0,1.0,1.0,0.0,7.2
+cir,cir_v1_07,cv3_c078,gender,cr3_002453 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,10.3
+cir,cir_v1_07,cv3_c079,gender,cr3_000253 + mẫu dành cho nữ,1.0,1.0,1.0,0.8,0.0,4.0
+cir,cir_v1_07,cv3_c080,baseColour,cr3_003036 + giong vay nhung mau xam,1.0,1.0,1.0,0.5,0.0,12.8
+cir,cir_v1_07,cv3_c081,gender,cr3_002647 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,10.2
+cir,cir_v1_07,cv3_c082,gender,cr3_001107 + mẫu dành cho nữ,1.0,1.0,1.0,1.0,0.0,12.8
+cir,cir_v1_07,cv3_c083,baseColour,cr3_003922 + giống vậy nhưng màu be,1.0,1.0,1.0,0.4,0.0,13.5
+cir,cir_v1_07,cv3_c084,baseColour,cr3_003994 + giống vậy nhưng màu be,1.0,1.0,1.0,0.9,0.0,12.0
+cir,cir_v1_07,cv3_c085,baseColour,cr3_002456 + đổi sang màu xanh dương,1.0,1.0,1.0,1.0,0.0,15.2
+cir,cir_v1_07,cv3_c086,baseColour,cr3_004254 + nhưng màu kem,0.0,0.0,1.0,0.0,0.0,11.0
+cir,cir_v1_07,cv3_c087,gender,cr3_003548 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,10.8
+cir,cir_v1_07,cv3_c088,baseColour,cr3_000757 + nhung mau hong,1.0,0.8367,1.0,0.6,0.0,6.9
+cir,cir_v1_07,cv3_c089,baseColour,cr3_002179 + giống vậy nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,13.5
+cir,cir_v1_07,cv3_c090,baseColour,cr3_001550 + giong vay nhung mau xam,1.0,0.9429,1.0,0.5,0.0,6.2
+cir,cir_v1_07,cv3_c091,baseColour,cr3_003551 + nhưng màu kem,0.0,0.0,1.0,0.0,0.0,9.7
+cir,cir_v1_07,cv3_c092,baseColour,cr3_002514 + đổi sang màu trắng,1.0,1.0,1.0,0.4,0.0,4.5
+cir,cir_v1_07,cv3_c093,gender,cr3_004249 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,6.7
+cir,cir_v1_07,cv3_c094,gender,cr3_003197 + mẫu dành cho nữ,1.0,0.575,1.0,1.0,0.0,15.3
+cir,cir_v1_07,cv3_c095,gender,cr3_000134 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,13.7
+cir,cir_v1_07,cv3_c096,baseColour,cr3_004011 + đổi sang màu đỏ,1.0,1.0,1.0,1.0,0.0,16.7
+cir,cir_v1_07,cv3_c097,baseColour,cr3_004038 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,9.2
+cir,cir_v1_07,cv3_c098,gender,cr3_001086 + nhung cho nam,1.0,1.0,1.0,1.0,0.0,7.4
+cir,cir_v1_07,cv3_c099,gender,cr3_003061 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,17.4
+cir,cir_v1_07,cv3_c100,baseColour,cr3_001503 + đổi sang màu xanh navy,1.0,1.0,1.0,0.4,0.0,10.5
+cir,cir_v1_07,cv3_c101,baseColour,cr3_001472 + giống vậy nhưng màu hồng,1.0,0.9667,1.0,0.5,0.0,10.9
+cir,cir_v1_07,cv3_c102,gender,cr3_002478 + nhưng cho nữ,1.0,0.9762,1.0,0.6,0.0,13.2
+cir,cir_v1_07,cv3_c103,gender,cr3_001622 + mẫu dành cho nữ,1.0,1.0,1.0,0.5,0.0,12.6
+cir,cir_v1_07,cv3_c104,baseColour,cr3_001380 + giống vậy nhưng màu đỏ,1.0,1.0,1.0,1.0,0.0,12.3
+cir,cir_v1_07,cv3_c105,baseColour,cr3_000035 + nhung mau kem,1.0,0.0536,1.0,0.2,0.0,6.2
+cir,cir_v1_07,cv3_c106,baseColour,cr3_004386 + đổi sang màu đen,1.0,0.9,1.0,1.0,0.0,9.1
+cir,cir_v1_07,cv3_c107,gender,cr3_001474 + phiên bản nữ,1.0,1.0,1.0,0.4,0.0,7.2
+cir,cir_v1_07,cv3_c108,gender,cr3_002882 + phien ban nu,1.0,1.0,1.0,0.4,0.0,7.3
+cir,cir_v1_07,cv3_c109,baseColour,cr3_004210 + giống vậy nhưng màu xanh navy,1.0,1.0,1.0,0.5,0.0,7.0
+cir,cir_v1_07,cv3_c110,baseColour,cr3_002894 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,6.5
+cir,cir_v1_07,cv3_c111,baseColour,cr3_003980 + giống vậy nhưng màu xanh navy,1.0,1.0,1.0,0.3,0.0,9.3
+cir,cir_v1_07,cv3_c112,baseColour,cr3_004406 + đổi sang màu đen,1.0,1.0,1.0,0.8,0.0,9.1
+cir,cir_v1_07,cv3_c113,gender,cr3_001791 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,10.9
+cir,cir_v1_07,cv3_c114,baseColour,cr3_002472 + đổi sang màu xanh dương,1.0,1.0,1.0,1.0,0.0,13.8
+cir,cir_v1_07,cv3_c115,gender,cr3_001325 + mẫu dành cho nữ,1.0,1.0,1.0,0.9,0.0,14.9
+cir,cir_v1_07,cv3_c116,baseColour,cr3_004345 + nhưng màu nâu,1.0,1.0,1.0,0.4,0.0,9.7
+cir,cir_v1_07,cv3_c117,gender,cr3_000098 + nhung cho nam,1.0,1.0,1.0,0.5,0.0,11.9
+cir,cir_v1_07,cv3_c118,baseColour,cr3_003719 + nhung mau do,1.0,1.0,1.0,1.0,0.0,11.8
+cir,cir_v1_07,cv3_c119,baseColour,cr3_001717 + giống vậy nhưng màu be,1.0,1.0,1.0,1.0,0.0,11.1
+cir,cir_v1_08,cv3_c000,baseColour,cr3_001698 + nhưng màu xanh navy,1.0,1.0,1.0,0.8,0.0,11.9
+cir,cir_v1_08,cv3_c001,baseColour,cr3_000215 + giong vay nhung mau den,1.0,1.0,0.8,0.8,0.0,4.9
+cir,cir_v1_08,cv3_c002,baseColour,cr3_003754 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,13.8
+cir,cir_v1_08,cv3_c003,gender,cr3_003279 + mau danh cho nu,1.0,1.0,1.0,1.0,0.0,7.9
+cir,cir_v1_08,cv3_c004,baseColour,cr3_000605 + đổi sang màu trắng,1.0,1.0,1.0,0.4,0.0,5.6
+cir,cir_v1_08,cv3_c005,baseColour,cr3_000552 + giống vậy nhưng màu màu da,0.0,0.0,1.0,0.0,0.0,7.4
+cir,cir_v1_08,cv3_c006,baseColour,cr3_003184 + giong vay nhung mau hong,1.0,0.8084,0.8,0.9,0.0,14.5
+cir,cir_v1_08,cv3_c007,baseColour,cr3_003854 + giống vậy nhưng màu trắng,1.0,1.0,1.0,1.0,0.0,35.3
+cir,cir_v1_08,cv3_c008,baseColour,cr3_002985 + nhưng màu đen,1.0,0.3565,1.0,1.0,0.0,21.8
+cir,cir_v1_08,cv3_c009,gender,cr3_004101 + phiên bản nam,1.0,0.75,1.0,0.3,0.0,20.2
+cir,cir_v1_08,cv3_c010,baseColour,cr3_002973 + giống vậy nhưng màu đỏ,1.0,1.0,1.0,1.0,0.0,30.3
+cir,cir_v1_08,cv3_c011,baseColour,cr3_003436 + doi sang mau kaki,1.0,1.0,1.0,1.0,0.0,17.5
+cir,cir_v1_08,cv3_c012,gender,cr3_001156 + nhưng cho nữ,1.0,0.8664,1.0,1.0,0.0,14.7
+cir,cir_v1_08,cv3_c013,baseColour,cr3_001164 + giống vậy nhưng màu cam,1.0,1.0,1.0,0.9,0.0,20.2
+cir,cir_v1_08,cv3_c014,baseColour,cr3_000048 + đổi sang màu xanh navy,1.0,1.0,1.0,1.0,0.0,14.5
+cir,cir_v1_08,cv3_c015,baseColour,cr3_003232 + nhưng màu đỏ,1.0,1.0,1.0,0.7,0.0,14.4
+cir,cir_v1_08,cv3_c016,gender,cr3_003359 + nhưng cho nam,1.0,1.0,1.0,0.4,0.0,12.6
+cir,cir_v1_08,cv3_c017,baseColour,cr3_002088 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,24.0
+cir,cir_v1_08,cv3_c018,baseColour,cr3_002186 + đổi sang màu nâu,1.0,1.0,1.0,1.0,0.0,13.9
+cir,cir_v1_08,cv3_c019,baseColour,cr3_001206 + đổi sang màu đỏ,1.0,0.9667,0.9,1.0,0.0,15.7
+cir,cir_v1_08,cv3_c020,baseColour,cr3_001117 + doi sang mau trang,1.0,1.0,1.0,1.0,0.0,10.4
+cir,cir_v1_08,cv3_c021,gender,cr3_001125 + phien ban nu,1.0,1.0,1.0,1.0,0.0,11.7
+cir,cir_v1_08,cv3_c022,baseColour,cr3_004227 + nhưng màu tím,1.0,1.0,1.0,0.8,0.0,12.6
+cir,cir_v1_08,cv3_c023,gender,cr3_004012 + phien ban nam,1.0,1.0,1.0,1.0,0.0,8.9
+cir,cir_v1_08,cv3_c024,gender,cr3_001414 + nhưng cho nữ,1.0,1.0,1.0,0.5,0.0,17.7
+cir,cir_v1_08,cv3_c025,baseColour,cr3_003888 + nhưng màu xanh navy,1.0,1.0,1.0,1.0,0.0,20.5
+cir,cir_v1_08,cv3_c026,baseColour,cr3_001446 + giống vậy nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,21.0
+cir,cir_v1_08,cv3_c027,gender,cr3_004282 + phiên bản nam,1.0,1.0,1.0,0.4,0.0,10.8
+cir,cir_v1_08,cv3_c028,gender,cr3_001175 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,13.8
+cir,cir_v1_08,cv3_c029,gender,cr3_004397 + nhung cho nam,1.0,1.0,1.0,1.0,0.0,8.7
+cir,cir_v1_08,cv3_c030,baseColour,cr3_001461 + giong vay nhung mau den,1.0,1.0,1.0,1.0,0.0,14.4
+cir,cir_v1_08,cv3_c031,baseColour,cr3_003685 + đổi sang màu nâu,1.0,1.0,1.0,1.0,0.0,11.1
+cir,cir_v1_08,cv3_c032,gender,cr3_004182 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,19.3
+cir,cir_v1_08,cv3_c033,baseColour,cr3_001078 + giống vậy nhưng màu đỏ,1.0,1.0,1.0,0.9,0.0,18.5
+cir,cir_v1_08,cv3_c034,baseColour,cr3_003558 + giống vậy nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,17.1
+cir,cir_v1_08,cv3_c035,gender,cr3_003910 + phiên bản nữ,1.0,0.78,1.0,1.0,0.0,16.9
+cir,cir_v1_08,cv3_c036,baseColour,cr3_003981 + nhung mau hong,1.0,0.8056,0.7,0.5,0.0,9.8
+cir,cir_v1_08,cv3_c037,gender,cr3_001467 + mẫu dành cho nam,1.0,1.0,1.0,0.9,0.0,7.4
+cir,cir_v1_08,cv3_c038,baseColour,cr3_003897 + giong vay nhung mau hong,1.0,0.8056,0.9,0.7,0.0,11.9
+cir,cir_v1_08,cv3_c039,baseColour,cr3_002463 + giong vay nhung mau be,1.0,1.0,0.6,0.7,0.0,6.7
+cir,cir_v1_08,cv3_c040,gender,cr3_000942 + nhưng cho nữ,1.0,0.9444,1.0,0.8,0.0,6.3
+cir,cir_v1_08,cv3_c041,baseColour,cr3_004175 + đổi sang màu be,1.0,1.0,1.0,1.0,0.0,8.0
+cir,cir_v1_08,cv3_c042,baseColour,cr3_000255 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,8.8
+cir,cir_v1_08,cv3_c043,baseColour,cr3_000981 + đổi sang màu đỏ,1.0,1.0,1.0,0.8,0.0,9.6
+cir,cir_v1_08,cv3_c044,baseColour,cr3_001456 + đổi sang màu trắng,1.0,1.0,1.0,1.0,0.0,17.1
+cir,cir_v1_08,cv3_c045,gender,cr3_001396 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,11.5
+cir,cir_v1_08,cv3_c046,gender,cr3_004409 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,10.1
+cir,cir_v1_08,cv3_c047,baseColour,cr3_004313 + đổi sang màu đỏ,1.0,1.0,0.9,1.0,0.0,7.3
+cir,cir_v1_08,cv3_c048,gender,cr3_004085 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,7.5
+cir,cir_v1_08,cv3_c049,baseColour,cr3_002182 + giống vậy nhưng màu be,1.0,1.0,1.0,0.6,0.0,9.0
+cir,cir_v1_08,cv3_c050,baseColour,cr3_001895 + đổi sang màu kem,1.0,0.0143,1.0,0.1,0.0,12.3
+cir,cir_v1_08,cv3_c051,baseColour,cr3_002557 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,15.1
+cir,cir_v1_08,cv3_c052,baseColour,cr3_002636 + giống vậy nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,15.4
+cir,cir_v1_08,cv3_c053,gender,cr3_003802 + phiên bản nữ,1.0,0.8889,1.0,1.0,0.0,17.5
+cir,cir_v1_08,cv3_c054,baseColour,cr3_001850 + nhưng màu xanh dương,1.0,0.8521,1.0,1.0,0.0,18.1
+cir,cir_v1_08,cv3_c055,baseColour,cr3_003291 + giống vậy nhưng màu hồng,1.0,0.8664,0.9,1.0,0.0,12.7
+cir,cir_v1_08,cv3_c056,baseColour,cr3_003798 + giống vậy nhưng màu cam,1.0,1.0,1.0,0.5,0.0,13.7
+cir,cir_v1_08,cv3_c057,baseColour,cr3_003060 + nhưng màu xanh dương,1.0,0.89,0.9,1.0,0.0,9.9
+cir,cir_v1_08,cv3_c058,baseColour,cr3_001762 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,18.2
+cir,cir_v1_08,cv3_c059,baseColour,cr3_002005 + nhưng màu kem,0.0,0.0,1.0,0.0,0.0,24.5
+cir,cir_v1_08,cv3_c060,baseColour,cr3_003983 + giống vậy nhưng màu trắng,1.0,1.0,1.0,1.0,0.0,15.3
+cir,cir_v1_08,cv3_c061,baseColour,cr3_003329 + đổi sang màu đỏ,1.0,1.0,1.0,0.7,0.0,15.0
+cir,cir_v1_08,cv3_c062,baseColour,cr3_003695 + đổi sang màu xanh dương,1.0,0.7904,1.0,1.0,0.0,13.3
+cir,cir_v1_08,cv3_c063,baseColour,cr3_001294 + đổi sang màu xanh navy,1.0,1.0,1.0,0.8,0.0,11.4
+cir,cir_v1_08,cv3_c064,baseColour,cr3_003529 + nhưng màu đỏ,1.0,1.0,1.0,1.0,0.0,10.3
+cir,cir_v1_08,cv3_c065,baseColour,cr3_003651 + nhưng màu xám,1.0,1.0,1.0,1.0,0.0,11.6
+cir,cir_v1_08,cv3_c066,gender,cr3_001165 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,10.1
+cir,cir_v1_08,cv3_c067,baseColour,cr3_003850 + đổi sang màu xám,1.0,1.0,1.0,1.0,0.0,16.4
+cir,cir_v1_08,cv3_c068,baseColour,cr3_003469 + đổi sang màu cam,1.0,1.0,1.0,0.9,0.0,13.2
+cir,cir_v1_08,cv3_c069,baseColour,cr3_003410 + nhung mau be,1.0,1.0,1.0,0.8,0.0,6.9
+cir,cir_v1_08,cv3_c070,baseColour,cr3_003244 + nhung mau do,1.0,1.0,0.9,0.6,0.0,7.1
+cir,cir_v1_08,cv3_c071,baseColour,cr3_003032 + doi sang mau xanh navy,1.0,1.0,1.0,0.8,0.0,12.4
+cir,cir_v1_08,cv3_c072,baseColour,cr3_003139 + giống vậy nhưng màu kem,0.0,0.0,1.0,0.0,0.0,10.9
+cir,cir_v1_08,cv3_c073,baseColour,cr3_003234 + nhưng màu xanh lá,1.0,1.0,1.0,1.0,0.0,12.4
+cir,cir_v1_08,cv3_c074,baseColour,cr3_000002 + giống vậy nhưng màu be,1.0,1.0,0.7,0.8,0.0,5.0
+cir,cir_v1_08,cv3_c075,baseColour,cr3_004013 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,13.6
+cir,cir_v1_08,cv3_c076,baseColour,cr3_001985 + đổi sang màu đen,1.0,1.0,1.0,1.0,0.0,10.8
+cir,cir_v1_08,cv3_c077,baseColour,cr3_003434 + nhưng màu be,1.0,1.0,1.0,1.0,0.0,11.5
+cir,cir_v1_08,cv3_c078,gender,cr3_002453 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,17.3
+cir,cir_v1_08,cv3_c079,gender,cr3_000253 + mẫu dành cho nữ,1.0,1.0,1.0,0.8,0.0,7.0
+cir,cir_v1_08,cv3_c080,baseColour,cr3_003036 + giong vay nhung mau xam,1.0,0.9167,1.0,0.8,0.0,14.3
+cir,cir_v1_08,cv3_c081,gender,cr3_002647 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,21.0
+cir,cir_v1_08,cv3_c082,gender,cr3_001107 + mẫu dành cho nữ,1.0,1.0,1.0,1.0,0.0,10.9
+cir,cir_v1_08,cv3_c083,baseColour,cr3_003922 + giống vậy nhưng màu be,1.0,1.0,1.0,1.0,0.0,9.6
+cir,cir_v1_08,cv3_c084,baseColour,cr3_003994 + giống vậy nhưng màu be,1.0,1.0,1.0,1.0,0.0,14.0
+cir,cir_v1_08,cv3_c085,baseColour,cr3_002456 + đổi sang màu xanh dương,1.0,1.0,1.0,1.0,0.0,11.3
+cir,cir_v1_08,cv3_c086,baseColour,cr3_004254 + nhưng màu kem,0.0,0.0,1.0,0.0,0.0,9.0
+cir,cir_v1_08,cv3_c087,gender,cr3_003548 + phiên bản nữ,1.0,1.0,1.0,1.0,0.0,12.6
+cir,cir_v1_08,cv3_c088,baseColour,cr3_000757 + nhung mau hong,1.0,1.0,0.9,0.8,0.0,13.5
+cir,cir_v1_08,cv3_c089,baseColour,cr3_002179 + giống vậy nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,15.4
+cir,cir_v1_08,cv3_c090,baseColour,cr3_001550 + giong vay nhung mau xam,1.0,1.0,1.0,0.8,0.0,11.3
+cir,cir_v1_08,cv3_c091,baseColour,cr3_003551 + nhưng màu kem,0.0,0.0,1.0,0.0,0.0,12.6
+cir,cir_v1_08,cv3_c092,baseColour,cr3_002514 + đổi sang màu trắng,1.0,1.0,1.0,0.4,0.0,5.2
+cir,cir_v1_08,cv3_c093,gender,cr3_004249 + nhưng cho nam,1.0,1.0,1.0,1.0,0.0,6.8
+cir,cir_v1_08,cv3_c094,gender,cr3_003197 + mẫu dành cho nữ,1.0,0.4556,1.0,1.0,0.0,11.2
+cir,cir_v1_08,cv3_c095,gender,cr3_000134 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,9.1
+cir,cir_v1_08,cv3_c096,baseColour,cr3_004011 + đổi sang màu đỏ,1.0,1.0,1.0,1.0,0.0,10.5
+cir,cir_v1_08,cv3_c097,baseColour,cr3_004038 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,8.2
+cir,cir_v1_08,cv3_c098,gender,cr3_001086 + nhung cho nam,1.0,1.0,1.0,1.0,0.0,7.2
+cir,cir_v1_08,cv3_c099,gender,cr3_003061 + mẫu dành cho nam,1.0,1.0,1.0,1.0,0.0,11.5
+cir,cir_v1_08,cv3_c100,baseColour,cr3_001503 + đổi sang màu xanh navy,1.0,1.0,1.0,0.9,0.0,8.4
+cir,cir_v1_08,cv3_c101,baseColour,cr3_001472 + giống vậy nhưng màu hồng,1.0,1.0,1.0,0.6,0.0,25.0
+cir,cir_v1_08,cv3_c102,gender,cr3_002478 + nhưng cho nữ,1.0,0.8333,1.0,0.5,0.0,15.1
+cir,cir_v1_08,cv3_c103,gender,cr3_001622 + mẫu dành cho nữ,1.0,0.8667,1.0,0.5,0.0,16.5
+cir,cir_v1_08,cv3_c104,baseColour,cr3_001380 + giống vậy nhưng màu đỏ,1.0,1.0,1.0,1.0,0.0,24.7
+cir,cir_v1_08,cv3_c105,baseColour,cr3_000035 + nhung mau kem,1.0,0.0333,1.0,0.1,0.0,13.0
+cir,cir_v1_08,cv3_c106,baseColour,cr3_004386 + đổi sang màu đen,1.0,0.89,1.0,1.0,0.0,15.5
+cir,cir_v1_08,cv3_c107,gender,cr3_001474 + phiên bản nữ,1.0,1.0,1.0,0.4,0.0,12.9
+cir,cir_v1_08,cv3_c108,gender,cr3_002882 + phien ban nu,1.0,1.0,1.0,0.4,0.0,11.2
+cir,cir_v1_08,cv3_c109,baseColour,cr3_004210 + giống vậy nhưng màu xanh navy,1.0,1.0,1.0,0.9,0.0,8.9
+cir,cir_v1_08,cv3_c110,baseColour,cr3_002894 + nhưng màu xanh dương,1.0,1.0,1.0,1.0,0.0,9.3
+cir,cir_v1_08,cv3_c111,baseColour,cr3_003980 + giống vậy nhưng màu xanh navy,1.0,1.0,1.0,0.9,0.0,16.3
+cir,cir_v1_08,cv3_c112,baseColour,cr3_004406 + đổi sang màu đen,1.0,1.0,0.9,1.0,0.0,13.4
+cir,cir_v1_08,cv3_c113,gender,cr3_001791 + nhưng cho nữ,1.0,1.0,1.0,1.0,0.0,11.5
+cir,cir_v1_08,cv3_c114,baseColour,cr3_002472 + đổi sang màu xanh dương,1.0,1.0,1.0,1.0,0.0,10.2
+cir,cir_v1_08,cv3_c115,gender,cr3_001325 + mẫu dành cho nữ,1.0,1.0,1.0,0.9,0.0,13.3
+cir,cir_v1_08,cv3_c116,baseColour,cr3_004345 + nhưng màu nâu,1.0,1.0,1.0,1.0,0.0,12.3
+cir,cir_v1_08,cv3_c117,gender,cr3_000098 + nhung cho nam,1.0,1.0,1.0,0.5,0.0,15.8
+cir,cir_v1_08,cv3_c118,baseColour,cr3_003719 + nhung mau do,1.0,1.0,1.0,1.0,0.0,10.7
+cir,cir_v1_08,cv3_c119,baseColour,cr3_001717 + giống vậy nhưng màu be,1.0,1.0,1.0,1.0,0.0,14.9

@@ -64,3 +64,6 @@ index/bench_own_query_cache_crawl_v3/
 index/bench_own_crawl_v2_test_*/
 index/bench_own_crawl_v3_*/
 index/p5_trunc_cache/
+
+# Toan bo du lieu cuc bo (anh, checkpoint, tai khoan) - khong dua len GitHub
+data/

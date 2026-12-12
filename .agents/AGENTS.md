@@ -32,6 +32,8 @@ Trạng thái hiện tại:
 **Luật 1 — Agent không huấn luyện.**
 Agent không train, fine-tune, đổi trọng số, thêm adapter hay ghi đè bất kỳ `best_model.pt` nào trên máy này.
 Huấn luyện lại chỉ do người dùng làm trên Colab. Cải tiến của agent nằm ở tầng suy luận (parser, lexicon, rerank, index).
+Ngoại lệ (người dùng duyệt 11/12/2026): agent được train trên máy **riêng** mô hình phụ trợ MobileNetV4
+(phân loại ảnh tải lên + cổng chặn ảnh không phải thời trang), lưu ở `data/catalog/mnv4/`. Không áp dụng cho SigLIP/SigLIP2.
 Khi người dùng đưa checkpoint mới vào dùng:
 1. Lưu `config.yaml` hiện tại thành `config.yaml.bak_<tên_cũ>`.
 2. Cập nhật mục `checkpoint` (`model_name`, `checkpoint_hash`, `max_text_length`, `text_lowercase`) và `paths.checkpoint_file`.

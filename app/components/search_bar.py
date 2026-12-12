@@ -46,6 +46,16 @@ def _uploader_key() -> str:
     return f"u_img_{st.session_state.get('u_img_nonce', 0)}"
 
 
+def _camera_key() -> str:
+    return f"u_cam_{st.session_state.get('u_img_nonce', 0)}"
+
+
+def _active_upload() -> Any:
+    """Ảnh đang dùng: ảnh tải lên, nếu không có thì ảnh vừa chụp bằng camera (None nếu chưa có)."""
+    up = st.session_state.get(_uploader_key())
+    return up if up is not None else st.session_state.get(_camera_key())
+
+
 def clear_image() -> None:
     """Bỏ ảnh đã chọn: đổi key của ô tải ảnh để Streamlit tạo ô mới rỗng."""
     st.session_state["u_img_nonce"] = st.session_state.get("u_img_nonce", 0) + 1
@@ -60,7 +70,7 @@ def apply_chip(text: str) -> None:
 
 def current_image() -> Optional[Dict[str, Any]]:
     """Ảnh đang chọn ({"image": PIL, "bytes": ..., "name": ...}) hoặc None; ảnh hỏng/ quá lớn -> cảnh báo."""
-    up = st.session_state.get(_uploader_key())
+    up = _active_upload()
     if up is None:
         return None
     data = up.getvalue()
@@ -109,14 +119,14 @@ def render_search_bar(active_text: Optional[str], on_home: bool = True) -> Optio
     st.session_state.setdefault("u_q", "")
     # Vừa chọn ảnh mới (khác ảnh lần trước): xóa câu của lần tìm trước TRƯỚC khi vẽ ô chữ,
     # để "chỉ ảnh" không vô tình thành "ảnh + câu cũ" (CIR).
-    up = st.session_state.get(_uploader_key())
+    up = _active_upload()
     fid = getattr(up, "file_id", None)
     if fid and fid != st.session_state.get("u_last_img_id"):
         st.session_state["u_q"] = ""
         # tìm ngay mẫu giống ảnh (Enter trong ô chữ rỗng không gửi được form của Streamlit)
         st.session_state["u_request"] = {"text": "", "use_image": True}
     st.session_state["u_last_img_id"] = fid
-    has_img = st.session_state.get(_uploader_key()) is not None
+    has_img = up is not None
 
     request: Optional[Dict[str, Any]] = None
     c_form, c_img = st.columns([7, 2], vertical_alignment="bottom")
@@ -140,6 +150,9 @@ def render_search_bar(active_text: Optional[str], on_home: bool = True) -> Optio
                 with st.container(key="u_img_box"):
                     st.file_uploader("Tải ảnh sản phẩm", type=IMAGE_TYPES, key=_uploader_key(),
                                      label_visibility="collapsed")
+                    # Chụp ảnh: chỉ bật camera khi người dùng chọn, để trình duyệt không hỏi quyền mỗi lần mở popover
+                    if st.toggle("Chụp ảnh bằng camera", key=f"u_cam_on_{st.session_state.get('u_img_nonce', 0)}"):
+                        st.camera_input("Chụp ảnh sản phẩm", key=_camera_key(), label_visibility="collapsed")
             if has_img:
                 st.button("✕", key="u_img_clear", on_click=clear_image, help="Bỏ ảnh")
 

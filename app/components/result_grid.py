@@ -17,6 +17,8 @@ from app.components.results_view import apply_filters, filter_options
 from app.i18n_vi import product_name_vi, translate_article_type, translate_color, translate_gender
 from app.search_router import PAGE_STEP
 
+TOP_N_SHOWN = 10  # số sản phẩm hiện cho người mua
+
 logger = logging.getLogger(__name__)
 
 # Giá trị trường "brand" là tên bộ dữ liệu chứ không phải thương hiệu thật -> không hiện, không lọc
@@ -160,30 +162,69 @@ def _render_filter_pills(results: Sequence[Dict[str, Any]], nonce: int) -> Dict[
 
 
 def _reset_filters(nonce: int) -> None:
-    for field, _, _ in USER_FILTERS:
-        st.session_state[f"u_flt_{field}_{nonce}"] = []
+    for k in list(st.session_state.keys()):
+        if isinstance(k, str) and k.startswith("u_cb_") and k.endswith(f"_{nonce}"):
+            st.session_state[k] = False
 
 
-def render_results_area(results: List[Dict[str, Any]], nonce: int) -> None:
-    """Chip lọc + lưới 20 thẻ + "Xem thêm". nonce đổi mỗi lần tìm mới (bộ lọc và số thẻ về mặc định)."""
+SORTS = ("Phù hợp nhất", "Tên A → Z", "Tên Z → A")
+
+
+def _render_filter_sidebar(results: Sequence[Dict[str, Any]], nonce: int) -> Dict[str, List[str]]:
+    """Cột lọc bên trái kiểu sàn thương mại: mỗi nhóm là tiêu đề + danh sách ô chọn (giá trị kèm số lượng)."""
+    opts = user_filter_options(results)
+    selected: Dict[str, List[str]] = {}
+    any_on = False
+    with st.container(key=f"u_side_{nonce}"):
+        for field, label, fmt in USER_FILTERS:
+            values = opts.get(field) or []
+            if len(values) < 2:
+                continue
+            st.markdown(f'<div class="u-side-head">{html.escape(label)}</div>', unsafe_allow_html=True)
+            chosen = []
+            for i, (v, n) in enumerate(values):
+                if st.checkbox(f"{fmt(v)} ({n})", key=f"u_cb_{field}_{i}_{nonce}"):
+                    chosen.append(v)
+            selected[field] = chosen
+            any_on = any_on or bool(chosen)
+        if any_on:
+            st.button("Bỏ tất cả bộ lọc", key=f"u_flt_clear_{nonce}", type="tertiary",
+                      on_click=_reset_filters, args=(nonce,))
+    return selected
+
+
+def sort_items(items: Sequence[Dict[str, Any]], how: str) -> List[Dict[str, Any]]:
+    if how == SORTS[1]:
+        return sorted(items, key=lambda it: display_name(it).lower())
+    if how == SORTS[2]:
+        return sorted(items, key=lambda it: display_name(it).lower(), reverse=True)
+    return list(items)
+
+
+def render_results_area(results: List[Dict[str, Any]], nonce: int, query_label: str = "",
+                        top_extra: Optional[Callable[[], None]] = None) -> None:
+    """Bố cục kiểu sàn: cột lọc bên trái; bên phải là dòng "N sản phẩm" + Sắp xếp, hàng sản phẩm người bán
+    (top_extra) và lưới top 10. Lọc chạy trên K_UI ứng viên đã lấy, không gọi lại engine."""
     if not results:
         st.info("Chưa có sản phẩm phù hợp. Thử mô tả khác hoặc bớt chi tiết.")
         return
-    selected = _render_filter_pills(results, nonce)
+    c_side, c_main = st.columns([1, 4], gap="large")
+    with c_side:
+        selected = _render_filter_sidebar(results, nonce)
     shown = apply_filters(results, selected)
-    sig = (nonce, tuple((f, tuple(v)) for f, v in sorted(selected.items())))
-    if st.session_state.get("u_grid_sig") != sig:  # tìm mới hoặc đổi bộ lọc -> về 20 thẻ đầu
-        st.session_state["u_grid_sig"] = sig
-        st.session_state["u_n_shown"] = PAGE_STEP
-    if not shown:
-        st.info("Chưa có sản phẩm phù hợp — thử bỏ bớt bộ lọc.")
-        st.button("Bỏ tất cả bộ lọc", key=f"u_flt_reset_{nonce}", on_click=_reset_filters, args=(nonce,))
-        return
-    if len(shown) != len(results):
-        st.markdown(f'<div class="u-note">{len(shown)} sản phẩm khớp bộ lọc</div>', unsafe_allow_html=True)
-    page, rest = visible_slice(shown, st.session_state.get("u_n_shown", PAGE_STEP))
-    render_grid(page, key=f"g{nonce}")
-    if rest:
-        if st.button(f"Xem thêm (còn {rest})", key=f"u_more_{nonce}", use_container_width=True):
-            st.session_state["u_n_shown"] = st.session_state.get("u_n_shown", PAGE_STEP) + PAGE_STEP
-            st.rerun()
+    with c_main:
+        c_cnt, c_sort = st.columns([3, 2], vertical_alignment="center")
+        with c_cnt:
+            st.markdown(f'<div class="u-count">{min(len(shown), TOP_N_SHOWN)} sản phẩm phù hợp nhất'
+                        f'{" (đã lọc)" if len(shown) != len(results) else ""}</div>',
+                        unsafe_allow_html=True)
+        with c_sort:
+            how = st.selectbox("Sắp xếp theo", SORTS, key=f"u_sort_{nonce}", label_visibility="visible")
+        if top_extra is not None:
+            top_extra()
+        if not shown:
+            st.info("Chưa có sản phẩm phù hợp — thử bỏ bớt bộ lọc.")
+            st.button("Bỏ tất cả bộ lọc", key=f"u_flt_reset_{nonce}", on_click=_reset_filters, args=(nonce,))
+            return
+        # Chỉ hiện top 10 (sau lọc); sắp xếp chỉ đổi thứ tự trong 10 sản phẩm này.
+        render_grid(sort_items(shown[:TOP_N_SHOWN], how), key=f"g{nonce}", num_cols=5)

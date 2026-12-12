@@ -1,0 +1,15 @@
+# Fetched from: https://bobui.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:06+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-agent: *
+Allow: /
+Disallow: /import.php
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /xmlrpc.php
+Disallow: /*?utm_
+Disallow: /*?s=
+
+Sitemap: https://bobui.vn/sitemap.xml

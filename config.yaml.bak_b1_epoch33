@@ -1,0 +1,351 @@
+# config.yaml — SigLIP2 + Dense Captioning, tra cứu sản phẩm thời trang TMĐT tiếng Việt
+# Luật dự án: .agents/AGENTS.md. Đề cương: docs/context.md. Tóm tắt repo: .context
+# Đường dẫn dùng dấu /, tương đối so với project_root.
+# Khóa đánh dấu [CODE] được mã nguồn đọc trực tiếp: đổi tên hoặc xóa sẽ làm hỏng script/app/test.
+# Các khóa còn lại ghi lại quy ước của dự án.
+# Bản trước khi đổi checkpoint: config.yaml.bak_vit2 (vit-2), config.yaml.bak_vit1 (vit-1).
+
+project_root: "D:/Kì 7/Hoc_sau_ver4"
+seed: 42                                   # [CODE] seed cố định cho mọi phân chia và thao tác ngẫu nhiên
+
+# ---------------------------------------------------------------- Chỉ tiêu (docs/context.md)
+targets:
+  recall_at_10: 0.85
+  t2i_map: 0.75
+  latency_ms_p95: 200                      # đo riêng từng luồng
+  report_metrics: ["Recall@1", "Recall@5", "Recall@10", "mAP"]
+  no_lowering_targets: true                # Luật 7: không tự hạ chuẩn
+
+# ---------------------------------------------------------------- Checkpoint đang dùng (Luật 1, 4, 6)
+checkpoint:
+  format: "pt_state_dict"
+  model_name: "google/siglip2-so400m-patch16-256"   # [CODE] checkpoint_settings(), SigLIPPreprocessor
+  # SigLIP2: merged_dataset + train_clean_v2, train trên Colab, 43 epoch, giữ epoch 33, batch 256 (02/12/2026)
+  checkpoint_hash: "2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a"   # [CODE] Hash Guard
+  embedding_dim: 1152                      # [CODE]
+  l2_normalize: true
+  max_text_length: 64                      # [CODE] SigLIP2 giữ 64 vị trí gốc (tokenizer Gemma); vit-2 là 128
+  text_lowercase: true                     # [CODE] SigLIP2 được train bằng chữ thường
+  text_padding: "max_length"
+  text_language_in_training: "vi"
+  python_env: ".venv_siglip2"              # cần transformers >= 4.49; Python hệ thống (4.46) chỉ chạy được vit-2
+  previous:                                # chỉ để tra cứu khi quay lại bản cũ
+    vit2: { hash: "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111", config: "config.yaml.bak_vit2", index_backup: "index/_backup_vit2" }
+    vit1: { hash: "e2f82fee26c786c2ea9e521d8341e7bbfc29c0980cebac46688c5522ff64215d", config: "config.yaml.bak_vit1", index_backup: "index/_backup_vit1" }
+
+# ---------------------------------------------------------------- Đường dẫn
+paths:
+  checkpoint_dir: "data/checkpoints_siglip2"
+  checkpoint_file: "data/checkpoints_siglip2/best_model.pt"   # [CODE] chỉ đọc
+  kaggle_dir: "data/fashion-dataset"
+  shopping100k_dir: "data/Shopping100k"
+  catalog: "data/catalog/catalog.parquet"
+  captions_dir: "data/catalog/captions"
+  index_dir: "index"                       # index mới dựng ở thư mục riêng, không ghi đè index_v* cũ
+  reports_dir: "reports"
+  eval_dir: "eval"
+  quarantine: "data/_quarantine"
+  quarantine_log: "reports/quarantine_log.csv"
+  brands_path: "src/brands_v2.json"
+  brands_sha256: "c5283096f649351d4433874915e2e32586118200e576f41b3101495859c1898e"
+
+# ---------------------------------------------------------------- Quyền ghi (Luật 2, 3)
+safety:
+  allowed_write: ["src/", "app/", "scripts/", "tests/", "reports/", "eval/", "index/", "data/catalog/", "data/_quarantine/", "config.yaml", "README_run.md", ".context"]
+  write_on_request_only: ["bao_cao/", "docs/", ".agents/AGENTS.md"]
+  read_only: ["docs/context.md", "notebooks/", "data/checkpoints_siglip-vit/", "data/checkpoints_siglip-vit-2/", "data/checkpoints_siglip2/"]
+  never_overwrite_existing: ["index_v*/", "data/catalog/catalog.parquet", "eval/*.sha256 và tệp được khóa"]
+  permanent_delete: false                  # dữ liệu bị loại -> quarantine + log
+  hash_guard: true                         # Luật 6
+  allow_training: false                    # Luật 1: agent không train; người dùng train trên Colab
+
+# ---------------------------------------------------------------- Tiền xử lý (Luật 4) — một đường code: src/preprocess/pipeline.py
+# Giá trị thật lấy từ mục checkpoint; mục này chỉ ghi lại để đối chiếu.
+preprocess:
+  image_resize: [256, 256]
+  image_interpolation: "BILINEAR"
+  image_processor: "SiglipImageProcessor + tokenizer Gemma (nạp riêng)"
+  text_max_length: 64
+  text_padding: "max_length"
+  parity_check:                            # chạy trước khi embed số lượng lớn (src/eval/parity_check.py)
+    n_samples: 200
+    min_cosine: 0.999                      # nhỏ nhất < 0.999 => DỪNG
+    halt_on_fail: true
+
+# ---------------------------------------------------------------- Nguồn dữ liệu & lọc ảnh
+sources:
+  kaggle_fashion:   { path: "data/fashion-dataset", language: "en", license: "CC0: Public Domain", n_images_raw: 44424 }
+  shopping100k:     { path: "data/Shopping100k", language: "en", license: "Academic non-commercial", n_images_raw: 100713 }
+  crawl_v2:         { path: "data/crawl_v2", role: "đánh giá chính ngoài tập train (bộ crawl đầu tiên)" }
+  crawl_v3:         { path: "data/crawl_v3", role: "kiểm thử độc lập (bộ crawl mới)" }
+  crawl_v4:         { path: "data/crawl_v4", role: "biến thể màu, chỉ cho kho demo" }
+
+image_filter:
+  min_short_side: 224
+  blur_laplacian_var_threshold: 12.0
+  phash_hamming_threshold: 1
+  dedup_hashes: ["sha1", "phash"]
+  dedup_match_attributes: ["articleType", "gender", "baseColour"]
+
+scope:
+  index_scope: "fashion_only"
+  exclude_master_categories: ["Personal Care", "Home", "Sporting Goods"]
+  exclude_article_types: ["Ipad", "Free Gifts", "Fragrance Gift Set", "Key chain", "Water Bottle", "Perfume and Body Mist"]
+  include_article_type_exceptions: ["Wristbands"]
+
+# ---------------------------------------------------------------- Phân chia dữ liệu Kaggle/Myntra
+split:
+  mode: "inherit_checkpoint_train"         # sản phẩm checkpoint đã thấy -> train
+  by: "product"
+  seed: 42                                 # [CODE] tests/test_phase1.py
+  lock_test_list: true
+  test_list_path: "eval/test_split.json"
+  test_list_hash_path: "eval/test_split.sha256"
+  val_list_path: "eval/val_split.json"
+
+# ---------------------------------------------------------------- Dense caption (Luật 5)
+captioning:
+  caption_model: "OpenGVLab/InternVL2-2B"  # mô hình caption chính
+  model_revision: "e4f6747bd20f139e637642c6a058c6bd00b36919"
+  quantization: "8bit"                     # bitsandbytes, người dùng đã duyệt
+  auxiliary_models:
+    - { name: "5CD-AI/Vintern-1B-v3_5", role: "vietnamese_supplement", model_revision: "b98f263eab246eb5269ade64edbdca8a887dc44d", quantization: "8bit" }
+  configs:                                 # báo cáo tách riêng A và B
+    A: { description: "Chỉ InternVL2-2B (+ chuẩn hóa không đổi nội dung)", strategy: "core_only" }
+    B: { description: "InternVL2-2B + Vintern + trích xuất thuộc tính + hợp nhất luật", strategy: "merge_deterministic" }
+    C: { description: "Tham chiếu: chỉ Vintern-1B-v3_5", strategy: "aux_only", reference_only: true }
+  combination_strategy: "merge_v1"
+  require_provenance_fields: ["caption_model", "model_revision", "seed", "generation_params", "combination_method"]
+  language: "vi"
+  seed: 42
+  generation: { max_new_tokens: 96, do_sample: false, num_beams: 1 }
+  pilot_n_images: 200
+  manual_review_n: 20
+  discriminative_first: ["articleType", "gender", "baseColour", "style"]
+  shard_size: 1000
+  resume: true
+  error_log: "reports/caption_errors.csv"
+
+# ---------------------------------------------------------------- FAISS
+faiss:                                     # [CODE] src/index/build_index.py, build_val_gallery.py, scripts/build_*_gallery.py
+  type: "IndexHNSWFlat"
+  dim: 1152
+  M: 32
+  ef_construction: 200
+  ef_search: 128
+  metric: "inner_product"                  # vector L2-normalized => cosine
+  manifest_name: "manifest.json"
+  manifest_fields: ["checkpoint_hash", "catalog_hash", "n_vectors", "hnsw_params", "commit_hash", "seed"]
+
+sanity_check:                              # bắt buộc sau khi dựng index (src/eval/sanity_check.py)
+  max_duplicate_ids: 0
+  max_test_leak_into_train: 0
+  self_query_rank1: true
+  self_query_min_cosine: 0.9999
+  n_vectors_match_manifest: true
+
+# ---------------------------------------------------------------- Đánh giá (AGENTS.md mục C)
+eval:
+  seed: 42
+  topk: [1, 5, 10]
+  # Chỉ đánh giá trên dữ liệu ngoài tập huấn luyện:
+  main_set: "crawl_v2"                     # 10.057 ảnh, 11 thương hiệu ("bộ crawl đầu tiên")
+  dev_set: "crawl_v2_dev"                  # 30% crawl_v2, dùng chỉnh tham số suy luận
+  report_set: "crawl_v2_test"              # 70% crawl_v2, báo cáo
+  independent_test: "crawl_v3"             # 3.587 ảnh, 14 thương hiệu ("bộ crawl mới"), khóa SHA-256, chạy một lần mỗi checkpoint
+  reference_only: ["test_gallery", "val_gallery", "heldout_queries_v2"]   # cùng nguồn Kaggle/Myntra với dữ liệu train
+  demo_only: ["reference_gallery", "reference_plus_crawl_v4_s100k_gallery"]   # chứa ảnh train, không đưa vào báo cáo
+  report_separately: ["model_only", "system"]
+  report_caption_configs_separately: ["internvl2_only", "internvl2_plus_auxiliary"]
+  breakdowns: ["thin_slot", "colour", "gender", "no_diacritics"]
+  unseen_queries_run_once: true            # chỉnh parser/lexicon sau khi xem => đổi nhãn DEV SET
+  bootstrap: { n_resamples: 1000, ci: 0.95 }
+  hubness: { measure: true, top_k: 10, try_mean_centering: true }
+  tie_rule: "conservative"
+  gender_gt:
+    policy_file: "eval/gender_gt_policy.json"
+    official: "hybrid"                     # hybrid | strict | relaxed
+    report_also: ["strict", "relaxed"]
+
+# ---------------------------------------------------------------- Độ trễ (đo riêng từng luồng)
+latency:
+  device: "cuda"
+  precision: "float16"
+  n_queries: 200
+  min_runs: 5
+  warmup_queries: 20
+  cuda_synchronize: true
+  log_gpu_temperature: true
+  percentiles: [50, 95, 99]
+  sla_metric: "p95"
+  sla_ms: 200
+  flows: ["text_to_image", "image_to_image", "cir_catalog", "cir_upload"]
+
+# ---------------------------------------------------------------- Ứng dụng
+# Cấu hình mặc định nằm trong code (nguồn đúng duy nhất):
+#   app/main.py            DEFAULT_GALLERY    = reference_plus_crawl_v4_s100k_gallery (chỉ demo)
+#   app/engine_service.py  DEFAULT_T2I_CONFIG = cfg_v5_11, DEFAULT_CIR_CONFIG = cir_v1_08
+app:
+  framework: "streamlit"
+  port: 8501
+  top_k_display: 10
+
+# Chặn nhầm lĩnh vực & xếp hạng 3 tầng (cfg_v5_10 trở đi)
+domain_ranking:                            # [CODE] app/engine_service.py, src/eval/dev_v6/offline.py, scripts/grid_search_dev.py
+  candidate_pool_k: 200
+  weights:
+    domain_hard_filter: true
+    domain_mismatch_penalty: 2.0
+    group_mismatch_penalty: 1.20
+    type_mismatch_penalty: 0.15
+    type_match_bonus: 0.85
+    color_match_bonus: 0.75
+    gender_match_bonus: 0.25
+    gender_mismatch_penalty: 0.25
+
+# ================================================================ Crawl — [CODE] src/crawl/*
+# Giữ nguyên giá trị đã dùng khi crawl để tái lập.
+
+# Crawl v2 — "bộ crawl đầu tiên" (≥ 10.000 ảnh sạch, ngoài tập train)
+crawl_v2:
+  seed: 42
+  user_agent: "AcademicResearchBot/2.0 (Hoc_sau_ver4 Vietnamese Fashion Visual Search; non-commercial academic evaluation; contact: nguyen-student@university.edu.vn)"
+  max_req_per_sec_per_domain: 1.0
+  max_concurrent_per_domain: 2
+  max_domain_workers: 11
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  one_image_per_product: true
+  preserve_raw_bytes: true
+  paths:
+    data_dir: "data/crawl_v2"
+    images_dir: "data/crawl_v2/images"
+    quarantine_dir: "data/crawl_v2/_quarantine"
+    raw_state_file: "data/crawl_v2/raw_crawled.jsonl"
+    reports_dir: "reports/crawl_v2"
+    robots_dir: "reports/crawl_v2/robots"
+    crawl_log_csv: "reports/crawl_v2/crawl_log.csv"
+    quarantine_log_csv: "reports/crawl_v2/quarantine_log.csv"
+    metadata_csv: "reports/crawl_v2/metadata.csv"
+    metadata_jsonl: "reports/crawl_v2/metadata.jsonl"
+    dataset_summary_md: "reports/crawl_v2/dataset_summary.md"
+    readme_md: "reports/crawl_v2/README.md"
+    run_manifest_json: "reports/crawl_v2/run_manifest.json"
+    gallery_dir: "reports/crawl_v2/gallery"
+    thumbs_dir: "reports/crawl_v2/gallery/thumbs"
+  quality_filter:
+    min_short_side: 224
+    blur_laplacian_threshold: 12.0
+    phash_hamming_threshold: 1
+    dedup_hashes: ["sha1", "phash"]
+  quotas:
+    pilot_total: 200
+    full_raw_target: 13000
+    per_source:
+      ivymoda: 2500
+      aristino: 1650
+      bitis: 1450
+      yame: 1350
+      matkinhshady: 1350
+      watchstore: 1350
+      juno: 1100
+      coolmate: 1000
+      rabity: 850
+      mia: 220
+      leonardo: 180
+
+# Crawl v3 — "bộ crawl mới", tập kiểm thử độc lập ngoài tập train
+# Chỉ lấy sản phẩm CHƯA có trong crawl_v2 / external_test (khử theo URL, SHA-1, pHash). Khóa SHA-256, chạy một lần.
+crawl_v3:
+  seed: 42
+  user_agent: "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)"
+  max_req_per_sec_per_domain: 1.0
+  max_concurrent_per_domain: 2
+  max_domain_workers: 16
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  one_image_per_product: true
+  preserve_raw_bytes: true
+  exclude_url_sources: ["data/crawl_v2/raw_crawled.jsonl", "data/external_test/raw_crawled.jsonl"]
+  paths:
+    data_dir: "data/crawl_v3"
+    images_dir: "data/crawl_v3/images"
+    quarantine_dir: "data/crawl_v3/_quarantine"
+    raw_state_file: "data/crawl_v3/raw_crawled.jsonl"
+    reports_dir: "reports/crawl_v3"
+    robots_dir: "reports/crawl_v3/robots"
+    crawl_log_csv: "reports/crawl_v3/crawl_log.csv"
+    quarantine_log_csv: "reports/crawl_v3/quarantine_log.csv"
+    metadata_csv: "reports/crawl_v3/metadata.csv"
+    metadata_jsonl: "reports/crawl_v3/metadata.jsonl"
+    run_manifest_json: "reports/crawl_v3/run_manifest.json"
+  quality_filter:
+    min_short_side: 224
+    blur_laplacian_threshold: 12.0
+    phash_hamming_threshold: 1          # khử trùng nội bộ (giống crawl_v2)
+    cross_phash_hamming_threshold: 4    # khử trùng chéo với crawl_v2 + catalog (chặt hơn)
+  quotas:
+    pilot_per_source: 8
+    per_source:                         # số ảnh pass mục tiêu
+      pantio: 700
+      cardina: 600
+      oldsailor: 450
+      teelab: 160
+      dottie: 100
+      chautfifth: 80
+      coolmate: 600
+      yame: 500
+      ivymoda_v3: 500
+      watchstore: 350
+      aristino: 250
+      bitis: 220
+      rabity: 110
+      matkinhshady: 20                  # MIA bỏ: các trang đầu toàn sản phẩm đã có trong crawl_v2
+  crawl_v2_split:                       # chia crawl_v2 theo sản phẩm (phân tầng brand × articleType)
+    dev_fraction: 0.30
+    dev_list_path: "eval/crawl_v2_dev_split.json"
+    test_list_path: "eval/crawl_v2_test_split.json"
+
+# Crawl v4 — biến thể màu (colourway) để lấp tổ hợp loại/giới/màu còn thiếu trong kho DEMO
+crawl_v4:
+  seed: 42
+  user_agent: "AcademicResearchBot/3.0 (university course project; non-commercial evaluation)"
+  max_req_per_sec_per_domain: 1.0
+  max_concurrent_per_domain: 2
+  max_domain_workers: 6
+  timeout_sec: 15
+  max_retries: 3
+  backoff_factor: 1.5
+  preserve_raw_bytes: true
+  # loại MỌI màu của sản phẩm đã có ở các bộ này (so theo URL gốc); crawl_v3 là tập test nên không được lộ màu khác
+  exclude_url_sources: ["data/crawl_v2/raw_crawled.jsonl", "data/external_test/raw_crawled.jsonl", "data/crawl_v3/raw_crawled.jsonl"]
+  paths:
+    data_dir: "data/crawl_v4"
+    images_dir: "data/crawl_v4/images"
+    quarantine_dir: "data/crawl_v4/_quarantine"
+    raw_state_file: "data/crawl_v4/raw_crawled.jsonl"
+    reports_dir: "reports/crawl_v4"
+    robots_dir: "reports/crawl_v4/robots"
+    crawl_log_csv: "reports/crawl_v4/crawl_log.csv"
+    quarantine_log_csv: "reports/crawl_v4/quarantine_log.csv"
+    metadata_csv: "reports/crawl_v4/metadata.csv"
+    metadata_jsonl: "reports/crawl_v4/metadata.jsonl"
+    run_manifest_json: "reports/crawl_v4/run_manifest.json"
+  quality_filter:
+    min_short_side: 224
+    blur_laplacian_threshold: 12.0
+    phash_hamming_threshold: 1          # nội bộ: chỉ coi là trùng khi pHash gần VÀ cùng màu (biến thể màu có ảnh xám giống nhau)
+    cross_phash_hamming_threshold: 4    # chéo với crawl_v2, crawl_v3, catalog
+  quotas:
+    pilot_per_source: 8
+    per_source:                         # số ảnh pass mục tiêu (mỗi ảnh = một màu của một sản phẩm)
+      teelab: 600
+      cardina: 700
+      pantio: 700
+      oldsailor: 600
+      dottie: 250
+      chautfifth: 150
+      coolmate: 900                     # đồ nam: biến thể màu đọc từ dữ liệu trang
+      yame: 500                         # đồ nam: mỗi màu là một sản phẩm riêng

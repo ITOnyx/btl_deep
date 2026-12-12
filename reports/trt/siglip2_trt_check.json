@@ -1,0 +1,46 @@
+{
+  "gpu": "NVIDIA GeForce RTX 2050",
+  "gallery": "crawl_v2_dev_gallery_siglip2",
+  "cosine_text": {
+    "n": 204,
+    "mean": 0.99995,
+    "min": 0.99925
+  },
+  "cosine_image": {
+    "n": 100,
+    "mean": 0.99974,
+    "min": 0.99831
+  },
+  "top10_overlap_text": {
+    "n": 204,
+    "mean": 0.99853,
+    "min": 0.9
+  },
+  "top10_overlap_image": {
+    "n": 100,
+    "mean": 0.987,
+    "min": 0.9
+  },
+  "latency_1_query": {
+    "text_pytorch_fp16": {
+      "p50_ms": 15.51,
+      "p95_ms": 22.7
+    },
+    "text_tensorrt": {
+      "p50_ms": 11.72,
+      "p95_ms": 12.22
+    },
+    "image_pytorch_fp16": {
+      "p50_ms": 39.05,
+      "p95_ms": 48.05
+    },
+    "image_tensorrt": {
+      "p50_ms": 25.87,
+      "p95_ms": 26.52
+    }
+  },
+  "engine_mb": {
+    "siglip2_text.plan": 1353,
+    "siglip2_vision.plan": 820
+  }
+}

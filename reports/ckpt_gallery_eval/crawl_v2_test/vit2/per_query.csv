@@ -1,0 +1,251 @@
+﻿id,kind,query,r1,r5,r10,ap10,type_p10,gender_p10,colour_p10,dom_err10,n_rel,top3
+cv2t_t000,template,giay the thao nu xanh duong,0.0,1.0,1.0,0.0625,0.1,0.8,0.4,0.1,8,Sandals/Girls/Blue;Sports Shoes/Women/Blue;Sandals/Women/Green
+cv2t_t001,template,vay lien nu,0.0,0.0,0.0,0.0,0.0,1.0,,0.2,479,Travel Accessory/Unisex/Black;Jackets/Women/;Briefs/Women/Multi
+cv2t_t002,template,quần dài nam màu xanh dương,0.0,0.0,0.0,0.0,0.0,1.0,0.6,0.0,39,Jeans/Men/Blue;Shorts/Men/Blue;Shorts/Men/Blue
+cv2t_t003,template,balo xám,0.0,1.0,1.0,0.04722222222222222,1.0,,0.2,0.0,13,Backpacks/Men/Black;Backpacks/Unisex/;Backpacks/Women/Cream
+cv2t_t004,template,dép xỏ ngón màu hồng,0.0,1.0,1.0,0.29603174603174603,0.7,,0.9,0.0,11,Heels/Women/Pink;Heels/Women/Pink;Flip Flops/Women/Pink
+cv2t_t005,template,áo sơ mi cho bé trai,0.0,0.0,0.0,0.0,1.0,0.0,,0.0,22,Shirts/Women/;Shirts/Women/;Shirts/Women/
+cv2t_t006,template,giày thể thao cho nam màu xanh dương,1.0,1.0,1.0,0.7268253968253967,1.0,0.9,0.9,0.0,20,Sports Shoes/Men/Blue;Sports Shoes/Men/Blue;Sports Shoes/Men/Blue
+cv2t_t007,template,giày thể thao bé gái trắng,0.0,0.0,1.0,0.015873015873015872,0.8,0.6,0.3,0.0,7,Sports Shoes/Women/Pink;Sports Shoes/Women/Cream;Sports Shoes/Girls/Cream
+cv2t_t008,template,dép xỏ ngón nữ,1.0,1.0,1.0,1.0,1.0,1.0,,0.0,93,Flip Flops/Women/Cream;Flip Flops/Women/Black;Flip Flops/Women/Silver
+cv2t_t009,template,giày thể thao nữ,0.0,1.0,1.0,0.025,0.3,0.6,,0.0,116,Heels/Women/Off White;Flats/Women/Purple;Flats/Women/Cream
+cv2t_t010,template,dép sandal bé gái hồng,1.0,1.0,1.0,0.39464285714285713,0.8,0.8,0.8,0.0,15,Sandals/Girls/Pink;Sandals/Girls/Pink;Casual Shoes/Girls/White
+cv2t_t011,template,giày thể thao cho nam,1.0,1.0,1.0,0.7621031746031746,0.9,0.9,,0.0,163,Sports Shoes/Men/Cream;Sports Shoes/Unisex/Cream;Sports Shoes/Men/Cream
+cv2t_t012,template,áo sơ mi nam,1.0,1.0,1.0,0.4925,0.7,1.0,,0.0,365,Shirts/Men/Beige;Tshirts/Men/Brown;Shirts/Men/Beige
+cv2t_t013,template,kính mát màu vàng,0.0,0.0,1.0,0.01111111111111111,1.0,,0.1,0.0,60,Sunglasses/Women/Pink;Sunglasses/Women/Black;Sunglasses/Women/Black
+cv2t_t014,template,quan short cho nam mau den,0.0,0.0,0.0,0.0,0.0,1.0,0.1,0.0,14,Blazers/Men/Black;Blazers/Men/Yellow;Blazers/Men/Blue
+cv2t_t015,template,dep sandal cho nu xanh la,1.0,1.0,1.0,0.3333333333333333,0.7,0.3,0.4,0.0,5,Sandals/Women/Green;Flip Flops/Men/Blue;Sandals/Girls/Green
+cv2t_t016,template,cà vạt cho nam xanh dương,0.0,0.0,0.0,0.0,0.0,1.0,0.4,1.0,9,Blazers/Men/Blue;Blazers/Men/Blue;Blazers/Men/Blue
+cv2t_t017,template,tui xach nu mau nau,0.0,0.0,0.0,0.0,0.0,1.0,0.0,1.0,5,Jackets/Women/;Jackets/Women/;Jackets/Women/
+cv2t_t018,template,quan boxer nam mau xanh duong,0.0,0.0,0.0,0.0,0.0,0.9,0.3,0.6,7,Blazers/Men/Blue;Blazers/Men/Blue;Blazers/Men/Blue
+cv2t_t019,template,dep xo ngon cho be trai mau xanh duong,0.0,1.0,1.0,0.20090702947845804,0.7,0.4,0.5,0.1,7,Sandals/Women/Green;Sandals/Women/Green;Flip Flops/Girls/Olive
+cv2t_t020,template,giay thuong cho nu mau den,0.0,0.0,0.0,0.0,0.0,0.8,0.3,0.0,9,Flats/Women/Black;Flats/Girls/White;Flats/Girls/Pink
+cv2t_t021,template,túi đeo chéo nam nâu,0.0,0.0,0.0,0.0,0.0,1.0,0.6,1.0,10,Tshirts/Men/Yellow;Sweaters/Men/Brown;Tshirts/Men/Orange
+cv2t_t022,template,dép sandal nữ màu kem,0.0,1.0,1.0,0.05,0.6,0.9,0.4,0.0,23,Flip Flops/Women/Cream;Sports Shoes/Women/Pink;Sports Shoes/Women/Cream
+cv2t_t023,template,váy liền bé gái màu vàng,0.0,1.0,1.0,0.03125,0.9,0.1,0.2,0.0,8,Dresses/Women/;Dresses/Women/;Dresses/Women/
+cv2t_t024,template,ao thun mau do,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,45,Clothing Set/Girls/Pink;Clothing Set/Girls/Yellow;Clothing Set/Girls/Blue
+cv2t_t025,template,bộ quần áo bé trai trắng,0.0,0.0,0.0,0.0,0.7,0.3,0.2,0.0,5,Trousers/Girls/Cream;Clothing Set/Girls/Pink;Clothing Set/Boys/Cream
+cv2t_t026,template,kính mát,0.0,0.0,0.0,0.0,0.0,,,1.0,913,Ties/Men/Blue;Ties/Men/Blue;Trousers/Men/Grey
+cv2t_t027,template,kính mát nữ màu vàng,0.0,0.0,1.0,0.03111111111111111,1.0,0.8,0.2,0.0,56,Sunglasses/Women/Brown;Sunglasses/Women/Purple;Sunglasses/Men/Brown
+cv2t_t028,template,vay lien nu,0.0,0.0,0.0,0.0,0.0,1.0,,0.2,479,Travel Accessory/Unisex/Black;Jackets/Women/;Briefs/Women/Multi
+cv2t_t029,template,kính mát màu xám,0.0,1.0,1.0,0.37130952380952376,1.0,,0.7,0.0,106,Sunglasses/Men/Black;Sunglasses/Women/Pink;Sunglasses/Women/Black
+cv2t_t030,template,kính mát nữ tím,0.0,0.0,1.0,0.034722222222222224,1.0,0.9,0.3,0.0,10,Sunglasses/Men/Purple;Sunglasses/Women/Black;Sunglasses/Women/Pink
+cv2t_t031,template,balo cho nữ màu đen,1.0,1.0,1.0,0.3626984126984127,1.0,0.6,0.8,0.0,37,Backpacks/Women/Black;Backpacks/Men/;Backpacks/Men/Black
+cv2t_t032,template,giay bup be cho nu,1.0,1.0,1.0,0.4126984126984127,0.5,1.0,,0.0,38,Flats/Women/White;Flats/Women/Black;Flats/Women/White
+cv2t_t033,template,dep xo ngon cho nam mau xanh duong,0.0,0.0,0.0,0.0,0.6,0.2,0.4,0.3,11,Flip Flops/needs_review/Green;Sandals/Boys/Blue;Flip Flops/Women/Green
+cv2t_t034,template,balo màu xanh dương,1.0,1.0,1.0,0.39722222222222225,1.0,,0.5,0.0,17,Backpacks/needs_review/Blue;Backpacks/Boys/Blue;Backpacks/Unisex/
+cv2t_t035,template,áo khoác nam màu xanh rêu,1.0,1.0,1.0,0.49074074074074076,0.9,1.0,0.5,0.0,6,Jackets/Men/Olive;Jackets/Men/Olive;Jackets/Men/Brown
+cv2t_t036,template,balo,0.0,0.0,0.0,0.0,0.0,,,1.0,117,Jackets/Women/Cream;Jackets/Women/;Jackets/Women/White
+cv2t_t037,template,quan lot tam giac be gai mau be,0.0,0.0,0.0,0.0,0.0,0.0,0.1,0.0,5,Trousers/Women/;Skirts/Women/;Jackets/Women/
+cv2t_t038,template,áo thun nữ màu đen,0.0,0.0,0.0,0.0,0.7,1.0,0.1,0.0,6,Tshirts/Women/;Tshirts/Women/;Tshirts/Women/
+cv2t_t039,template,áo sơ mi nữ trắng ngà,0.0,0.0,0.0,0.0,0.9,1.0,0.0,0.0,9,Shirts/Women/;Shirts/Women/;Shirts/Women/
+cv2t_t040,template,áo thun nam,0.0,1.0,1.0,0.47976190476190483,0.7,0.7,,0.0,436,Clothing Set/Boys/White;Tshirts/Men/Brown;Tshirts/Men/Olive
+cv2t_t041,template,quần jean nam màu xanh dương,1.0,1.0,1.0,1.0,1.0,1.0,1.0,0.0,28,Jeans/Men/Blue;Jeans/Men/Blue;Jeans/Men/Blue
+cv2t_t042,template,phu kien du lich den,0.0,0.0,0.0,0.0,0.0,,0.1,1.0,5,Jackets/Women/;Skirts/Women/;Jackets/Women/
+cv2t_t043,template,dép sandal cho nữ màu xám,0.0,0.0,0.0,0.0,0.8,0.4,0.5,0.0,8,Sandals/Girls/Silver;Sports Shoes/Women/Grey;Sandals/Women/Pink
+cv2t_t044,template,giày thể thao cho bé trai đen,0.0,1.0,1.0,0.05,0.5,0.2,1.0,0.0,11,Flats/Women/Black;Sports Shoes/Boys/Black;Flats/Girls/Black
+cv2t_t045,template,giày cao gót nữ màu xanh dương,0.0,0.0,0.0,0.0,0.0,0.9,0.4,0.0,5,Sandals/Women/Blue;Flats/Women/Blue;Sandals/Women/Green
+cv2t_t046,template,dep sandal nu,1.0,1.0,1.0,0.4084126984126984,0.6,1.0,,0.0,190,Sandals/Women/Cream;Sandals/Women/Cream;Sports Shoes/Women/Pink
+cv2t_t047,template,áo khoác cho nam màu đen,1.0,1.0,1.0,0.6557142857142857,0.8,0.9,0.7,0.0,15,Jackets/Men/Black;Jackets/Men/Black;Jackets/Men/Black
+cv2t_t048,template,thắt lưng nam màu vàng,0.0,1.0,1.0,0.1,1.0,1.0,0.1,0.0,5,Belts/Men/Silver;Belts/Men/Yellow;Belts/Men/Brown
+cv2t_t049,template,quan dai be trai mau xanh duong,0.0,0.0,0.0,0.0,0.6,0.2,0.0,0.1,10,Trousers/Women/;Trousers/Women/;Trousers/Women/
+cv2t_t050,template,phụ kiện du lịch màu cam,1.0,1.0,1.0,0.24444444444444446,0.2,,0.3,0.8,5,Travel Accessory/Unisex/Orange;Flats/Girls/Pink;Flip Flops/Women/Orange
+cv2t_t051,template,thắt lưng nam màu bạc,0.0,0.0,1.0,0.016666666666666666,1.0,1.0,0.1,0.0,6,Belts/Men/Brown;Belts/Men/Grey;Belts/Men/White
+cv2t_t052,template,quần boxer màu đen,0.0,0.0,0.0,0.0,0.0,,0.4,0.0,7,Trousers/Boys/Black;Trousers/Boys/Blue;Shorts/Men/Black
+cv2t_t053,template,túi trống thể thao màu đen,0.0,0.0,0.0,0.0,0.0,,0.3,0.5,10,Handbags/Men/Black;Backpacks/Men/;Skirts/Women/
+cv2t_t054,template,quần dài nam màu đen,0.0,1.0,1.0,0.02,0.1,0.9,0.7,0.0,50,Shorts/Boys/Black;Shorts/Men/Grey;Shorts/Men/Black
+cv2t_t055,template,túi xách màu kem,0.0,0.0,0.0,0.0,0.0,,0.0,0.9,7,Jackets/Women/;Jackets/Men/Beige;Jackets/Men/Grey
+cv2t_t056,template,giày thể thao nam,0.0,1.0,1.0,0.3996428571428571,1.0,0.7,,0.0,163,Sports Shoes/Boys/Green;Sports Shoes/Boys/Grey;Sports Shoes/Men/Green
+cv2t_t057,template,giay the thao nam do,0.0,0.0,0.0,0.0,0.3,0.7,0.0,0.1,6,Sports Shoes/Boys/Brown;Messenger Bag/Men/Brown;Flip Flops/Unisex/Brown
+cv2t_t058,template,quần short bé trai màu xanh dương,1.0,1.0,1.0,0.16190476190476188,0.7,0.6,0.8,0.0,14,Shorts/Boys/Blue;Shorts/Boys/Navy Blue;Shorts/Boys/Purple
+cv2t_t059,template,giày thể thao cho bé trai màu xanh dương,0.0,0.0,1.0,0.03428571428571429,0.9,0.2,0.9,0.0,11,Sports Shoes/Women/Purple;Sports Shoes/Girls/Blue;Sports Shoes/Women/Blue
+cv2t_t060,template,kính mát nam màu hồng,0.0,1.0,1.0,0.32976190476190476,1.0,0.9,0.6,0.0,40,Sunglasses/Men/Brown;Sunglasses/Men/Pink;Sunglasses/Unisex/Pink
+cv2t_t061,template,ao khoac cho nu mau mau da,0.0,0.0,1.0,0.011111111111111112,1.0,1.0,0.1,0.0,9,Jackets/Women/;Jackets/Women/Cream;Jackets/Women/
+cv2t_t062,template,ao khoac nu mau kem,0.0,1.0,1.0,0.09285714285714286,1.0,1.0,0.2,0.0,7,Jackets/Women/;Jackets/Women/;Jackets/Women/
+cv2t_t063,template,áo thun nam màu xanh lá,0.0,1.0,1.0,0.17063492063492064,1.0,0.8,0.4,0.0,18,Tshirts/Men/Olive;Tshirts/Men/Olive;Tshirts/Men/Green
+cv2t_t064,template,túi xách cho nữ màu hồng,0.0,1.0,1.0,0.33416666666666667,0.6,0.8,0.8,0.1,22,Messenger Bag/Girls/Pink;Handbags/Women/Pink;Handbags/Women/Pink
+cv2t_t065,template,dep sandal cho nu mau trang,0.0,0.0,0.0,0.0,0.5,0.7,0.0,0.0,19,Sports Shoes/Women/Cream;Sports Shoes/Women/Pink;Flip Flops/Men/Grey
+cv2t_t066,template,balo cho nam màu đen,1.0,1.0,1.0,0.8521031746031745,1.0,1.0,0.9,0.0,37,Backpacks/Unisex/Black;Backpacks/Men/Black;Backpacks/Unisex/Black
+cv2t_t067,template,quần short nam be,0.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,20,Boxers/Men/Black;Boxers/Men/;Boxers/Men/
+cv2t_t068,template,kính mát cho nữ màu xám,0.0,1.0,1.0,0.43000000000000005,1.0,0.9,0.6,0.0,85,Sunglasses/Women/Black;Sunglasses/Unisex/Grey;Sunglasses/Women/Grey
+cv2t_t069,template,ca vat nam den,0.0,0.0,0.0,0.0,0.0,1.0,0.1,1.0,6,Tshirts/Men/White;Trousers/Men/Beige;Blazers/Men/Black
+cv2t_t070,template,vay lien mau da,0.0,0.0,0.0,0.0,0.0,,0.0,0.1,36,Jackets/Women/;Travel Accessory/Unisex/Black;Jackets/Women/
+cv2t_t071,template,kính mát,0.0,0.0,0.0,0.0,0.0,,,1.0,913,Ties/Men/Blue;Ties/Men/Blue;Trousers/Men/Grey
+cv2t_t072,template,kính mát nâu,0.0,0.0,1.0,0.04523809523809523,1.0,,0.2,0.0,61,Sunglasses/Men/Black;Sunglasses/Women/Black;Sunglasses/Women/Black
+cv2t_t073,template,váy liền nữ hồng,0.0,0.0,0.0,0.0,0.7,0.8,0.1,0.0,6,Dresses/Women/;Dresses/Women/;Dresses/Women/
+cv2t_t074,template,áo sơ mi bé trai màu xanh dương,0.0,0.0,0.0,0.0,0.8,0.1,0.6,0.0,9,Trousers/Women/;Trousers/Women/;Shirts/Boys/White
+cv2t_t075,template,quan short cho nam xanh duong,0.0,0.0,0.0,0.0,0.0,1.0,0.4,0.0,15,Blazers/Men/Blue;Blazers/Men/Blue;Blazers/Men/Black
+cv2t_t076,template,áo thun cho nam màu trắng,1.0,1.0,1.0,0.6527777777777778,1.0,0.9,0.8,0.0,88,Tshirts/Men/White;Tshirts/Men/White;Tshirts/Men/White
+cv2t_t077,template,áo thun nữ màu đỏ,0.0,0.0,0.0,0.0,0.8,0.7,0.2,0.0,7,Tshirts/Women/;Tshirts/Women/;Tshirts/Women/Beige
+cv2t_t078,template,váy liền nữ màu trắng ngà,0.0,0.0,0.0,0.0,0.7,1.0,0.0,0.0,5,Skirts/Women/;Dresses/Women/Skin;Shirts/Women/
+cv2t_t079,template,kính mát cho nữ xanh dương,1.0,1.0,1.0,0.31714285714285717,1.0,0.8,0.7,0.0,19,Sunglasses/Women/Blue;Sunglasses/Men/Blue;Sunglasses/Unisex/Black
+cv2t_t080,template,giày thể thao nữ màu tím,0.0,1.0,1.0,0.06666666666666667,0.7,0.6,0.6,0.0,6,Sports Shoes/Girls/Purple;Flats/Girls/Purple;Sports Shoes/Women/Blue
+cv2t_t081,template,dep sandal cho be trai den,0.0,0.0,0.0,0.0,0.6,0.0,0.0,0.0,11,Sports Shoes/Women/Pink;Sports Shoes/Women/Cream;Sandals/Women/Cream
+cv2t_t082,template,dép xỏ ngón nam màu nâu,1.0,1.0,1.0,0.22433862433862434,0.8,0.7,0.6,0.0,9,Flip Flops/Men/Brown;Flip Flops/Women/Cream;Flip Flops/Men/Cream
+cv2t_t083,template,chân váy bé gái màu xanh dương,0.0,1.0,1.0,0.19444444444444442,0.6,0.4,0.5,0.0,6,Skirts/Women/Blue;Skirts/Girls/Blue;Tshirts/Women/
+cv2t_t084,template,áo khoác nam,1.0,1.0,1.0,0.89,0.9,1.0,,0.0,82,Jackets/Men/Grey;Jackets/Men/Grey;Jackets/Men/Brown
+cv2t_t085,template,dép sandal nữ,0.0,1.0,1.0,0.2984126984126984,0.6,1.0,,0.0,190,Flip Flops/Women/Cream;Sandals/Women/Cream;Sports Shoes/Women/Pink
+cv2t_t086,template,ao mau trang,0.0,0.0,0.0,0.0,0.0,,0.2,0.0,7,Shirts/Women/;Trousers/Women/;Shirts/Women/White
+cv2t_t087,template,áo thun nam cam,0.0,0.0,1.0,0.034722222222222224,0.7,0.6,0.2,0.0,13,Tshirts/Boys/Yellow;Tshirts/Men/Olive;Clothing Set/Boys/White
+cv2t_t088,template,áo thun cho bé trai,0.0,0.0,0.0,0.0,0.2,0.2,,0.0,63,Clothing Set/Girls/Pink;Dresses/Girls/Orange;Clothing Set/Girls/Pink
+cv2t_t089,template,bộ quần áo cho bé trai màu xám,0.0,1.0,1.0,0.04,0.5,0.3,0.1,0.0,5,Trousers/Women/;Clothing Set/Girls/Pink;Clothing Set/Boys/Cream
+cv2t_t090,template,tất vớ cho nam màu xám,1.0,1.0,1.0,0.9,1.0,0.9,1.0,0.0,13,Socks/Men/Grey;Socks/Men/Grey;Socks/Men/Grey
+cv2t_t091,template,ao thun cho be trai mau xanh duong,0.0,0.0,0.0,0.0,0.2,0.2,0.1,0.0,31,Clothing Set/Girls/Pink;Clothing Set/Girls/Pink;Clothing Set/Boys/Brown
+cv2t_t092,template,quần short nam màu nâu,1.0,1.0,1.0,0.2333333333333333,1.0,0.8,0.2,0.0,6,Shorts/Men/Brown;Shorts/Boys/Beige;Shorts/Boys/Black
+cv2t_t093,template,giày cao gót cho nữ đen,0.0,0.0,0.0,0.0,0.2,1.0,0.6,0.0,21,Sandals/Women/Black;Sandals/Women/Blue;Sandals/Women/Black
+cv2t_t094,template,áo sơ mi cho nam màu xanh dương,1.0,1.0,1.0,0.716547619047619,1.0,1.0,0.8,0.0,146,Shirts/Men/Blue;Shirts/Men/Blue;Shirts/Men/Blue
+cv2t_t095,template,ví bóp nam,1.0,1.0,1.0,1.0,1.0,1.0,,0.0,56,Wallets/Men/Blue;Wallets/Men/Black;Wallets/Men/Black
+cv2t_t096,template,dep xo ngon nam,0.0,0.0,0.0,0.0,0.0,0.8,,1.0,70,Tshirts/Men/Beige;Tshirts/Men/White;Tshirts/Men/Brown
+cv2t_t097,template,dep xo ngon nu xanh duong,0.0,0.0,0.0,0.0,0.7,0.9,0.0,0.0,7,Flip Flops/Women/Brown;Sandals/Women/Cream;Flip Flops/Women/Grey
+cv2t_t098,template,chân váy nữ xanh dương,0.0,1.0,1.0,0.08333333333333333,0.7,0.6,0.5,0.0,6,Skirts/Women/;Skirts/Women/Blue;Tshirts/Women/
+cv2t_t099,template,dep xo ngon nu cam,0.0,0.0,0.0,0.0,0.4,0.6,0.2,0.2,5,Flip Flops/Women/Pink;Sandals/Girls/Pink;Sandals/Boys/Yellow
+cv2t_t100,template,quan dai cho nam,1.0,1.0,1.0,0.125,0.2,1.0,,0.2,158,Trousers/Men/Beige;Blazers/Men/Blue;Blazers/Men/Black
+cv2t_t101,template,áo sơ mi nam,1.0,1.0,1.0,0.4925,0.7,1.0,,0.0,365,Shirts/Men/Beige;Tshirts/Men/Brown;Shirts/Men/Beige
+cv2t_t102,template,chan vay nu mau den,0.0,0.0,0.0,0.0,0.1,0.6,0.1,0.0,7,Shorts/Women/Black;Trousers/Women/;Jackets/Women/
+cv2t_t103,template,quần dài bé trai màu đen,0.0,1.0,1.0,0.028571428571428574,0.8,0.2,0.4,0.0,7,Trousers/Women/Black;Trousers/Women/;Trousers/Boys/Blue
+cv2t_t104,template,dép sandal cho nữ đen,0.0,0.0,1.0,0.08273809523809524,0.3,0.9,0.9,0.0,81,Flip Flops/Women/Black;Flip Flops/Women/Black;Flip Flops/Women/Black
+cv2t_t105,template,váy liền nữ,0.0,1.0,1.0,0.13,0.5,0.8,,0.0,479,Skirts/Women/Khaki;Dresses/Women/;Shirts/Women/
+cv2t_t106,template,tất vớ nam đen,0.0,1.0,1.0,0.23611111111111108,0.6,0.7,1.0,0.4,10,Socks/needs_review/Black;Socks/Unisex/Black;Socks/Men/Black
+cv2t_t107,template,bộ jumpsuit liền quần nữ màu đen,0.0,0.0,1.0,0.03333333333333333,0.2,1.0,0.2,0.0,5,Shirts/Women/;Tshirts/Women/;Trousers/Women/Black
+cv2t_t108,template,ao so mi mau trang,0.0,0.0,0.0,0.0,0.6,,0.0,0.0,133,Shirts/Women/;Shirts/Women/;Shirts/Women/Brown
+cv2t_t109,template,quần dài cho nữ đen,0.0,0.0,1.0,0.023809523809523808,0.6,0.4,0.5,0.0,7,Trousers/Women/;Shorts/Men/Black;Trousers/Women/
+cv2t_t110,template,túi xách nữ,1.0,1.0,1.0,0.20416666666666666,0.3,1.0,,0.6,166,Handbags/Women/Pink;Skirts/Women/;Handbags/Women/Grey
+cv2t_t111,template,tất vớ,0.0,0.0,0.0,0.0,0.0,,,1.0,52,Boxers/Men/Black;Briefs/Men/Black;Jeans/Men/Blue
+cv2t_t112,template,quần short nam,0.0,0.0,0.0,0.0,0.0,1.0,,0.0,113,Boxers/Men/Black;Boxers/Men/;Boxers/Men/Black
+cv2t_t113,template,vali kéo màu đen,0.0,0.0,1.0,0.08273809523809524,0.4,,0.8,0.4,17,Travel Accessory/Unisex/White;Handbags/Men/Black;Sports Shoes/Men/Black
+cv2t_t114,template,áo sơ mi nam màu tím,1.0,1.0,1.0,0.1775,1.0,1.0,0.3,0.0,14,Shirts/Men/Purple;Shirts/Men/Blue;Shirts/Men/Pink
+cv2t_t115,template,áo khoác cho nam be,0.0,0.0,1.0,0.012345679012345678,0.9,1.0,0.2,0.0,9,Jackets/Men/Grey;Jackets/Men/Grey;Jackets/Men/Grey
+cv2t_t116,template,quan short cho be trai mau tim,0.0,0.0,0.0,0.0,0.0,0.1,0.0,0.1,5,Skirts/Women/;Jackets/Women/;Trousers/Women/
+cv2t_t117,template,vay lien tim,0.0,0.0,0.0,0.0,0.0,,0.0,0.3,11,Travel Accessory/Unisex/Black;Briefs/Women/Multi;Briefs/Women/Multi
+cv2t_t118,template,chân váy cho nữ màu trắng,0.0,0.0,0.0,0.0,0.7,0.7,0.2,0.0,5,Skirts/Girls/Blue;Dresses/Girls/White;Skirts/Women/
+cv2t_t119,template,quan dai mau xanh duong,1.0,1.0,1.0,0.619047619047619,0.7,,0.9,0.0,71,Trousers/Women/Blue;Trousers/Women/Blue;Trousers/Women/Blue
+cv2t_t120,template,dep sandal nu mau hong,0.0,0.0,0.0,0.0,0.2,0.7,0.0,0.0,14,Sandals/Women/Cream;Flip Flops/Girls/Cream;Flip Flops/Unisex/White
+cv2t_t121,template,áo khoác cho nữ màu trắng,0.0,1.0,1.0,0.16666666666666666,1.0,1.0,0.3,0.0,7,Jackets/Women/;Jackets/Women/White;Jackets/Women/
+cv2t_t122,template,áo thun nam,0.0,1.0,1.0,0.47976190476190483,0.7,0.7,,0.0,436,Clothing Set/Boys/White;Tshirts/Men/Brown;Tshirts/Men/Olive
+cv2t_t123,template,quần boxer nam màu xám,0.0,0.0,0.0,0.0,0.0,1.0,0.9,0.0,7,Shorts/Men/Grey;Shorts/Men/Grey;Shorts/Men/White
+cv2t_t124,template,túi đeo chéo nam màu đen,0.0,0.0,0.0,0.0,0.0,1.0,0.8,0.2,7,Tshirts/Men/Black;Trolley Bag/Unisex/Black;Trolley Bag/Unisex/Black
+cv2t_t125,template,quần dài màu xanh dương,1.0,1.0,1.0,0.5714285714285714,0.7,,0.9,0.0,71,Trousers/Girls/Blue;Trousers/Girls/Blue;Shorts/Boys/Blue
+cv2t_t126,template,giày cao gót nữ trắng,0.0,0.0,0.0,0.0,0.1,1.0,0.3,0.0,17,Casual Shoes/Women/Cream;Sandals/Women/Gold;Sandals/Women/Off White
+cv2t_t127,template,quan short be trai mau be,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,7,Trousers/Girls/Blue;Trousers/Girls/Blue;Trousers/Women/Blue
+cv2t_t128,template,ví bóp nam nâu,0.0,0.0,1.0,0.10374149659863945,0.9,1.0,0.4,0.0,7,Wallets/Men/Yellow;Wallets/Men/Black;Wallets/Men/Blue
+cv2t_t129,template,giay bup be nu trang,0.0,0.0,0.0,0.0,0.1,1.0,0.0,0.0,5,Heels/Women/Pink;Sandals/Women/Pink;Sandals/Women/Black
+cv2t_t130,template,bộ quần áo cho bé trai màu xanh dương,0.0,1.0,1.0,0.05,0.8,0.4,0.4,0.0,11,Clothing Set/Boys/Grey;Clothing Set/Boys/Blue;Clothing Set/Girls/Pink
+cv2t_t131,template,giay cao got nu mau hong,0.0,0.0,0.0,0.0,0.1,0.8,0.1,0.0,15,Flats/Girls/White;Casual Shoes/Women/Cream;Flats/Women/Cream
+cv2t_t132,template,dep xo ngon nu mau kem,0.0,0.0,0.0,0.0,0.2,0.9,0.1,0.7,16,Tshirts/Women/;Tshirts/Women/Black;Clothing Set/Girls/Pink
+cv2t_t133,template,giày búp bê trắng,0.0,0.0,0.0,0.0,0.2,,0.2,0.0,12,Sandals/Women/White;Flats/Women/Black;Casual Shoes/Women/Cream
+cv2t_t134,template,ao so mi nu mau tim,0.0,0.0,0.0,0.0,0.2,1.0,0.0,0.0,6,Tshirts/Women/;Trousers/Women/;Tshirts/Women/
+cv2t_t135,template,quan dai nam xam,0.0,0.0,0.0,0.0,0.0,0.9,0.5,1.0,38,Sandals/Boys/Orange;Messenger Bag/Men/Brown;Sandals/Men/Grey
+cv2t_t136,template,váy liền bé gái màu xanh dương,1.0,1.0,1.0,0.12,0.7,0.3,0.2,0.0,22,Dresses/Girls/Blue;Dresses/Women/;Shirts/Women/
+cv2t_t137,template,quần dài cho nam màu nâu,0.0,0.0,1.0,0.01111111111111111,0.1,1.0,0.3,0.0,10,Shorts/Men/Brown;Shorts/Men/Brown;Shorts/Men/Beige
+cv2t_t138,template,áo khoác nam màu xanh dương,1.0,1.0,1.0,0.4958333333333333,0.9,1.0,0.6,0.0,14,Jackets/Men/Blue;Jackets/Men/Blue;Jackets/Men/Blue
+cv2t_t139,template,túi xách nữ màu đen,0.0,1.0,1.0,0.4675396825396826,0.9,0.9,0.8,0.0,63,Handbags/Men/White;Handbags/Women/Black;Handbags/Women/Black
+cv2t_t140,template,giày thường cho nữ màu kem,0.0,0.0,0.0,0.0,0.0,0.8,0.1,0.0,5,Flats/Women/Cream;Flats/Women/Grey;Heels/Women/Off White
+cv2t_t141,template,dép xỏ ngón nam màu xám,1.0,1.0,1.0,0.3338095238095238,1.0,0.5,0.8,0.0,13,Flip Flops/Men/Grey;Flip Flops/Boys/Grey;Flip Flops/Men/Grey
+cv2t_t142,template,áo khoác cho nam,1.0,1.0,1.0,0.8788888888888889,0.9,1.0,,0.0,82,Jackets/Men/Grey;Jackets/Men/Grey;Jackets/Men/Grey
+cv2t_t143,template,bo quan ao mau do,0.0,0.0,0.0,0.0,0.6,,0.0,0.0,5,Clothing Set/Girls/Blue;Trousers/Women/;Clothing Set/Girls/Pink
+cv2t_t144,template,váy liền nữ màu kem,0.0,0.0,0.0,0.0,0.7,1.0,0.0,0.0,7,Dresses/Women/;Skirts/Women/;Dresses/Women/
+cv2t_t145,template,ao so mi nu mau trang,0.0,0.0,0.0,0.0,0.3,1.0,0.0,0.0,5,Tshirts/Women/;Trousers/Women/;Jackets/Women/
+cv2t_t146,template,ao blazer nam mau xanh duong,1.0,1.0,1.0,0.3171428571428571,0.3,0.9,0.6,0.0,5,Blazers/Men/Blue;Shirts/Boys/Blue;Tshirts/Men/Blue
+cv2t_t147,template,giay cao got nu trang nga,0.0,0.0,0.0,0.0,0.1,1.0,0.0,0.0,9,Sandals/Women/Brown;Casual Shoes/Women/Cream;Heels/Women/Black
+cv2t_t148,template,vi cam tay nu,0.0,0.0,0.0,0.0,0.0,0.4,,1.0,12,Clothing Set/Girls/Pink;Clothing Set/Girls/Blue;Clothing Set/Girls/Pink
+cv2t_t149,template,giay bup be mau den,0.0,0.0,1.0,0.01111111111111111,0.7,,0.1,0.0,20,Flats/Women/White;Flats/Women/Cream;Casual Shoes/Women/Cream
+cv2t_n000,title,Mũ Lưỡi Trai Nam Aristino ACP0030H0,1.0,1.0,1.0,0.5880952380952381,0.7,,,0.3,14,Caps/Men/Blue;Caps/Men/Blue;Caps/Men/Blue
+cv2t_n001,title,Ví Cầm Tay Zip Long Wallet,0.0,1.0,1.0,0.22174603174603175,0.5,,,0.1,16,Wallets/Men/Blue;Wallets/Men/Brown;Clutches/Women/Black
+cv2t_n002,title,Găng Tay Nam Dệt Kim Ngắn Hở Ngón Chống Trượt - #Y2010 314 Xám Nhạt 19,0.0,0.0,0.0,0.0,0.0,,,1.0,3,Trousers/Men/Grey;Shorts/Men/Grey;Watches/Men/
+cv2t_n003,title,Áo khoác Gile Nam Aristino Golf fit AJLG05W2,0.0,0.0,0.0,0.0,0.0,,,0.0,2,Blazers/Men/Olive;Blazers/Men/Beige;Jackets/Men/Grey
+cv2t_n004,title,Áo Nỉ Sweatshirt Nam Trắng Aristino Regular Fit ASW024BS0,0.0,0.0,1.0,0.01,0.1,,,0.0,10,Tshirts/Men/White;Tshirts/Men/Brown;Tshirts/Men/Beige
+cv2t_n005,title,[Combo 3] Quần Lót Nam Boxer Aristino ABX012EXP03,0.0,0.0,1.0,0.0365079365079365,0.2,,,0.0,30,Shorts/Men/Beige;Shorts/Men/Brown;Shorts/Men/Beige
+cv2t_n006,title,Quần rời dệt kim Nam Aristino Regular Fit APA007W3,0.0,0.0,0.0,0.0,0.0,,,0.0,1,Jeans/Men/Blue;Jeans/Men/Blue;Jeans/Men/Blue
+cv2t_n007,title,Quần short thô bé trai Rabity 932.015,1.0,1.0,1.0,0.4655555555555555,0.6,,,0.0,171,Shorts/Men/Brown;Shorts/Girls/Blue;Shorts/Boys/Purple
+cv2t_n008,title,Áo Bra Thể Thao Medium Support,0.0,0.0,0.0,0.0,0.0,,,0.0,1,Tshirts/Women/;Tshirts/Women/;Tshirts/Women/White
+cv2t_n009,title,Túi Du Lịch Nam Da bò Aristino AVB0230Z2,0.0,0.0,0.0,0.0,0.0,,,0.7,25,Messenger Bag/Men/Brown;Tshirts/Men/Grey;Trousers/Men/Beige
+cv2t_n010,title,Túi Xách Nhỏ Hobo Phối Lông,0.0,0.0,0.0,0.0,0.0,,,1.0,173,Shirts/Women/Purple;Clothing Set/Girls/Blue;Jackets/Women/
+cv2t_n011,title,Quần Jeans Nam Hiệu Ứng Giặt Mài Aristino AJN2110S0,1.0,1.0,1.0,0.8354365079365079,0.9,,,0.0,36,Jeans/Men/Blue;Jeans/Men/Blue;Jeans/Men/Blue
+cv2t_n012,title,Đầm godet mini phối nẹp nút,0.0,0.0,1.0,0.03888888888888888,0.2,,,0.0,11,Shirts/Women/;Shirts/Women/;Shirts/Women/
+cv2t_n013,title,Giày Derby Nam Aristino ASH0150Z3,0.0,1.0,1.0,0.025,0.1,,,0.0,34,Sports Shoes/Boys/Brown;Sports Shoes/Boys/Grey;Sports Shoes/Men/Cream
+cv2t_n014,title,Giày Búp Bê Slingback Mũi Tròn,0.0,0.0,1.0,0.01,0.1,,,0.1,74,Heels/Women/White;Heels/Women/Black;Heels/Women/Pink
+cv2t_n015,title,Combo Travel & Gym Larita Miyo Mint Năng Động,0.0,0.0,0.0,0.0,0.0,,,1.0,56,Clothing Set/Girls/Blue;Shorts/Women/Black;Clothing Set/Girls/Pink
+cv2t_n016,title,Áo sơ mi tay kiểu Sleeves,1.0,1.0,1.0,1.0,1.0,,,0.0,717,Shirts/Women/;Shirts/Women/;Shirts/Women/
+cv2t_n017,title,Túi Đeo Chéo Nam Nâu Da Thực Vật Aristino ACB031S0H4,0.0,0.0,0.0,0.0,0.0,,,0.8,28,Blazers/Men/Yellow;Ties/Men/White;Ties/Men/White
+cv2t_n018,title,Giày Sandal Nam Biti's City Màu Đen BEM004600DEF,1.0,1.0,1.0,0.8354365079365079,0.9,,,0.0,343,Sandals/Boys/Red;Sandals/Boys/Black;Sandals/Men/Black
+cv2t_n019,title,Áo thun in chữ,0.0,0.0,1.0,0.01,0.1,,,0.0,843,Clothing Set/Girls/Pink;Clothing Set/Girls/Yellow;Clothing Set/Girls/Pink
+cv2t_n020,title,Quần thun dài bé trai Rabity 92862,0.0,0.0,1.0,0.01111111111111111,0.1,,,0.0,344,Shorts/Boys/Beige;Shorts/Girls/Blue;Shorts/Girls/Blue
+cv2t_n021,title,Áo khoác Blazer Nam Aristino ABZM080Z,1.0,1.0,1.0,0.125,0.2,,,0.0,16,Blazers/Men/Beige;Jackets/Men/Beige;Jackets/Men/Beige
+cv2t_n022,title,Balo Nữ Biti's Woven Màu Nâu BBBW01800NAU,1.0,1.0,1.0,0.6258730158730159,0.8,,,0.0,117,Backpacks/Unisex/Black;Duffel Bag/Unisex/;Backpacks/Women/Blue
+cv2t_n023,title,Bộ nỉ dài tay bé gái Rabity 966.006,0.0,1.0,1.0,0.11666666666666665,0.2,,,0.0,69,Jackets/Women/;Clothing Set/Girls/Pink;Clothing Set/Girls/Pink
+cv2t_n024,title,Giày Thể Thao Biti's Nam Màu Đen BSM004300DEN,0.0,1.0,1.0,0.095,0.3,,,0.0,343,Formal Shoes/Men/Black;Casual Shoes/Men/Black;Formal Shoes/Men/Black
+cv2t_n025,title,Đầm xòe đính phụ kiện,0.0,0.0,0.0,0.0,0.0,,,0.0,597,Jackets/Women/;Trousers/Women/Blue;Jackets/Women/
+cv2t_n026,title,"Nón Nam Dad Hat Vải Dù Nhăn Trượt Nước ""Chill Mode On"" - #Y2010 208 Đen 99",0.0,0.0,0.0,0.0,0.0,,,1.0,4,Trousers/Men/Beige;Sweaters/Men/Black;Trousers/Men/Beige
+cv2t_n027,title,Dép Xốp Biti's Nữ Màu Đen BXW027100DEN,1.0,1.0,1.0,1.0,1.0,,,0.0,187,Flip Flops/Women/Black;Flip Flops/Women/Black;Flip Flops/Women/Black
+cv2t_n028,title,Cà Vạt Nam Bản Trung Đan Lát Aristino ATI002S0H2,0.0,0.0,1.0,0.07261904761904761,0.3,,,0.7,32,Blazers/Men/Blue;Blazers/Men/Yellow;Blazers/Men/Black
+cv2t_n029,title,Dây lưng lẻ da bò dập vân xỏ kim Aristino ALE0210Z,0.0,0.0,0.0,0.0,0.0,,,1.0,61,Jackets/Women/;Trousers/Women/;Jackets/Women/
+cv2t_n030,title,Ví Ngang Da Bò Epsom Thịnh Vượng 008 Màu Đen,1.0,1.0,1.0,0.5114285714285713,0.6,,,0.0,56,Wallets/Men/Black;Wallets/Men/Blue;Wallets/Men/Navy Blue
+cv2t_n031,title,[Mua 1 Tặng 1] Bộ 02 Quần Lót Nam Briefs Aristino ABF063M0P02,0.0,0.0,0.0,0.0,0.0,,,0.0,24,Trousers/Men/Beige;Jackets/Men/Beige;Tshirts/Men/White
+cv2t_n032,title,Quần Lót Trunk Cotton Co Giãn Comfort,0.0,0.0,0.0,0.0,0.0,,,0.0,2,Briefs/Men/;Briefs/Men/Grey;Briefs/Men/
+cv2t_n033,title,Gọng Kính G2867,0.0,0.0,0.0,0.0,0.0,,,1.0,913,Skirts/Women/;Skirts/Women/;Tshirts/Women/White
+cv2t_n034,title,[Độc quyền online] Bộ thun ngắn tay Spider-Man bé trai Rabity 560.903,0.0,0.0,0.0,0.0,0.0,,,0.0,8,Clothing Set/Girls/Pink;Clothing Set/Girls/Pink;Clothing Set/Girls/Pink
+cv2t_n035,title,merino wool high neck sweater - Áo len lông cừu,1.0,1.0,1.0,0.5155555555555555,0.6,,,0.0,47,Sweaters/Women/;Sweaters/Women/;Sweaters/Women/
+cv2t_n036,title,Mũ bé trai Rabity 371.005,0.0,0.0,0.0,0.0,0.0,,,0.7,1,Clothing Set/Girls/Pink;Travel Accessory/Unisex/Orange;Clothing Set/Boys/Blue
+cv2t_n037,title,Khăn Quàng Len Nam Aristino Be AWS010BZ0,0.0,1.0,1.0,0.08333333333333333,0.1,,,0.9,6,Sweaters/Men/Brown;Scarves/Men/Beige;Sweaters/Men/Brown
+cv2t_n038,title,Đồng Hồ Nam Oblvlo GCM-MUT-YGYS,0.0,1.0,1.0,0.5625396825396825,0.8,,,0.2,683,Trousers/Men/Beige;Watches/Unisex/;Watches/Men/
+cv2t_n039,title,Tất Nam Aristino Cotton ASC035,1.0,1.0,1.0,0.549047619047619,0.6,,,0.4,52,Socks/Men/Beige;Socks/Men/White;Socks/Unisex/White
+cv2t_n040,title,Giày Bít Gosto Nữ Màu Đen GFW020688DEN,0.0,0.0,1.0,0.0125,0.1,,,0.0,32,Sandals/Women/Black;Heels/Women/Black;Heels/Women/White
+cv2t_n041,title,Chân váy kẻ Tweed Kaiwa,1.0,1.0,1.0,0.5433333333333332,0.6,,,0.0,311,Skirts/Women/;Skirts/Women/;Skirts/Women/
+cv2t_n042,title,Giày Cao Gót Phối Khóa Trang Trí,0.0,0.0,0.0,0.0,0.0,,,0.0,72,Sandals/Women/Purple;Sandals/Women/Purple;Flats/Girls/Purple
+cv2t_n043,title,Áo dệt kim 2 dây phối line màu,0.0,0.0,0.0,0.0,0.0,,,0.0,22,Trousers/Women/;Clothing Set/Girls/Blue;Jackets/Women/
+cv2t_n044,title,Larita Embroidery Patches Set S Đa Màu,0.0,1.0,1.0,0.04857142857142857,0.2,,,0.8,31,Jackets/Women/;Clothing Set/Girls/Pink;Trousers/Women/Black
+cv2t_n045,title,Áo Blazer Feline Allure,0.0,0.0,0.0,0.0,0.0,,,0.0,307,Clothing Set/Girls/Blue;Shirts/Women/Blue;Clothing Set/Girls/Blue
+cv2t_n046,title,Nón Baseball Cap Kaki Cotton Đứng Phom - #Y2010 358 Trắng,0.0,0.0,0.0,0.0,0.0,,,1.0,14,Tshirts/Women/;Jackets/Women/;Trousers/Women/
+cv2t_n047,title,Ví Ngắn Nắp Gập Trang Trí Charm,0.0,1.0,1.0,0.09,0.2,,,0.6,16,Handbags/Women/Black;Clutches/Women/Off White;Travel Accessory/Unisex/Beige
+cv2t_n048,title,Găng Tay Nam Nữ Dài Dạng Ống Xỏ Ngón Chống Nắng UPF 50+ - #Y2010 298 Đen 99,0.0,0.0,0.0,0.0,0.0,,,0.9,3,Tshirts/Men/Black;Travel Accessory/Unisex/Orange;Flip Flops/Men/Red
+cv2t_n049,title,Áo khoác Gile Bomber Nam Aristino Golf AJLG06W2,0.0,0.0,0.0,0.0,0.0,,,0.0,2,Blazers/Men/Olive;Blazers/Men/Beige;Jackets/Men/Grey
+cv2t_n050,title,Áo nỉ Sweatshirt Nam Aristino Cotton Regular Fit ASW004W2,0.0,1.0,1.0,0.03333333333333333,0.1,,,0.0,10,Trousers/Men/Beige;Jackets/Men/Grey;Sweatshirts/Men/Orange
+cv2t_n051,title,Quần Boxer Nam Aristino Polamide Seamless Technical ABX068,1.0,1.0,1.0,0.13999999999999999,0.2,,,0.0,30,Boxers/Men/Blue;Shorts/Men/Beige;Shorts/Men/Grey
+cv2t_n052,title,Quần Short Nam Aristino ASO224SAH2,1.0,1.0,1.0,0.4829761904761905,0.7,,,0.0,171,Shorts/Boys/Beige;Jeans/Men/Blue;Shorts/Men/Beige
+cv2t_n053,title,Túi Trống Tiny Monogram Neo,0.0,0.0,0.0,0.0,0.0,,,1.0,25,Jackets/Women/;Jackets/Women/;Trousers/Women/
+cv2t_n054,title,Túi Xách Nhỏ Croissant Trang Trí Charm,0.0,0.0,0.0,0.0,0.0,,,1.0,173,Jackets/Women/;Jackets/Women/;Tshirts/Women/
+cv2t_n055,title,Quần Jeans Nam Aristino Cotton AJNR03,0.0,1.0,1.0,0.025,0.1,,,0.0,36,Trousers/Men/Beige;Trousers/Men/White;Trousers/Men/Blue
+cv2t_n056,title,Jumpsuit sơ mi cổ Vest,0.0,0.0,0.0,0.0,0.0,,,0.0,11,Jackets/Women/;Jackets/Women/;Trousers/Women/
+cv2t_n057,title,Giày Tây Nam Biti's X Màu Đen BVM004288DEN,0.0,1.0,1.0,0.08333333333333333,0.3,,,0.0,34,Sports Shoes/Boys/Grey;Sports Shoes/Boys/Black;Sports Shoes/Men/Black
+cv2t_n058,title,Giày búp bê công chúa đính nơ lấp lánh bé gái Rabity 983.011,0.0,1.0,1.0,0.03333333333333333,0.1,,,0.0,74,Sandals/Girls/Green;Sports Shoes/Women/Cream;Flats/Women/Gold
+cv2t_n059,title,Combo Travel Set Larita Miyo Mint Tiện Lợi,0.0,0.0,1.0,0.014285714285714285,0.1,,,0.8,56,Jackets/Women/;Trousers/Women/Black;Travel Accessory/Unisex/Brown
+cv2t_n060,title,Áo sơ mi cổ đức ly nổi phối hoa,1.0,1.0,1.0,0.89,0.9,,,0.0,717,Shirts/Women/;Shirts/Women/;Shirts/Women/
+cv2t_n061,title,Túi Messenger Vải Da Mềm Mượt Ngăn Rộng 2 Lớp Khóa #Y2010 238 Màu Nâu,0.0,0.0,0.0,0.0,0.0,,,1.0,28,Dresses/Women/Yellow;Dresses/Women/;Dresses/Women/
+cv2t_n062,title,Sandal Bé Gái Biti's BEG001403,0.0,1.0,1.0,0.1,0.2,,,0.0,343,Flip Flops/Women/Cream;Sandals/Women/Cream;Flip Flops/Men/Grey
+cv2t_n063,title,Áo Polo Nam Xanh Tím Than Aristino Golf APSG08AS1,1.0,1.0,1.0,1.0,1.0,,,0.0,843,Tshirts/Men/Grey;Tshirts/Men/Black;Tshirts/Men/Brown
+cv2t_n064,title,Quần dài (bộ Diệp Tử),0.0,1.0,1.0,0.13285714285714284,0.3,,,0.0,344,Shorts/Girls/Blue;Trousers/Girls/Blue;Shorts/Girls/Blue
+cv2t_n065,title,Áo Blazer Nam Aristino Premio ABZ006A0H0,0.0,1.0,1.0,0.02,0.1,,,0.0,16,Tshirts/Men/Yellow;Tshirts/Men/Beige;Tshirts/Men/Beige
+cv2t_n066,title,Balo Biti's Màu Xám BBBU01400XAM,1.0,1.0,1.0,1.0,1.0,,,0.0,117,Backpacks/Unisex/Grey;Backpacks/Unisex/Grey;Backpacks/Unisex/Grey
+cv2t_n067,title,Warner Bros | DC Batman Bộ thun sát nách bé trai 167.006,0.0,0.0,0.0,0.0,0.0,,,0.8,69,Sports Shoes/Women/Green;Flats/Girls/Pink;Flats/Girls/White
+cv2t_n068,title,Giày Thể Thao Nam Biti's Soulmate Màu Đỏ BSM007300DOO,0.0,0.0,1.0,0.03428571428571429,0.2,,,0.0,343,Casual Shoes/Men/Brown;Formal Shoes/Men/Brown;Formal Shoes/Men/Brown
+cv2t_n069,title,Đầm cổ thuyền Black Dahlia,0.0,0.0,0.0,0.0,0.0,,,0.0,597,Trousers/Women/;Trousers/Women/Black;Jackets/Women/
+cv2t_n070,title,"Nón Nam Dad Hat Vải Dù Nhăn ""Healing Club"" - #Y2010 207 Đen 99",0.0,0.0,0.0,0.0,0.0,,,1.0,4,Trousers/Men/Black;Jackets/Men/Beige;Shirts/Men/Brown
+cv2t_n071,title,Dép Biti's Nữ Màu Nâu BXW020500NAU,1.0,1.0,1.0,0.45464285714285707,0.6,,,0.3,187,Flip Flops/Women/Cream;Flip Flops/Women/Brown;Trousers/Women/
+cv2t_n072,title,Cà Vạt Nam Bản To 7x3.8cm Aristino ATI0150S2,1.0,1.0,1.0,0.8154365079365078,0.9,,,0.1,32,Ties/Men/Grey;Ties/Men/Beige;Ties/Men/Black
+cv2t_n073,title,Thắt Lưng Nam Dây Đan Co Giãn Khóa Đa Điểm Linh Hoạt - #Y2010 174 Đen,1.0,1.0,1.0,1.0,1.0,,,0.0,61,Belts/Men/Black;Belts/Men/Blue;Belts/Men/Black
+cv2t_n074,title,Ví Henry Đứng [OUTLET],0.0,1.0,1.0,0.4479761904761904,0.7,,,0.1,56,Clutches/Men/Black;Wallets/Men/Blue;Wallets/Men/Blue
+cv2t_n075,title,[Combo 5] Quần Lót Nam Briefs Bamboo Aristino ABF011EXP05,0.0,1.0,1.0,0.17063492063492064,0.4,,,0.0,24,Boxers/Men/Blue;Briefs/Men/;Boxers/Men/Blue
+cv2t_n076,title,Pack 5 Quần Lót Nam Boxer Brief Sporty Colorline,0.0,0.0,0.0,0.0,0.0,,,0.0,2,Shorts/Men/Brown;Shorts/Men/Beige;Shorts/Men/Beige
+cv2t_n077,title,Gọng Kính Em Bé G2886,0.0,0.0,0.0,0.0,0.0,,,1.0,913,Trousers/Women/;Trousers/Women/;Jackets/Women/
+cv2t_n078,title,Bộ đồ bơi tay ngắn Kuromi bé gái Rabity 974.027,0.0,0.0,0.0,0.0,0.0,,,0.0,8,Jackets/Women/;Tshirts/Women/;Jackets/Women/
+cv2t_n079,title,Áo khoác len ngắn tay,0.0,0.0,0.0,0.0,0.0,,,0.0,47,Jackets/Girls/Purple;Jackets/Boys/Maroon;Jackets/Boys/Blue
+cv2t_n080,title,Khăn Lụa Cài Túi Áo Vest Nam Họa Tiết Aristino AK2001S0H4,0.0,0.0,1.0,0.027777777777777776,0.1,,,0.9,6,Blazers/Men/Blue;Jackets/Unisex/Red;Blazers/Men/Black
+cv2t_n081,title,SRWatch Nữ SL22201.1402P,0.0,0.0,0.0,0.0,0.0,,,1.0,683,Travel Accessory/Unisex/Black;Jackets/Women/;Skirts/Women/
+cv2t_n082,title,Tất Nam cổ ngắn Aristino ASC069,0.0,0.0,1.0,0.01111111111111111,0.1,,,0.8,52,Tshirts/Men/White;Trousers/Men/Blue;Shorts/Men/Grey
+cv2t_n083,title,Giày sandal tập đi bé gái Rabity 982.002,0.0,0.0,0.0,0.0,0.0,,,0.0,32,Sandals/Girls/Green;Sports Shoes/Women/Cream;Sports Shoes/Women/Pink
+cv2t_n084,title,Chân váy maxi nhún eo,1.0,1.0,1.0,0.866388888888889,0.9,,,0.0,311,Skirts/Women/Khaki;Skirts/Women/;Skirts/Women/
+cv2t_n085,title,Dép Kẹp DK125,0.0,0.0,0.0,0.0,0.0,,,1.0,72,Skirts/Women/;Trousers/Men/Blue;Shirts/Women/Purple
+cv2t_n086,title,Áo dệt kim oversized tay dài,0.0,0.0,0.0,0.0,0.0,,,0.0,22,Tshirts/Women/;Jackets/Women/;Jackets/Women/
+cv2t_n087,title,Combo Bộ Đôi Nén Gọn Hành Lý The Travel Star,0.0,0.0,0.0,0.0,0.0,,,1.0,31,Clothing Set/Girls/Pink;Clothing Set/Girls/Pink;Clothing Set/Boys/Cream
+cv2t_n088,title,Áo blazer dáng ngắn Vincent,1.0,1.0,1.0,0.23333333333333334,0.3,,,0.0,307,Jackets/Women/;Jackets/Women/;Tshirts/Women/
+cv2t_n089,title,Mũ/nón lưỡi trai Elsa Disney bé gái Rabity 671.501,0.0,1.0,1.0,0.15416666666666665,0.3,,,0.5,14,Travel Accessory/Unisex/Black;Caps/Girls/Pink;Caps/Girls/Pink
+cv2t_n090,title,Ví mini Tối Giản,0.0,1.0,1.0,0.02,0.1,,,0.1,16,Wallets/Men/Navy Blue;Wallets/Men/Black;Wallets/Men/Blue
+cv2t_n091,title,Găng tay Nam Aristino Golf Tay trái AGVG140Z,0.0,0.0,0.0,0.0,0.0,,,1.0,3,Trousers/Men/Beige;Jackets/Men/Beige;Jackets/Men/Brown
+cv2t_n092,title,Áo Nỉ Sweatshirt Nam Aristino Casual Fit ASW008BH0,1.0,1.0,1.0,0.16999999999999998,0.3,,,0.0,10,Sweatshirts/Men/Orange;Tshirts/Men/Beige;Tshirts/Men/White
+cv2t_n093,title,Quần Boxer Nam Aristino Bamboo kháng khuẩn ABX1608,0.0,0.0,0.0,0.0,0.0,,,0.0,30,Shorts/Men/Orange;Shorts/Men/Grey;Shorts/Men/Brown
+cv2t_n094,title,Quần short kaki bé gái Rabity 930.900,1.0,1.0,1.0,0.6018253968253967,0.7,,,0.0,171,Shorts/Girls/Blue;Shorts/Girls/Blue;Jeans/Men/Blue
+cv2t_n095,title,[ARISTINO x QUỐC TRƯỜNG] Túi Du Lịch Nam Da Bò Aristino Leather AVB0110Z,0.0,0.0,0.0,0.0,0.0,,,1.0,25,Blazers/Men/Grey;Trousers/Men/Beige;Blazers/Men/Yellow
+cv2t_n096,title,Túi Xách Nhỏ Crossbody Đan Dây,0.0,0.0,0.0,0.0,0.0,,,1.0,173,Jackets/Women/;Skirts/Women/;Jackets/Women/
+cv2t_n097,title,Quần Jeans Nam Aristino Slim Fit AJN002A0H0,1.0,1.0,1.0,0.866388888888889,0.9,,,0.0,36,Jeans/Men/Blue;Jeans/Men/Blue;Jeans/Men/Blue
+cv2t_n098,title,Đầm mini vải tweed phối nút silver,0.0,0.0,1.0,0.014285714285714285,0.1,,,0.0,11,Shirts/Women/;Shirts/Women/;Jackets/Women/
+cv2t_n099,title,Giày Tây Biti's Nam Màu Đen BVM003377DEN,0.0,0.0,0.0,0.0,0.0,,,0.0,34,Sports Shoes/Boys/Red;Sports Shoes/Boys/Black;Sports Shoes/Boys/Black

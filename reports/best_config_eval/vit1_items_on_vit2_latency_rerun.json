@@ -1,0 +1,99 @@
+{
+ "checkpoint_hash": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+ "n_gallery": 1290,
+ "depth": 100,
+ "gpu_temp_start": 73,
+ "cir_upload_breakdown": {
+  "cir_v1_05": {
+   "stage1_disk_jpeg_decode": {
+    "mean": 44.46,
+    "p50": 38.4,
+    "p95": 79.36
+   },
+   "stage2_resize_processor": {
+    "mean": 77.43,
+    "p50": 61.92,
+    "p95": 123.92
+   },
+   "stage3_vision_tower_forward": {
+    "mean": 62.7,
+    "p50": 57.3,
+    "p95": 84.33
+   },
+   "stage4_text_tower_and_parser": {
+    "mean": 57.1,
+    "p50": 51.8,
+    "p95": 75.93
+   },
+   "stage5_combiner_forward": {
+    "mean": 5.47,
+    "p50": 4.8,
+    "p95": 8.1
+   },
+   "stage6_rank_rest": {
+    "mean": 9.01,
+    "p50": 8.44,
+    "p95": 12.0
+   },
+   "total_disk_instrumented": {
+    "mean": 256.17,
+    "p50": 265.73,
+    "p95": 360.85,
+    "p99": 413.53
+   },
+   "n": 360
+  },
+  "cir_v1_07": {
+   "stage1_disk_jpeg_decode": {
+    "mean": 53.56,
+    "p50": 49.22,
+    "p95": 104.18
+   },
+   "stage2_resize_processor": {
+    "mean": 97.61,
+    "p50": 95.63,
+    "p95": 181.84
+   },
+   "stage3_vision_tower_forward": {
+    "mean": 72.45,
+    "p50": 68.19,
+    "p95": 113.35
+   },
+   "stage4_text_tower_and_parser": {
+    "mean": 5.6,
+    "p50": 5.22,
+    "p95": 8.48
+   },
+   "stage5_combiner_forward": {
+    "mean": 0.0,
+    "p50": 0.0,
+    "p95": 0.0
+   },
+   "stage6_rank_rest": {
+    "mean": 15.17,
+    "p50": 14.39,
+    "p95": 23.37
+   },
+   "total_disk_instrumented": {
+    "mean": 244.39,
+    "p50": 242.57,
+    "p95": 378.11,
+    "p99": 473.48
+   },
+   "n": 360
+  },
+  "note": "Đo trên đường đọc đĩa (Image.open + convert) + search_cir_upload, top_k=10, 20 khởi động, 3 lượt x 120 cặp cir_eval_test; có torch.cuda.synchronize quanh mỗi giai đoạn nên tổng cao hơn một chút so với latency.json; stage6 = tổng trừ các giai đoạn đo được (HNSW, xếp hạng, dự đoán taxonomy, loại ảnh trùng, dựng kết quả)."
+ },
+ "gpu_temp_after_instrumented": 76,
+ "plain_total_disk": {
+  "cir_v1_05": {
+   "p50": 200.62,
+   "p95": 361.06
+  },
+  "cir_v1_07": {
+   "p50": 224.07,
+   "p95": 363.55
+  }
+ },
+ "gpu_temp_end": 75
+}

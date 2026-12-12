@@ -1,0 +1,2402 @@
+{
+  "cr3_003272": {
+    "raw_caption": "Ảnh hiển thị một chiếc áo khoác nữ màu đen.  Kiểu dáng áo khoác là kiểu dáng ôm sát, thiết kế hiện đại và sang trọng.  Đặc điểm nổi bật là logo \"ARISTING\" được",
+    "cleaned_caption": "Ảnh hiển thị một chiếc áo khoác nữ màu đen.  Kiểu dáng áo khoác là kiểu dáng ôm sát, thiết kế hiện đại và sang trọng.  Đặc điểm nổi bật là logo \"ARISTING\" được",
+    "latency_sec": 8.477,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002755": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc móc khóa kim loại màu bạc sáng bóng.  Nó có thiết kế dạng móc khóa, với phần móc khóa được thiết kế dạng vòng tròn, tạo cảm giác chắc chắn và sang trọng.  Mà",
+    "cleaned_caption": "móc khóa kim loại màu bạc sáng bóng.  Nó có thiết kế dạng móc khóa, với phần móc khóa được thiết kế dạng vòng tròn, tạo cảm giác chắc chắn và sang trọng.  Mà",
+    "latency_sec": 8.028,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002790": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc móc khóa kim loại màu đen bóng, có thiết kế chữ cái AR.  Nó được thiết kế để móc vào móc khóa, có thể dùng để trang trí hoặc làm phụ kiện.  Chất",
+    "cleaned_caption": "móc khóa kim loại màu đen bóng, có thiết kế chữ cái AR.  Nó được thiết kế để móc vào móc khóa, có thể dùng để trang trí hoặc làm phụ kiện.  Chất",
+    "latency_sec": 7.825,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002772": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo khoác ngoài màu trắng tinh khiết. Đây là một chiếc áo khoác ngoài nữ, có kiểu dáng đơn giản, lịch sự.  Màu sắc chủ đạo là trắng, tạo cảm",
+    "cleaned_caption": "áo khoác ngoài màu trắng tinh khiết. Đây là một chiếc áo khoác ngoài nữ, có kiểu dáng đơn giản, lịch sự.  Màu sắc chủ đạo là trắng, tạo cảm",
+    "latency_sec": 8.086,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002741": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một bộ vest màu xanh đậm, áo sơ mi trắng bên trong, quần màu be.  Bộ vest có kiểu dáng lịch sự, tay áo dài, có khuy cài.",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một bộ vest màu xanh đậm, áo sơ mi trắng bên trong, quần màu be.  Bộ vest có kiểu dáng lịch sự, tay áo dài, có khuy cài.",
+    "latency_sec": 8.339,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002919": {
+    "raw_caption": "Ảnh hiển thị một bộ quần lót màu xanh dương đậm, có vẻ là chất liệu vải mềm mại.  Bộ quần lót gồm 3 chiếc, được xếp chồng lên nhau.  Mỗi chiếc quần lót",
+    "cleaned_caption": "Ảnh hiển thị một bộ quần lót màu xanh dương đậm, có vẻ là chất liệu vải mềm mại.  Bộ quần lót gồm 3 chiếc, được xếp chồng lên nhau.  Mỗi chiếc quần lót",
+    "latency_sec": 7.827,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003120": {
+    "raw_caption": "Hình ảnh cho thấy một bộ quần short màu xanh đậm, kiểu dáng ôm sát cơ thể nam.  Bộ quần có chất liệu mềm mại, tạo cảm giác thoải mái.  Màu sắc tươi sáng, nổi bật trên",
+    "cleaned_caption": "quần short màu xanh đậm, kiểu dáng ôm sát cơ thể nam.  Bộ quần có chất liệu mềm mại, tạo cảm giác thoải mái.  Màu sắc tươi sáng, nổi bật trên",
+    "latency_sec": 8.012,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002805": {
+    "raw_caption": "Hình ảnh hiển thị ba chiếc quần short nữ. Chúng có màu sắc đa dạng: đen, xanh dương đậm và trắng.  Kiểu dáng là quần short ngắn, có phần đệm ở phần eo. Đặc điểm nổi bật",
+    "cleaned_caption": "ba chiếc quần short nữ. Chúng có màu sắc đa dạng: đen, xanh dương đậm và trắng.  Kiểu dáng là quần short ngắn, có phần đệm ở phần eo. Đặc điểm nổi bật",
+    "latency_sec": 7.849,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002841": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc mũ lưỡi trai màu xanh đậm, có thiết kế đơn giản, kiểu dáng truyền thống.  Nó có phần lưỡi trai rộng, phần thân mũ hơi cong, tạo cảm",
+    "cleaned_caption": "mũ lưỡi trai màu xanh đậm, có thiết kế đơn giản, kiểu dáng truyền thống.  Nó có phần lưỡi trai rộng, phần thân mũ hơi cong, tạo cảm",
+    "latency_sec": 7.994,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003289": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách nhỏ gọn, màu đen.  Nó có thiết kế đơn giản, hiện đại với hai ngăn kéo.  Túi có vẻ được làm từ chất liệu da hoặc giả da, tạo cảm giác",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách nhỏ gọn, màu đen.  Nó có thiết kế đơn giản, hiện đại với hai ngăn kéo.  Túi có vẻ được làm từ chất liệu da hoặc giả da, tạo cảm giác",
+    "latency_sec": 7.948,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003193": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác vest màu nâu đất.  Đây là một chiếc áo khoác vest công sở, có kiểu dáng dài tay, ôm sát cơ thể.  Màu sắc",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác vest màu nâu đất.  Đây là một chiếc áo khoác vest công sở, có kiểu dáng dài tay, ôm sát cơ thể.  Màu sắc",
+    "latency_sec": 7.832,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001206": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông mặc một chiếc áo sơ mi trắng ngắn tay, có họa tiết nhỏ màu hồng nhạt.  Áo có kiểu dáng cổ điển, tay ngắn, chất liệu dường như",
+    "cleaned_caption": "một người đàn ông mặc một chiếc áo sơ mi trắng ngắn tay, có họa tiết nhỏ màu hồng nhạt.  Áo có kiểu dáng cổ điển, tay ngắn, chất liệu dường như",
+    "latency_sec": 8.044,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001228": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi trắng dài tay, quần kẻ caro đen. Áo sơ mi có kiểu dáng đơn giản, lịch sự, không có họa tiết cầu kỳ. Quần được phối hợp",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi trắng dài tay, quần kẻ caro đen. Áo sơ mi có kiểu dáng đơn giản, lịch sự, không có họa tiết cầu kỳ. Quần được phối hợp",
+    "latency_sec": 7.799,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003285": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi kẻ caro màu tím nhạt, trắng và xanh dương nhạt. Áo có kiểu dáng ôm sát, tay ngắn, cổ điển.  Kiểu dáng",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi kẻ caro màu tím nhạt, trắng và xanh dương nhạt. Áo có kiểu dáng ôm sát, tay ngắn, cổ điển.  Kiểu dáng",
+    "latency_sec": 7.764,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002329": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo len màu be nhạt, có họa tiết hình học màu nâu đậm. Áo len có cổ áo cài khuy, tay dài, chất liệu dường như",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo len màu be nhạt, có họa tiết hình học màu nâu đậm. Áo len có cổ áo cài khuy, tay dài, chất liệu dường như",
+    "latency_sec": 8.001,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002877": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông đang mặc một chiếc quần âu màu xám nhạt. Quần có kiểu dáng ôm sát, rộng rãi, chất liệu có vẻ mềm mại.  Người đàn ông mặc quần â",
+    "cleaned_caption": "một người đàn ông đang mặc một chiếc quần âu màu xám nhạt. Quần có kiểu dáng ôm sát, rộng rãi, chất liệu có vẻ mềm mại.  Người đàn ông mặc quần â",
+    "latency_sec": 7.855,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002366": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi trắng, quần âu màu xám đậm và giày da đen. Anh ta đứng dựa vào một bức tường, tay phải cầm một chiếc túi đen. Kiểu",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi trắng, quần âu màu xám đậm và giày da đen. Anh ta đứng dựa vào một bức tường, tay phải cầm một chiếc túi đen. Kiểu",
+    "latency_sec": 7.871,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002976": {
+    "raw_caption": "Hình ảnh hiển thị một bộ trang phục nam giới gồm áo khoác và quần. Áo khoác có kiểu dáng dài tay, chất liệu cotton, màu trắng nhạt, có logo nhỏ ở ngực. Quần có",
+    "cleaned_caption": "trang phục nam giới gồm áo khoác và quần. Áo khoác có kiểu dáng dài tay, chất liệu cotton, màu trắng nhạt, có logo nhỏ ở ngực. Quần có",
+    "latency_sec": 7.847,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001650": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo polo màu đen, kiểu dáng cổ điển, tay dài.  Áo có họa tiết trang trí bắt mắt với các màu sắc tươi sáng như xanh lá cây, vàng, x",
+    "cleaned_caption": "áo polo màu đen, kiểu dáng cổ điển, tay dài.  Áo có họa tiết trang trí bắt mắt với các màu sắc tươi sáng như xanh lá cây, vàng, x",
+    "latency_sec": 7.901,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001977": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo sơ mi nam lịch lãm với họa tiết chữ viết tay màu xanh dương, trắng và vàng.  Áo có cổ áo cài, tay dài, chất liệu dường",
+    "cleaned_caption": "áo sơ mi nam lịch lãm với họa tiết chữ viết tay màu xanh dương, trắng và vàng.  Áo có cổ áo cài, tay dài, chất liệu dường",
+    "latency_sec": 8.167,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001600": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo polo ngắn tay màu trắng, có họa tiết kẻ sọc màu xám đậm, đỏ và xanh đậm. Áo có cổ điển, tay ngắn, và được đeo",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo polo ngắn tay màu trắng, có họa tiết kẻ sọc màu xám đậm, đỏ và xanh đậm. Áo có cổ điển, tay ngắn, và được đeo",
+    "latency_sec": 7.899,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002361": {
+    "raw_caption": "Đây là một chiếc ba lô dành cho trẻ em. Nó có màu đen chủ đạo, được trang trí với hình ảnh một chú gấu trắng đáng yêu ở giữa.  Thân ba lô có thiết kế đơn giản",
+    "cleaned_caption": "ba lô dành cho trẻ em. Nó có màu đen chủ đạo, được trang trí với hình ảnh một chú gấu trắng đáng yêu ở giữa.  Thân ba lô có thiết kế đơn giản",
+    "latency_sec": 7.972,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000267": {
+    "raw_caption": "Ảnh chụp một chiếc ba lô màu đen. Đây là một chiếc ba lô dành cho nam giới, có thiết kế đơn giản nhưng hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài mạnh mẽ và chuyên nghiệp.",
+    "cleaned_caption": "Ảnh chụp một chiếc ba lô màu đen. Đây là một chiếc ba lô dành cho nam giới, có thiết kế đơn giản nhưng hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài mạnh mẽ và chuyên nghiệp.",
+    "latency_sec": 8.195,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001731": {
+    "raw_caption": "Ảnh chụp một chiếc ba lô màu xanh nhạt, kiểu dáng đơn giản, hiện đại.  Nó có quai xách tay, khóa kéo, và một túi nhỏ bên trong.  Màu sắc chủ đạo",
+    "cleaned_caption": "Ảnh chụp một chiếc ba lô màu xanh nhạt, kiểu dáng đơn giản, hiện đại.  Nó có quai xách tay, khóa kéo, và một túi nhỏ bên trong.  Màu sắc chủ đạo",
+    "latency_sec": 8.027,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002634": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày dép nữ trẻ em.  Đôi giày có màu đỏ tươi ở phần thân, kết hợp với phần đế màu trắng.  Kiểu dáng là giày dép nữ, có phần",
+    "cleaned_caption": "giày dép nữ trẻ em.  Đôi giày có màu đỏ tươi ở phần thân, kết hợp với phần đế màu trắng.  Kiểu dáng là giày dép nữ, có phần",
+    "latency_sec": 7.957,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002533": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao trẻ em màu xanh nhạt.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu sắc chủ đạo là xanh",
+    "cleaned_caption": "giày thể thao trẻ em màu xanh nhạt.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu sắc chủ đạo là xanh",
+    "latency_sec": 8.078,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002351": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày cao gót màu trắng, kiểu dáng dáng vẻ nữ tính.  Đây là một đôi giày nữ, được thiết kế với kiểu dáng dáng vẻ thanh lịch, ôm sát chân",
+    "cleaned_caption": "giày cao gót màu trắng, kiểu dáng dáng vẻ nữ tính.  Đây là một đôi giày nữ, được thiết kế với kiểu dáng dáng vẻ thanh lịch, ôm sát chân",
+    "latency_sec": 8.824,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002864": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nhỏ, màu trắng kem, được làm từ chất liệu da hoặc giả da.  Thiết kế của túi khá đơn giản, với các đường may tinh tế tạo thành họa tiết v",
+    "cleaned_caption": "túi xách nhỏ, màu trắng kem, được làm từ chất liệu da hoặc giả da.  Thiết kế của túi khá đơn giản, với các đường may tinh tế tạo thành họa tiết v",
+    "latency_sec": 9.003,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001525": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày nữ.  Đôi giày có màu be nhạt, chất liệu dường như là vải thô, tạo cảm giác mềm mại.  Kiểu dáng là kiểu giày liền",
+    "cleaned_caption": "giày nữ.  Đôi giày có màu be nhạt, chất liệu dường như là vải thô, tạo cảm giác mềm mại.  Kiểu dáng là kiểu giày liền",
+    "latency_sec": 8.743,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001507": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao nữ.  Màu sắc chủ đạo là trắng kem, tạo cảm giác nhẹ nhàng và nữ tính.  Kiểu dáng là giày thể thao đơn giản, không",
+    "cleaned_caption": "giày thể thao nữ.  Màu sắc chủ đạo là trắng kem, tạo cảm giác nhẹ nhàng và nữ tính.  Kiểu dáng là giày thể thao đơn giản, không",
+    "latency_sec": 8.308,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001526": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày buôn nữ màu trắng.  Đây là loại giày buôn truyền thống, kiểu dáng đơn giản, với phần thân giày rộng rãi, phần đế giày hơi cong.",
+    "cleaned_caption": "giày buôn nữ màu trắng.  Đây là loại giày buôn truyền thống, kiểu dáng đơn giản, với phần thân giày rộng rãi, phần đế giày hơi cong.",
+    "latency_sec": 8.394,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002421": {
+    "raw_caption": "Đây là một đôi giày búp bê trẻ em.  Màu sắc chủ đạo là trắng kem, với họa tiết đáng yêu của những chú thỏ dễ thương.  Kiểu dáng là giày búp bê",
+    "cleaned_caption": "giày búp bê trẻ em.  Màu sắc chủ đạo là trắng kem, với họa tiết đáng yêu của những chú thỏ dễ thương.  Kiểu dáng là giày búp bê",
+    "latency_sec": 8.451,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001808": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao nữ màu đen.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu đen bóng tạo cảm giác sang trọng và lịch lã",
+    "cleaned_caption": "giày thể thao nữ màu đen.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu đen bóng tạo cảm giác sang trọng và lịch lã",
+    "latency_sec": 8.359,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001436": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép lê màu đen.  Đây là một đôi dép lê, có thiết kế đơn giản nhưng tinh tế.  Màu đen của dép tạo nên vẻ ngoài sang trọng và lịch lãm",
+    "cleaned_caption": "dép lê màu đen.  Đây là một đôi dép lê, có thiết kế đơn giản nhưng tinh tế.  Màu đen của dép tạo nên vẻ ngoài sang trọng và lịch lãm",
+    "latency_sec": 8.46,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002876": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày nam màu nâu sẫm, kiểu dáng cổ điển, được làm từ chất liệu da bóng.  Đôi giày có kiểu dáng cổ điển, với phần thân giày thẳng và",
+    "cleaned_caption": "giày nam màu nâu sẫm, kiểu dáng cổ điển, được làm từ chất liệu da bóng.  Đôi giày có kiểu dáng cổ điển, với phần thân giày thẳng và",
+    "latency_sec": 8.329,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002514": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách nữ màu đen.  Đây là một chiếc túi xách nữ, có thiết kế đơn giản nhưng tinh tế.  Màu đen sang trọng, tạo cảm giác lịch lãm và nữ tính",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách nữ màu đen.  Đây là một chiếc túi xách nữ, có thiết kế đơn giản nhưng tinh tế.  Màu đen sang trọng, tạo cảm giác lịch lãm và nữ tính",
+    "latency_sec": 8.772,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002550": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi tote màu đen. Đây là một chiếc túi tote nữ, có thiết kế đơn giản nhưng hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài tối giản và sang trọng.  Tú",
+    "cleaned_caption": "túi tote màu đen. Đây là một chiếc túi tote nữ, có thiết kế đơn giản nhưng hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài tối giản và sang trọng.  Tú",
+    "latency_sec": 8.547,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002510": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nhỏ, màu xanh dương đậm, được làm từ chất liệu denim.  Đây là một chiếc túi xách nữ, có thiết kế đơn giản nhưng tinh tế.  Màu",
+    "cleaned_caption": "túi xách nhỏ, màu xanh dương đậm, được làm từ chất liệu denim.  Đây là một chiếc túi xách nữ, có thiết kế đơn giản nhưng tinh tế.  Màu",
+    "latency_sec": 8.379,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002686": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép chăn màu đen, kiểu dáng đơn giản, có quai xách.  Đôi dép có đế dày, chất liệu dường như là vải bóng, tạo cảm giác thoải mái",
+    "cleaned_caption": "dép chăn màu đen, kiểu dáng đơn giản, có quai xách.  Đôi dép có đế dày, chất liệu dường như là vải bóng, tạo cảm giác thoải mái",
+    "latency_sec": 8.49,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002499": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày dép nữ.  Đôi giày có kiểu dáng đơn giản, với phần đế dày dặn, được làm từ chất liệu vải dệt.  Màu sắc chủ đạo",
+    "cleaned_caption": "giày dép nữ.  Đôi giày có kiểu dáng đơn giản, với phần đế dày dặn, được làm từ chất liệu vải dệt.  Màu sắc chủ đạo",
+    "latency_sec": 8.468,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002785": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép đáy chân màu đen. Đây là loại dép đáy chân, thường được gọi là dép đáy chân hoặc dép đáy chân kiểu dáng.  Đôi dép này có kiểu dáng đơn giản",
+    "cleaned_caption": "dép đáy chân màu đen. Đây là loại dép đáy chân, thường được gọi là dép đáy chân hoặc dép đáy chân kiểu dáng.  Đôi dép này có kiểu dáng đơn giản",
+    "latency_sec": 8.251,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002727": {
+    "raw_caption": "Hình ảnh hiển thị hai chiếc găng tay. Một chiếc màu trắng, có vẻ là chất liệu cotton hoặc vải cotton, có thiết kế ôm sát, dài và có các đường vân nhỏ tạo điểm nhấn. Chi",
+    "cleaned_caption": "hai chiếc găng tay. Một chiếc màu trắng, có vẻ là chất liệu cotton hoặc vải cotton, có thiết kế ôm sát, dài và có các đường vân nhỏ tạo điểm nhấn. Chi",
+    "latency_sec": 8.698,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002740": {
+    "raw_caption": "Hình ảnh hiển thị hai đôi găng tay. Một đôi màu xám nhạt, có vẻ là chất liệu vải mềm mại, được thiết kế với kiểu dáng ôm sát, phù hợp cho các vùng da nhạy",
+    "cleaned_caption": "hai đôi găng tay. Một đôi màu xám nhạt, có vẻ là chất liệu vải mềm mại, được thiết kế với kiểu dáng ôm sát, phù hợp cho các vùng da nhạy",
+    "latency_sec": 8.326,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002565": {
+    "raw_caption": "Hình ảnh hiển thị hai đôi sock trẻ em. Một đôi có màu trắng kem với họa tiết xe đẩy và dòng chữ \"bulldozer\", kiểu dáng đơn giản, phù hợp cho trẻ em. Đôi còn lại có",
+    "cleaned_caption": "hai đôi sock trẻ em. Một đôi có màu trắng kem với họa tiết xe đẩy và dòng chữ \"bulldozer\", kiểu dáng đơn giản, phù hợp cho trẻ em. Đôi còn lại có",
+    "latency_sec": 8.452,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000282": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao màu trắng bạc, có thiết kế hiện đại và năng động.  Đây là giày thể thao dành cho nam giới, có kiểu dáng đơn giản nhưng tinh tế.",
+    "cleaned_caption": "giày thể thao màu trắng bạc, có thiết kế hiện đại và năng động.  Đây là giày thể thao dành cho nam giới, có kiểu dáng đơn giản nhưng tinh tế.",
+    "latency_sec": 8.383,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002951": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao nữ màu đen.  Đây là loại giày thể thao, có kiểu dáng đơn giản, hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài lịch lãm",
+    "cleaned_caption": "giày thể thao nữ màu đen.  Đây là loại giày thể thao, có kiểu dáng đơn giản, hiện đại.  Màu đen chủ đạo tạo nên vẻ ngoài lịch lãm",
+    "latency_sec": 9.134,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000599": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao nữ màu trắng.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu sắc chủ đạo là trắng, tạo cảm giác sạch",
+    "cleaned_caption": "giày thể thao nữ màu trắng.  Đây là loại giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu sắc chủ đạo là trắng, tạo cảm giác sạch",
+    "latency_sec": 8.657,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002915": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun nữ màu đen.  Áo có kiểu dáng đơn giản, tay ngắn, cổ tròn.  Điểm nhấn chính là dòng chữ \"Bit'sHunter\" được in màu trắng ở",
+    "cleaned_caption": "áo thun nữ màu đen.  Áo có kiểu dáng đơn giản, tay ngắn, cổ tròn.  Điểm nhấn chính là dòng chữ \"Bit'sHunter\" được in màu trắng ở",
+    "latency_sec": 8.995,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002986": {
+    "raw_caption": "Hình ảnh hiển thị hai chiếc áo thun nữ.  Màu sắc chủ đạo là màu be nhạt, tạo cảm giác nhẹ nhàng, nữ tính.  Kiểu dáng áo thun cổ tròn, tay ngắn",
+    "cleaned_caption": "hai chiếc áo thun nữ.  Màu sắc chủ đạo là màu be nhạt, tạo cảm giác nhẹ nhàng, nữ tính.  Kiểu dáng áo thun cổ tròn, tay ngắn",
+    "latency_sec": 8.609,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002639": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun trắng. Đây là một chiếc áo thun nữ, có kiểu dáng đơn giản, tay ngắn. Màu sắc chủ đạo là trắng, tạo cảm giác sạch sẽ và tinh tế",
+    "cleaned_caption": "áo thun trắng. Đây là một chiếc áo thun nữ, có kiểu dáng đơn giản, tay ngắn. Màu sắc chủ đạo là trắng, tạo cảm giác sạch sẽ và tinh tế",
+    "latency_sec": 8.613,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004385": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ trang phục gồm áo khoác và quần short. Áo khoác có màu be nhạt, được thiết kế với các đường kẻ sọc dọc, tạo vẻ ngoài lịch",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ trang phục gồm áo khoác và quần short. Áo khoác có màu be nhạt, được thiết kế với các đường kẻ sọc dọc, tạo vẻ ngoài lịch",
+    "latency_sec": 8.569,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003393": {
+    "raw_caption": "Ảnh chụp một chiếc quần short màu xanh đậm, có vẻ là chất liệu vải mềm mại.  Đây là loại quần short nữ, có thiết kế đơn giản, kiểu dáng ngắn, ôm sát cơ thể.  Mà",
+    "cleaned_caption": "Ảnh chụp một chiếc quần short màu xanh đậm, có vẻ là chất liệu vải mềm mại.  Đây là loại quần short nữ, có thiết kế đơn giản, kiểu dáng ngắn, ôm sát cơ thể.  Mà",
+    "latency_sec": 8.962,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003482": {
+    "raw_caption": "Hình ảnh cho thấy một bộ trang phục nam giới với kiểu dáng ôm sát, đơn giản.  Màu sắc chủ đạo là tím nhạt và vàng nhạt, tạo cảm giác nhẹ nhàng, nữ tính.",
+    "cleaned_caption": "trang phục nam giới với kiểu dáng ôm sát, đơn giản.  Màu sắc chủ đạo là tím nhạt và vàng nhạt, tạo cảm giác nhẹ nhàng, nữ tính.",
+    "latency_sec": 8.578,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003981": {
+    "raw_caption": "Hình ảnh hiển thị một bộ trang phục gồm áo sơ mi và áo len. Có ba chiếc áo sơ mi: một chiếc màu be nhạt, một chiếc màu trắng và một chiếc màu đen.  Một chiếc áo len màu",
+    "cleaned_caption": "trang phục gồm áo sơ mi và áo len. Có ba chiếc áo sơ mi: một chiếc màu be nhạt, một chiếc màu trắng và một chiếc màu đen.  Một chiếc áo len màu",
+    "latency_sec": 8.636,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004368": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun ngắn tay kẻ sọc hồng nhạt trên nền trắng.  Kiểu dáng áo là kiểu áo thun liền thân, có cổ tròn và tay ngắn",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun ngắn tay kẻ sọc hồng nhạt trên nền trắng.  Kiểu dáng áo là kiểu áo thun liền thân, có cổ tròn và tay ngắn",
+    "latency_sec": 8.651,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003124": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ đang mặc một chiếc váy dài màu be nhạt, kiểu dáng midi, có phần cổ tròn và tay ngắn. Váy có thiết kế xếp ly, tạo cảm giác mềm",
+    "cleaned_caption": "một người phụ nữ đang mặc một chiếc váy dài màu be nhạt, kiểu dáng midi, có phần cổ tròn và tay ngắn. Váy có thiết kế xếp ly, tạo cảm giác mềm",
+    "latency_sec": 8.829,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000740": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc áo dài đỏ truyền thống. Áo dài có kiểu dáng ôm sát, tay dài, cổ cao, chất liệu mềm mại. Màu sắc chủ đạo là đỏ đô, tạo cảm",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc áo dài đỏ truyền thống. Áo dài có kiểu dáng ôm sát, tay dài, cổ cao, chất liệu mềm mại. Màu sắc chủ đạo là đỏ đô, tạo cảm",
+    "latency_sec": 8.466,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003774": {
+    "raw_caption": "Ảnh chụp một chiếc áo dài màu đỏ đô, được thiết kế với kiểu dáng truyền thống Việt Nam. Áo dài có tay dài, cổ cao, phần thân áo được thiết kế với đường viền trắng ở hai bên",
+    "cleaned_caption": "Ảnh chụp một chiếc áo dài màu đỏ đô, được thiết kế với kiểu dáng truyền thống Việt Nam. Áo dài có tay dài, cổ cao, phần thân áo được thiết kế với đường viền trắng ở hai bên",
+    "latency_sec": 8.702,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004284": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo khoác màu hồng nhạt, có vẻ ngoài năng động và trẻ trung.  Kiểu dáng áo khoác là kiểu áo khoác ngoài, có khuy cài",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo khoác màu hồng nhạt, có vẻ ngoài năng động và trẻ trung.  Kiểu dáng áo khoác là kiểu áo khoác ngoài, có khuy cài",
+    "latency_sec": 8.331,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004330": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ đồ thể thao màu trắng, có sọc đen chạy dọc theo tay áo và quần.  Cô ấy đang đeo tai nghe và đang ngồi trên một chiếc xe",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ đồ thể thao màu trắng, có sọc đen chạy dọc theo tay áo và quần.  Cô ấy đang đeo tai nghe và đang ngồi trên một chiếc xe",
+    "latency_sec": 8.845,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004311": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi hồng nhạt, chất liệu mềm mại, có cổ tròn và tay áo dài.  Cô ấy kết hợp với quần trắng rộng rãi, tạo nên vẻ ngoài",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi hồng nhạt, chất liệu mềm mại, có cổ tròn và tay áo dài.  Cô ấy kết hợp với quần trắng rộng rãi, tạo nên vẻ ngoài",
+    "latency_sec": 8.415,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002518": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần jeans xanh đậm, kiểu dáng rộng rãi, ôm sát cơ thể. Quần có kiểu dáng đơn giản, thanh lịch, phù hợp với nhiều phong cách.",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần jeans xanh đậm, kiểu dáng rộng rãi, ôm sát cơ thể. Quần có kiểu dáng đơn giản, thanh lịch, phù hợp với nhiều phong cách.",
+    "latency_sec": 8.354,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002624": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần dài màu xanh đậm, kiểu dáng dáng người, có phần rộng rãi ở phần eo. Quần có thiết kế đơn giản, không có họa tiết cầu kỳ.  Người",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần dài màu xanh đậm, kiểu dáng dáng người, có phần rộng rãi ở phần eo. Quần có thiết kế đơn giản, không có họa tiết cầu kỳ.  Người",
+    "latency_sec": 8.234,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003659": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần jeans rộng rãi, màu xanh đậm. Quần có kiểu dáng dáng người, phần eo được thiết kế rộng, tạo cảm giác thoải mái.  Người phụ nữ mặc một chiếc",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần jeans rộng rãi, màu xanh đậm. Quần có kiểu dáng dáng người, phần eo được thiết kế rộng, tạo cảm giác thoải mái.  Người phụ nữ mặc một chiếc",
+    "latency_sec": 8.683,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003243": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo khoác ngủ màu xanh nhạt, kiểu dáng đơn giản, tay ngắn, có cổ vặn.  Đây là loại trang phục dành cho trẻ em hoặc nữ giới, với",
+    "cleaned_caption": "áo khoác ngủ màu xanh nhạt, kiểu dáng đơn giản, tay ngắn, có cổ vặn.  Đây là loại trang phục dành cho trẻ em hoặc nữ giới, với",
+    "latency_sec": 7.981,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003840": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng có hình thêu nhỏ màu hồng nhạt và quần short màu hồng nhạt.  Kiểu dáng là áo thun ngắn tay, quần short ngắn,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng có hình thêu nhỏ màu hồng nhạt và quần short màu hồng nhạt.  Kiểu dáng là áo thun ngắn tay, quần short ngắn,",
+    "latency_sec": 7.835,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004401": {
+    "raw_caption": "Ảnh chụp một bộ đồ ngủ nữ màu hồng nhạt, kiểu dáng ôm sát, có họa tiết hoa nhỏ màu hồng nhạt trên thân áo và quần.  Bộ đồ gồm áo và quần, có tay ngắn",
+    "cleaned_caption": "Ảnh chụp một bộ đồ ngủ nữ màu hồng nhạt, kiểu dáng ôm sát, có họa tiết hoa nhỏ màu hồng nhạt trên thân áo và quần.  Bộ đồ gồm áo và quần, có tay ngắn",
+    "latency_sec": 8.059,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004189": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo sơ mi trắng dài tay, có cổ áo cài, được may với họa tiết sọc ngang màu trắng và đen.  Áo có kiểu dáng đơn giản, lịch sự,",
+    "cleaned_caption": "áo sơ mi trắng dài tay, có cổ áo cài, được may với họa tiết sọc ngang màu trắng và đen.  Áo có kiểu dáng đơn giản, lịch sự,",
+    "latency_sec": 8.118,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004002": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc áo sơ mi trắng dài tay và quần short đen. Cô ấy mặc trang phục đơn giản, lịch sự, phù hợp với nhiều hoàn cảnh. Kiểu dáng áo sơ mi dài tay",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc áo sơ mi trắng dài tay và quần short đen. Cô ấy mặc trang phục đơn giản, lịch sự, phù hợp với nhiều hoàn cảnh. Kiểu dáng áo sơ mi dài tay",
+    "latency_sec": 8.338,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004342": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi trắng dài tay, chất liệu cotton, có kiểu dáng cổ điển, tay áo phồng nhẹ. Cô ấy kết hợp áo với chân váy ngắn màu đen",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi trắng dài tay, chất liệu cotton, có kiểu dáng cổ điển, tay áo phồng nhẹ. Cô ấy kết hợp áo với chân váy ngắn màu đen",
+    "latency_sec": 8.211,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001827": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun ngắn tay màu be nhạt, kiểu dáng ôm sát cơ thể, có cổ tròn và một dải ren nhỏ ở cổ. Cô ấy kết hợp áo",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun ngắn tay màu be nhạt, kiểu dáng ôm sát cơ thể, có cổ tròn và một dải ren nhỏ ở cổ. Cô ấy kết hợp áo",
+    "latency_sec": 8.241,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003601": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy ngắn màu be nhạt, kiểu dáng ôm sát cơ thể. Váy có chất liệu dường như là cotton hoặc vải tổng hợp, tạo cảm giác mềm mại",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy ngắn màu be nhạt, kiểu dáng ôm sát cơ thể. Váy có chất liệu dường như là cotton hoặc vải tổng hợp, tạo cảm giác mềm mại",
+    "latency_sec": 8.19,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003543": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo thun màu đỏ đô, kiểu dáng ôm sát, tay ngắn. Cô ấy kết hợp áo với một chiếc váy ngắn màu trắng, có thiết kế xếp hình, tạo",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo thun màu đỏ đô, kiểu dáng ôm sát, tay ngắn. Cô ấy kết hợp áo với một chiếc váy ngắn màu trắng, có thiết kế xếp hình, tạo",
+    "latency_sec": 8.027,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001537": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy chân dài màu xanh đậm, chất liệu có vẻ là cotton hoặc vải tương tự. Váy có kiểu dáng xếp ly, phần thân trên ôm sát cơ thể",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy chân dài màu xanh đậm, chất liệu có vẻ là cotton hoặc vải tương tự. Váy có kiểu dáng xếp ly, phần thân trên ôm sát cơ thể",
+    "latency_sec": 7.93,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003474": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ đang mặc một chiếc váy jean dài, có kiểu dáng dáng vẻ thanh lịch và nữ tính. Váy có màu xanh nhạt, chất liệu jean mềm mại, được thiết",
+    "cleaned_caption": "một người phụ nữ đang mặc một chiếc váy jean dài, có kiểu dáng dáng vẻ thanh lịch và nữ tính. Váy có màu xanh nhạt, chất liệu jean mềm mại, được thiết",
+    "latency_sec": 8.153,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001258": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy chấm bi đen dài, chất liệu vải mềm mại, ôm sát cơ thể. Váy có kiểu dáng ôm, dáng cao, tạo cảm giác than",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy chấm bi đen dài, chất liệu vải mềm mại, ôm sát cơ thể. Váy có kiểu dáng ôm, dáng cao, tạo cảm giác than",
+    "latency_sec": 8.007,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000013": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo len cổ cao màu đen, chất liệu dường như là len hoặc cotton, có độ dày vừa phải. Áo có phần cổ cao, tay dài, được",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo len cổ cao màu đen, chất liệu dường như là len hoặc cotton, có độ dày vừa phải. Áo có phần cổ cao, tay dài, được",
+    "latency_sec": 7.936,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004125": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu xám đậm, kiểu dáng dáng vẻ lịch lãm. Váy có phần cổ áo được thiết kế tinh tế, khoe khéo đôi cổ tay",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu xám đậm, kiểu dáng dáng vẻ lịch lãm. Váy có phần cổ áo được thiết kế tinh tế, khoe khéo đôi cổ tay",
+    "latency_sec": 8.083,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004121": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc váy dài màu xám đậm, chất liệu có vẻ là cotton hoặc vải dệt. Váy có kiểu dáng ôm sát cơ thể, tay áo dài,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc váy dài màu xám đậm, chất liệu có vẻ là cotton hoặc vải dệt. Váy có kiểu dáng ôm sát cơ thể, tay áo dài,",
+    "latency_sec": 8.178,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004093": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo len trắng cổ cao, chất liệu mềm mại, kiểu dáng tay dài, ôm sát cơ thể.  Cô ấy kết hợp với quần jeans xanh đậm, tạo nên vẻ",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo len trắng cổ cao, chất liệu mềm mại, kiểu dáng tay dài, ôm sát cơ thể.  Cô ấy kết hợp với quần jeans xanh đậm, tạo nên vẻ",
+    "latency_sec": 8.066,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004253": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo len màu xám nhạt, có cổ tròn, chất liệu mềm mại, ôm sát cơ thể.  Áo có kiểu dáng ôm sát, tay dài, phù hợp với",
+    "cleaned_caption": "áo len màu xám nhạt, có cổ tròn, chất liệu mềm mại, ôm sát cơ thể.  Áo có kiểu dáng ôm sát, tay dài, phù hợp với",
+    "latency_sec": 8.07,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004255": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ trang phục màu trắng.  Cô ấy mặc một chiếc áo khoác dài tay màu trắng, có cổ vặn, chất liệu dường như là cotton hoặc vải mềm",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ trang phục màu trắng.  Cô ấy mặc một chiếc áo khoác dài tay màu trắng, có cổ vặn, chất liệu dường như là cotton hoặc vải mềm",
+    "latency_sec": 8.059,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001782": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi màu kem nhạt, kiểu dáng tay dài, có cổ điển. Cô ấy kết hợp với quần short màu nâu đất, kiểu dáng đơn giản, có phần",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo sơ mi màu kem nhạt, kiểu dáng tay dài, có cổ điển. Cô ấy kết hợp với quần short màu nâu đất, kiểu dáng đơn giản, có phần",
+    "latency_sec": 8.224,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002409": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo len trắng tay dài, chất liệu mềm mại, kiểu dáng ôm sát cơ thể. Cô ấy kết hợp áo len với chân váy màu nâu đậm, tạo nên sự hài",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo len trắng tay dài, chất liệu mềm mại, kiểu dáng ôm sát cơ thể. Cô ấy kết hợp áo len với chân váy màu nâu đậm, tạo nên sự hài",
+    "latency_sec": 8.172,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003710": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ba lỗ màu đen ôm sát cơ thể, kết hợp với một chiếc váy ngắn màu kem nhạt. Cô ấy có vẻ ngoài trẻ trung, năng động và tươi",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ba lỗ màu đen ôm sát cơ thể, kết hợp với một chiếc váy ngắn màu kem nhạt. Cô ấy có vẻ ngoài trẻ trung, năng động và tươi",
+    "latency_sec": 8.198,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004185": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc bộ jumpsuit màu hồng nhạt, kiểu dáng ôm sát cơ thể.  Bộ jumpsuit có thiết kế đơn giản, tay áo dài, cổ tròn, và có một khóa kéo",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc bộ jumpsuit màu hồng nhạt, kiểu dáng ôm sát cơ thể.  Bộ jumpsuit có thiết kế đơn giản, tay áo dài, cổ tròn, và có một khóa kéo",
+    "latency_sec": 8.107,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001119": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ quần áo dài màu nâu đất.  Cô ấy mặc một chiếc áo thun dài tay màu trắng, một chiếc quần dài màu nâu đất, và một chiếc giày",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ quần áo dài màu nâu đất.  Cô ấy mặc một chiếc áo thun dài tay màu trắng, một chiếc quần dài màu nâu đất, và một chiếc giày",
+    "latency_sec": 8.083,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004313": {
+    "raw_caption": "Ảnh chụp một bộ trang phục gồm một chiếc quần short màu be nhạt, có viền ren trắng ở cổ và gót. Quần có kiểu dáng đơn giản, thoải mái, phù hợp với nhiều đối tượng.",
+    "cleaned_caption": "Ảnh chụp một bộ trang phục gồm một chiếc quần short màu be nhạt, có viền ren trắng ở cổ và gót. Quần có kiểu dáng đơn giản, thoải mái, phù hợp với nhiều đối tượng.",
+    "latency_sec": 8.208,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004233": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần dài màu be nhạt, có kiểu dáng ôm sát, rộng rãi. Quần có hai đường kẻ trắng chạy dọc theo thân quần, tạo điểm nhấn.  Chất liệu d",
+    "cleaned_caption": "quần dài màu be nhạt, có kiểu dáng ôm sát, rộng rãi. Quần có hai đường kẻ trắng chạy dọc theo thân quần, tạo điểm nhấn.  Chất liệu d",
+    "latency_sec": 8.232,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004276": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ đồ thể thao màu trắng, có đường kẻ sọc đen ở hai bên.  Bộ đồ có kiểu dáng đơn giản, thoải mái, phù hợp với nhiều đối tượng.  Mà",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc bộ đồ thể thao màu trắng, có đường kẻ sọc đen ở hai bên.  Bộ đồ có kiểu dáng đơn giản, thoải mái, phù hợp với nhiều đối tượng.  Mà",
+    "latency_sec": 8.22,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003812": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ trẻ mặc một chiếc áo polo trắng cổ điển, tay ngắn, có viền xanh dương ở cổ và tay áo.  Kiểu dáng áo là kiểu polo truyền thống, đơn",
+    "cleaned_caption": "một người phụ nữ trẻ mặc một chiếc áo polo trắng cổ điển, tay ngắn, có viền xanh dương ở cổ và tay áo.  Kiểu dáng áo là kiểu polo truyền thống, đơn",
+    "latency_sec": 8.33,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003560": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ trẻ mặc một chiếc áo polo màu kem nhạt, kiểu dáng cổ điển, tay ngắn, có khuy cài.  Cô ấy kết hợp áo polo với quần short màu nâu",
+    "cleaned_caption": "một người phụ nữ trẻ mặc một chiếc áo polo màu kem nhạt, kiểu dáng cổ điển, tay ngắn, có khuy cài.  Cô ấy kết hợp áo polo với quần short màu nâu",
+    "latency_sec": 8.363,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002977": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ, có vẻ là nữ, đang mặc một chiếc áo thun màu be nhạt, kiểu dáng đơn giản, tay ngắn, có khuy cài ở cổ. Cô ấy kết hợp áo với",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ, có vẻ là nữ, đang mặc một chiếc áo thun màu be nhạt, kiểu dáng đơn giản, tay ngắn, có khuy cài ở cổ. Cô ấy kết hợp áo với",
+    "latency_sec": 8.124,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000043": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc đai đeo tay bằng kim loại màu vàng nhạt, có thiết kế cổ điển.  Đây là một loại đai đeo tay truyền thống, thường được sử dụng trong thời tr",
+    "cleaned_caption": "đai đeo tay bằng kim loại màu vàng nhạt, có thiết kế cổ điển.  Đây là một loại đai đeo tay truyền thống, thường được sử dụng trong thời tr",
+    "latency_sec": 8.464,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000259": {
+    "raw_caption": "Hình ảnh hiển thị hai đôi giày dép nữ. Chúng có kiểu dáng dáng vẻ, kiểu dáng giày dép nữ, màu sắc chủ đạo là xanh denim.  Giày dép có dây buộc màu trắng, chất liệu d",
+    "cleaned_caption": "hai đôi giày dép nữ. Chúng có kiểu dáng dáng vẻ, kiểu dáng giày dép nữ, màu sắc chủ đạo là xanh denim.  Giày dép có dây buộc màu trắng, chất liệu d",
+    "latency_sec": 8.188,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000326": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày dép cao gót màu đen. Đây là loại giày dép cao gót, có thiết kế đơn giản nhưng tinh tế.  Đôi giày có kiểu dáng cổ điển",
+    "cleaned_caption": "giày dép cao gót màu đen. Đây là loại giày dép cao gót, có thiết kế đơn giản nhưng tinh tế.  Đôi giày có kiểu dáng cổ điển",
+    "latency_sec": 9.039,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000056": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nữ.  Túi có màu hồng nhạt, được làm từ chất liệu vải mềm mại, có thiết kế kiểu dáng cổ điển, tay dài.  Điểm nổi bật",
+    "cleaned_caption": "túi xách nữ.  Túi có màu hồng nhạt, được làm từ chất liệu vải mềm mại, có thiết kế kiểu dáng cổ điển, tay dài.  Điểm nổi bật",
+    "latency_sec": 8.367,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000852": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nữ màu nâu đất.  Đây là một chiếc túi xách nhỏ, kiểu dáng cổ điển, có quai xách chắc chắn.  Màu sắc của túi là nâu",
+    "cleaned_caption": "túi xách nữ màu nâu đất.  Đây là một chiếc túi xách nhỏ, kiểu dáng cổ điển, có quai xách chắc chắn.  Màu sắc của túi là nâu",
+    "latency_sec": 8.921,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000367": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nữ màu hồng nhạt.  Đây là một chiếc túi xách có thiết kế đơn giản nhưng tinh tế.  Màu sắc chủ đạo là hồng nhạt, tạo cảm giác",
+    "cleaned_caption": "túi xách nữ màu hồng nhạt.  Đây là một chiếc túi xách có thiết kế đơn giản nhưng tinh tế.  Màu sắc chủ đạo là hồng nhạt, tạo cảm giác",
+    "latency_sec": 8.434,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000653": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày búp bê màu be nhạt, kiểu dáng cổ điển, được làm từ chất liệu da hoặc giả da.  Giày có thiết kế kiểu dáng cổ điển, với phần mũi gi",
+    "cleaned_caption": "giày búp bê màu be nhạt, kiểu dáng cổ điển, được làm từ chất liệu da hoặc giả da.  Giày có thiết kế kiểu dáng cổ điển, với phần mũi gi",
+    "latency_sec": 8.771,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000074": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày cao gót màu đỏ đô, kiểu dáng búp bê.  Đây là đôi giày nữ, được làm từ chất liệu vải mềm mại, có phần đế cao",
+    "cleaned_caption": "giày cao gót màu đỏ đô, kiểu dáng búp bê.  Đây là đôi giày nữ, được làm từ chất liệu vải mềm mại, có phần đế cao",
+    "latency_sec": 8.575,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000466": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày cao gót màu kem nhạt, kiểu dáng ba gót, được làm từ chất liệu da hoặc giả da.  Đôi giày có thiết kế đơn giản, với phần g",
+    "cleaned_caption": "giày cao gót màu kem nhạt, kiểu dáng ba gót, được làm từ chất liệu da hoặc giả da.  Đôi giày có thiết kế đơn giản, với phần g",
+    "latency_sec": 8.77,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002597": {
+    "raw_caption": "Đây là một chiếc quần short ngắn màu đen.  Đây là loại quần short ngắn, có kiểu dáng ôm sát cơ thể, phù hợp cho nam giới.  Màu sắc là đen, tạo cảm giác thanh lịch và",
+    "cleaned_caption": "quần short ngắn màu đen.  Đây là loại quần short ngắn, có kiểu dáng ôm sát cơ thể, phù hợp cho nam giới.  Màu sắc là đen, tạo cảm giác thanh lịch và",
+    "latency_sec": 8.458,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003077": {
+    "raw_caption": "Ảnh chụp một chiếc quần short màu đỏ đô. Đây là loại quần short, có kiểu dáng ôm sát, chất liệu dường như mềm mại, có phần viền màu đen ở bên hông.  Thiết kế đơn giản",
+    "cleaned_caption": "Ảnh chụp một chiếc quần short màu đỏ đô. Đây là loại quần short, có kiểu dáng ôm sát, chất liệu dường như mềm mại, có phần viền màu đen ở bên hông.  Thiết kế đơn giản",
+    "latency_sec": 8.595,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001916": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ quần áo thể thao nữ. Bộ quần áo gồm áo crop top và quần short, đều màu trắng.  Áo crop top có kiểu dáng đơn giản, tay ngắn,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ quần áo thể thao nữ. Bộ quần áo gồm áo crop top và quần short, đều màu trắng.  Áo crop top có kiểu dáng đơn giản, tay ngắn,",
+    "latency_sec": 8.379,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002062": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo hai dây màu be nhạt.  Đây là một chiếc áo thể thao, có kiểu dáng ôm sát cơ thể, chất liệu dường như là cotton hoặc vải",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo hai dây màu be nhạt.  Đây là một chiếc áo thể thao, có kiểu dáng ôm sát cơ thể, chất liệu dường như là cotton hoặc vải",
+    "latency_sec": 8.504,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001963": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo hai dây màu hồng nhạt, chất liệu dường như là cotton hoặc vải tổng hợp.  Cô ấy mặc một chiếc quần legging màu hồng nhạt, có thiết",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo hai dây màu hồng nhạt, chất liệu dường như là cotton hoặc vải tổng hợp.  Cô ấy mặc một chiếc quần legging màu hồng nhạt, có thiết",
+    "latency_sec": 8.338,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000534": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short màu đen. Đây là loại quần short, có kiểu dáng ôm sát, được thiết kế với các đường gân dọc tạo điểm nhấn.  Chất liệu dường như là v",
+    "cleaned_caption": "quần short màu đen. Đây là loại quần short, có kiểu dáng ôm sát, được thiết kế với các đường gân dọc tạo điểm nhấn.  Chất liệu dường như là v",
+    "latency_sec": 8.464,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000871": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần short đen. Đây là loại quần short nữ, có màu đen.  Kiểu dáng là quần short ngắn, có phần eo được thiết kế cong nhẹ, tạo cảm giác thoải mái. Đặc điểm nổi",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần short đen. Đây là loại quần short nữ, có màu đen.  Kiểu dáng là quần short ngắn, có phần eo được thiết kế cong nhẹ, tạo cảm giác thoải mái. Đặc điểm nổi",
+    "latency_sec": 8.154,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001182": {
+    "raw_caption": "Ảnh hiển thị hai chiếc găng tay màu đen, có thiết kế hình chữ V, được làm từ chất liệu dường như là nhựa hoặc cao su.  Chúng có vẻ ngoài chắc chắn và có thể dùng để bảo",
+    "cleaned_caption": "Ảnh hiển thị hai chiếc găng tay màu đen, có thiết kế hình chữ V, được làm từ chất liệu dường như là nhựa hoặc cao su.  Chúng có vẻ ngoài chắc chắn và có thể dùng để bảo",
+    "latency_sec": 8.533,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002067": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc mũ lưỡi trai màu xanh đậm, có phần thân mũ được làm từ chất liệu vải dày, có độ bóng nhẹ.  Mũ có thiết kế đơn giản, với phần l",
+    "cleaned_caption": "mũ lưỡi trai màu xanh đậm, có phần thân mũ được làm từ chất liệu vải dày, có độ bóng nhẹ.  Mũ có thiết kế đơn giản, với phần l",
+    "latency_sec": 8.306,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002144": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi tote màu trắng.  Túi có quai xách, chất liệu vải canvas.  Trên túi có in logo của World Cup 2018, với hình ảnh các màu",
+    "cleaned_caption": "túi tote màu trắng.  Túi có quai xách, chất liệu vải canvas.  Trên túi có in logo của World Cup 2018, với hình ảnh các màu",
+    "latency_sec": 8.725,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002896": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc túi tote màu trắng, có quai xách.  Túi có thiết kế đơn giản, hiện đại với logo \"THE WORLD STAGE\" được in nổi bật ở giữa.  Logo này",
+    "cleaned_caption": "túi tote màu trắng, có quai xách.  Túi có thiết kế đơn giản, hiện đại với logo \"THE WORLD STAGE\" được in nổi bật ở giữa.  Logo này",
+    "latency_sec": 8.226,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001233": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách tay bằng vải denim màu xanh đậm.  Đây là một chiếc túi xách nữ, có quai xách chắc chắn.  Thiết kế đơn giản nhưng tinh tế",
+    "cleaned_caption": "túi xách tay bằng vải denim màu xanh đậm.  Đây là một chiếc túi xách nữ, có quai xách chắc chắn.  Thiết kế đơn giản nhưng tinh tế",
+    "latency_sec": 8.372,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002501": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo khoác ngoài màu xanh lá cây nhạt, có thiết kế đơn giản nhưng hiện đại.  Áo khoác có khóa kéo, tay dài, chất liệu dường như mềm mại",
+    "cleaned_caption": "áo khoác ngoài màu xanh lá cây nhạt, có thiết kế đơn giản nhưng hiện đại.  Áo khoác có khóa kéo, tay dài, chất liệu dường như mềm mại",
+    "latency_sec": 8.149,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001826": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác ngoài màu đen.  Đây là một chiếc áo khoác ngoài có kiểu dáng đơn giản, tay dài, có phần cổ áo được thiết kế với các đường viền",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác ngoài màu đen.  Đây là một chiếc áo khoác ngoài có kiểu dáng đơn giản, tay dài, có phần cổ áo được thiết kế với các đường viền",
+    "latency_sec": 8.436,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001575": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo khoác bomber màu đen.  Đây là một chiếc áo khoác bomber kiểu dáng đơn giản, tay dài, có cổ tròn.  Màu đen của áo kho",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo khoác bomber màu đen.  Đây là một chiếc áo khoác bomber kiểu dáng đơn giản, tay dài, có cổ tròn.  Màu đen của áo kho",
+    "latency_sec": 7.971,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002357": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần jeans màu xanh đậm, kiểu dáng ôm sát, có phần gối ôm ở eo.  Quần có vẻ được may khá chắc chắn, có thể là chất liệu",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần jeans màu xanh đậm, kiểu dáng ôm sát, có phần gối ôm ở eo.  Quần có vẻ được may khá chắc chắn, có thể là chất liệu",
+    "latency_sec": 8.156,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002491": {
+    "raw_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc quần dài màu đen. Quần có kiểu dáng ôm sát, rộng rãi, được thiết kế với phần eo thon gọn.  Màu đen của quần tạo cảm giác mạnh",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc quần dài màu đen. Quần có kiểu dáng ôm sát, rộng rãi, được thiết kế với phần eo thon gọn.  Màu đen của quần tạo cảm giác mạnh",
+    "latency_sec": 8.465,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002531": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc quần legging màu be nhạt, chất liệu mềm mại, ôm sát cơ thể.  Đây là một loại quần legging nữ, được thiết kế với kiểu dáng ôm sát, giúp tôn",
+    "cleaned_caption": "quần legging màu be nhạt, chất liệu mềm mại, ôm sát cơ thể.  Đây là một loại quần legging nữ, được thiết kế với kiểu dáng ôm sát, giúp tôn",
+    "latency_sec": 8.517,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001362": {
+    "raw_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc quần legging màu xanh đậm. Quần có kiểu dáng ôm sát, chất liệu mềm mại, có thể là cotton hoặc vải tổng hợp.  Thiết kế đơn giản",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc quần legging màu xanh đậm. Quần có kiểu dáng ôm sát, chất liệu mềm mại, có thể là cotton hoặc vải tổng hợp.  Thiết kế đơn giản",
+    "latency_sec": 7.807,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001544": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo sơ mi dài tay màu xanh nhạt, có vẻ là chất liệu cotton hoặc linen, kiểu dáng cổ điển. Áo có cúc ở hai bên và được cài",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo sơ mi dài tay màu xanh nhạt, có vẻ là chất liệu cotton hoặc linen, kiểu dáng cổ điển. Áo có cúc ở hai bên và được cài",
+    "latency_sec": 8.226,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002111": {
+    "raw_caption": "Ảnh chụp một nam giới đang mặc một chiếc áo thun thể thao. Áo có màu đen chủ đạo, được chia thành hai phần: phần trên màu đen nhạt, phần dưới màu đen đậm hơn, tạo hiệu",
+    "cleaned_caption": "Ảnh chụp một nam giới đang mặc một chiếc áo thun thể thao. Áo có màu đen chủ đạo, được chia thành hai phần: phần trên màu đen nhạt, phần dưới màu đen đậm hơn, tạo hiệu",
+    "latency_sec": 8.054,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002883": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi màu xanh đậm, quần đen.  Áo sơ mi có kiểu dáng cổ điển, cài khuy, và có vẻ ngoài lịch sự.  Người đàn ông mặc quần",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi màu xanh đậm, quần đen.  Áo sơ mi có kiểu dáng cổ điển, cài khuy, và có vẻ ngoài lịch sự.  Người đàn ông mặc quần",
+    "latency_sec": 8.039,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001839": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short màu trắng, có vẻ là chất liệu cotton mềm mại.  Đây là một chiếc quần short dành cho nam giới, có kiểu dáng ôm sát, rộng rãi ở phần eo và thắt",
+    "cleaned_caption": "quần short màu trắng, có vẻ là chất liệu cotton mềm mại.  Đây là một chiếc quần short dành cho nam giới, có kiểu dáng ôm sát, rộng rãi ở phần eo và thắt",
+    "latency_sec": 7.913,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000177": {
+    "raw_caption": "Ảnh chụp cận cảnh một người đàn ông mặc một chiếc quần short màu trắng. Quần short có đường viền đỏ chạy dọc theo thân quần, tạo điểm nhấn.  Thiết kế đơn giản, chất liệu vải mềm",
+    "cleaned_caption": "Ảnh chụp cận cảnh một người đàn ông mặc một chiếc quần short màu trắng. Quần short có đường viền đỏ chạy dọc theo thân quần, tạo điểm nhấn.  Thiết kế đơn giản, chất liệu vải mềm",
+    "latency_sec": 8.148,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001217": {
+    "raw_caption": "Ảnh chụp một chiếc quần short ngắn màu xanh dương đậm, kiểu dáng ôm sát cơ thể.  Đây là một chiếc quần short ngắn, có thể dùng để mặc trong các hoạt động thể thao hoặc thời trang.",
+    "cleaned_caption": "Ảnh chụp một chiếc quần short ngắn màu xanh dương đậm, kiểu dáng ôm sát cơ thể.  Đây là một chiếc quần short ngắn, có thể dùng để mặc trong các hoạt động thể thao hoặc thời trang.",
+    "latency_sec": 7.847,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001037": {
+    "raw_caption": "Hình ảnh hiển thị ba đôi tất đeo chân màu trắng, có họa tiết chấm bi đen nhỏ.  Đây là loại tất đeo chân, có vẻ ngoài đơn giản nhưng tinh tế.  Mỗi đôi tất đều",
+    "cleaned_caption": "ba đôi tất đeo chân màu trắng, có họa tiết chấm bi đen nhỏ.  Đây là loại tất đeo chân, có vẻ ngoài đơn giản nhưng tinh tế.  Mỗi đôi tất đều",
+    "latency_sec": 8.056,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002193": {
+    "raw_caption": "Hình ảnh hiển thị đôi gót chân màu trắng, được đeo bằng vải trắng có in logo.  Đây là đôi gót chân dành cho nam giới, có thiết kế đơn giản, hiện đại.  Màu sắc",
+    "cleaned_caption": "đôi gót chân màu trắng, được đeo bằng vải trắng có in logo.  Đây là đôi gót chân dành cho nam giới, có thiết kế đơn giản, hiện đại.  Màu sắc",
+    "latency_sec": 7.906,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001830": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo len màu trắng kem được thiết kế với kiểu dáng đơn giản, tay dài.  Trên áo có in logo của thương hiệu \"Bubba\" màu vàng gold.  Áo có chất",
+    "cleaned_caption": "áo len màu trắng kem được thiết kế với kiểu dáng đơn giản, tay dài.  Trên áo có in logo của thương hiệu \"Bubba\" màu vàng gold.  Áo có chất",
+    "latency_sec": 7.99,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002594": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo len màu trắng kem, có thiết kế đơn giản, tay dài, cổ tròn.  Người mặc áo có vẻ ngoài trẻ trung, năng động.  Người phụ nữ đội mũ len",
+    "cleaned_caption": "áo len màu trắng kem, có thiết kế đơn giản, tay dài, cổ tròn.  Người mặc áo có vẻ ngoài trẻ trung, năng động.  Người phụ nữ đội mũ len",
+    "latency_sec": 7.865,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001688": {
+    "raw_caption": "Hình ảnh cho thấy hai người mẫu đang mặc áo hoodie màu đen, có in logo \"Coop?\" màu xanh lá cây.  Kiểu dáng áo hoodie là hoodie, có phần túi ở phía trước và có kích thước vừa",
+    "cleaned_caption": "hai người mẫu đang mặc áo hoodie màu đen, có in logo \"Coop?\" màu xanh lá cây.  Kiểu dáng áo hoodie là hoodie, có phần túi ở phía trước và có kích thước vừa",
+    "latency_sec": 7.885,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002096": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc hoodie màu đỏ đô, có mũ cản. Đây là một chiếc hoodie đơn giản, không có nhiều chi tiết trang trí.  Màu sắc ấm áp, phù hợp với nhiều phong",
+    "cleaned_caption": "hoodie màu đỏ đô, có mũ cản. Đây là một chiếc hoodie đơn giản, không có nhiều chi tiết trang trí.  Màu sắc ấm áp, phù hợp với nhiều phong",
+    "latency_sec": 7.974,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000421": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ trẻ mặc một bộ đồ lót màu xanh nhạt, có vẻ là chất liệu mềm mại, ôm sát cơ thể.  Bộ đồ lót có kiểu dáng ôm tay",
+    "cleaned_caption": "một người phụ nữ trẻ mặc một bộ đồ lót màu xanh nhạt, có vẻ là chất liệu mềm mại, ôm sát cơ thể.  Bộ đồ lót có kiểu dáng ôm tay",
+    "latency_sec": 7.851,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003058": {
+    "raw_caption": "Hình ảnh cho thấy một bộ đồ bơi màu xanh nhạt, có vẻ là loại đồ bơi ôm sát chân, được thiết kế dành cho nam giới.  Bộ đồ có tay ngắn, cổ tròn,",
+    "cleaned_caption": "đồ bơi màu xanh nhạt, có vẻ là loại đồ bơi ôm sát chân, được thiết kế dành cho nam giới.  Bộ đồ có tay ngắn, cổ tròn,",
+    "latency_sec": 7.972,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000651": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo thun trắng và quần legging màu xanh nhạt. Áo thun có kiểu dáng ôm sát, tay ngắn, chất liệu dường như mềm mại. Quần",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc áo thun trắng và quần legging màu xanh nhạt. Áo thun có kiểu dáng ôm sát, tay ngắn, chất liệu dường như mềm mại. Quần",
+    "latency_sec": 7.948,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000366": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục màu trắng. Cô ấy mặc một chiếc áo thun ngắn tay màu trắng, có kiểu dáng ôm sát cơ thể, tay ngắn.  Cô ấy kết hợp",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục màu trắng. Cô ấy mặc một chiếc áo thun ngắn tay màu trắng, có kiểu dáng ôm sát cơ thể, tay ngắn.  Cô ấy kết hợp",
+    "latency_sec": 8.126,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001173": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc bộ quần áo tối màu đen.  Bộ quần áo gồm áo thun dài tay màu đen, quần dài màu đen và giày thể thao màu đen.  Kiểu dáng đơn giản",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc bộ quần áo tối màu đen.  Bộ quần áo gồm áo thun dài tay màu đen, quần dài màu đen và giày thể thao màu đen.  Kiểu dáng đơn giản",
+    "latency_sec": 8.009,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000999": {
+    "raw_caption": "Ảnh chụp một người đàn ông đang mặc bộ quần áo thể thao. Bộ quần áo gồm áo khoác màu xanh lá cây đậm, quần dài màu đen, giày thể thao màu đen trắng.  Kiểu dáng",
+    "cleaned_caption": "Ảnh chụp một người đàn ông đang mặc bộ quần áo thể thao. Bộ quần áo gồm áo khoác màu xanh lá cây đậm, quần dài màu đen, giày thể thao màu đen trắng.  Kiểu dáng",
+    "latency_sec": 8.141,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002660": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc quần âu đen kiểu dáng dáng người, có vẻ là kiểu quần âu cổ điển.  Quần có chất liệu dường như là cotton hoặc vải tương tự, tạo cảm giác thoải",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc quần âu đen kiểu dáng dáng người, có vẻ là kiểu quần âu cổ điển.  Quần có chất liệu dường như là cotton hoặc vải tương tự, tạo cảm giác thoải",
+    "latency_sec": 7.946,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002229": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông đang mặc một chiếc quần âu màu xanh đậm, kiểu dáng đơn giản, không cầu kỳ.  Quần có chất liệu dường như là cotton hoặc vải tổng hợp, tạo",
+    "cleaned_caption": "một người đàn ông đang mặc một chiếc quần âu màu xanh đậm, kiểu dáng đơn giản, không cầu kỳ.  Quần có chất liệu dường như là cotton hoặc vải tổng hợp, tạo",
+    "latency_sec": 8.204,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002912": {
+    "raw_caption": "Ảnh hiển thị một bộ quần short nam.  Bộ quần có hai màu: xám và đen, cùng với màu xanh navy.  Kiểu dáng là quần short ngắn, ôm sát cơ thể. Đặc điểm nổi bật",
+    "cleaned_caption": "Ảnh hiển thị một bộ quần short nam.  Bộ quần có hai màu: xám và đen, cùng với màu xanh navy.  Kiểu dáng là quần short ngắn, ôm sát cơ thể. Đặc điểm nổi bật",
+    "latency_sec": 7.908,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001642": {
+    "raw_caption": "Hình ảnh hiển thị ba chiếc quần short màu xanh đậm, kiểu dáng đơn giản, có phần nút bấm ở phía trước.  Chúng có vẻ ngoài khá đơn giản, không có họa tiết cầu kỳ.  Chúng",
+    "cleaned_caption": "ba chiếc quần short màu xanh đậm, kiểu dáng đơn giản, có phần nút bấm ở phía trước.  Chúng có vẻ ngoài khá đơn giản, không có họa tiết cầu kỳ.  Chúng",
+    "latency_sec": 8.176,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000444": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun nữ màu kem nhạt.  Đây là một chiếc áo thun đơn giản, tay ngắn, cổ tròn.  Điểm nổi bật là in hình một nhân vật hoạt hình dễ",
+    "cleaned_caption": "áo thun nữ màu kem nhạt.  Đây là một chiếc áo thun đơn giản, tay ngắn, cổ tròn.  Điểm nổi bật là in hình một nhân vật hoạt hình dễ",
+    "latency_sec": 7.991,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002326": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo thun nữ màu đen.  Thiết kế áo có cổ tròn, tay ngắn, phần thân áo được làm từ chất liệu vải mềm mại, có độ bóng nhẹ.  Màu",
+    "cleaned_caption": "áo thun nữ màu đen.  Thiết kế áo có cổ tròn, tay ngắn, phần thân áo được làm từ chất liệu vải mềm mại, có độ bóng nhẹ.  Màu",
+    "latency_sec": 8.028,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001449": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông mặc một chiếc áo khoác ấm màu đen, có thiết kế hình chữ nhật với các ô nhỏ xếp đều đặn. Áo khoác có phần cổ áo và mũ hoodie màu",
+    "cleaned_caption": "một người đàn ông mặc một chiếc áo khoác ấm màu đen, có thiết kế hình chữ nhật với các ô nhỏ xếp đều đặn. Áo khoác có phần cổ áo và mũ hoodie màu",
+    "latency_sec": 7.823,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001742": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ trang phục thời trang nữ. Cô ấy mặc một chiếc áo len màu trắng kem, chất liệu mềm mại, ôm sát cơ thể. Áo có cổ tròn,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một bộ trang phục thời trang nữ. Cô ấy mặc một chiếc áo len màu trắng kem, chất liệu mềm mại, ôm sát cơ thể. Áo có cổ tròn,",
+    "latency_sec": 8.001,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002078": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ trẻ mặc một chiếc váy đen ngắn, kiểu dáng ôm sát cơ thể. Váy có phần thân trên ôm sát, phần thân dưới được thiết kế ôm sát, tạo",
+    "cleaned_caption": "một người phụ nữ trẻ mặc một chiếc váy đen ngắn, kiểu dáng ôm sát cơ thể. Váy có phần thân trên ôm sát, phần thân dưới được thiết kế ôm sát, tạo",
+    "latency_sec": 8.029,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002053": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu xanh nhạt, kiểu dáng ôm sát cơ thể. Váy có phần thân trên ôm sát, phần thân dưới xòe rộng, tạo cảm",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu xanh nhạt, kiểu dáng ôm sát cơ thể. Váy có phần thân trên ôm sát, phần thân dưới xòe rộng, tạo cảm",
+    "latency_sec": 7.916,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001690": {
+    "raw_caption": "Ảnh chụp một chiếc áo khoác len màu đỏ đô, kiểu dáng ôm sát, có khuy cài và khuy đóng. Áo khoác được thiết kế với kiểu dáng đơn giản, tinh tế, phù hợp",
+    "cleaned_caption": "Ảnh chụp một chiếc áo khoác len màu đỏ đô, kiểu dáng ôm sát, có khuy cài và khuy đóng. Áo khoác được thiết kế với kiểu dáng đơn giản, tinh tế, phù hợp",
+    "latency_sec": 8.063,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002254": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo len đỏ đô dài tay, có cổ áo trắng, được thiết kế với kiểu dáng cổ điển, tay áo dài và có nút bấm. Cô ấy kết hợp",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo len đỏ đô dài tay, có cổ áo trắng, được thiết kế với kiểu dáng cổ điển, tay áo dài và có nút bấm. Cô ấy kết hợp",
+    "latency_sec": 7.935,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000900": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc quần jeans xanh nhạt. Quần có kiểu dáng rộng rãi, ôm sát cơ thể, phần thân trên được thiết kế ôm tay, tay áo ngắn.",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc quần jeans xanh nhạt. Quần có kiểu dáng rộng rãi, ôm sát cơ thể, phần thân trên được thiết kế ôm tay, tay áo ngắn.",
+    "latency_sec": 8.053,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001545": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng kiểu dáng cổ tay phồng, chất liệu vải mềm mại, có phần xẻ tà. Áo có thiết kế tinh tế với những đường vi",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng kiểu dáng cổ tay phồng, chất liệu vải mềm mại, có phần xẻ tà. Áo có thiết kế tinh tế với những đường vi",
+    "latency_sec": 8.16,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000872": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo sơ mi kẻ sọc hồng nhạt và một chiếc váy ngắn màu trắng. Cô ấy đeo kính và có vẻ ngoài lịch sự, năng động. Kiểu dáng áo sơ",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo sơ mi kẻ sọc hồng nhạt và một chiếc váy ngắn màu trắng. Cô ấy đeo kính và có vẻ ngoài lịch sự, năng động. Kiểu dáng áo sơ",
+    "latency_sec": 7.858,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001114": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc áo sơ mi trắng dài tay, chân váy đen ngắn. Cô ấy đeo một chiếc băng đô màu hồng nhạt và đeo thẻ nhân viên. Kiểu dáng đơn giản, lịch",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc áo sơ mi trắng dài tay, chân váy đen ngắn. Cô ấy đeo một chiếc băng đô màu hồng nhạt và đeo thẻ nhân viên. Kiểu dáng đơn giản, lịch",
+    "latency_sec": 8.135,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001165": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một bộ đồ ngủ màu xanh đậm, kiểu dáng ôm sát cơ thể. Cô ấy mặc áo ngắn tay, có cổ tròn, được trang trí bằng những chiếc nút nhỏ",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một bộ đồ ngủ màu xanh đậm, kiểu dáng ôm sát cơ thể. Cô ấy mặc áo ngắn tay, có cổ tròn, được trang trí bằng những chiếc nút nhỏ",
+    "latency_sec": 8.08,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001917": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc váy ngắn màu đỏ đô, áo đen ôm sát cơ thể, kiểu dáng đơn giản nhưng thanh lịch. Cô ấy đang cầm một chiếc máy ảnh, tạo dáng chụp ảnh.",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc váy ngắn màu đỏ đô, áo đen ôm sát cơ thể, kiểu dáng đơn giản nhưng thanh lịch. Cô ấy đang cầm một chiếc máy ảnh, tạo dáng chụp ảnh.",
+    "latency_sec": 7.943,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001411": {
+    "raw_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc váy ngắn màu trắng, có kiểu dáng xếp ly, tạo cảm giác mềm mại và nữ tính. Váy có phần thân trên hơi xòe nhẹ, phần thân dưới",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ đang mặc một chiếc váy ngắn màu trắng, có kiểu dáng xếp ly, tạo cảm giác mềm mại và nữ tính. Váy có phần thân trên hơi xòe nhẹ, phần thân dưới",
+    "latency_sec": 7.958,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001712": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo ngực màu đỏ, kiểu dáng ôm sát, có phần cổ tròn. Cô ấy kết hợp với quần màu be, kiểu dáng quần rộng và có phần thắt lưng.",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo ngực màu đỏ, kiểu dáng ôm sát, có phần cổ tròn. Cô ấy kết hợp với quần màu be, kiểu dáng quần rộng và có phần thắt lưng.",
+    "latency_sec": 8.205,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001316": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ren trắng kiểu dáng xếp tầng, có phần cổ tròn và tay áo ngắn. Áo có kiểu dáng xếp tầng, tạo cảm giác mềm mại và nữ tính. Cô gái",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ren trắng kiểu dáng xếp tầng, có phần cổ tròn và tay áo ngắn. Áo có kiểu dáng xếp tầng, tạo cảm giác mềm mại và nữ tính. Cô gái",
+    "latency_sec": 8.011,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001985": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc váy dài màu xám, kiểu dáng ôm sát cơ thể, có phần cổ cao và được thiết kế với kiểu dáng thanh lịch. Cô ấy đang đứng trên bờ",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc váy dài màu xám, kiểu dáng ôm sát cơ thể, có phần cổ cao và được thiết kế với kiểu dáng thanh lịch. Cô ấy đang đứng trên bờ",
+    "latency_sec": 7.823,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001568": {
+    "raw_caption": "Ảnh chụp một đôi giày cao gót màu nâu be kẻ caro.  Đây là loại giày thể thao, có kiểu dáng rộng rãi, ôm sát chân.  Màu sắc chủ đạo là n",
+    "cleaned_caption": "Ảnh chụp một đôi giày cao gót màu nâu be kẻ caro.  Đây là loại giày thể thao, có kiểu dáng rộng rãi, ôm sát chân.  Màu sắc chủ đạo là n",
+    "latency_sec": 7.955,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001268": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun màu nâu đất, kiểu dáng ôm sát cơ thể, có phần cổ áo được thiết kế kiểu chữ V. Cô ấy kết hợp với một chiếc váy ngắn",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun màu nâu đất, kiểu dáng ôm sát cơ thể, có phần cổ áo được thiết kế kiểu chữ V. Cô ấy kết hợp với một chiếc váy ngắn",
+    "latency_sec": 7.898,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001456": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ba lỗ màu xanh nhạt, kết hợp với quần dài màu xanh nhạt. Cô ấy mang một chiếc túi xách nhỏ màu be nhạt. Kiểu dáng",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc một chiếc áo ba lỗ màu xanh nhạt, kết hợp với quần dài màu xanh nhạt. Cô ấy mang một chiếc túi xách nhỏ màu be nhạt. Kiểu dáng",
+    "latency_sec": 8.037,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001837": {
+    "raw_caption": "Ảnh chụp một người đàn ông trẻ tuổi mặc một bộ trang phục tối màu đen.  Bộ trang phục gồm áo khoác hoodie màu đen, quần dài màu đen và giày thể thao màu đen.  Kiểu",
+    "cleaned_caption": "Ảnh chụp một người đàn ông trẻ tuổi mặc một bộ trang phục tối màu đen.  Bộ trang phục gồm áo khoác hoodie màu đen, quần dài màu đen và giày thể thao màu đen.  Kiểu",
+    "latency_sec": 7.983,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001859": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác ngoài màu đen.  Đây là một chiếc áo khoác ngoài kiểu dáng đơn giản, tay dài, có cổ cao.  Màu sắc chủ đạo là đen",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo khoác ngoài màu đen.  Đây là một chiếc áo khoác ngoài kiểu dáng đơn giản, tay dài, có cổ cao.  Màu sắc chủ đạo là đen",
+    "latency_sec": 7.864,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002434": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần jeans màu xanh dương nhạt. Quần có kiểu dáng ôm sát, phần thân trên hơi rộng, có túi ở phía sau.  Kiểu dáng quần jeans khá phổ",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần jeans màu xanh dương nhạt. Quần có kiểu dáng ôm sát, phần thân trên hơi rộng, có túi ở phía sau.  Kiểu dáng quần jeans khá phổ",
+    "latency_sec": 8.024,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002628": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng in hình hoa sen và dòng chữ \"WORLD\" màu vàng. Cô ấy kết hợp với quần jeans màu xanh nhạt, mang giày thể th",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng in hình hoa sen và dòng chữ \"WORLD\" màu vàng. Cô ấy kết hợp với quần jeans màu xanh nhạt, mang giày thể th",
+    "latency_sec": 8.185,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000079": {
+    "raw_caption": "Ảnh chụp một nam giới mặc một chiếc áo sơ mi ngắn tay màu đen.  Áo có kiểu dáng cổ điển, với hai cúc áo và hai khuy cài.  Điểm nhấn là logo \"HOTEL",
+    "cleaned_caption": "Ảnh chụp một nam giới mặc một chiếc áo sơ mi ngắn tay màu đen.  Áo có kiểu dáng cổ điển, với hai cúc áo và hai khuy cài.  Điểm nhấn là logo \"HOTEL",
+    "latency_sec": 7.801,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000485": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo sơ mi ngắn tay màu xám nhạt, có họa tiết kẻ sọc dọc. Áo có cổ điển, cài khuy, và có hai túi ở",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo sơ mi ngắn tay màu xám nhạt, có họa tiết kẻ sọc dọc. Áo có cổ điển, cài khuy, và có hai túi ở",
+    "latency_sec": 8.258,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002512": {
+    "raw_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc quần short màu đen.  Quần short có kiểu dáng đơn giản, ôm sát cơ thể, có hai túi ở phía trước.  Người đàn ông mặc quần short này,",
+    "cleaned_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc quần short màu đen.  Quần short có kiểu dáng đơn giản, ôm sát cơ thể, có hai túi ở phía trước.  Người đàn ông mặc quần short này,",
+    "latency_sec": 8.171,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002560": {
+    "raw_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc quần short màu be nhạt, kiểu dáng đơn giản, có phần túi quần được buộc ở phía trước.  Quần có vẻ được làm từ chất liệu vải mềm mại,",
+    "cleaned_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc quần short màu be nhạt, kiểu dáng đơn giản, có phần túi quần được buộc ở phía trước.  Quần có vẻ được làm từ chất liệu vải mềm mại,",
+    "latency_sec": 8.319,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001999": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo len màu trắng kem, có thiết kế đơn giản, tay áo dài, cổ áo tròn.  Áo có phần thân trên được thiết kế với hai ô cửa nhỏ,",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc áo len màu trắng kem, có thiết kế đơn giản, tay áo dài, cổ áo tròn.  Áo có phần thân trên được thiết kế với hai ô cửa nhỏ,",
+    "latency_sec": 8.281,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002003": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông trẻ tuổi mặc một chiếc áo len màu xám nhạt, có chất liệu mềm mại, ôm sát cơ thể. Áo có cổ tròn, tay dài, được thiết kế",
+    "cleaned_caption": "một người đàn ông trẻ tuổi mặc một chiếc áo len màu xám nhạt, có chất liệu mềm mại, ôm sát cơ thể. Áo có cổ tròn, tay dài, được thiết kế",
+    "latency_sec": 8.221,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002054": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần âu màu xanh đậm, kiểu dáng đơn giản, có hai túi ở hai bên hông.  Quần có vẻ được làm từ chất liệu vải mềm mại, có",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc một chiếc quần âu màu xanh đậm, kiểu dáng đơn giản, có hai túi ở hai bên hông.  Quần có vẻ được làm từ chất liệu vải mềm mại, có",
+    "latency_sec": 8.019,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002293": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông trẻ tuổi mặc một chiếc áo thun trắng dài tay, in hình một người đàn ông đang chạy. Áo có kiểu dáng đơn giản, rộng rãi, phù hợp với nhiều phong",
+    "cleaned_caption": "một người đàn ông trẻ tuổi mặc một chiếc áo thun trắng dài tay, in hình một người đàn ông đang chạy. Áo có kiểu dáng đơn giản, rộng rãi, phù hợp với nhiều phong",
+    "latency_sec": 7.908,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000742": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo polo màu xanh đậm, kiểu dáng cổ điển, tay ngắn, có khuy cài ở giữa.  Áo có chất liệu dường như mềm mại, tạo cảm giác thoải mái",
+    "cleaned_caption": "áo polo màu xanh đậm, kiểu dáng cổ điển, tay ngắn, có khuy cài ở giữa.  Áo có chất liệu dường như mềm mại, tạo cảm giác thoải mái",
+    "latency_sec": 8.265,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000839": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông mặc một chiếc áo polo màu đen đơn giản, cổ điển.  Kiểu dáng áo là cổ tay ngắn, tay áo ôm sát cơ thể.  Người đàn ông mặc quần",
+    "cleaned_caption": "một người đàn ông mặc một chiếc áo polo màu đen đơn giản, cổ điển.  Kiểu dáng áo là cổ tay ngắn, tay áo ôm sát cơ thể.  Người đàn ông mặc quần",
+    "latency_sec": 8.202,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000003": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc kính mát màu đen, kiểu dáng tròn trịa, có gọng kim loại màu đen.  Kính có thiết kế hiện đại, không quá cầu kỳ.  Màu đen tạo cảm giác",
+    "cleaned_caption": "kính mát màu đen, kiểu dáng tròn trịa, có gọng kim loại màu đen.  Kính có thiết kế hiện đại, không quá cầu kỳ.  Màu đen tạo cảm giác",
+    "latency_sec": 8.84,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000081": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc kính mát hình tròn, màu vàng óng ánh, được thiết kế với kiểu dáng hiện đại và sang trọng.  Kính có gọng kim loại màu vàng, tạo nên vẻ ngoài mạnh",
+    "cleaned_caption": "kính mát hình tròn, màu vàng óng ánh, được thiết kế với kiểu dáng hiện đại và sang trọng.  Kính có gọng kim loại màu vàng, tạo nên vẻ ngoài mạnh",
+    "latency_sec": 9.32,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002481": {
+    "raw_caption": "Ảnh chụp hai chiếc đồng hồ đeo tay màu đen, có vẻ là đồng hồ đeo tay cổ điển. Chúng có dây đeo bằng da màu đen, chất liệu dường như là da hoặc giả da.",
+    "cleaned_caption": "Ảnh chụp hai chiếc đồng hồ đeo tay màu đen, có vẻ là đồng hồ đeo tay cổ điển. Chúng có dây đeo bằng da màu đen, chất liệu dường như là da hoặc giả da.",
+    "latency_sec": 8.954,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000892": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc dây đeo bông màu đen sang trọng.  Đây là một chiếc dây đeo bông, có thiết kế hiện đại và tinh tế.  Màu đen của dây đeo tạo nên",
+    "cleaned_caption": "dây đeo bông màu đen sang trọng.  Đây là một chiếc dây đeo bông, có thiết kế hiện đại và tinh tế.  Màu đen của dây đeo tạo nên",
+    "latency_sec": 9.967,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003422": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo khoác nam màu vàng nhạt, kiểu dáng cổ điển, có khuy cài.  Áo khoác có thiết kế đơn giản, tay dài, phù hợp với nhiều đối tượng",
+    "cleaned_caption": "áo khoác nam màu vàng nhạt, kiểu dáng cổ điển, có khuy cài.  Áo khoác có thiết kế đơn giản, tay dài, phù hợp với nhiều đối tượng",
+    "latency_sec": 8.912,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002137": {
+    "raw_caption": "Ảnh hiển thị một bộ vest nam màu xanh đậm, kiểu dáng lịch sự, sang trọng.  Bộ vest gồm áo khoác ngoài và áo sơ mi bên trong, có thiết kế cổ điển với khuy cài.",
+    "cleaned_caption": "Ảnh hiển thị một bộ vest nam màu xanh đậm, kiểu dáng lịch sự, sang trọng.  Bộ vest gồm áo khoác ngoài và áo sơ mi bên trong, có thiết kế cổ điển với khuy cài.",
+    "latency_sec": 9.147,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003418": {
+    "raw_caption": "Hình ảnh hiển thị hai chiếc quần short nam. Chúng có màu đen và trắng, chất liệu dường như là vải thun.  Kiểu dáng là quần short ôm sát cơ thể, có phần gót ngắn.",
+    "cleaned_caption": "hai chiếc quần short nam. Chúng có màu đen và trắng, chất liệu dường như là vải thun.  Kiểu dáng là quần short ôm sát cơ thể, có phần gót ngắn.",
+    "latency_sec": 9.226,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003460": {
+    "raw_caption": "Ảnh hiển thị hai chiếc quần short nam.  Chúng có màu xám nhạt và đen, chất liệu dường như là cotton hoặc vải tổng hợp.  Kiểu dáng là quần short liền thân, có phần lỗ",
+    "cleaned_caption": "Ảnh hiển thị hai chiếc quần short nam.  Chúng có màu xám nhạt và đen, chất liệu dường như là cotton hoặc vải tổng hợp.  Kiểu dáng là quần short liền thân, có phần lỗ",
+    "latency_sec": 10.56,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003599": {
+    "raw_caption": "Ảnh hiển thị hai đôi dép lê màu đen, kiểu dáng đơn giản, kiểu dáng dép lê truyền thống.  Chúng có thiết kế đơn giản, không có họa tiết cầu kỳ.  Màu đen tạo cảm giác",
+    "cleaned_caption": "Ảnh hiển thị hai đôi dép lê màu đen, kiểu dáng đơn giản, kiểu dáng dép lê truyền thống.  Chúng có thiết kế đơn giản, không có họa tiết cầu kỳ.  Màu đen tạo cảm giác",
+    "latency_sec": 10.627,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003614": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép lê màu đen, kiểu dáng đơn giản, không cầu kỳ.  Đôi dép có thiết kế khá đơn giản, không có họa tiết cầu kỳ.  Màu đen của dép tạo",
+    "cleaned_caption": "dép lê màu đen, kiểu dáng đơn giản, không cầu kỳ.  Đôi dép có thiết kế khá đơn giản, không có họa tiết cầu kỳ.  Màu đen của dép tạo",
+    "latency_sec": 10.026,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000628": {
+    "raw_caption": "Ảnh hiển thị hai mẫu áo sơ mi nam. Mẫu áo bên trái là màu trắng, kiểu dáng đơn giản, tay ngắn, có cổ điển. Mẫu áo bên phải là áo sơ mi đen, có phần cổ áo",
+    "cleaned_caption": "Ảnh hiển thị hai mẫu áo sơ mi nam. Mẫu áo bên trái là màu trắng, kiểu dáng đơn giản, tay ngắn, có cổ điển. Mẫu áo bên phải là áo sơ mi đen, có phần cổ áo",
+    "latency_sec": 10.055,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003580": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo khoác trang phục màu xám nhạt, có vẻ là chất liệu vải dày dặn, có thể là polyester hoặc nylon. Áo khoác có thiết kế đơn giản,",
+    "cleaned_caption": "áo khoác trang phục màu xám nhạt, có vẻ là chất liệu vải dày dặn, có thể là polyester hoặc nylon. Áo khoác có thiết kế đơn giản,",
+    "latency_sec": 11.244,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003607": {
+    "raw_caption": "Ảnh hiển thị một chiếc áo khoác hoodie màu xanh nhạt, có thiết kế đơn giản nhưng hiện đại.  Đây là một chiếc áo khoác hoodie, có thể dùng để mặc trong thời tiết mát mẻ hoặc ngoài",
+    "cleaned_caption": "Ảnh hiển thị một chiếc áo khoác hoodie màu xanh nhạt, có thiết kế đơn giản nhưng hiện đại.  Đây là một chiếc áo khoác hoodie, có thể dùng để mặc trong thời tiết mát mẻ hoặc ngoài",
+    "latency_sec": 10.464,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003628": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi kẻ sọc trắng xanh đậm, quần âu màu xanh đậm, giày thể thao trắng.  Kiểu dáng áo sơ mi là kiểu dáng lịch lãm,",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo sơ mi kẻ sọc trắng xanh đậm, quần âu màu xanh đậm, giày thể thao trắng.  Kiểu dáng áo sơ mi là kiểu dáng lịch lãm,",
+    "latency_sec": 11.068,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003643": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông trẻ tuổi, có vẻ ngoài năng động, đang mặc một chiếc áo sơ mi màu xanh nhạt, chất liệu cotton, kiểu dáng đơn giản, tay dài, ôm sát cơ",
+    "cleaned_caption": "một người đàn ông trẻ tuổi, có vẻ ngoài năng động, đang mặc một chiếc áo sơ mi màu xanh nhạt, chất liệu cotton, kiểu dáng đơn giản, tay dài, ôm sát cơ",
+    "latency_sec": 10.789,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002197": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách tay màu đen, kiểu dáng đơn giản, kiểu dáng tay ngắn.  Túi có quai xách chắc chắn, chất liệu dường như là vải canvas hoặc chất liệu",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách tay màu đen, kiểu dáng đơn giản, kiểu dáng tay ngắn.  Túi có quai xách chắc chắn, chất liệu dường như là vải canvas hoặc chất liệu",
+    "latency_sec": 11.173,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003385": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách nhỏ gọn, màu đen, có thiết kế đơn giản và hiện đại.  Túi có quai xách chắc chắn, làm từ chất liệu dường như là vải hoặc",
+    "cleaned_caption": "túi xách nhỏ gọn, màu đen, có thiết kế đơn giản và hiện đại.  Túi có quai xách chắc chắn, làm từ chất liệu dường như là vải hoặc",
+    "latency_sec": 11.06,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002459": {
+    "raw_caption": "Ảnh hiển thị một chiếc áo sơ mi nam màu trắng, kiểu dáng cổ điển, tay ngắn.  Đây là một chiếc áo sơ mi nam cao cấp, được thiết kế với kiểu dáng đơn giản, thanh lịch.",
+    "cleaned_caption": "Ảnh hiển thị một chiếc áo sơ mi nam màu trắng, kiểu dáng cổ điển, tay ngắn.  Đây là một chiếc áo sơ mi nam cao cấp, được thiết kế với kiểu dáng đơn giản, thanh lịch.",
+    "latency_sec": 10.725,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003340": {
+    "raw_caption": "Đây là một chiếc áo sơ mi ngắn tay màu be nhạt, có thiết kế cổ điển với một đường kẻ ngang màu đỏ đậm ở giữa.  Áo có kiểu dáng đơn giản, không quá cầu kỳ.",
+    "cleaned_caption": "áo sơ mi ngắn tay màu be nhạt, có thiết kế cổ điển với một đường kẻ ngang màu đỏ đậm ở giữa.  Áo có kiểu dáng đơn giản, không quá cầu kỳ.",
+    "latency_sec": 10.942,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002430": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần short nam. Quần có hai màu: đen và xám.  Thiết kế đơn giản, kiểu dáng ôm sát cơ thể, có tay ngắn.  Đặc điểm nổi bật là chất liệu",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần short nam. Quần có hai màu: đen và xám.  Thiết kế đơn giản, kiểu dáng ôm sát cơ thể, có tay ngắn.  Đặc điểm nổi bật là chất liệu",
+    "latency_sec": 11.135,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003848": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần short màu xanh olive, kiểu dáng đơn giản, ôm sát cơ thể.  Chất liệu dường như là cotton hoặc vải tương tự.  Màu sắc là xanh olive,",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần short màu xanh olive, kiểu dáng đơn giản, ôm sát cơ thể.  Chất liệu dường như là cotton hoặc vải tương tự.  Màu sắc là xanh olive,",
+    "latency_sec": 10.458,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003633": {
+    "raw_caption": "Ảnh hiển thị một đôi sock màu đen, kiểu dáng đơn giản, có vẻ là loại sock cao cấp.  Màu sắc chủ đạo là đen, với logo nón nón màu trắng nhỏ ở giữa.  Kiểu",
+    "cleaned_caption": "Ảnh hiển thị một đôi sock màu đen, kiểu dáng đơn giản, có vẻ là loại sock cao cấp.  Màu sắc chủ đạo là đen, với logo nón nón màu trắng nhỏ ở giữa.  Kiểu",
+    "latency_sec": 10.723,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003709": {
+    "raw_caption": "Hình ảnh hiển thị một đôi sock đen kiểu dáng cổ điển, chất liệu vải mềm mại.  Màu sắc chủ đạo là đen, với logo nón hải quân nhỏ màu bạc được in trên sợi.  Đôi",
+    "cleaned_caption": "sock đen kiểu dáng cổ điển, chất liệu vải mềm mại.  Màu sắc chủ đạo là đen, với logo nón hải quân nhỏ màu bạc được in trên sợi.  Đôi",
+    "latency_sec": 11.08,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003466": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc mũ lưỡi trai màu đen, kiểu dáng đơn giản, rộng rãi.  Nó được thiết kế với kiểu dáng cổ điển, phù hợp với nhiều đối tượng.  Màu đen tạo cảm",
+    "cleaned_caption": "mũ lưỡi trai màu đen, kiểu dáng đơn giản, rộng rãi.  Nó được thiết kế với kiểu dáng cổ điển, phù hợp với nhiều đối tượng.  Màu đen tạo cảm",
+    "latency_sec": 10.506,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003612": {
+    "raw_caption": "Ảnh chụp một người đàn ông trẻ tuổi mặc một chiếc áo hoodie màu đen với các đường kẻ trắng ở phía trước. Áo hoodie có mũ hoodie và túi xách nhỏ.  Người đàn ông mặc quần đen dài tay.",
+    "cleaned_caption": "Ảnh chụp một người đàn ông trẻ tuổi mặc một chiếc áo hoodie màu đen với các đường kẻ trắng ở phía trước. Áo hoodie có mũ hoodie và túi xách nhỏ.  Người đàn ông mặc quần đen dài tay.",
+    "latency_sec": 11.27,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003676": {
+    "raw_caption": "Ảnh hiển thị một chiếc áo hoodie màu đen, có thiết kế đơn giản, cổ tròn và có khóa kéo.  Đây là một chiếc áo hoodie thường được mặc trong thời trang nam giới.  Màu sắc chủ đạo",
+    "cleaned_caption": "Ảnh hiển thị một chiếc áo hoodie màu đen, có thiết kế đơn giản, cổ tròn và có khóa kéo.  Đây là một chiếc áo hoodie thường được mặc trong thời trang nam giới.  Màu sắc chủ đạo",
+    "latency_sec": 11.083,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003637": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần âu màu xanh dương nhạt, kiểu dáng quần âu đơn giản, không có họa tiết cầu kỳ.  Chất liệu dường như là cotton hoặc vải tương tự.",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần âu màu xanh dương nhạt, kiểu dáng quần âu đơn giản, không có họa tiết cầu kỳ.  Chất liệu dường như là cotton hoặc vải tương tự.",
+    "latency_sec": 10.802,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003675": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần short màu xanh lá cây nhạt, kiểu dáng đơn giản, ôm sát cơ thể.  Chất liệu dường như là cotton hoặc vải tương tự.  Quần có thiết kế",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần short màu xanh lá cây nhạt, kiểu dáng đơn giản, ôm sát cơ thể.  Chất liệu dường như là cotton hoặc vải tương tự.  Quần có thiết kế",
+    "latency_sec": 11.177,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002094": {
+    "raw_caption": "Ảnh hiển thị hai chiếc quần nam, một màu be nhạt và một màu đen.  Đây là quần nam, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nam giới.  Màu sắc trang nhã",
+    "cleaned_caption": "Ảnh hiển thị hai chiếc quần nam, một màu be nhạt và một màu đen.  Đây là quần nam, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nam giới.  Màu sắc trang nhã",
+    "latency_sec": 10.729,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003751": {
+    "raw_caption": "Ảnh hiển thị một chiếc quần âu màu đen, kiểu dáng đơn giản, lịch sự.  Đây là một bộ quần âu dành cho nam giới, có thể được mặc trong các dịp trang trọng hoặc công sở.",
+    "cleaned_caption": "Ảnh hiển thị một chiếc quần âu màu đen, kiểu dáng đơn giản, lịch sự.  Đây là một bộ quần âu dành cho nam giới, có thể được mặc trong các dịp trang trọng hoặc công sở.",
+    "latency_sec": 10.758,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001889": {
+    "raw_caption": "Ảnh hiển thị hai chiếc áo polo cổ điển. Một chiếc màu đỏ tươi, có vẻ là màu đỏ đô, được thiết kế với kiểu dáng cổ điển, tay ngắn và cổ điển. Chiếc áo còn lại có màu trắng",
+    "cleaned_caption": "Ảnh hiển thị hai chiếc áo polo cổ điển. Một chiếc màu đỏ tươi, có vẻ là màu đỏ đô, được thiết kế với kiểu dáng cổ điển, tay ngắn và cổ điển. Chiếc áo còn lại có màu trắng",
+    "latency_sec": 10.544,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003836": {
+    "raw_caption": "Hình ảnh cho thấy một người đàn ông trẻ tuổi mặc một chiếc áo thun đen đơn giản, tay ngắn, có túi xách nhỏ ở phía trước.  Áo có vẻ là chất liệu cotton hoặc vải dệt",
+    "cleaned_caption": "một người đàn ông trẻ tuổi mặc một chiếc áo thun đen đơn giản, tay ngắn, có túi xách nhỏ ở phía trước.  Áo có vẻ là chất liệu cotton hoặc vải dệt",
+    "latency_sec": 10.515,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000108": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi xách màu đen, có thiết kế kiểu dáng cổ điển, với quai xách chắc chắn.  Túi có chất liệu vải dệt, tạo cảm giác chắc chắn và sang",
+    "cleaned_caption": "túi xách màu đen, có thiết kế kiểu dáng cổ điển, với quai xách chắc chắn.  Túi có chất liệu vải dệt, tạo cảm giác chắc chắn và sang",
+    "latency_sec": 10.162,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001795": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục thời trang kiểu dáng hiện đại. Cô ấy mặc một chiếc áo khoác bốt màu đen, có kiểu dáng ôm sát cơ thể, tay áo dài và",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục thời trang kiểu dáng hiện đại. Cô ấy mặc một chiếc áo khoác bốt màu đen, có kiểu dáng ôm sát cơ thể, tay áo dài và",
+    "latency_sec": 11.013,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002796": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ jumpsuit trắng dài tay.  Bộ jumpsuit có thiết kế đơn giản, tinh tế với kiểu dáng ôm sát cơ thể, phần thân trên được thiết kế với cổ chữ",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ jumpsuit trắng dài tay.  Bộ jumpsuit có thiết kế đơn giản, tinh tế với kiểu dáng ôm sát cơ thể, phần thân trên được thiết kế với cổ chữ",
+    "latency_sec": 10.991,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004320": {
+    "raw_caption": "Hình ảnh cho thấy một người phụ nữ trẻ mặc một bộ jumpsuit denim. Bộ jumpsuit có màu xanh nhạt, kiểu dáng đơn giản, với phần thân trên được thiết kế với những đường vân nổi bật.",
+    "cleaned_caption": "một người phụ nữ trẻ mặc một bộ jumpsuit denim. Bộ jumpsuit có màu xanh nhạt, kiểu dáng đơn giản, với phần thân trên được thiết kế với những đường vân nổi bật.",
+    "latency_sec": 10.47,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001951": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc váy dài màu trắng, kiểu dáng dáng vẻ, tay ngắn, cổ tròn. Váy có thiết kế đơn giản, thanh lịch, được may bằng chất liệu mềm mại, tạo",
+    "cleaned_caption": "váy dài màu trắng, kiểu dáng dáng vẻ, tay ngắn, cổ tròn. Váy có thiết kế đơn giản, thanh lịch, được may bằng chất liệu mềm mại, tạo",
+    "latency_sec": 11.216,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004479": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo khoác dài màu xanh đậm, có kiểu dáng cổ chữ V, tay dài, được may bằng chất liệu vải có vẻ là vải tweed hoặc vải b",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo khoác dài màu xanh đậm, có kiểu dáng cổ chữ V, tay dài, được may bằng chất liệu vải có vẻ là vải tweed hoặc vải b",
+    "latency_sec": 10.464,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004530": {
+    "raw_caption": "Ảnh chụp hai người phụ nữ đang mặc trang phục thời trang. Người phụ nữ bên trái mặc áo khoác đỏ, có kiểu dáng cổ điển, chất liệu sequin, có vẻ sang trọng. Người phụ nữ bên phải",
+    "cleaned_caption": "Ảnh chụp hai người phụ nữ đang mặc trang phục thời trang. Người phụ nữ bên trái mặc áo khoác đỏ, có kiểu dáng cổ điển, chất liệu sequin, có vẻ sang trọng. Người phụ nữ bên phải",
+    "latency_sec": 10.952,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004260": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo tank top màu xanh lá cây nhạt, kiểu dáng đơn giản, tôn lên vẻ thanh lịch. Cô ấy kết hợp với quần jeans màu xanh nhạt, kiểu",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo tank top màu xanh lá cây nhạt, kiểu dáng đơn giản, tôn lên vẻ thanh lịch. Cô ấy kết hợp với quần jeans màu xanh nhạt, kiểu",
+    "latency_sec": 11.305,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003752": {
+    "raw_caption": "Hình ảnh cho thấy một bộ trang phục nam giới màu xám nhạt, kiểu dáng jumpsuit.  Đây là một bộ jumpsuit dài, có thiết kế đơn giản nhưng thanh lịch.  Màu sắc chủ đạo",
+    "cleaned_caption": "trang phục nam giới màu xám nhạt, kiểu dáng jumpsuit.  Đây là một bộ jumpsuit dài, có thiết kế đơn giản nhưng thanh lịch.  Màu sắc chủ đạo",
+    "latency_sec": 10.242,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004033": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc áo thun nữ màu trắng kem, kiểu dáng tay phồng, chất liệu ren, có phần xếp ly ở phần eo.  Áo có thiết kế đơn giản nhưng tinh tế, phù",
+    "cleaned_caption": "áo thun nữ màu trắng kem, kiểu dáng tay phồng, chất liệu ren, có phần xếp ly ở phần eo.  Áo có thiết kế đơn giản nhưng tinh tế, phù",
+    "latency_sec": 11.136,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004335": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục vest màu xám nhạt, kiểu dáng lịch lãm, tay dài, có cổ áo cao và khuy cài. Cô ấy kết hợp với một chiếc",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục vest màu xám nhạt, kiểu dáng lịch lãm, tay dài, có cổ áo cao và khuy cài. Cô ấy kết hợp với một chiếc",
+    "latency_sec": 10.65,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004079": {
+    "raw_caption": "Ảnh chụp một cô gái trẻ mặc áo polo màu be nhạt, quần short trắng, đội mũ lưỡi trai trắng và đeo kính. Cô ấy đang mặc một chiếc túi xách nâu da, giày thể",
+    "cleaned_caption": "Ảnh chụp một cô gái trẻ mặc áo polo màu be nhạt, quần short trắng, đội mũ lưỡi trai trắng và đeo kính. Cô ấy đang mặc một chiếc túi xách nâu da, giày thể",
+    "latency_sec": 10.402,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004511": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục công sở. Cô ấy mặc một chiếc áo sơ mi màu be nhạt, kiểu dáng tay áo dài, có phần cổ cao và được thiết kế với phần tà",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục công sở. Cô ấy mặc một chiếc áo sơ mi màu be nhạt, kiểu dáng tay áo dài, có phần cổ cao và được thiết kế với phần tà",
+    "latency_sec": 10.632,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002390": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo khoác ngắn tay màu đen, kiểu dáng cổ điển, có nút bấm. Áo khoác có phần thân trên ôm sát, phần thân dưới được xếp ly",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo khoác ngắn tay màu đen, kiểu dáng cổ điển, có nút bấm. Áo khoác có phần thân trên ôm sát, phần thân dưới được xếp ly",
+    "latency_sec": 11.324,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002586": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo len màu nâu nhạt, kiểu dáng ôm sát cơ thể, có phần cổ áo cao và tay áo ngắn. Cô ấy kết hợp với quần dài màu trắng,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo len màu nâu nhạt, kiểu dáng ôm sát cơ thể, có phần cổ áo cao và tay áo ngắn. Cô ấy kết hợp với quần dài màu trắng,",
+    "latency_sec": 10.66,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000317": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần dài màu trắng, có kiểu dáng dáng vẻ thanh lịch, lịch sự.  Cô ấy mặc áo thun sọc ngang màu xanh dương đậm và trắng, kiểu dáng",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc quần dài màu trắng, có kiểu dáng dáng vẻ thanh lịch, lịch sự.  Cô ấy mặc áo thun sọc ngang màu xanh dương đậm và trắng, kiểu dáng",
+    "latency_sec": 10.893,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002450": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục gồm áo khoác và chân váy. Áo khoác màu be nhạt, kiểu dáng cổ chữ V, tay dài. Chân váy màu đen,",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một bộ trang phục gồm áo khoác và chân váy. Áo khoác màu be nhạt, kiểu dáng cổ chữ V, tay dài. Chân váy màu đen,",
+    "latency_sec": 11.358,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004429": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu kem nhạt, chất liệu mềm mại, ôm sát cơ thể. Cô ấy mặc một chiếc áo len màu nâu đất, cổ tay dài, có phần",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc váy dài màu kem nhạt, chất liệu mềm mại, ôm sát cơ thể. Cô ấy mặc một chiếc áo len màu nâu đất, cổ tay dài, có phần",
+    "latency_sec": 11.424,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001199": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo sơ mi cổ cao màu đen trắng họa tiết hoa nhỏ, chất liệu lụa mềm mại. Cô ấy kết hợp với quần âu rộng màu đen, kiểu dáng",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc một chiếc áo sơ mi cổ cao màu đen trắng họa tiết hoa nhỏ, chất liệu lụa mềm mại. Cô ấy kết hợp với quần âu rộng màu đen, kiểu dáng",
+    "latency_sec": 11.78,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002598": {
+    "raw_caption": "Ảnh chụp một người phụ nữ mặc bộ vest đen dài tay, áo sơ mi trắng bên trong. Bộ vest có thiết kế đơn giản, tinh tế, với khuy cài ở giữa.  Kiểu dáng là kiểu",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ mặc bộ vest đen dài tay, áo sơ mi trắng bên trong. Bộ vest có thiết kế đơn giản, tinh tế, với khuy cài ở giữa.  Kiểu dáng là kiểu",
+    "latency_sec": 11.282,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_004316": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo polo đen nữ.  Đây là một chiếc áo polo cổ tròn, có kiểu dáng đơn giản, tay ngắn.  Màu sắc chủ đạo là đen, tạo cảm giác thanh lịch",
+    "cleaned_caption": "áo polo đen nữ.  Đây là một chiếc áo polo cổ tròn, có kiểu dáng đơn giản, tay ngắn.  Màu sắc chủ đạo là đen, tạo cảm giác thanh lịch",
+    "latency_sec": 11.174,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002918": {
+    "raw_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng in hình những chú chim nhỏ trên nền xanh dương, cùng dòng chữ \"M'AN'S SUNDAY\" và \"MEMBERS ONLY!\". Cô ấy mặc",
+    "cleaned_caption": "Ảnh chụp một người phụ nữ trẻ mặc một chiếc áo thun trắng in hình những chú chim nhỏ trên nền xanh dương, cùng dòng chữ \"M'AN'S SUNDAY\" và \"MEMBERS ONLY!\". Cô ấy mặc",
+    "latency_sec": 10.614,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001058": {
+    "raw_caption": "Hình ảnh hiển thị hai loại quần short trẻ em. Quần trên cùng có màu trắng, in hình xe ô tô và những chú ngựa màu vàng, có dòng chữ \"onip\" và \"drive\" trên đó. Qu",
+    "cleaned_caption": "hai loại quần short trẻ em. Quần trên cùng có màu trắng, in hình xe ô tô và những chú ngựa màu vàng, có dòng chữ \"onip\" và \"drive\" trên đó. Qu",
+    "latency_sec": 9.005,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001301": {
+    "raw_caption": "Hình ảnh hiển thị hai chiếc quần short nữ.  Chúng có màu hồng nhạt, thiết kế đơn giản, với họa tiết đáng yêu.  Một chiếc có họa tiết chú heo và các hình ảnh nhỏ khác,",
+    "cleaned_caption": "hai chiếc quần short nữ.  Chúng có màu hồng nhạt, thiết kế đơn giản, với họa tiết đáng yêu.  Một chiếc có họa tiết chú heo và các hình ảnh nhỏ khác,",
+    "latency_sec": 8.963,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000963": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày dép nữ màu xanh dương nhạt, được làm từ chất liệu vải dệt.  Kiểu dáng là giày dép liền thân, có quai xách nhỏ.  Đặc",
+    "cleaned_caption": "giày dép nữ màu xanh dương nhạt, được làm từ chất liệu vải dệt.  Kiểu dáng là giày dép liền thân, có quai xách nhỏ.  Đặc",
+    "latency_sec": 8.829,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001174": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày nữ trang gồm một đôi giày búp bê và một đôi giày búp bê khác. Cả hai đôi giày đều có màu nâu đất, chất liệu da",
+    "cleaned_caption": "giày nữ trang gồm một đôi giày búp bê và một đôi giày búp bê khác. Cả hai đôi giày đều có màu nâu đất, chất liệu da",
+    "latency_sec": 9.269,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001235": {
+    "raw_caption": "Ảnh hiển thị bộ đồ chơi trẻ em gồm áo thun và quần short. Áo có họa tiết Spider-Man với màu đỏ chủ đạo, viền xanh dương, và hình đôi mắt Spider-Man được in trên thân áo",
+    "cleaned_caption": "Ảnh hiển thị bộ đồ chơi trẻ em gồm áo thun và quần short. Áo có họa tiết Spider-Man với màu đỏ chủ đạo, viền xanh dương, và hình đôi mắt Spider-Man được in trên thân áo",
+    "latency_sec": 9.308,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001205": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun nữ trẻ màu trắng, kiểu dáng đơn giản, tay ngắn.  Áo có in hình một chú gấu bông đeo kính râm và một chiếc túi xách,",
+    "cleaned_caption": "áo thun nữ trẻ màu trắng, kiểu dáng đơn giản, tay ngắn.  Áo có in hình một chú gấu bông đeo kính râm và một chiếc túi xách,",
+    "latency_sec": 8.943,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001027": {
+    "raw_caption": "Đây là một chiếc váy dạ hội nữ trẻ em. Váy có màu xanh dương nhạt, thiết kế kiểu dáng ôm sát, phần thân trên được thiết kế với kiểu dáng cổ điển, tay áo ngắn",
+    "cleaned_caption": "váy dạ hội nữ trẻ em. Váy có màu xanh dương nhạt, thiết kế kiểu dáng ôm sát, phần thân trên được thiết kế với kiểu dáng cổ điển, tay áo ngắn",
+    "latency_sec": 9.13,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000452": {
+    "raw_caption": "Ảnh chụp một cô bé trẻ mặc một chiếc váy ngắn màu tím nhạt, được thiết kế với kiểu dáng bồng bềnh, xếp ly. Trên váy có in hình nhân vật Mickey Mouse màu hồng nhạt.",
+    "cleaned_caption": "Ảnh chụp một cô bé trẻ mặc một chiếc váy ngắn màu tím nhạt, được thiết kế với kiểu dáng bồng bềnh, xếp ly. Trên váy có in hình nhân vật Mickey Mouse màu hồng nhạt.",
+    "latency_sec": 10.271,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000791": {
+    "raw_caption": "Hình ảnh hiển thị hai đôi giày búp bê màu be nhạt, được thiết kế dành cho trẻ em.  Kiểu dáng là giày búp bê đơn giản, với phần thân giày được làm từ",
+    "cleaned_caption": "hai đôi giày búp bê màu be nhạt, được thiết kế dành cho trẻ em.  Kiểu dáng là giày búp bê đơn giản, với phần thân giày được làm từ",
+    "latency_sec": 9.114,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001251": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép quai xích nữ.  Đôi dép có màu be nhạt, chất liệu dường như là da hoặc giả da.  Kiểu dáng là dép quai xích kiểu dáng đơn",
+    "cleaned_caption": "dép quai xích nữ.  Đôi dép có màu be nhạt, chất liệu dường như là da hoặc giả da.  Kiểu dáng là dép quai xích kiểu dáng đơn",
+    "latency_sec": 8.325,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001320": {
+    "raw_caption": "Hình ảnh hiển thị một đôi dép lê nữ trai.  Đôi dép có màu be nhạt, thiết kế đơn giản nhưng tinh tế.  Kiểu dáng là dép lê truyền thống, với quai x",
+    "cleaned_caption": "dép lê nữ trai.  Đôi dép có màu be nhạt, thiết kế đơn giản nhưng tinh tế.  Kiểu dáng là dép lê truyền thống, với quai x",
+    "latency_sec": 8.359,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001123": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo khoác nữ màu hồng nhạt, kiểu dáng cổ tròn, tay ngắn, có phần cổ áo được viền bằng một họa tiết ren nhỏ. Áo khoác có thiết kế",
+    "cleaned_caption": "áo khoác nữ màu hồng nhạt, kiểu dáng cổ tròn, tay ngắn, có phần cổ áo được viền bằng một họa tiết ren nhỏ. Áo khoác có thiết kế",
+    "latency_sec": 8.131,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000991": {
+    "raw_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc váy bồng bềnh màu kem nhạt, kiểu dáng xếp ly, có phần thân trên ôm sát cơ thể, phần thân dưới được xếp lớp dày, tạo cảm giác mềm",
+    "cleaned_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc váy bồng bềnh màu kem nhạt, kiểu dáng xếp ly, có phần thân trên ôm sát cơ thể, phần thân dưới được xếp lớp dày, tạo cảm giác mềm",
+    "latency_sec": 8.165,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000992": {
+    "raw_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc áo len màu hồng nhạt, kiểu dáng áo len tay ngắn, có phần cổ áo phồng và tay áo xếp ly. Trên áo có in hình trái tim nhiều màu sắc",
+    "cleaned_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc áo len màu hồng nhạt, kiểu dáng áo len tay ngắn, có phần cổ áo phồng và tay áo xếp ly. Trên áo có in hình trái tim nhiều màu sắc",
+    "latency_sec": 8.169,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001084": {
+    "raw_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc váy dạ hội nữ màu hồng nhạt. Váy có kiểu dáng xếp ly, phần thân trên được thiết kế tay ngắn, tay áo phồng nhẹ, phần thân",
+    "cleaned_caption": "Ảnh chụp một bé gái trẻ mặc một chiếc váy dạ hội nữ màu hồng nhạt. Váy có kiểu dáng xếp ly, phần thân trên được thiết kế tay ngắn, tay áo phồng nhẹ, phần thân",
+    "latency_sec": 8.224,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001092": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun nữ màu đen. Áo có kiểu dáng áo thun cổ tròn, tay dài, chất liệu dường như là cotton hoặc vải tương tự.  Điểm nhấn chính là",
+    "cleaned_caption": "áo thun nữ màu đen. Áo có kiểu dáng áo thun cổ tròn, tay dài, chất liệu dường như là cotton hoặc vải tương tự.  Điểm nhấn chính là",
+    "latency_sec": 8.28,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001329": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun ngắn tay màu xanh nhạt, có cổ tròn.  Đây là một chiếc áo thun trẻ em, được thiết kế với kiểu dáng đơn giản, tay ngắn.",
+    "cleaned_caption": "áo thun ngắn tay màu xanh nhạt, có cổ tròn.  Đây là một chiếc áo thun trẻ em, được thiết kế với kiểu dáng đơn giản, tay ngắn.",
+    "latency_sec": 8.313,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000122": {
+    "raw_caption": "Ảnh chụp một chiếc ba lô màu đen, kiểu dáng cổ điển.  Nó có thiết kế đơn giản, không quá cầu kỳ.  Ba lô có hai quai xách, một quai ở trên và một qu",
+    "cleaned_caption": "Ảnh chụp một chiếc ba lô màu đen, kiểu dáng cổ điển.  Nó có thiết kế đơn giản, không quá cầu kỳ.  Ba lô có hai quai xách, một quai ở trên và một qu",
+    "latency_sec": 8.064,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000318": {
+    "raw_caption": "Ảnh chụp một chiếc ba lô màu đen. Đây là một chiếc ba lô nữ, có thiết kế đơn giản, hiện đại. Ba lô có hai quai xách, một quai dài và một quai ngắn",
+    "cleaned_caption": "Ảnh chụp một chiếc ba lô màu đen. Đây là một chiếc ba lô nữ, có thiết kế đơn giản, hiện đại. Ba lô có hai quai xách, một quai dài và một quai ngắn",
+    "latency_sec": 8.165,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000473": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc mũ lưỡi trai màu đen.  Đây là một chiếc mũ lưỡi trai, có kiểu dáng đơn giản, truyền thống.  Màu sắc chủ đạo là đen, tạo cảm",
+    "cleaned_caption": "mũ lưỡi trai màu đen.  Đây là một chiếc mũ lưỡi trai, có kiểu dáng đơn giản, truyền thống.  Màu sắc chủ đạo là đen, tạo cảm",
+    "latency_sec": 7.975,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000778": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc mũ lưỡi trai màu đen.  Đây là một chiếc mũ lưỡi trai, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nhiều đối tượng.  Màu đen",
+    "cleaned_caption": "mũ lưỡi trai màu đen.  Đây là một chiếc mũ lưỡi trai, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nhiều đối tượng.  Màu đen",
+    "latency_sec": 7.889,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000773": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo khoác bomber màu đen. Đây là một chiếc áo khoác bomber, một loại áo khoác bomber có cổ tròn, được thiết kế với kiểu dáng khá đơn giản nhưng vẫn thể hiện sự",
+    "cleaned_caption": "áo khoác bomber màu đen. Đây là một chiếc áo khoác bomber, một loại áo khoác bomber có cổ tròn, được thiết kế với kiểu dáng khá đơn giản nhưng vẫn thể hiện sự",
+    "latency_sec": 7.925,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000577": {
+    "raw_caption": "Đây là một chiếc áo khoác bomber màu đen.  Áo có kiểu dáng cổ tròn, chất liệu dường như là cotton hoặc vải tương tự, tạo cảm giác thoải mái.  Trên áo có in hình một",
+    "cleaned_caption": "áo khoác bomber màu đen.  Áo có kiểu dáng cổ tròn, chất liệu dường như là cotton hoặc vải tương tự, tạo cảm giác thoải mái.  Trên áo có in hình một",
+    "latency_sec": 8.305,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000501": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo sơ mi nam.  Áo có màu xanh nhạt, được thiết kế với các đường kẻ sọc dọc tạo nên vẻ ngoài thanh lịch và hiện đại.  Kiểu dáng",
+    "cleaned_caption": "áo sơ mi nam.  Áo có màu xanh nhạt, được thiết kế với các đường kẻ sọc dọc tạo nên vẻ ngoài thanh lịch và hiện đại.  Kiểu dáng",
+    "latency_sec": 8.002,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000793": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo polo ngắn tay màu xanh nhạt, có họa tiết sọc dọc.  Đây là một chiếc áo polo nam, có cổ điển và cổ tròn.  Kiểu dáng",
+    "cleaned_caption": "áo polo ngắn tay màu xanh nhạt, có họa tiết sọc dọc.  Đây là một chiếc áo polo nam, có cổ điển và cổ tròn.  Kiểu dáng",
+    "latency_sec": 7.878,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000280": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short nam.  Quần có màu trắng nhạt, chất liệu dường như là cotton hoặc vải cotton mềm mại.  Kiểu dáng là quần short ôm sát cơ thể, có",
+    "cleaned_caption": "quần short nam.  Quần có màu trắng nhạt, chất liệu dường như là cotton hoặc vải cotton mềm mại.  Kiểu dáng là quần short ôm sát cơ thể, có",
+    "latency_sec": 8.405,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000765": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short ngắn màu đen. Đây là loại quần short ngắn, có kiểu dáng ôm sát, rộng rãi.  Màu sắc là đen, chất liệu dường như là cotton hoặc vải tổng",
+    "cleaned_caption": "quần short ngắn màu đen. Đây là loại quần short ngắn, có kiểu dáng ôm sát, rộng rãi.  Màu sắc là đen, chất liệu dường như là cotton hoặc vải tổng",
+    "latency_sec": 7.997,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000447": {
+    "raw_caption": "Ảnh chụp hai đôi gót sock màu trắng. Chúng là loại trang phục thường được mặc trong thời trang trẻ em hoặc nam giới. Kiểu dáng là gót sock, có phần đế và phần cổ được thiết kế",
+    "cleaned_caption": "Ảnh chụp hai đôi gót sock màu trắng. Chúng là loại trang phục thường được mặc trong thời trang trẻ em hoặc nam giới. Kiểu dáng là gót sock, có phần đế và phần cổ được thiết kế",
+    "latency_sec": 7.977,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000306": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc hoodie màu xám nhạt, có mũ len và túi xách nhỏ.  Đây là một chiếc hoodie thể thao, có thiết kế đơn giản nhưng tinh tế.  Màu sắc tr",
+    "cleaned_caption": "hoodie màu xám nhạt, có mũ len và túi xách nhỏ.  Đây là một chiếc hoodie thể thao, có thiết kế đơn giản nhưng tinh tế.  Màu sắc tr",
+    "latency_sec": 8.377,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000825": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo hoodie màu xám nhạt, có cổ cao và mũ len.  Đây là một chiếc áo hoodie thương hiệu Teelab Alter Essential, được thiết kế với kiểu dáng đơn giản, t",
+    "cleaned_caption": "áo hoodie màu xám nhạt, có cổ cao và mũ len.  Đây là một chiếc áo hoodie thương hiệu Teelab Alter Essential, được thiết kế với kiểu dáng đơn giản, t",
+    "latency_sec": 8.167,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000418": {
+    "raw_caption": "Ảnh chụp một chiếc quần jeans kiểu dáng ôm sát chân, màu xanh nhạt.  Đây là một chiếc quần jeans dành cho nam giới, có kiểu dáng ôm sát, rộng rãi ở phần eo và chân.",
+    "cleaned_caption": "Ảnh chụp một chiếc quần jeans kiểu dáng ôm sát chân, màu xanh nhạt.  Đây là một chiếc quần jeans dành cho nam giới, có kiểu dáng ôm sát, rộng rãi ở phần eo và chân.",
+    "latency_sec": 8.277,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000454": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short ngắn màu đen. Đây là một loại quần short ngắn, có kiểu dáng ôm sát, rộng rãi ở phần eo và chân vá.  Chất liệu dường như là cotton hoặc v",
+    "cleaned_caption": "quần short ngắn màu đen. Đây là một loại quần short ngắn, có kiểu dáng ôm sát, rộng rãi ở phần eo và chân vá.  Chất liệu dường như là cotton hoặc v",
+    "latency_sec": 7.945,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000180": {
+    "raw_caption": "Hình ảnh hiển thị ba chiếc quần short nam. Chúng có màu sắc đa dạng: xanh đậm, đen và xám nhạt.  Kiểu dáng là quần short đơn giản, không có nhiều chi tiết trang trí cầu",
+    "cleaned_caption": "ba chiếc quần short nam. Chúng có màu sắc đa dạng: xanh đậm, đen và xám nhạt.  Kiểu dáng là quần short đơn giản, không có nhiều chi tiết trang trí cầu",
+    "latency_sec": 7.944,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000397": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo thun trắng tay ngắn.  Đây là một chiếc áo thun nữ, có chất liệu vải mềm mại, có độ rũ nhẹ.  Màu sắc chủ đạo là trắng,",
+    "cleaned_caption": "áo thun trắng tay ngắn.  Đây là một chiếc áo thun nữ, có chất liệu vải mềm mại, có độ rũ nhẹ.  Màu sắc chủ đạo là trắng,",
+    "latency_sec": 8.204,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000739": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo polo đen ngắn tay nữ.  Áo có kiểu dáng cổ điển, đơn giản, với cổ áo polo và tay ngắn.  Màu sắc là đen, tạo cảm giác thanh",
+    "cleaned_caption": "áo polo đen ngắn tay nữ.  Áo có kiểu dáng cổ điển, đơn giản, với cổ áo polo và tay ngắn.  Màu sắc là đen, tạo cảm giác thanh",
+    "latency_sec": 8.46,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001583": {
+    "raw_caption": "Đây là một chiếc đồng hồ đeo tay G-Shock của hãng Casio. Nó có màu đen chủ đạo, thiết kế cổ điển với các đường nét mạnh mẽ. Đồng hồ có dây đeo bằng nhựa màu đen,",
+    "cleaned_caption": "đồng hồ đeo tay G-Shock của hãng Casio. Nó có màu đen chủ đạo, thiết kế cổ điển với các đường nét mạnh mẽ. Đồng hồ có dây đeo bằng nhựa màu đen,",
+    "latency_sec": 8.175,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002190": {
+    "raw_caption": "Đây là một chiếc đồng hồ đeo tay nữ, màu trắng sữa. Nó có thiết kế hiện đại, thanh lịch. Đồng hồ có mặt đồng hồ trắng, kim chỉ giờ, phút, giây màu đen. D",
+    "cleaned_caption": "đồng hồ đeo tay nữ, màu trắng sữa. Nó có thiết kế hiện đại, thanh lịch. Đồng hồ có mặt đồng hồ trắng, kim chỉ giờ, phút, giây màu đen. D",
+    "latency_sec": 8.034,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001439": {
+    "raw_caption": "Đây là một chiếc túi xách đeo vai, có vẻ ngoài hiện đại và năng động. Màu sắc chủ đạo là đen, tạo cảm giác sang trọng và bí ẩn.  Thiết kế của túi khá đơn giản nhưng",
+    "cleaned_caption": "túi xách đeo vai, có vẻ ngoài hiện đại và năng động. Màu sắc chủ đạo là đen, tạo cảm giác sang trọng và bí ẩn.  Thiết kế của túi khá đơn giản nhưng",
+    "latency_sec": 8.142,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001867": {
+    "raw_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc áo khoác màu xanh lá cây đậm, có logo 'R' và 'NB' được in nổi bật.  Áo khoác có vẻ ngoài khá dày dặn",
+    "cleaned_caption": "Ảnh chụp một người đàn ông đang mặc một chiếc áo khoác màu xanh lá cây đậm, có logo 'R' và 'NB' được in nổi bật.  Áo khoác có vẻ ngoài khá dày dặn",
+    "latency_sec": 8.137,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003578": {
+    "raw_caption": "Ảnh chụp một chiếc mũ lưỡi trai màu xanh đậm, có thiết kế đơn giản nhưng tinh tế.  Nó được thêu một logo chữ \"T\" cách điệu, thể hiện sự tinh tế và",
+    "cleaned_caption": "Ảnh chụp một chiếc mũ lưỡi trai màu xanh đậm, có thiết kế đơn giản nhưng tinh tế.  Nó được thêu một logo chữ \"T\" cách điệu, thể hiện sự tinh tế và",
+    "latency_sec": 8.198,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001308": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi nhỏ gọn, màu đen, có thiết kế đơn giản và hiện đại.  Nó có vẻ là một chiếc túi xách nhỏ, phù hợp cho trẻ em hoặc nam giới.  Thiết kế của",
+    "cleaned_caption": "túi nhỏ gọn, màu đen, có thiết kế đơn giản và hiện đại.  Nó có vẻ là một chiếc túi xách nhỏ, phù hợp cho trẻ em hoặc nam giới.  Thiết kế của",
+    "latency_sec": 8.136,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001284": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách da đen kiểu dáng cổ điển, có quai xách và khóa kéo.  Màu sắc chủ đạo là đen, tạo cảm giác sang trọng và lịch lãm.  Thiết kế đơn giản",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách da đen kiểu dáng cổ điển, có quai xách và khóa kéo.  Màu sắc chủ đạo là đen, tạo cảm giác sang trọng và lịch lãm.  Thiết kế đơn giản",
+    "latency_sec": 7.957,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000101": {
+    "raw_caption": "Hình ảnh hiển thị một đôi giày thể thao màu đen. Đây là đôi giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu đen tạo cảm giác mạnh mẽ và năng động.  Ki",
+    "cleaned_caption": "giày thể thao màu đen. Đây là đôi giày thể thao, có thiết kế đơn giản nhưng hiện đại.  Màu đen tạo cảm giác mạnh mẽ và năng động.  Ki",
+    "latency_sec": 7.96,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001662": {
+    "raw_caption": "Hình ảnh chụp cận cảnh một đôi dép lê màu nâu đất, kiểu dáng đơn giản, kiểu dáng quai xích.  Đôi dép có quai xích kim loại sáng bóng, tạo điểm nhấn.  Mà",
+    "cleaned_caption": "Hình ảnh chụp cận cảnh một đôi dép lê màu nâu đất, kiểu dáng đơn giản, kiểu dáng quai xích.  Đôi dép có quai xích kim loại sáng bóng, tạo điểm nhấn.  Mà",
+    "latency_sec": 8.148,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001113": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc túi tote màu be nhạt, được làm từ chất liệu vải canvas. Túi có quai xách chắc chắn, thiết kế đơn giản nhưng hiện đại.  Màu be nhạt",
+    "cleaned_caption": "túi tote màu be nhạt, được làm từ chất liệu vải canvas. Túi có quai xách chắc chắn, thiết kế đơn giản nhưng hiện đại.  Màu be nhạt",
+    "latency_sec": 7.977,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000870": {
+    "raw_caption": "Ảnh chụp một chiếc túi tote màu xám nhạt, có khóa kéo.  Túi được trang trí bằng một chiếc khăn trắng mềm mại.  Bên trong túi, có một chiếc áo sơ mi màu xanh dương",
+    "cleaned_caption": "Ảnh chụp một chiếc túi tote màu xám nhạt, có khóa kéo.  Túi được trang trí bằng một chiếc khăn trắng mềm mại.  Bên trong túi, có một chiếc áo sơ mi màu xanh dương",
+    "latency_sec": 7.897,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000725": {
+    "raw_caption": "Hình ảnh cho thấy một chiếc mũ cói màu nâu nhạt, kiểu dáng truyền thống.  Nó có hình dáng tròn, rộng rãi ở phần đỉnh, phần thân mũ hơi cong lên ở phần dưới.  Màu",
+    "cleaned_caption": "mũ cói màu nâu nhạt, kiểu dáng truyền thống.  Nó có hình dáng tròn, rộng rãi ở phần đỉnh, phần thân mũ hơi cong lên ở phần dưới.  Màu",
+    "latency_sec": 8.193,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003572": {
+    "raw_caption": "Ảnh chụp một người đàn ông mặc áo thun màu xanh lá cây, đội mũ rộng vành màu xanh dương, đeo ba lô màu đen.  Kiểu dáng áo thun đơn giản, thoải mái,",
+    "cleaned_caption": "Ảnh chụp một người đàn ông mặc áo thun màu xanh lá cây, đội mũ rộng vành màu xanh dương, đeo ba lô màu đen.  Kiểu dáng áo thun đơn giản, thoải mái,",
+    "latency_sec": 7.89,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001550": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo hoodie màu xám đậm, kiểu dáng hoodie truyền thống.  Đây là một chiếc áo hoodie nam, có thiết kế đơn giản nhưng hiện đại.  Màu sắc trầm ấm, tạo cảm",
+    "cleaned_caption": "áo hoodie màu xám đậm, kiểu dáng hoodie truyền thống.  Đây là một chiếc áo hoodie nam, có thiết kế đơn giản nhưng hiện đại.  Màu sắc trầm ấm, tạo cảm",
+    "latency_sec": 8.0,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001160": {
+    "raw_caption": "Ảnh chụp một nhóm bốn người đàn ông trẻ tuổi, có vẻ là nam, mặc trang phục thời trang hiện đại. Họ mặc áo khoác bomber màu đen, quần dài màu be, trắng và xám, kết",
+    "cleaned_caption": "Ảnh chụp một nhóm bốn người đàn ông trẻ tuổi, có vẻ là nam, mặc trang phục thời trang hiện đại. Họ mặc áo khoác bomber màu đen, quần dài màu be, trắng và xám, kết",
+    "latency_sec": 7.873,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001337": {
+    "raw_caption": "Ảnh chụp ba người đàn ông trẻ tuổi, có vẻ là nam giới, đang mặc trang phục thời trang hiện đại. Người đàn ông bên trái mặc áo sơ mi trắng, quần jeans xanh đậm, kiểu dáng đơn giản",
+    "cleaned_caption": "Ảnh chụp ba người đàn ông trẻ tuổi, có vẻ là nam giới, đang mặc trang phục thời trang hiện đại. Người đàn ông bên trái mặc áo sơ mi trắng, quần jeans xanh đậm, kiểu dáng đơn giản",
+    "latency_sec": 7.872,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_002865": {
+    "raw_caption": "Ảnh chụp hai người đàn ông trẻ tuổi, một nam và một nữ, đang mặc trang phục thời trang hiện đại. Người đàn ông nam mặc áo sơ mi màu xanh nhạt, quần short màu xanh nhạt",
+    "cleaned_caption": "Ảnh chụp hai người đàn ông trẻ tuổi, một nam và một nữ, đang mặc trang phục thời trang hiện đại. Người đàn ông nam mặc áo sơ mi màu xanh nhạt, quần short màu xanh nhạt",
+    "latency_sec": 7.824,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001518": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách điện thoại màu đen, có thiết kế hiện đại và sang trọng.  Nó được thiết kế để đựng điện thoại thông minh, có khóa kéo và khóa kéo nhỏ.  Thiết kế của túi",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách điện thoại màu đen, có thiết kế hiện đại và sang trọng.  Nó được thiết kế để đựng điện thoại thông minh, có khóa kéo và khóa kéo nhỏ.  Thiết kế của túi",
+    "latency_sec": 7.841,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001542": {
+    "raw_caption": "Ảnh chụp một chiếc túi xách nhỏ, màu đen, có quai xách.  Túi có thiết kế đơn giản, hình chữ nhật, với một ngăn nhỏ ở giữa.  Màu đen của túi tạo cảm",
+    "cleaned_caption": "Ảnh chụp một chiếc túi xách nhỏ, màu đen, có quai xách.  Túi có thiết kế đơn giản, hình chữ nhật, với một ngăn nhỏ ở giữa.  Màu đen của túi tạo cảm",
+    "latency_sec": 7.854,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000037": {
+    "raw_caption": "Ảnh chụp một người đàn ông trẻ tuổi, có mái tóc màu xám nhạt, đang mặc một chiếc áo sơ mi đen ngắn tay, bên trong là một chiếc áo thun đen có in hình ảnh và dòng chữ \"",
+    "cleaned_caption": "Ảnh chụp một người đàn ông trẻ tuổi, có mái tóc màu xám nhạt, đang mặc một chiếc áo sơ mi đen ngắn tay, bên trong là một chiếc áo thun đen có in hình ảnh và dòng chữ \"",
+    "latency_sec": 7.947,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000147": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo sơ mi nam. Áo có màu trắng, được sọc ngang, kiểu dáng cổ điển, có cổ áo cài. Điểm nổi bật là có một chiếc túi nhỏ màu trắng được in",
+    "cleaned_caption": "áo sơ mi nam. Áo có màu trắng, được sọc ngang, kiểu dáng cổ điển, có cổ áo cài. Điểm nổi bật là có một chiếc túi nhỏ màu trắng được in",
+    "latency_sec": 7.933,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003216": {
+    "raw_caption": "Ảnh chụp một chiếc quần short ngắn màu đen. Đây là loại quần short ngắn, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nam giới.  Màu sắc là đen, chất liệu dường như là cotton hoặc",
+    "cleaned_caption": "Ảnh chụp một chiếc quần short ngắn màu đen. Đây là loại quần short ngắn, có kiểu dáng đơn giản, rộng rãi, phù hợp cho nam giới.  Màu sắc là đen, chất liệu dường như là cotton hoặc",
+    "latency_sec": 7.78,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_003332": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short ngắn màu xanh đậm, có vẻ là chất liệu vải cotton hoặc vải tổng hợp.  Đây là loại quần short ngắn, có hai túi ở hai bên hông, được thiết",
+    "cleaned_caption": "quần short ngắn màu xanh đậm, có vẻ là chất liệu vải cotton hoặc vải tổng hợp.  Đây là loại quần short ngắn, có hai túi ở hai bên hông, được thiết",
+    "latency_sec": 7.867,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000618": {
+    "raw_caption": "Hình ảnh hiển thị một đôi sock ngắn tay màu đen và cam.  Đây là loại trang phục thường được mặc trong thời trang thể thao, đặc biệt là trong các hoạt động thể thao năng động như chạy",
+    "cleaned_caption": "sock ngắn tay màu đen và cam.  Đây là loại trang phục thường được mặc trong thời trang thể thao, đặc biệt là trong các hoạt động thể thao năng động như chạy",
+    "latency_sec": 7.803,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001781": {
+    "raw_caption": "Hình ảnh hiển thị một đôi chân đeo chân, có lẽ là loại chân đeo chân không chân.  Chất liệu dường như là vải cotton hoặc chất liệu tương tự, màu xám nhạt.  Ch",
+    "cleaned_caption": "chân đeo chân, có lẽ là loại chân đeo chân không chân.  Chất liệu dường như là vải cotton hoặc chất liệu tương tự, màu xám nhạt.  Ch",
+    "latency_sec": 7.771,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001059": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc quần short màu be nhạt, kiểu dáng ôm sát cơ thể.  Đây là một chiếc quần short đơn giản, không có họa tiết, phù hợp với nhiều đối tượng.  Màu",
+    "cleaned_caption": "quần short màu be nhạt, kiểu dáng ôm sát cơ thể.  Đây là một chiếc quần short đơn giản, không có họa tiết, phù hợp với nhiều đối tượng.  Màu",
+    "latency_sec": 7.866,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001348": {
+    "raw_caption": "Ảnh chụp ba người đàn ông trẻ tuổi, mặc trang phục thời trang năng động. Người đàn ông bên trái mặc bộ đồ màu xanh lá cây, có vẻ là một bộ đồ thể thao hoặc quần áo thể th",
+    "cleaned_caption": "Ảnh chụp ba người đàn ông trẻ tuổi, mặc trang phục thời trang năng động. Người đàn ông bên trái mặc bộ đồ màu xanh lá cây, có vẻ là một bộ đồ thể thao hoặc quần áo thể th",
+    "latency_sec": 7.763,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000237": {
+    "raw_caption": "Ảnh chụp một người đàn ông trẻ tuổi, mặc một chiếc áo polo đen cổ tròn, quần đen và một chiếc túi đeo chéo màu đen.  Kiểu dáng đơn giản, lịch lãm, phù hợp với nhiều",
+    "cleaned_caption": "Ảnh chụp một người đàn ông trẻ tuổi, mặc một chiếc áo polo đen cổ tròn, quần đen và một chiếc túi đeo chéo màu đen.  Kiểu dáng đơn giản, lịch lãm, phù hợp với nhiều",
+    "latency_sec": 7.905,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000756": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo polo màu đen. Đây là một chiếc áo polo cổ điển, có tay ngắn, kiểu dáng đơn giản.  Màu sắc chủ đạo là đen, với phần cổ áo và tay áo",
+    "cleaned_caption": "áo polo màu đen. Đây là một chiếc áo polo cổ điển, có tay ngắn, kiểu dáng đơn giản.  Màu sắc chủ đạo là đen, với phần cổ áo và tay áo",
+    "latency_sec": 7.849,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001588": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc áo len nữ màu be nhạt.  Đây là một chiếc áo len cổ điển, có kiểu dáng ôm sát cơ thể, với phần thân áo được thiết kế ôm sát vai và eo.",
+    "cleaned_caption": "áo len nữ màu be nhạt.  Đây là một chiếc áo len cổ điển, có kiểu dáng ôm sát cơ thể, với phần thân áo được thiết kế ôm sát vai và eo.",
+    "latency_sec": 7.979,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001253": {
+    "raw_caption": "Ảnh chụp bốn người đàn ông trẻ tuổi, có vẻ là nam giới. Họ mặc trang phục đa dạng, bao gồm áo thun, quần short, áo sơ mi và quần jeans. Màu sắc chủ đạo là",
+    "cleaned_caption": "Ảnh chụp bốn người đàn ông trẻ tuổi, có vẻ là nam giới. Họ mặc trang phục đa dạng, bao gồm áo thun, quần short, áo sơ mi và quần jeans. Màu sắc chủ đạo là",
+    "latency_sec": 8.037,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_001483": {
+    "raw_caption": "Hình ảnh hiển thị một chiếc ví da màu nâu đất.  Đây là một chiếc ví nhỏ gọn, hình chữ nhật, có đường chỉ may tinh tế.  Ví có chất liệu da mềm mại, tạo cảm giác",
+    "cleaned_caption": "ví da màu nâu đất.  Đây là một chiếc ví nhỏ gọn, hình chữ nhật, có đường chỉ may tinh tế.  Ví có chất liệu da mềm mại, tạo cảm giác",
+    "latency_sec": 8.061,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  },
+  "cr3_000921": {
+    "raw_caption": "Ảnh chụp cận cảnh một chiếc ví da màu đen nhỏ gọn, có kiểu dáng đơn giản, tinh tế. Váy áo có thiết kế khá đơn giản, không quá cầu kỳ. Vải ví có vẻ mềm mại,",
+    "cleaned_caption": "Ảnh chụp cận cảnh một chiếc ví da màu đen nhỏ gọn, có kiểu dáng đơn giản, tinh tế. Váy áo có thiết kế khá đơn giản, không quá cầu kỳ. Vải ví có vẻ mềm mại,",
+    "latency_sec": 7.921,
+    "model_id": "5CD-AI/Vintern-1B-v3_5",
+    "revision": "b98f263eab246eb5269ade64edbdca8a887dc44d",
+    "seed": 42
+  }
+}

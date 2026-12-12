@@ -1,0 +1,80 @@
+{
+  "metadata": {
+    "description": "Pre-declared sample queries for Phase 6 smoke test (0 overlap with heldout v2 and cir_eval_test)",
+    "gallery": "test_gallery (N=1,290)",
+    "winner_t2i_config": "cfg_v5_09",
+    "winner_cir_config": "cir_v1_05",
+    "seed": 42
+  },
+  "stream1_text_to_image": [
+    {
+      "id": "smoke_t2i_01",
+      "query": "áo sơ mi công sở nam màu xanh dương",
+      "has_diacritics": true
+    },
+    {
+      "id": "smoke_t2i_02",
+      "query": "dam da hoi nu mau do sang trong",
+      "has_diacritics": false
+    },
+    {
+      "id": "smoke_t2i_03",
+      "query": "giày thể thao chạy bộ nam màu đen",
+      "has_diacritics": true
+    }
+  ],
+  "stream2_image_to_image": [
+    {
+      "id": "smoke_i2i_01",
+      "product_id": "15970",
+      "image_path": "data/fashion-dataset/images/15970.jpg",
+      "expected_top1": "15970"
+    },
+    {
+      "id": "smoke_i2i_02",
+      "product_id": "1855",
+      "image_path": "data/fashion-dataset/images/1855.jpg",
+      "expected_top1": "1855"
+    },
+    {
+      "id": "smoke_i2i_03",
+      "product_id": "7990",
+      "image_path": "data/fashion-dataset/images/7990.jpg",
+      "expected_top1": "7990"
+    }
+  ],
+  "stream3_cir_catalog": [
+    {
+      "id": "smoke_cir_cat_01",
+      "ref_product_id": "15970",
+      "modifier": "nhưng màu vàng tươi rực rỡ"
+    },
+    {
+      "id": "smoke_cir_cat_02",
+      "ref_product_id": "1855",
+      "modifier": "thay bằng màu tím lavender"
+    },
+    {
+      "id": "smoke_cir_cat_03",
+      "ref_product_id": "7990",
+      "modifier": "kiểu áo thun cho nữ màu hồng phấn"
+    }
+  ],
+  "stream4_cir_upload": [
+    {
+      "id": "smoke_cir_upl_01",
+      "image_source": "data/fashion-dataset/images/15970.jpg",
+      "modifier": "nhưng có màu nâu sẫm lịch lãm"
+    },
+    {
+      "id": "smoke_cir_upl_02",
+      "image_source": "data/fashion-dataset/images/1855.jpg",
+      "modifier": "chuyển thành màu xanh lá cây mát mẻ"
+    },
+    {
+      "id": "smoke_cir_upl_03",
+      "image_source": "data/fashion-dataset/images/7990.jpg",
+      "modifier": "nhưng đổi sang màu cam nổi bật"
+    }
+  ]
+}

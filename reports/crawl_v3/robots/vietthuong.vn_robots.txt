@@ -1,0 +1,13 @@
+# Fetched from: https://vietthuong.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:06:10+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-agent: *
+Disallow: /vtmcms/
+Disallow: /demo/
+Disallow: /*?facebook
+Disallow: /*?fb_commen
+Disallow: /*?%2Fweb_ref
+Disallow: /*?_escaped_fragment
+Disallow: /*?view

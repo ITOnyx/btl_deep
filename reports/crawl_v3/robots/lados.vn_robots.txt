@@ -1,0 +1,14 @@
+# Fetched from: https://lados.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T04:05:55+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+User-Agent: *
+Disallow: /wp-admin/
+Disallow: /*?*
+Disallow: */page/
+Disallow: /ao/*
+Disallow: */feed
+Allow: /wp-admin/admin-ajax.php
+
+Sitemap: https://lados.vn/sitemap_index.xml

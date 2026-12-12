@@ -190,6 +190,7 @@ app:
   framework: "streamlit"
   port: 8501
   top_k_display: 10
+  encoder_backend: "tensorrt"   # "tensorrt" (engine data/trt, dựng bằng scripts/trt/build_siglip2_trt.py) hoặc "pytorch"; lỗi TensorRT -> tự quay về PyTorch
 
 # Chặn nhầm lĩnh vực & xếp hạng 3 tầng (cfg_v5_10 trở đi)
 domain_ranking:                            # [CODE] app/engine_service.py, src/eval/dev_v6/offline.py, scripts/grid_search_dev.py

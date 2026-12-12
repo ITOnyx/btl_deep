@@ -1,0 +1,31 @@
+{
+  "gallery": "index/crawl_v2_gallery",
+  "n_gallery": 10057,
+  "checkpoint_hash": "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e",
+  "hnsw_ef_search": 128,
+  "seed": 42,
+  "commit": "2f9f065315441030371d144983e5c5a763747a63",
+  "evaluated_at": "2026-12-06T17:11:49",
+  "t2i_queries_250": {
+    "label": "crawl_v2_test_t2i_250",
+    "n_queries": 250,
+    "recall_at_10_vs_exact": 0.9996,
+    "recall_at_10_min": 0.9,
+    "top1_match_rate": 1.0,
+    "hnsw_search_ms_mean": 0.3855,
+    "hnsw_search_ms_p50": 0.3544,
+    "hnsw_search_ms_p95": 0.6242,
+    "hnsw_search_ms_p99": 0.7519
+  },
+  "i2i_sample_200": {
+    "label": "crawl_v2_gallery_i2i_200",
+    "n_queries": 200,
+    "recall_at_10_vs_exact": 1.0,
+    "recall_at_10_min": 1.0,
+    "top1_match_rate": 1.0,
+    "hnsw_search_ms_mean": 0.3496,
+    "hnsw_search_ms_p50": 0.3188,
+    "hnsw_search_ms_p95": 0.559,
+    "hnsw_search_ms_p99": 0.8067
+  }
+}

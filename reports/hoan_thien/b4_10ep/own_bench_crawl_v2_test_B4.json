@@ -1,0 +1,79 @@
+{
+  "dataset": "crawl_v2_test (bộ crawl đầu tiên — tập test 6.926 ảnh)",
+  "dataset_key": "crawl_v2_test",
+  "note": "Đánh giá Model thuần B0–B3 trên tập test bộ crawl đầu tiên (250 T2I + 120 CIR sum). Ảnh→Ảnh: không áp dụng.",
+  "eval_sha256_verified": true,
+  "i2i": "không áp dụng",
+  "crosscheck_saved_model_only": {},
+  "by_code": {
+    "B4": {
+      "label": "SigLIP2 fine-tune (10 epoch)",
+      "gallery_dir": "data\\bench_b4_tmp\\bench_own_crawl_v2_test_B4",
+      "checkpoint_hash": "4d2dd9a8d66d438e424cce03db6a228710800dc1a4c79b67899d8f1d75cdc11e",
+      "n_gallery": 6926,
+      "t2i": {
+        "all": {
+          "n": 250,
+          "r@1": 0.756,
+          "r@5": 0.864,
+          "r@10": 0.904,
+          "map@10": 0.5383
+        },
+        "kind:template": {
+          "n": 150,
+          "r@1": 0.68,
+          "r@5": 0.8267,
+          "r@10": 0.8667,
+          "map@10": 0.4342
+        },
+        "kind:title": {
+          "n": 100,
+          "r@1": 0.87,
+          "r@5": 0.92,
+          "r@10": 0.96,
+          "map@10": 0.6945
+        },
+        "accented": {
+          "n": 202,
+          "r@1": 0.7822,
+          "r@5": 0.8762,
+          "r@10": 0.9158,
+          "map@10": 0.574
+        },
+        "unaccented": {
+          "n": 48,
+          "r@1": 0.6458,
+          "r@5": 0.8125,
+          "r@10": 0.8542,
+          "map@10": 0.3883
+        }
+      },
+      "cir_sum": {
+        "all": {
+          "n": 120,
+          "r@1": 0.275,
+          "r@5": 0.475,
+          "r@10": 0.5833,
+          "map@10": 0.1379
+        },
+        "attr:baseColour": {
+          "n": 97,
+          "r@1": 0.3196,
+          "r@5": 0.5361,
+          "r@10": 0.6392,
+          "map@10": 0.1545
+        },
+        "attr:gender": {
+          "n": 23,
+          "r@1": 0.087,
+          "r@5": 0.2174,
+          "r@10": 0.3478,
+          "map@10": 0.0677
+        }
+      }
+    }
+  },
+  "commit": "2f9f065315441030371d144983e5c5a763747a63",
+  "seed": 42,
+  "evaluated_at": "2026-12-06T14:25:54"
+}

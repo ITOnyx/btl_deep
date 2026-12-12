@@ -1,0 +1,59 @@
+{
+  "tag": "vit2",
+  "checkpoint": "data\\checkpoints_siglip-vit-2\\best_model.pt",
+  "checkpoint_sha256": "5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111",
+  "gallery": "crawl_v2_test_gallery",
+  "n_gallery": 6926,
+  "n_queries": 250,
+  "k": 10,
+  "search": "exact cosine (model_only, no rerank)",
+  "app_index_parity": {
+    "min": 0.9994,
+    "mean": 1.0
+  },
+  "slices": {
+    "all": {
+      "r1": 0.24,
+      "r5": 0.436,
+      "r10": 0.556,
+      "ap10": 0.1727,
+      "type_p10": 0.4096,
+      "gender_p10": 0.7565,
+      "colour_p10": 0.3664,
+      "dom_err10": 0.1952,
+      "n": 250
+    },
+    "template": {
+      "r1": 0.2333,
+      "r5": 0.4333,
+      "r10": 0.5467,
+      "ap10": 0.162,
+      "type_p10": 0.5173,
+      "gender_p10": 0.7565,
+      "colour_p10": 0.3664,
+      "dom_err10": 0.128,
+      "n": 150
+    },
+    "title": {
+      "r1": 0.25,
+      "r5": 0.44,
+      "r10": 0.57,
+      "ap10": 0.1888,
+      "type_p10": 0.248,
+      "dom_err10": 0.296,
+      "n": 100
+    },
+    "unaccented": {
+      "r1": 0.125,
+      "r5": 0.1875,
+      "r10": 0.2292,
+      "ap10": 0.054,
+      "type_p10": 0.2687,
+      "gender_p10": 0.7128,
+      "colour_p10": 0.1537,
+      "dom_err10": 0.1938,
+      "n": 48
+    }
+  },
+  "minutes": 5.7
+}

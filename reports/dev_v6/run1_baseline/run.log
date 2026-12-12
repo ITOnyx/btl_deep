@@ -1,0 +1,109 @@
+UI: app khởi động 66.5 s; exceptions: []
+UI True túi xách màu đỏ ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 1.09 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True áo sơ mi nam màu xanh ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.27 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True váy hoa nữ ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.11 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True giày thể thao nam ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.10 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True đồng hồ nữ màu đen ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.04 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True ao so mi nam mau xanh ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.06 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+UI True giay the thao nam ['Tìm kiếm sản phẩm bằng văn bản hoặc hình ảnh.', 'Tìm thấy 10 kết quả trong 0.15 giây', 'Tìm kiếm sản phẩm tương đồng từ hình ảnh.', 'Tìm kiếm sản phẩm từ mã sản phẩm tham chiếu và yêu cầu chỉnh sửa.', 'Tìm kiếm sản phẩm bằng cách tải ảnh lên và nhập yêu cầu chỉnh sửa.'] []
+SVC h001 True 10 10 áo thun nam màu trắng trơn cổ tròn
+SVC h002 True 10 4 ao thun nam trang
+SVC h003 True 10 10 áo sơ mi nam trắng công sở đi làm
+SVC h004 True 10 2 ao so mi nam trang dai tay
+SVC h005 True 10 10 áo polo nam màu xanh navy thể thao
+SVC h006 True 10 10 áo phông nam màu đen in họa tiết
+SVC h007 True 10 7 ao phong den nam
+SVC h008 True 10 7 áo thun nữ mùa hè màu hồng dễ thương
+SVC h009 True 10 3 áo sơ mi nữ kẻ sọc màu xanh dương
+SVC h010 True 10 3 ao so mi nu cong so
+SVC h011 True 10 0 áo khoác jacket nam màu đen có khóa kéo
+SVC h012 True 10 0 áo len cổ tròn nữ màu đỏ ấm áp
+SVC h013 True 10 0 ao len nu mau do
+SVC h014 True 10 2 áo hoodie nỉ nam màu xám
+SVC h015 True 10 0 áo kiểu nữ sát nách màu vàng
+SVC h016 True 10 0 áo blazer nam công sở lịch lãm màu đen
+SVC h017 True 10 0 ao blazer nam den
+SVC h018 True 10 9 áo thun nam màu đỏ đô thể thao
+SVC h019 True 10 10 áo thun tay dài nam màu xám tiêu
+SVC h020 True 10 9 áo sơ mi nam cộc tay đi biển màu xanh lá
+SVC h021 True 10 7 áo thun nữ form rộng màu trắng
+SVC h022 True 10 10 áo sơ mi nam caro tím trẻ trung
+SVC h023 True 10 7 áo sát nách thể thao nam tập gym
+SVC h024 True 10 7 áo khoác gió thể thao nam chống nước
+SVC h025 True 10 10 áo thun bé trai in hình siêu nhân
+SVC h026 True 10 9 quần jean nam ống đứng màu xanh dương
+SVC h027 True 10 0 quan jean nam xanh
+SVC h028 True 10 9 quần bò nam rách gối cá tính
+SVC h029 True 10 1 quần tây nam đi làm công sở màu đen
+SVC h030 True 10 0 quan tay nam cong so mau den
+SVC h031 True 10 7 quần short nam đi biển mùa hè thoáng mát
+SVC h032 True 10 1 quan short nam mau trang
+SVC h033 True 10 3 quần jogger thể thao bo gấu màu xám
+SVC h034 True 10 0 quần legging nữ ôm sát màu đen
+SVC h035 True 10 0 quan legging nu den
+SVC h036 True 10 1 chân váy chữ a dáng ngắn màu đen
+SVC h037 True 10 2 chân váy xòe hoa nhí dễ thương
+SVC h038 True 10 0 váy đầm dự tiệc sang trọng màu đỏ
+SVC h039 True 10 0 dam du tiec mau do
+SVC h040 True 10 1 đầm suông dạo phố mùa hè màu trắng
+SVC h041 True 10 3 quần kaki nam màu be dáng ôm
+SVC h042 True 10 0 quần lót boxer nam co giãn tốt
+SVC h043 True 10 3 bộ đồ ngủ mặc nhà nữ dễ thương
+SVC h044 True 10 3 quần jean nữ cạp cao ống loe
+SVC h045 True 10 0 áo liền quần jumpsuit nữ thanh lịch
+SVC h046 True 10 9 giày thể thao nam chạy bộ màu trắng
+SVC h047 True 10 1 giay the thao nam trang
+SVC h048 True 10 10 giày sneaker nam cổ thấp màu đen
+SVC h049 True 10 10 giày tây nam da bóng buộc dây công sở
+SVC h050 True 10 5 giay tay nam da bo mau nau
+SVC h051 True 10 5 giày lười nam da mềm màu nâu
+SVC h052 True 10 4 giày cao gót nữ mũi nhọn màu đen 7cm
+SVC h053 True 10 1 giay cao got nu mau den
+SVC h054 True 10 5 giày cao gót nữ dự tiệc màu đỏ quyến rũ
+SVC h055 True 10 0 giày búp bê đế bệt nữ màu kem
+SVC h056 True 10 6 giay bup be de bet nu
+SVC h057 True 10 10 dép quai hậu sandal nam đi học đi chơi
+SVC h058 True 10 0 sandal nữ quai mảnh màu trắng thanh lịch
+SVC h059 True 10 10 dép kẹp xỏ ngón đi biển mùa hè
+SVC h060 True 10 6 giày thể thao nữ tập aerobic màu tím
+SVC h061 True 10 9 giày vải nam cổ thấp màu xanh navy
+SVC h062 True 10 0 giày bốt da nữ cổ thấp cá tính
+SVC h063 True 10 10 dep sandal nam quai dan
+SVC h064 True 10 0 giày đá bóng sân cỏ nhân tạo nam
+SVC h065 True 10 4 tất vớ cổ ngắn thể thao nam màu trắng
+SVC h066 True 10 6 balo đựng laptop chống sốc đi học màu đen
+SVC h067 True 10 7 balo laptop chong nuoc mau den
+SVC h068 True 10 9 balo du lịch dã ngoại màu xanh dương
+SVC h069 True 10 8 túi xách tay nữ da thật màu nâu sang trọng
+SVC h070 True 10 7 tui xach nu da mau nau
+SVC h071 True 10 10 túi đeo chéo nữ nhỏ gọn đi chơi dạo phố
+SVC h072 True 10 6 ví da nam bỏ túi nhỏ gọn màu đen
+SVC h073 True 10 0 vi da nam mau den
+SVC h074 True 10 1 bóp tiền nam da bò màu nâu gập đôi
+SVC h075 True 10 10 ví cầm tay nữ dự tiệc sang chảnh clutch
+SVC h076 True 10 5 vi cam tay nu du tiec
+SVC h077 True 10 0 túi đeo chéo nam đựng ipad thể thao
+SVC h078 True 10 0 túi trống thể thao tập gym đựng đồ
+SVC h079 True 10 4 túi xách công sở nữ màu đen đựng tài liệu
+SVC h080 True 10 0 túi bao tử đeo hông cá tính
+SVC h081 True 10 10 đồng hồ đeo tay nam mặt tròn dây da màu đen
+SVC h082 True 10 0 dong ho nam day da mau den
+SVC h083 True 10 6 đồng hồ nam kim loại thép không gỉ màu bạc
+SVC h084 True 10 0 dong ho nam day kim loai
+SVC h085 True 10 5 đồng hồ nữ mặt nhỏ dây kim loại màu vàng hồng
+SVC h086 True 10 0 dong ho nu mau trang thanh lich
+SVC h087 True 10 1 đồng hồ nam phong cách thể thao chống nước
+SVC h088 True 10 5 đồng hồ thời trang nữ mặt số đính đá màu bạc
+SVC h089 True 10 0 đồng hồ nam mặt vuông dây cao su
+SVC h090 True 10 10 đồng hồ công sở nam thanh lịch sang trọng
+SVC h091 True 10 8 kính râm nam phi công mắt đen thời trang
+SVC h092 True 10 7 kinh ram nam den
+SVC h093 True 10 10 kính mát nữ mắt mèo sành điệu
+SVC h094 True 10 5 thắt lưng da nam khóa kim màu đen
+SVC h095 True 10 0 day nit nam da bo
+SVC h096 True 10 3 cà vạt nam lụa tơ tằm màu xanh navy lịch lãm
+SVC h097 True 10 2 mũ lưỡi trai thể thao nam màu đen
+SVC h098 True 10 3 khăn quàng cổ len mùa đông ấm áp cho nữ
+SVC h099 True 10 1 bông tai bạc nữ hình tròn đính đá lấp lánh
+SVC h100 True 10 3 dây chuyền bạc nữ mặt trái tim tinh tế
+XONG

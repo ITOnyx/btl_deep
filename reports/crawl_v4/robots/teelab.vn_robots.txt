@@ -1,0 +1,70 @@
+# Fetched from: https://teelab.vn/robots.txt
+# Timestamp (UTC): 2026-11-26T16:12:46+00:00
+# HTTP Status: 200
+# User-Agent: AcademicResearchBot/3.0 (university course project; non-commercial evaluation)
+
+# we use Sapo as our ecommerce platform
+
+User-agent: *  
+Disallow: /admin
+Disallow: /cart
+Disallow: /search
+Disallow: /checkout
+Disallow: /account
+Disallow: /collections/*sortBy*
+Disallow: /collections/*+*
+Disallow: /collections/*%2B*
+Disallow: /collections/*%2b*
+Disallow: /blogs/*+*
+Disallow: /blogs/*%2B*
+Disallow: /blogs/*%2b*
+Disallow: /*previewThemeId*  
+Sitemap: https://teelab.vn/sitemap.xml  
+
+User-agent: adsbot-google  
+Disallow: /checkout
+Disallow: /cart
+Disallow: /*previewThemeId*  
+
+User-agent: Nutch  
+Disallow: /  
+
+User-agent: AhrefsBot  
+Crawl-Delay: 10
+Disallow: /admin
+Disallow: /cart
+Disallow: /search
+Disallow: /checkout
+Disallow: /account
+Disallow: /collections/*sortBy*
+Disallow: /collections/*+*
+Disallow: /collections/*%2B*
+Disallow: /collections/*%2b*
+Disallow: /blogs/*+*
+Disallow: /blogs/*%2B*
+Disallow: /blogs/*%2b*
+Disallow: /*previewThemeId*  
+Sitemap: https://teelab.vn/sitemap.xml  
+
+User-agent: AhrefsSiteAudit  
+Crawl-Delay: 10
+Disallow: /admin
+Disallow: /cart
+Disallow: /search
+Disallow: /checkout
+Disallow: /account
+Disallow: /collections/*sortBy*
+Disallow: /collections/*+*
+Disallow: /collections/*%2B*
+Disallow: /collections/*%2b*
+Disallow: /blogs/*+*
+Disallow: /blogs/*%2B*
+Disallow: /blogs/*%2b*
+Disallow: /*previewThemeId*  
+Sitemap: https://teelab.vn/sitemap.xml  
+
+User-agent: MJ12bot  
+Crawl-Delay: 10  
+
+User-agent: Pinterest  
+Crawl-Delay: 1  

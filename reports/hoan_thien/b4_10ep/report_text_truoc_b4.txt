@@ -1,0 +1,474 @@
+[P1] TRƯỜNG ĐẠI HỌC HÀNG HẢI VIỆT NAM
+[P2] KHOA CÔNG NGHỆ THÔNG TIN
+[P3] ――――――
+[P4] BÁO CÁO BÀI TẬP LỚN
+[P5] HỌC PHẦN: KỸ THUẬT HỌC SÂU VÀ ỨNG DỤNG
+[P6] Đề tài:
+[P7] XÂY DỰNG HỆ THỐNG TRA CỨU SẢN PHẨM THỜI TRANG THƯƠNG MẠI ĐIỆN TỬ ĐA PHƯƠNG THỨC
+[P8] Sinh viên thực hiện: 	Nguyễn Công Hữu
+[P9] Mã sinh viên:	102146
+[P10] Lớp:	KPM64DH
+[P11] 		        Giảng viên hướng dẫn		     TS. Nguyễn Hữu Tuân
+[P12] Hải Phòng, tháng 12 năm 2026
+[P13] TRƯỜNG ĐẠI HỌC HÀNG HẢI VIỆT NAM
+[P14] KHOA CÔNG NGHỆ THÔNG TIN
+[P15] ――――――
+[P16] BÁO CÁO BÀI TẬP LỚN
+[P17] HỌC PHẦN: KỸ THUẬT HỌC SÂU VÀ ỨNG DỤNG
+[P18] Đề tài:
+[P19] XÂY DỰNG HỆ THỐNG TRA CỨU SẢN PHẨM THỜI TRANG THƯƠNG MẠI ĐIỆN TỬ ĐA PHƯƠNG THỨC
+[P20] Sinh viên thực hiện: 	Nguyễn Công Hữu
+[P21] Mã sinh viên:	102146
+[P22] Lớp:	KPM64DH
+[P23] Hải Phòng, tháng 12 năm 2026
+[P24] LỜI CẢM ƠN
+[P25] Em xin gửi lời cảm ơn chân thành tới thầy TS. Nguyễn Hữu Tuân đã giảng dạy học phần Kỹ thuật học sâu và ứng dụng, đã định hướng và góp ý cho em trong suốt quá trình làm bài tập lớn này.
+[P26] Em cũng cảm ơn tác giả của các mô hình và công cụ mã nguồn mở mà bài làm sử dụng như SigLIP, InternVL2, Vintern, FAISS, Streamlit, cùng các bộ dữ liệu công khai trên Kaggle. Nhờ có chúng em mới có thể hoàn thành hệ thống tra cứu sản phẩm thời trang thương mại điện tử đa phương thức.
+[P27] Do thời gian và hiểu biết còn hạn chế, báo cáo khó tránh khỏi thiếu sót. Em rất mong nhận được nhận xét của thầy cô để bài làm được hoàn thiện hơn.
+[P28] MỤC LỤC
+[P29] DANH MỤC HÌNH
+[P30] DANH MỤC BẢNG
+[P31] DANH MỤC TỪ VIẾT TẮT
+  | Ký hiệu | Ý nghĩa
+  | ANN | Approximate Nearest Neighbor, tìm láng giềng gần nhất xấp xỉ
+  | CIR | Composed Image Retrieval: tra cứu kết hợp ảnh và câu chỉnh sửa
+  | FAISS | Facebook AI Similarity Search, thư viện tìm kiếm vector
+  | GT | Ground truth, nhãn chuẩn dùng để đánh giá
+  | HNSW | Hierarchical Navigable Small World, đồ thị tìm láng giềng gần xấp xỉ
+  | KTC | Khoảng tin cậy, ở đây là khoảng tin cậy 95% tính bằng bootstrap
+  | LoRA | Low-Rank Adaptation, tinh chỉnh bằng ma trận hạng thấp
+  | mAP | mean Average Precision, độ chính xác trung bình
+  | pHash | Perceptual hash, mã băm theo nội dung ảnh dùng để phát hiện ảnh gần trùng
+  | SigLIP | Sigmoid Loss for Language-Image Pre-training
+  | SLA | Service Level Agreement, ở đây là ngưỡng độ trễ p95 dưới 200 ms
+  | T2I, I2I | Text-to-Image, Image-to-Image: tra cứu ảnh bằng văn bản, bằng ảnh
+  | TMĐT | Thương mại điện tử
+  | VRAM | Bộ nhớ của card đồ họa
+  | WiSE-FT | Nội suy trọng số giữa mô hình gốc và mô hình tinh chỉnh
+[P32] MỞ ĐẦU
+[P33] Ai từng mua quần áo, giày dép trên sàn thương mại điện tử hẳn đã gặp trường hợp biết rõ mình cần gì nhưng khó diễn đạt thành từ khóa. Gõ “áo sơ mi nam xanh” thì nhận về cả nghìn sản phẩm đủ loại, còn gõ không dấu cho nhanh kiểu “giay the thao nu mau trang” thì nhiều hệ thống tìm theo từ khóa trả về rất ít. Có lúc người mua chỉ có một tấm ảnh chụp món đồ ngoài đường, hoặc muốn tìm “cái áo này nhưng màu đỏ”. Với những trường hợp như vậy, tìm kiếm theo từ khóa gần như không đáp ứng được, vì phương pháp này chỉ đối khớp chữ trong tiêu đề mà không xét đến ảnh sản phẩm.
+[P34] Học sâu cho phép làm theo cách khác: đưa ảnh và câu chữ về cùng một không gian vector, rồi tìm sản phẩm bằng khoảng cách giữa các vector. Các mô hình thị giác – ngôn ngữ như CLIP và SigLIP đã làm được việc này ở quy mô lớn. Trong bài tập lớn này em đi theo hướng đó, xây dựng một hệ thống tra cứu sản phẩm thời trang đa phương thức, nhận truy vấn tiếng Việt có dấu lẫn không dấu, chạy được trên laptop có GPU 4 GB, và đánh giá bằng các độ đo định lượng thay vì chỉ minh họa bằng một số ví dụ chọn lọc.
+[P35] Hệ thống dùng SigLIP2 SO400M làm bộ mã hóa ảnh và văn bản, chỉ mục FAISS HNSW để tìm nhanh, và một bộ phân tích truy vấn tiếng Việt kết hợp điểm thưởng thuộc tính ở bước tái xếp hạng. Ngoài ra, InternVL2-2B kết hợp Vintern-1B được chạy ngoại tuyến để sinh mô tả chi tiết cho ảnh phục vụ đánh giá; các mô tả này không được dùng khi tra cứu. Người dùng có bốn cách tra cứu: tìm ảnh bằng câu chữ, tìm ảnh bằng ảnh, và hai luồng tìm kiếm kết hợp ảnh với yêu cầu chỉnh sửa, gọi là Composed Image Retrieval hay CIR, áp dụng cho ảnh có sẵn trong catalog hoặc ảnh người dùng tải lên. Giao diện viết bằng Streamlit và được đóng gói để mở như một ứng dụng Windows riêng.
+[P36] Có một điều em muốn nói trước để tránh hiểu lầm khi đọc số liệu: mô hình được em huấn luyện trên Google Colab với GPU A100, lần đầu với backbone SigLIP và lần sau với backbone SigLIP2; ứng dụng hiện dùng checkpoint SigLIP2. Các số liệu chính trong báo cáo là của checkpoint SigLIP2, còn số của checkpoint SigLIP chỉ dùng để so sánh. Ngoài mô hình, mọi cải thiện khác đều nằm ở tiền xử lý, phân tích truy vấn, chỉ mục và tái xếp hạng. Theo yêu cầu của thầy, hệ thống được đánh giá trên hai loại dữ liệu: các benchmark công khai về thời trang và bộ benchmark em tự xây dựng từ ảnh của các thương hiệu Việt Nam.
+[P37] Mục tiêu của bài tập lớn
+[P38] Mục tiêu đầu tiên là hiểu cách các mô hình thị giác – ngôn ngữ, mô hình sinh mô tả ảnh và tìm kiếm vector xấp xỉ hoạt động, rồi ghép chúng thành một hệ thống chạy được. Thứ hai là làm ra ứng dụng có giao diện với bốn luồng tra cứu, mỗi truy vấn trả về mười sản phẩm phù hợp nhất. Thứ ba là đánh giá hệ thống một cách sòng phẳng: vừa trên benchmark công khai để biết mô hình đứng ở đâu so với dữ liệu quốc tế, vừa trên bộ dữ liệu tự thu thập không có trong tập huấn luyện để biết hệ thống có đáp ứng đúng bài toán tiếng Việt hay không, từ đó kết luận về độ chính xác và độ trễ so với chỉ tiêu đề ra. Cuối cùng, em muốn ghi lại đúng những chỗ chưa đạt và lý do của chúng.
+[P39] Đối tượng, phạm vi và phương pháp
+[P40] Đối tượng nghiên cứu là ảnh và mô tả của sản phẩm thời trang gồm quần áo, giày dép và phụ kiện. Dữ liệu huấn luyện gồm bộ Shopping100k và bộ Fashion Product Images trên Kaggle sau khi lọc. Dữ liệu đánh giá gồm hai phần. Phần thứ nhất là hai benchmark công khai Fashion200K và FashionIQ. Phần thứ hai là bộ benchmark tự xây từ ảnh em thu thập trên trang của các thương hiệu thời trang Việt Nam: bộ crawl đầu tiên hơn mười nghìn ảnh của 11 thương hiệu và bộ crawl mới 3.587 ảnh của 14 thương hiệu, kèm các bộ truy vấn tiếng Việt sinh từ nhãn và được khóa trước khi chạy.
+[P41] Em làm theo trình tự: kiểm kê và làm sạch dữ liệu, huấn luyện mô hình trên Colab, sinh mô tả ảnh, trích vector và dựng chỉ mục, viết các luồng truy vấn, sau cùng là đánh giá. Bộ truy vấn đánh giá được sinh từ nhãn và khóa trước khi chạy; kết quả có khoảng tin cậy 95% tính bằng bootstrap 1.000 lần.
+[P42] Bố cục báo cáo
+[P43] Ngoài phần mở đầu, kết luận, tài liệu tham khảo và phụ lục, báo cáo gồm ba chương. Chương 1 giới thiệu bài toán, người dùng, các chỉ tiêu cần đạt và phạm vi của đề tài. Chương 2 trình bày các kỹ thuật được áp dụng: nền tảng lý thuyết, cách chuẩn bị dữ liệu, thiết kế từng luồng tra cứu và cách huấn luyện mô hình. Chương 3 mô tả cách cài đặt thử nghiệm, kết quả trên benchmark công khai và trên bộ benchmark tự xây, so sánh hai loại kết quả với nhau và trả lời câu hỏi hệ thống có đạt yêu cầu đề ra hay không.
+[P44] CHƯƠNG 1: GIỚI THIỆU BÀI TOÁN
+[P45] 1.1. Tra cứu sản phẩm thời trang trên sàn thương mại điện tử
+[P46] Người mua thường rơi vào một trong ba tình huống. Tình huống thứ nhất là gõ một câu mô tả tự nhiên bằng tiếng Việt, có dấu hoặc không dấu, ví dụ “áo sơ mi nam màu xanh dương” hay “giay the thao nu mau trang”. Tình huống thứ hai là tải lên một tấm ảnh và muốn tìm những món giống về kiểu dáng, màu sắc. Tình huống thứ ba là kết hợp cả hai: chọn một ảnh mẫu rồi nói thêm điều muốn đổi, như ảnh một chiếc áo thun nam kèm câu “nhưng đổi sang màu đỏ” hoặc “phiên bản dành cho nữ”. Tình huống cuối chính là bài toán Composed Image Retrieval.
+[P47] Tìm kiếm khớp từ khóa chỉ làm việc trên chữ của tiêu đề sản phẩm. Khi tiêu đề viết sơ sài, khi người dùng bỏ dấu, hay khi thứ họ cần chỉ tả được bằng hình, hệ thống sẽ bỏ sót. Biểu diễn bằng vector khắc phục được điều này vì so theo nghĩa chứ không so mặt chữ.
+[P48] Thời trang là nhóm hàng đặc biệt khó tìm bằng từ khóa. Người bán đặt tiêu đề theo thói quen riêng, chẳng hạn “Áo SM nam form rộng”, trong khi người mua lại gõ “áo sơ mi nam”; hai chuỗi này gần như không có từ chung. Nhiều tiêu đề không ghi màu hay họa tiết, dù đó lại là thứ người mua để ý nhất. Có tiêu đề nhồi đủ thứ từ khóa “áo, váy, quần” cùng lúc để được hiện nhiều hơn. Người Việt lại hay gõ không dấu, gõ vội, sai một vài ký tự. Tất cả những điều đó khiến cách tìm theo mặt chữ trả về kết quả vừa thiếu vừa nhiễu.
+[P49] 1.2. Đối tượng sử dụng và các tình huống tra cứu
+[P50] Người dùng chính là người mua trên các sàn thương mại điện tử thời trang Việt Nam. Họ muốn mô tả món đồ bằng lời tự nhiên, kể cả khi gõ không dấu; muốn tìm bằng một tấm ảnh chụp ngoài đường hay ảnh lưu từ mạng xã hội; và muốn nói kiểu “giống cái này nhưng màu khác”. Bên cạnh đó còn hai nhóm phụ. Người bán cần gợi ý sản phẩm tương tự trên trang sản phẩm, phát hiện tin đăng trùng ảnh và gắn thuộc tính tự động khi đăng hàng. Người vận hành sàn cần thêm sản phẩm mới mà không phải dựng lại toàn bộ chỉ mục, kiểm soát việc mô hình và chỉ mục luôn khớp phiên bản, và theo dõi độ trễ.
+[P51] Từ những nhu cầu đó, hệ thống được thiết kế với bốn luồng tra cứu. Luồng Text→Ảnh nhận câu mô tả tiếng Việt và trả về ảnh sản phẩm phù hợp. Luồng Ảnh→Ảnh nhận một ảnh và trả về các sản phẩm trông giống. Hai luồng còn lại thuộc bài toán CIR: người dùng chọn một ảnh, có thể là sản phẩm trong catalog hoặc ảnh tự tải lên, rồi viết thêm điều muốn thay đổi. Mỗi lần tra cứu trả về mười sản phẩm.
+[P52] Hình 1.1. Các nhóm người dùng và use case của hệ thống
+[P53] 1.3. Mục tiêu và chỉ tiêu kỹ thuật
+[P54] Đề cương đặt ra ba chỉ tiêu định lượng: Recall@10 từ 0,85 trở lên, mAP cho luồng Text→Ảnh từ 0,75 trở lên, và độ trễ p95 mỗi truy vấn dưới 200 ms. Đi kèm là các yêu cầu về công nghệ: biểu diễn ảnh và văn bản bằng mô hình họ SigLIP, sinh mô tả ảnh tiếng Việt, tìm kiếm vector xấp xỉ, và giao diện có đủ bốn luồng, nhận cả câu có dấu lẫn không dấu.
+[P55] Bảng 1.1. Chỉ tiêu kỹ thuật và yêu cầu công nghệ của đề tài
+  | Hạng mục | Yêu cầu | Công nghệ, cấu hình
+  | Độ bao phủ top-10 | Recall@10 ≥ 0,85 | SigLIP2 SO400M và tái xếp hạng kết hợp cosine với điểm thưởng thuộc tính
+  | Độ chính xác xếp hạng | mAP Text→Ảnh ≥ 0,75 | SigLIP2, bộ phân tích truy vấn, điểm thưởng thuộc tính
+  | Độ trễ | p95 < 200 ms mỗi truy vấn | FAISS IndexHNSWFlat, FP16 trên GPU
+  | Biểu diễn đa phương thức | Vector 1152 chiều, chuẩn hóa L2 | google/siglip2-so400m-patch16-256
+  | Sinh mô tả ảnh | Mô tả tiếng Việt ≤ 128 token | InternVL2-2B, bổ trợ Vintern-1B
+  | Giao diện | 4 luồng, nhận tiếng Việt có và không dấu | Streamlit, cửa sổ ứng dụng Windows
+[P56] 1.4. Phạm vi và hướng tiếp cận
+[P57] Đề tài giới hạn ở sản phẩm thời trang gồm quần áo, giày dép, túi ví và phụ kiện; các nhóm như mỹ phẩm, đồ gia dụng hay dụng cụ thể thao được loại khỏi catalog. Hệ thống phải chạy được trên một laptop có GPU 4 GB, nên mọi việc nặng như huấn luyện được đưa lên Google Colab, còn máy cá nhân chỉ chạy suy luận, dựng chỉ mục và đánh giá.
+[P58] Hướng tiếp cận của em gồm hai lớp. Lớp dưới là một mô hình thị giác – ngôn ngữ đã được tinh chỉnh trên dữ liệu thời trang, đưa ảnh và câu chữ về cùng một không gian vector. Lớp trên là tầng xử lý quanh mô hình: hiểu truy vấn tiếng Việt, lọc theo lĩnh vực sản phẩm, cộng điểm theo loại, màu, giới tính và tái xếp hạng. Cách chia này giúp em đo được riêng phần đóng góp của mô hình và phần đóng góp của tầng xử lý, điều rất quan trọng khi đọc kết quả đánh giá.
+[P59] CHƯƠNG 2: CÁC KỸ THUẬT ÁP DỤNG TRONG BÀI
+[P60] Chương này đi lần lượt từ nền tảng lý thuyết của từng kỹ thuật, qua cách em chuẩn bị dữ liệu, thiết kế các luồng tra cứu, cho đến cách huấn luyện mô hình và những gì thực sự đã thay đổi trong mô hình sau khi huấn luyện.
+[P61] 2.1. Nền tảng lý thuyết
+[P62] 2.1.1. Mô hình thị giác – ngôn ngữ: từ CLIP đến SigLIP
+[P63] CLIP [9] huấn luyện đồng thời một bộ mã hóa ảnh và một bộ mã hóa văn bản sao cho ảnh và câu mô tả đúng của nó nằm gần nhau, còn các cặp sai thì xa nhau. Hàm mất mát của CLIP dùng softmax trên cả batch, nên mỗi cặp phải được chuẩn hóa so với mọi cặp khác trong batch.
+[P64] SigLIP [1] thay đổi cách làm này. Mỗi cặp ảnh và câu trong batch được coi là một bài toán phân loại nhị phân độc lập, xác định đó là cặp đúng hay cặp sai, bằng hàm sigmoid thay cho softmax. Do không còn bước chuẩn hóa toàn cục theo batch, mô hình ổn định hơn khi batch nhỏ và vẫn mở rộng tốt khi batch lớn:
+[P65] 	L = −(1/|B|) Σᵢ Σⱼ log σ( zᵢⱼ · (t · xᵢ · yⱼ + b) )	(1)
+[P66] trong đó xᵢ và yⱼ là vector đã chuẩn hóa L2 của ảnh thứ i và câu thứ j, t và b là nhiệt độ và độ lệch học được, zᵢⱼ bằng +1 nếu hai phần tử là cặp đúng và −1 nếu ngược lại.
+[P67] Hệ thống dùng google/siglip2-so400m-patch16-256, phiên bản SigLIP2 [10] của mô hình SO400M, nhận ảnh 256×256 với patch 16 và mã hóa mỗi ảnh, mỗi câu thành một vector 1152 chiều. Vì vector đã chuẩn hóa L2 nên tích vô hướng chính là độ tương đồng cosine. Khác với SigLIP bản đầu dùng tokenizer tiếng Anh và chỉ nhận 16 token, SigLIP2 dùng tokenizer Gemma đa ngôn ngữ với 64 token và được huấn luyện với câu viết thường, nên câu truy vấn được chuyển về chữ thường trước khi mã hóa. Checkpoint SigLIP dùng để so sánh trong báo cáo là google/siglip-so400m-patch14-224, nhận ảnh 224×224; khi huấn luyện, phần nhúng vị trí của nhánh văn bản được mở rộng từ 16 lên 128 token.
+[P68] 2.1.2. Sinh mô tả chi tiết cho ảnh
+[P69] Sinh mô tả chi tiết, hay dense captioning, là dùng một mô hình đa phương thức sinh đoạn mô tả dài từ ảnh, nêu nhiều chi tiết như loại sản phẩm, giới tính, màu, chất liệu, hoa văn. Trong bài, đoạn mô tả này chỉ dùng để đánh giá chất lượng mô tả và khả năng ghép ảnh với chữ, không dùng khi tra cứu. Dự án dùng hai mô hình: InternVL2-2B [3] là mô hình mã nguồn mở hỗ trợ độ phân giải ảnh động, và Vintern-1B [4] là mô hình được tinh chỉnh cho tiếng Việt. Cả hai chạy lượng tử hóa 8-bit để vừa GPU 4 GB. Mô tả được giới hạn tối đa 128 token theo yêu cầu của đề tài, bằng độ dài câu tối đa của checkpoint SigLIP.
+[P70] 2.1.3. Tìm kiếm vector xấp xỉ với HNSW và FAISS
+[P71] Khi catalog có hàng chục nghìn vector 1152 chiều, tìm kiếm vét cạn, tức so truy vấn với từng vector, vẫn thực hiện được nhưng chi phí tăng tuyến tính theo kích thước dữ liệu. HNSW [5] tổ chức các vector thành đồ thị nhiều tầng: tầng trên thưa để nhảy nhanh tới vùng gần truy vấn, tầng dưới dày để tinh chỉnh kết quả, độ phức tạp tìm kiếm xấp xỉ O(log N). Ba tham số quan trọng là M, số liên kết của mỗi nút, ở đây bằng 32; efConstruction, độ rộng tìm kiếm khi dựng đồ thị, bằng 200; và efSearch, độ rộng khi truy vấn, bằng 128.
+[P72] FAISS [6] là thư viện của Meta có sẵn cài đặt IndexHNSWFlat. Chỉ mục này giữ nguyên vector gốc, không nén, nên không mất mát do lượng tử hóa. Hệ thống dùng độ đo tích vô hướng trên vector đã chuẩn hóa, tương đương cosine.
+[P73] 2.1.4. Tìm kiếm kết hợp ảnh và văn bản
+[P74] Với CIR [2], đầu vào là một ảnh tham chiếu và một câu chỉnh sửa, đầu ra là những sản phẩm giống ảnh tham chiếu ở mọi mặt trừ phần được yêu cầu đổi. Cách làm phổ biến là dùng một mô-đun kết hợp nhận vector ảnh và vector chữ rồi tạo ra một vector truy vấn duy nhất.
+[P75] 2.1.5. Các độ đo dùng để đánh giá
+[P76] Recall@K là tỉ lệ truy vấn có ít nhất một sản phẩm liên quan nằm trong K kết quả đầu. mAP là trung bình của độ chính xác trung bình AP trên mọi truy vấn; mAP phạt nặng khi sản phẩm đúng nằm sâu trong danh sách nên khắt khe hơn Recall@10. Độ trễ được báo theo các phân vị p50, p95 và p99, trong đó p95 nghĩa là 95% truy vấn nhanh hơn mức đó. Khoảng tin cậy 95% ước lượng bằng bootstrap 1.000 lần.
+[P77] 2.2. Dữ liệu và quy trình xử lý
+[P78] 2.2.1. Dữ liệu huấn luyện
+[P79] Theo đề cương, dự án dùng ba nhóm dữ liệu: Shopping100k, bộ sản phẩm trên Kaggle và dữ liệu tự thu thập từ các trang thời trang Việt Nam. Hai nguồn dùng để huấn luyện được tóm tắt dưới đây; dữ liệu tự thu thập được trình bày riêng ở phần sau.
+[P80] Bảng 2.1. Các nguồn dữ liệu huấn luyện
+  | Nguồn | Quy mô | Vai trò
+  | Shopping100k [8] | 100.586 ảnh kèm thuộc tính; giữ 98.186 ảnh sau khi loại trùng | Một phần của tập dữ liệu huấn luyện
+  | Fashion Product Images, Myntra [7] | 44.424 sản phẩm, 44.419 ảnh; giữ 40.953 ảnh trong tập dữ liệu huấn luyện | Một phần của tập dữ liệu huấn luyện; catalog để dựng gallery tham chiếu
+[P81] Hai nguồn Shopping100k và Fashion Product Images được gộp thành tập dữ liệu huấn luyện gồm 139.139 ảnh, trong đó 98.186 ảnh Shopping100k và 40.953 ảnh Myntra. Tập này được chia theo nhóm sản phẩm thành 111.311 ảnh train, 13.914 ảnh val và 13.914 ảnh test, tức tỉ lệ 80%, 10% và 10%. Mỗi ảnh có tiêu đề tiếng Việt và bốn mô tả có sẵn trong bộ dữ liệu: một câu ngắn giống truy vấn, một mô tả chi tiết, danh sách thuộc tính và đặc điểm phân biệt với sản phẩm gần giống. Các mô tả được làm sạch, bỏ những cụm quảng cáo như “hàng chính hãng”, “freeship”, “giá rẻ” để mô hình không học thuộc các cụm từ không mang thông tin về sản phẩm.
+[P82] 2.2.2. Dữ liệu tự thu thập
+[P83] Bộ dữ liệu tự thu thập đầu tiên, gọi tắt là bộ crawl đầu tiên, lấy từ trang chính thức của 11 thương hiệu: IVY moda, Aristino, Biti’s, Mắt Kính Shady, WatchStore, Rabity, YaMe, Juno, MIA.vn, Leonardo và Coolmate. Mỗi sản phẩm giữ một ảnh đại diện.
+[P84] Sau khi lọc chất lượng và loại trùng trên toàn bộ dữ liệu, bộ này còn 10.429 ảnh sạch, khoảng 2,76 GB. Nhãn loại sản phẩm, giới tính và màu được suy ra từ đường dẫn danh mục của trang. Trong số ảnh sạch, 10.057 ảnh, tức 96,43%, có nhãn đủ tin cậy; 372 ảnh còn lại được đánh dấu cần duyệt lại và em để nguyên chứ không sửa hàng loạt. IVY moda đóng góp nhiều nhất với 2.473 ảnh, ít nhất là Coolmate với 43 ảnh. Về giới tính, đồ nữ chiếm 41,03%, đồ nam 35,42%, unisex 11,51%, phần còn lại là đồ trẻ em. Các loại nhiều nhất là kính râm, áo thun, áo sơ mi, đồng hồ và váy đầm.
+[P85] Em kiểm tra lại nhãn bằng một mẫu phân tầng 300 ảnh. Trong 273 ảnh được coi là có nhãn tốt, vẫn có 27 ảnh, khoảng 9,89%, có nhãn chưa thật khớp với ảnh. Con số này cho thấy kết quả đánh giá trên dữ liệu crawl có một phần nhiễu từ nhãn.
+[P86] Dữ liệu tự thu thập không dùng để huấn luyện mà dùng để xây bộ benchmark đánh giá. Cách em dựng bộ truy vấn, kiểm tra trùng lặp với tập huấn luyện và các giới hạn của nó được trình bày cùng phần đánh giá. Các bộ truy vấn tiếng Việt soạn trên catalog trong lúc phát triển, gồm 100 câu viết tay, 151 câu có dấu và không dấu, và 120 cặp CIR, chỉ dùng để thử và chỉnh hệ thống, không dùng cho kết quả đánh giá vì ảnh catalog đều nằm trong tập huấn luyện.
+[P87] 2.2.3. Làm sạch, loại trùng và lọc phạm vi thời trang
+[P88] Trên 44.424 dòng metadata gốc của bộ Kaggle, em chạy một pipeline kiểm tra chất lượng ảnh với các ngưỡng cố định trong tệp cấu hình. Ảnh gốc khá lớn: chiều rộng trung vị 1.080 px, nhỏ nhất 150 và lớn nhất 3.744; chiều cao trung vị 1.440 px. Độ sắc nét đo bằng phương sai Laplacian có trung vị 110,16. Một ảnh bị loại khi cạnh ngắn dưới 224 px, khi phương sai Laplacian dưới 12, khi có viền hoặc dải màu quảng cáo bao quanh, khi trùng với ảnh khác, hoặc khi không có tệp ảnh. Ảnh được coi là trùng nếu cùng mã SHA-1 hoặc có pHash cách nhau không quá 1 bit, và chỉ so trong cùng nhóm loại sản phẩm, giới tính, màu nền.
+[P89] Quy tắc so trùng là chỗ em từng làm sai. Ở lần chạy đầu, nếu A giống B và B giống C thì cả ba bị gom chung một cụm, dù A và C khác nhau khá nhiều, khiến số ảnh bị cách ly vì trùng lên tới 14.414. Sau khi bỏ kiểu gom bắc cầu này, 13.226 ảnh được khôi phục.
+[P90] Ngoài chất lượng ảnh, em còn lọc theo phạm vi thời trang. Các nhóm như chăm sóc cá nhân, đồ gia dụng, dụng cụ thể thao và các mặt hàng như máy tính bảng, quà tặng, nước hoa, móc khóa, bình nước đều bị loại khỏi catalog dùng để dựng gallery; tập dữ liệu huấn luyện không áp bộ lọc này. Kết quả lọc chất lượng trên catalog chính thức như sau.
+[P91] Bảng 2.2. Kết quả lọc chất lượng ảnh trên catalog chính thức
+  | Nhãn lọc | Điều kiện | Số lượng | Tỉ lệ (%) | Xử lý
+  | Đạt chuẩn | Thỏa mọi tiêu chí | 40.891 | 92,05 | Giữ lại, xét tiếp phạm vi
+  | Ảnh mờ | Phương sai Laplacian < 12 | 1.286 | 2,89 | Cách ly
+  | Ảnh trùng | pHash cách ≤ 1 bit | 1.188 | 2,67 | Cách ly
+  | Ảnh quảng cáo | Viền, khung đơn sắc | 935 | 2,10 | Cách ly
+  | Phân giải thấp | Cạnh ngắn < 224 px | 119 | 0,27 | Cách ly
+  | Thiếu ảnh | Không có tệp | 5 | 0,01 | Ghi nhận lỗi
+  | Tổng cộng |  | 44.424 | 100,00 | 3.528 ảnh bị cách ly
+[P92] Lấy giao giữa 40.891 ảnh đạt chuẩn và 41.893 sản phẩm thuộc phạm vi thời trang, em có 38.644 sản phẩm thời trang sạch. Các nhãn tiếng Anh về loại sản phẩm, giới tính và màu được dịch sang tiếng Việt cả dạng có dấu lẫn không dấu, bao phủ 102 loại sản phẩm và 47 màu. Quần áo chiếm 51,28%, phụ kiện 27,33% và giày dép 21,35%. Khi gộp vào tập dữ liệu huấn luyện, 128 ảnh trong số 3.528 ảnh bị cách ly vẫn được giữ lại, 88 ảnh trùng bị loại thêm khi so trùng trên cả hai nguồn, và có thêm 22 ảnh có tệp nhưng không có dòng metadata hợp lệ trong catalog; vì vậy phần Myntra của tập dữ liệu huấn luyện còn 44.419 − 3.528 + 128 − 88 + 22 = 40.953 ảnh.
+[P93] 2.2.4. Dữ liệu mô tả ảnh
+[P94] Mô tả ở mục này được sinh sau khi huấn luyện và chỉ dùng để đánh giá chất lượng mô tả và khả năng tìm ảnh bằng mô tả. Mô tả ảnh được sinh bằng InternVL2-2B kết hợp với Vintern-1B (cả hai lượng tử hóa 8-bit), một bộ trích thuộc tính từ metadata và một bộ làm sạch theo luật. Bốn thành phần được hợp nhất theo một chiến lược xác định. Em phải ghép như vậy vì mỗi mô hình đứng riêng đều có nhược điểm: InternVL2-2B hay lặp lại nguyên đề bài tiếng Việt, còn Vintern-1B viết tiếng Việt tự nhiên nhưng mô tả quá dài, trung vị khoảng 330 token, vượt xa giới hạn 128 token của đề tài.
+[P95] Để thấy rõ phần đóng góp của từng mô hình, em chạy ba cách làm trên 300 ảnh của bộ crawl mới (3.587 ảnh của 14 thương hiệu): A là InternVL2-2B đứng riêng, B là cách ghép đang dùng (InternVL2-2B, Vintern-1B, nhãn crawl và bộ hợp nhất merge_v1.1), C là Vintern-1B đứng riêng.
+[P96] Bảng 2.3. So sánh các cấu hình mô tả ảnh trên 300 ảnh crawl
+  | Cấu hình | Lặp lại đề bài | Vượt 128 token | Đúng loại | Đúng giới tính | Có nhắc đúng màu | Đúng cả 3 | R@10 mô tả→ảnh | Thời gian / ảnh
+  | A. InternVL2-2B đứng riêng | 96,3% | 0% | 1,8% | 8,7% | 2,4% | 0% | 1,7% | 6,15 s
+  | B. InternVL2-2B + Vintern-1B + nhãn crawl (đang dùng) | 0% | 0% | 96,1% | 96,3% | 87,8% | 61,5% | 53,7% | 14,8 s
+  | C. Vintern-1B đứng riêng | 0% | 97,7% | 48,9% | 57,3% | 70,6% | 22,5% | 45,3% | 8,65 s
+[P97] Thuộc tính được trích từ câu mô tả bằng bộ phân tích v3 rồi so với nhãn tham chiếu; R@10 mô tả→ảnh dùng cosine thuần trên toàn bộ 3.587 ảnh của bộ crawl mới. Cột “Có nhắc đúng màu” tính đúng khi câu có nhắc màu đúng ở bất kỳ đâu; cột “Đúng cả 3” chặt hơn, đòi hỏi loại, giới tính và màu được nhắc đầu tiên đều đúng. B hơn A ở mọi chỉ số chất lượng: đúng cả 3 thuộc tính +61,5 điểm phần trăm [+55,4; +68,0], R@10 +52,0 điểm phần trăm [+46,3; +57,7]; đổi lại, B chậm hơn A khoảng 2,4 lần (14,8 s so với 6,15 s mỗi ảnh). InternVL2-2B đứng riêng lặp lại đề bài ở 96,3% ảnh, còn Vintern-1B đứng riêng vượt 128 token ở 97,7% ảnh, đúng như hai nhược điểm nêu ở trên. Cột R@10 được đo bằng checkpoint SigLIP2 đang dùng; với tokenizer của SigLIP2, không mô tả nào vượt 64 token nên không bị cắt khi mã hóa.
+[P98] Cần lưu ý rằng B ghép cả nhãn crawl vào mô tả, nên các cột thuộc tính của B phần lớn phản ánh chính độ đúng của nhãn crawl. Khi bỏ phần nhãn khỏi B, chỉ ghép mô tả của hai mô hình, tỉ lệ đúng loại còn 48,2%, đúng giới tính 56,3%, đúng cả 3 còn 21,7% và R@10 còn 45,0%, xấp xỉ C đứng riêng. Như vậy phần lớn lợi thế của B về thuộc tính, cùng khoảng 8,7 điểm phần trăm R@10, đến từ nhãn; phần đóng góp riêng của cách ghép hai mô hình là giữ mô tả trong giới hạn 128 token và tránh lặp lại đề bài.
+[P99] 2.3. Thiết kế hệ thống
+[P100] Hệ thống gồm ba phần: pipeline ngoại tuyến chuẩn bị dữ liệu và chỉ mục, pipeline trực tuyến phục vụ hai luồng Text→Ảnh và Ảnh→Ảnh, và luồng CIR kết hợp ảnh với câu chỉnh sửa. Phần đầu là sơ đồ tổng thể của từng pipeline, phần sau đặc tả chi tiết từng luồng.
+[P101] 2.3.1. Pipeline ngoại tuyến: dữ liệu, mô tả ảnh, vector và chỉ mục
+[P102] Hình 2.1. Sơ đồ pipeline ngoại tuyến từ dữ liệu thô đến chỉ mục FAISS HNSW
+[P103] Pipeline ngoại tuyến có sáu khối. Khối đầu tiên nhận dữ liệu thô gồm bộ Fashion Product Images, Shopping100k và dữ liệu tự thu thập. Khối thứ hai lọc chất lượng và loại trùng; 3.528 ảnh lỗi được chuyển vào kho cách ly. Khối thứ ba lọc phạm vi thời trang và chuẩn hóa nhãn tiếng Việt, còn lại 38.644 sản phẩm sạch. Khối thứ tư sinh mô tả cho các ảnh dùng trong đánh giá, cắt về tối đa 128 token.
+[P104] Khối thứ năm dùng checkpoint SigLIP2 đã huấn luyện để trích vector 1152 chiều; bước kiểm tra tương đương, mã hóa lại 200 ảnh bằng đúng đường xử lý của ứng dụng, cho cosine nhỏ nhất 0,99966 so với vector trong chỉ mục. Khối cuối dựng chỉ mục IndexHNSWFlat với M = 32, efConstruction = 200, efSearch = 128 cho gallery tham chiếu 38.646 vector, kèm bảng ánh xạ mã sản phẩm và tệp manifest lưu mã SHA-256 của checkpoint và của catalog. Dữ liệu crawl cũng đi qua đúng quy trình này để có các chỉ mục riêng cho bộ crawl đầu tiên (10.057 vector), phần test của bộ crawl đầu tiên và bộ crawl mới. Gallery tham chiếu nhiều hơn 38.644 sản phẩm sạch đúng 2 vector, vì khi dựng chỉ mục còn sót 2 sản phẩm móc khóa lẽ ra đã bị loại ở bước lọc phạm vi thời trang; hai sản phẩm này không ảnh hưởng đến kết quả đánh giá, vốn chỉ dùng dữ liệu crawl.
+[P105] 2.3.2. Pipeline trực tuyến cho Text→Ảnh và Ảnh→Ảnh
+[P106] Hình 2.2. Sơ đồ pipeline trực tuyến cho luồng Text→Ảnh và luồng Ảnh→Ảnh
+[P107] Ở luồng Text→Ảnh, câu truy vấn trước hết được khôi phục dấu, rồi đi song song qua hai nhánh. Nhánh thứ nhất đưa câu vào bộ phân tích truy vấn để lấy ra ba thuộc tính là loại sản phẩm, giới tính và màu. Nhánh thứ hai đưa câu qua bộ mã hóa văn bản của SigLIP2 thành vector 1152 chiều rồi tìm trên FAISS để lấy 200 ứng viên. Bộ tái xếp hạng giữ các ứng viên đúng lĩnh vực, cộng điểm theo mức khớp loại, màu, giới tính rồi trả về 10 sản phẩm đầu.
+[P108] Ở luồng Ảnh→Ảnh, ảnh người dùng được kiểm tra định dạng và kích thước, từ 10×10 đến 8.000×8.000 px và tối đa 10 MB, rồi giải mã sang RGB ngay trong bộ nhớ, không ghi gì xuống đĩa. Sau đó ảnh qua bộ tiền xử lý chung và bộ mã hóa thị giác, rồi tìm trực tiếp theo cosine trên chỉ mục để lấy 10 kết quả, không cộng điểm thưởng.
+[P109] 2.3.3. Luồng CIR
+[P110] Hình 2.3. Sơ đồ luồng CIR cho ảnh trong catalog và ảnh tải lên
+[P111] Luồng CIR nhận ảnh tham chiếu theo hai cách. Với luồng CIR Catalog, vector của sản phẩm đã có sẵn nên không tốn thời gian mã hóa ảnh. Với luồng CIR Upload, ảnh tải lên được giải mã trong bộ nhớ rồi qua bộ tiền xử lý và bộ mã hóa thị giác. Câu chỉnh sửa được phân tích để lấy màu hoặc giới tính đích. Hệ thống tìm thẳng bằng vector ảnh tham chiếu chứ không trộn với vector câu. Thuộc tính gốc của ảnh catalog lấy từ nhãn sản phẩm; với ảnh tải lên, hệ thống lấy năm sản phẩm gần nhất trong kho rồi bầu ra loại và giới tính. Thuộc tính đích giữ loại gốc và thay màu hoặc giới tính theo câu chỉnh sửa.
+[P112] 2.3.4. Đặc tả luồng Text→Ảnh
+[P113] Đầu vào là một câu tiếng Việt tự nhiên, có dấu hoặc không dấu, kèm số kết quả là 10 và bộ sưu tập cần tìm. Một số câu em đã dùng khi thử: “áo sơ mi công sở nam màu xanh dương”, “ao so mi nam mau xanh”, “giày thể thao chạy bộ nam màu đen”, “dam da hoi nu mau do sang trong”. Câu được chuyển về chữ thường rồi tách token với độ dài tối đa 64. Em có thử thêm BM25 để kết hợp tìm theo từ khóa, nhưng kết quả không tốt hơn một cách có ý nghĩa thống kê nên hệ thống không dùng.
+[P114] Trước khi mã hóa, câu được khôi phục dấu theo từ điển thời trang, vì mô hình hiểu câu có dấu tốt hơn câu không dấu. Song song với bước mã hóa, bộ phân tích truy vấn lấy ra loại sản phẩm, giới tính và màu; bộ phân tích dùng từ điển tiếng Việt có dấu và không dấu, chấp nhận gõ sai một ký tự, và đối chiếu cả từ điển thương hiệu. Từ loại sản phẩm, hệ thống xác định lĩnh vực như quần áo, giày dép, túi ví, phụ kiện, và chỉ giữ ứng viên cùng lĩnh vực, nhờ đó truy vấn về quần không trả về túi xách.
+[P115] Ứng viên lấy từ FAISS gồm 200 sản phẩm gần nhất theo cosine. Khi câu nêu rõ loại sản phẩm, hệ thống bổ sung thêm 30 sản phẩm cùng loại có cosine cao nhất, để những loại hiếm như jumpsuit hay quần boxer không bị lọt ra ngoài tập ứng viên. Nếu sau khi lọc lĩnh vực vẫn chưa đủ 10 kết quả, tập ứng viên được mở rộng dần tới 400, 800 rồi cả bộ sưu tập. Điểm cuối của mỗi ứng viên được tính theo công thức:
+[P116] 	S(q, d) = cos(v_q, v_d) + B_loại(q, d) + B_màu(q, d) + B_giới(q, d)	(2)
+[P117] trong đó B_loại bằng +0,85 nếu cùng loại sản phẩm, −0,15 nếu cùng nhóm nhưng khác loại và −1,20 nếu khác nhóm; B_màu bằng +0,75 khi đúng màu; B_giới bằng +0,75 khi đúng giới tính, +0,375 với sản phẩm unisex và −0,75 khi sai giới. Điểm giới tính được nhân ba so với mức gốc ±0,25 để khi người dùng nêu rõ nam hay nữ thì giới tính được ưu tiên hơn màu sắc.
+[P118] Bảng 2.4. Các bước trong pipeline Text→Ảnh
+  | Bước | Việc làm | Kỹ thuật | Đầu vào và đầu ra
+  | 1 | Chuẩn hóa, khôi phục dấu | Cắt khoảng trắng, khôi phục dấu theo từ điển thời trang | Chuỗi thô thành chuỗi có dấu
+  | 2 | Phân tích thuộc tính | Khớp từ điển loại, giới tính, màu, thương hiệu; cho phép sai một ký tự | Chuỗi thành bộ thuộc tính và lĩnh vực
+  | 3 | Mã hóa văn bản | Chuyển chữ thường, tách token tối đa 64, bộ mã hóa văn bản FP16, chuẩn hóa L2 | Chuỗi thành vector 1152 chiều
+  | 4 | Tìm ứng viên | HNSW lấy 200 ứng viên, bổ sung 30 sản phẩm cùng loại | Vector thành tập ứng viên
+  | 5 | Tái xếp hạng | Lọc đúng lĩnh vực, cộng điểm loại, màu, giới tính | Ứng viên thành danh sách theo điểm cuối
+  | 6 | Hiển thị | Lấy 10 kết quả, kèm ảnh, điểm và thuộc tính | Danh sách thành lưới 10 thẻ sản phẩm
+[P119] Kết quả là 10 sản phẩm hiển thị dạng lưới, mỗi thẻ có mã sản phẩm, tên, ảnh, điểm cosine, điểm thưởng, điểm cuối và các thuộc tính bộ phân tích nhận ra. Đo trên gallery của bộ crawl đầu tiên 10.057 ảnh với 250 truy vấn, độ trễ p50 là 28,43 ms và p95 là 48,45 ms, dưới ngưỡng 200 ms.
+[P120] 2.3.5. Đặc tả luồng Ảnh→Ảnh
+[P121] Đầu vào là tệp ảnh tải lên dạng jpg, jpeg, png hoặc webp, tối đa 10 MB, kích thước từ 10×10 đến 8.000×8.000 px. Ảnh được chuyển sang RGB rồi đưa thẳng vào bộ xử lý của SigLIP2, bộ này tự đổi kích thước về 256×256 bằng nội suy song tuyến và chuẩn hóa giá trị điểm ảnh về đoạn [−1, 1].
+[P122] Ở bước này em gặp một lỗi khá khó thấy. Nếu tự đổi kích thước ảnh một lần nữa trước khi đưa vào bộ xử lý của mô hình, ảnh bị nội suy hai lần và cosine so với vector trong chỉ mục tụt xuống 0,90 đến 0,97, dù nhìn bằng mắt không thấy khác gì. Bỏ bước thừa đó đi thì cả 200 ảnh mẫu đều đạt cosine từ 0,99978 trở lên với checkpoint SigLIP, và từ 0,99966 trở lên khi kiểm tra lại với SigLIP2. Em cũng thêm một phép kiểm tra: ảnh có sẵn trong gallery khi đem tìm phải trả về chính nó ở hạng 1 với cosine từ 0,9999. Ba ảnh mẫu khi chạy thử đều đạt cosine 1,0000.
+[P123] Bảng 2.5. Các bước trong pipeline Ảnh→Ảnh
+  | Bước | Việc làm | Kỹ thuật | Đầu vào và đầu ra
+  | 1 | Kiểm tra ảnh trong bộ nhớ | Kiểm tra đuôi tệp, dung lượng, tính toàn vẹn, kích thước; chuyển sang RGB | Byte ảnh thành ảnh RGB
+  | 2 | Tiền xử lý | Đổi kích thước 256×256, chuẩn hóa điểm ảnh, FP16 trên GPU | Ảnh thành tensor 3×256×256
+  | 3 | Mã hóa thị giác | Bộ mã hóa ảnh SigLIP2 SO400M, chuẩn hóa L2 | Tensor thành vector 1152 chiều
+  | 4 | Tìm theo tương đồng | HNSW, M = 32, efSearch = 128, chỉ dùng cosine | Vector thành 10 kết quả
+  | 5 | Trả kết quả | Ánh xạ mã sản phẩm, lấy metadata, ảnh và thời gian | Lưới sản phẩm tương tự
+[P124] Độ trễ đo trên gallery của bộ crawl đầu tiên khi ảnh đã nằm sẵn trong bộ nhớ là p50 = 62,47 ms, p95 = 82,59 ms, p99 = 93,29 ms. Khi tính cả thời gian đọc đĩa và giải mã ảnh, các con số là 82,25 ms, 134,88 ms và 154,86 ms. Cả hai trường hợp đều dưới ngưỡng 200 ms, kể cả ở p99.
+[P125] 2.3.6. Đặc tả luồng CIR
+[P126] Đầu vào là một cặp gồm ảnh tham chiếu và câu chỉnh sửa tiếng Việt có dấu hoặc không dấu. Ảnh tham chiếu là một sản phẩm trong catalog hoặc ảnh người dùng tải lên. Một vài ví dụ em đã chạy: ảnh áo sơ mi nam số 15970 với câu “nhưng màu vàng tươi rực rỡ”, ảnh số 1855 với câu “thay bằng màu tím lavender”, ảnh số 7990 với câu “kiểu áo thun cho nữ màu hồng phấn”, và các câu không dấu như “doi sang mau den”, “mau danh cho nu”.
+[P127] Cả checkpoint SigLIP lẫn SigLIP2 đều có sẵn một bộ trộn tên UpgradedAttentionCIRCombiner, chiếu vector ảnh và vector câu về 1024 chiều, cho đi qua lớp chú ý chéo 8 đầu rồi pha trộn bằng một cổng sigmoid. Tuy nhiên vòng lặp huấn luyện chỉ dùng các cặp chữ – ảnh và không đi qua bộ trộn; kiểm tra trọng số thì thấy các lớp chuẩn hóa của bộ trộn vẫn có hệ số đúng bằng 1 và độ lệch bằng 0, tức là vẫn ở giá trị khởi tạo, nên vector do bộ trộn tạo ra gần như không giữ được thông tin của ảnh gốc. Vì vậy hệ thống không đi qua bộ trộn mà xử lý câu chỉnh sửa như một bộ ràng buộc thuộc tính.
+[P128] Cách xếp hạng của luồng CIR đi theo bốn bước. Bước thứ nhất là lấy vector của ảnh tham chiếu làm vector truy vấn, để tìm những sản phẩm giống về hình dáng, kiểu cắt, chất liệu nhìn thấy được. Bước thứ hai là xác định bộ thuộc tính đích. Loại sản phẩm và lĩnh vực lấy theo ảnh gốc, trừ khi câu chỉnh sửa nói đổi loại. Giới tính đích lấy từ câu nếu câu có nhắc, không thì giữ giới tính của ảnh gốc. Màu đích cũng vậy: lấy từ câu nếu có, không thì giữ màu gốc.
+[P129] Bước thứ ba là lập tập ứng viên. Hệ thống lấy 200 sản phẩm có cosine cao nhất với ảnh gốc, rồi bổ sung thêm tối đa 30 sản phẩm cùng loại có cosine cao nhất, 30 sản phẩm cùng loại khớp giới tính đích và 30 sản phẩm cùng loại khớp cả giới tính lẫn màu đích. Việc bổ sung này cần thiết vì sản phẩm đúng yêu cầu, ví dụ phiên bản nữ màu hồng của một chiếc áo thun nam màu xám, thường có vector ảnh khá xa ảnh gốc và dễ lọt ra ngoài 200 ứng viên đầu. Khi câu chỉnh sửa nêu màu, hệ thống bổ sung thêm tối đa 30 sản phẩm cùng nhóm, ví dụ cùng nhóm áo, đúng giới tính đích và đúng màu đích theo nhãn hoặc theo màu đo trên ảnh, để vẫn có kết quả đúng màu khi kho thiếu sản phẩm cùng loại mang màu đó. Những ứng viên khác lĩnh vực đích bị loại hẳn, và chính ảnh gốc cũng bị loại khỏi kết quả.
+[P130] Bước thứ tư là chấm điểm từng ứng viên theo công thức:
+[P131] 	S(r, d) = cos(v_r, v_d) + B_loại(d) + B_màu(d) + k · B_giới(d)	(3)
+[P132] trong đó v_r là vector ảnh tham chiếu, v_d là vector ảnh ứng viên d. B_loại bằng +0,85 nếu d cùng loại với loại đích, −0,15 nếu cùng nhóm nhưng khác loại và −1,20 nếu khác nhóm. B_màu bằng 0,75 × (m_nhãn + 0,4 · m_ảnh), trong đó m_nhãn bằng 1 nếu nhãn màu của d đúng màu đích và bằng 0 nếu ngược lại, còn m_ảnh = min(1, p/0,3) với p là tỉ lệ điểm ảnh thuộc họ màu đích, đo trên vùng sản phẩm của ảnh sau khi bỏ nền; khi câu chỉnh sửa nêu màu, B_màu được nhân 2 để màu người dùng yêu cầu được ưu tiên hơn việc giữ đúng loại của ảnh gốc. B_giới bằng +0,25 nếu đúng giới tính đích, +0,125 với sản phẩm unisex và −0,25 nếu sai giới. Hệ số k bằng 5 khi câu chỉnh sửa nêu rõ giới tính và bằng 1 trong các trường hợp còn lại; nhờ vậy khi người dùng yêu cầu đổi giới tính, giới tính đích luôn được ưu tiên hơn việc giữ màu gốc. Mười ứng viên có điểm cao nhất được trả về.
+[P133] Có thể hình dung các điểm thưởng thuộc tính đóng vai trò lọc mềm: chúng lớn hơn hẳn chênh lệch cosine giữa các ứng viên, nên sản phẩm đúng loại, đúng màu, đúng giới tính gần như luôn đứng trên, còn cosine giữ vai trò sắp thứ tự bên trong nhóm sản phẩm đã đúng thuộc tính, tức là quyết định sản phẩm nào giống ảnh gốc nhất về hình dáng.
+[P134] Bảng 2.6. Các bước trong pipeline CIR
+  | Bước | Việc làm | Kỹ thuật | Đầu vào và đầu ra
+  | 1 | Lấy vector ảnh tham chiếu | CIR Catalog lấy vector có sẵn; CIR Upload kiểm tra ảnh, tiền xử lý và mã hóa | Mã sản phẩm hoặc ảnh thành vector 1152 chiều
+  | 2 | Phân tích câu chỉnh sửa | Khôi phục dấu, lấy màu và giới tính đích, nhận ra yêu cầu đổi loại nếu có | Câu thành thuộc tính đích
+  | 3 | Xác định ràng buộc | Giữ lĩnh vực, loại và màu của ảnh gốc, thay bằng thuộc tính đích | Thuộc tính gốc và đích thành bộ ràng buộc
+  | 4 | Tìm ứng viên | HNSW lấy 200 ứng viên, bổ sung sản phẩm cùng loại khớp thuộc tính đích; khi câu nêu màu, bổ sung thêm sản phẩm cùng nhóm đúng màu | Vector thành tập ứng viên
+  | 5 | Tái xếp hạng | Lọc lĩnh vực, cộng điểm loại, màu (theo nhãn và màu đo trên ảnh), giới tính; loại ảnh gốc | Ứng viên thành 10 kết quả
+  | 6 | Hiển thị | 10 biến thể kèm điểm và thuộc tính | Kết quả lên giao diện
+[P135] Đo trên gallery của bộ crawl đầu tiên với 120 cặp kiểm thử, luồng CIR Catalog có p50 = 15,36 ms, p95 = 27,42 ms, p99 = 32,63 ms. Luồng CIR Upload có p50 = 86,48 ms, p95 = 114,22 ms và p99 = 127,30 ms. Cả hai luồng đều dưới ngưỡng 200 ms, kể cả ở p99.
+[P136] 2.3.7. Giao diện ứng dụng
+[P137] Giao diện có bốn thẻ ứng với bốn luồng: tìm bằng chữ, tìm bằng ảnh, CIR trên catalog và CIR với ảnh tải lên. Mỗi thẻ hiển thị 10 kết quả dạng lưới kèm điểm cosine, điểm thưởng, các thuộc tính nhận ra và thời gian xử lý. Thanh bên cho chọn bộ sưu tập cần tìm, trong đó có gallery tham chiếu 38.646 sản phẩm và các kho gộp catalog với ảnh tự thu thập từ các thương hiệu Việt Nam.
+[P138] 2.4. Huấn luyện mô hình
+[P139] 2.4.1. Cấu hình huấn luyện
+[P140] Mô hình được huấn luyện trên Google Colab với GPU A100, dùng tập dữ liệu huấn luyện 139.139 ảnh. Em huấn luyện hai lần: lần đầu với backbone SigLIP (checkpoint SigLIP), lần sau với backbone SigLIP2 trên cùng tập dữ liệu và cùng cách chia train, val, test. Ứng dụng và các số liệu chính của báo cáo dùng checkpoint SigLIP2. Cấu hình dự kiến trong đề cương và cấu hình thực tế của lần huấn luyện SigLIP2 được đối chiếu như sau.
+[P141] Bảng 2.7. Đối chiếu cấu hình huấn luyện giữa đề cương và thực tế
+  | Tham số | Yêu cầu | Thực tế
+  | Backbone | SigLIP ViT-SO400M | google/siglip2-so400m-patch16-256, ảnh 256×256, vector 1152 chiều; mở khóa 8 khối cuối của cả nhánh ảnh và nhánh chữ
+  | Độ dài câu | Không quy định | 64 token, giữ nguyên nhúng vị trí gốc; tokenizer Gemma, chuyển câu về chữ thường, không dùng attention mask
+  | Văn bản ghép với ảnh | InternVL2-2B sinh mô tả tự động | Mỗi lượt chọn ngẫu nhiên giữa tiêu đề, tiêu đề có thêm tên loại sản phẩm ở đầu, tiêu đề kèm thuộc tính và các mô tả có sẵn, rồi thay từ đồng nghĩa tiếng Việt với xác suất 0,30; khi đánh giá dùng cố định câu ngắn giống truy vấn, có thêm tên loại sản phẩm ở đầu và thuộc tính ở cuối, thiếu câu ngắn thì dùng tiêu đề
+  | Hàm mất mát | NT-Xent hoặc sigmoid | Sigmoid của SigLIP, che âm tính giả, cộng thêm triplet loss
+  | Batch size | 256 | 256 khi huấn luyện
+  | Optimizer | AdamW, lr = 1e-4 | AdamW, lr 1e-4 cho phần đầu ra và hàm mất mát, 1e-5 cho backbone, weight decay 1e-2, cắt gradient ở 1,0
+  | Lịch học | Warmup tuyến tính 1.000 bước | Cosine có warmup 800 bước
+  | Số epoch | 10 | Tối đa 70, dừng sớm theo val loss với patience 10; lần chạy dừng ở epoch 43, tốt nhất ở epoch 33
+  | Độ chính xác số | Không quy định | BFloat16 trên A100
+[P142] Về văn bản ghép với ảnh, đề tài nêu InternVL2-2B cho bước sinh mô tả tự động. Trong bài, mô tả được dùng ở hai thời điểm. Khi huấn luyện, mô hình học từ tiêu đề và các mô tả đã có sẵn trong bộ dữ liệu. Việc lấy ngẫu nhiên giữa nhiều cách mô tả giúp mô hình không học thuộc một khuôn câu cố định. Sau khi huấn luyện, InternVL2-2B mới được dùng, kết hợp với Vintern-1B, để sinh mô tả cho ảnh dùng trong đánh giá.
+[P143] So với lần huấn luyện SigLIP, lần huấn luyện SigLIP2 khác ở bốn điểm: backbone và độ phân giải ảnh, tokenizer và độ dài câu, bỏ các giá trị trống khi ghép thuộc tính vào câu (bản cũ ghép nhầm chữ “nan” vào câu của khoảng 18% ảnh Shopping100k), và câu dùng khi đánh giá có thêm tên loại sản phẩm và thuộc tính. Khác biệt cuối cùng này có thể làm phép chấm trên val và test của SigLIP2 dễ hơn một chút so với của SigLIP, nên khi so hai checkpoint em dựa chủ yếu vào các phép đo qua ứng dụng, nơi hai checkpoint được chấm bằng cùng một bộ truy vấn.
+[P144] 2.4.2. Nhật ký huấn luyện
+[P145] Nhật ký huấn luyện ghi 43 epoch, tổng cộng khoảng 6,1 giờ, trung bình 8,5 phút mỗi epoch với tốc độ khoảng 252 ảnh mỗi giây. Checkpoint tốt nhất được chọn theo val loss thấp nhất, ở epoch 33 với val loss 14,3271; sau đó val loss không giảm thêm trong 10 epoch nên lần chạy dừng sớm ở epoch 43. Kết quả kiểm thử được chấm bằng chính checkpoint tốt nhất này trên 13.914 ảnh test.
+[P146] Các chỉ số trong mục này đo theo chiều tìm ảnh bằng câu mô tả: với mỗi câu, ảnh được coi là đúng khi thuộc cùng nhóm sản phẩm với câu, và danh sách ứng viên là toàn bộ ảnh của tập đang xét.
+[P147] Bảng 2.8. Diễn biến huấn luyện tại một số epoch tiêu biểu
+  | Epoch | Train loss | Val loss | Recall@1 | Recall@5 | Recall@10 | mAP
+  | 1 | 32,326 | 30,652 | 0,101 | 0,286 | 0,414 | 0,180
+  | 9 | 2,163 | 16,223 | 0,151 | 0,397 | 0,541 | 0,255
+  | 20 | 1,560 | 14,850 | 0,154 | 0,408 | 0,548 | 0,261
+  | 29 | 1,314 | 14,495 | 0,160 | 0,415 | 0,556 | 0,267
+  | 33, tốt nhất | 1,244 | 14,327 | 0,162 | 0,415 | 0,551 | 0,268
+  | 43, cuối | 1,114 | 14,785 | 0,162 | 0,411 | 0,550 | 0,266
+[P148] Hình 2.4. Đường cong hàm mất mát và các chỉ số trên tập validation theo epoch của SigLIP2
+[P149] Từ nhật ký có thể thấy mô hình hội tụ nhanh rồi bão hòa: Recall@10 trên validation tăng từ 41,38% ở epoch 1 lên 54,11% ở epoch 9, nhưng từ đó đến epoch 33 chỉ tăng thêm khoảng 1 điểm phần trăm, cao nhất là 55,58% ở epoch 29. Sau epoch 33, train loss vẫn giảm còn val loss tăng nhẹ từ 14,33 lên khoảng 14,8, trong khi Recall@10 và mAP trên validation gần như đứng yên; đây là dấu hiệu mô hình bắt đầu khớp quá mức nhưng chưa làm giảm chất lượng truy xuất, và cơ chế dừng sớm kết thúc lần chạy ở epoch 43. Kết quả trên test không thấp hơn validation, 57,49% so với 55,11%, cho thấy checkpoint chọn theo val loss không bị khớp riêng vào tập validation.
+[P150] Đề tài gợi ý huấn luyện 10 epoch. Lần chạy này đặt tối đa 70 epoch và dừng sớm theo val loss thay vì cố định 10 epoch. Ở epoch 10, Recall@10 trên validation đã đạt 53,77%, chỉ thấp hơn checkpoint tốt nhất khoảng 1,3 điểm phần trăm, nhưng val loss còn 16,26 so với 14,33 ở epoch 33; vì vậy dừng ở 10 epoch sẽ cho một checkpoint gần tương đương về độ chính xác truy xuất nhưng có val loss cao hơn checkpoint đang dùng.
+[P151] Train loss ở epoch 1 rất cao, 32,33, rồi giảm còn 4,77 ở epoch 2. Nhiều khả năng lý do là nhiệt độ và độ lệch của hàm mất mát sigmoid được khởi tạo lại từ đầu, nên các bước đầu loss lớn cho tới khi hai tham số này thích nghi; trên đồ thị, trục tung được cắt ở 25 để thấy rõ phần còn lại. Từ epoch 2 trở đi, train loss giảm dần đến cuối lần chạy, không có bước nhảy bất thường nào.
+[P152] 2.4.3. Thực sự phần nào của mô hình đã được tinh chỉnh
+[P153] Sau khi có checkpoint, em kiểm tra lại từng tensor trọng số so với mô hình gốc để biết chính xác phần nào đã thay đổi, thay vì chỉ dựa vào cấu hình. Kết quả cho thấy với SigLIP2, đúng 8 khối Transformer cuối của nhánh ảnh và 8 khối cuối của nhánh văn bản được cập nhật, tổng cộng 243,83 triệu tham số, tức 21,47% trên 1.135,67 triệu tham số của backbone. Các lớp chiếu đầu ra vẫn giữ nguyên như mô hình gốc. Với SigLIP, phần được mở cũng là 8 khối cuối mỗi nhánh, chiếm 27,79% tham số, cộng thêm phần nhúng vị trí được kéo dài từ 16 lên 128 token.
+[P154] Kiểm tra này cũng xác nhận một điều đã nói khi đặc tả luồng CIR: bộ trộn ảnh – văn bản khoảng 9,84 triệu tham số tuy nằm trong checkpoint nhưng chưa hề được huấn luyện. Vì vậy mọi kết quả CIR trong báo cáo, khi nói đến phần mô hình, đều dùng cách cộng thẳng vector ảnh tham chiếu với vector câu chỉnh sửa rồi chuẩn hóa, gọi là cách ghép sum, chứ không đi qua bộ trộn.
+[P155] 2.4.4. Độ dài văn bản và lượng dữ liệu mô hình đã thấy
+[P156] Tokenizer Gemma của SigLIP2 tách tiếng Việt gọn hơn hẳn tokenizer tiếng Anh của SigLIP. Trên 111.311 câu dùng khi huấn luyện, một câu trung bình chỉ có 22,1 token với SigLIP2, dài nhất 54 token, nên giới hạn 64 token không cắt mất câu nào. Cũng tập câu đó qua tokenizer của SigLIP dài trung bình 65,1 token và 0,36% câu vượt 128 token. Truy vấn của người dùng còn ngắn hơn nhiều: truy vấn trong tập dev của bộ crawl đầu tiên trung bình 11,4 token, dài nhất 37 token.
+[P157] Từ nhật ký huấn luyện, mỗi epoch mô hình thấy 110.080 ảnh, tương ứng 430 bước với batch 256. Đến epoch 8, tức khi mới thấy khoảng 0,88 triệu ảnh và 19,4 triệu token văn bản, Recall@10 trên tập validation đã đạt 95% mức cao nhất của cả lần chạy. Checkpoint được giữ lại ở epoch 33 đã thấy khoảng 80,1 triệu token, gấp hơn bốn lần, nhưng Recall@10 validation chỉ nhích thêm khoảng một điểm phần trăm. Nói cách khác, phần lớn thời gian huấn luyện sau epoch 8 không mang lại thêm nhiều cho tập validation cùng nguồn, trong khi vẫn tiếp tục kéo mô hình ra xa trạng thái ban đầu. Điều này sẽ có ý nghĩa khi em đọc kết quả trên benchmark công khai.
+[P158] CHƯƠNG 3: ĐÁNH GIÁ TRÊN CÁC BỘ DỮ LIỆU
+[P159] Chương này trả lời hai câu hỏi. Câu hỏi thứ nhất là mô hình và hệ thống tốt đến đâu, đo trên cả dữ liệu công khai lẫn dữ liệu em tự xây. Câu hỏi thứ hai là hệ thống có đạt các chỉ tiêu đề ra hay không. Em cố gắng tách bạch phần đóng góp của mô hình với phần của tầng xử lý, và ghi rõ chỗ nào con số có thể đang lạc quan.
+[P160] 3.1. Cài đặt thử nghiệm
+[P161] 3.1.1. Môi trường thực nghiệm
+[P162] Toàn bộ phần đánh giá và ứng dụng chạy trên một laptop cá nhân với cấu hình dưới đây; riêng việc huấn luyện chạy trên Google Colab với GPU A100. Vì RAM trống của máy chỉ khoảng 7 đến 9 GB, em tách mỗi lần đánh giá thành hai bước: bước mã hóa nạp mô hình một lần, mã hóa toàn bộ truy vấn rồi lưu vector xuống đĩa; bước đánh giá chỉ đọc vector và chỉ mục, không cần nạp mô hình. Trên 200 truy vấn kiểm tra, hai cách chạy gộp và tách cho vector và chỉ số trùng khít hoàn toàn.
+[P163] Bảng 3.1. Môi trường thực nghiệm
+  | Thành phần | Cấu hình
+  | Hệ điều hành, CPU, RAM | Windows 11; CPU 8 nhân, 12 luồng, xung tối đa 2.100 MHz; RAM 15,71 GB
+  | GPU | NVIDIA GeForce RTX 2050, 4 GB VRAM, CUDA 12.4
+  | Python và thư viện chính | Python 3.12. Ứng dụng và đánh giá: torch 2.6.0, transformers 5.25.0, faiss-cpu 1.16.0, streamlit 1.65.0, pywebview 5.4, pillow 12.3.0, numpy 2.5.5, pandas 3.0.0, opencv-python 5.0, ImageHash 4.3.2. Sinh mô tả ảnh: transformers 4.46.3, bitsandbytes 0.50.2
+[P164] 3.1.2. Các cấu hình so sánh
+[P165] Để biết việc tinh chỉnh có tác dụng thế nào, em so bốn cấu hình mô hình trên cùng truy vấn, cùng gallery và cùng cách chấm, cộng với cấu hình hệ thống đầy đủ:
+[P166] Bảng 3.2. Các cấu hình được đánh giá
+  | Cấu hình | Mô hình | Ghi chú
+  | SigLIP2 gốc | google/siglip2-so400m-patch16-256 | Chưa tinh chỉnh
+  | SigLIP2 tinh chỉnh | SigLIP2 sau khi tinh chỉnh | Checkpoint đang dùng trong ứng dụng
+  | SigLIP tinh chỉnh | SigLIP sau khi tinh chỉnh | Checkpoint cũ, dùng để so sánh
+  | SigLIP gốc | google/siglip-so400m-patch14-224 | Chưa tinh chỉnh
+  | Hệ thống | SigLIP2 tinh chỉnh cùng tầng xử lý | Text→Ảnh cfg_v5_11, CIR cir_v1_08; cần nhãn loại, giới tính, màu của sản phẩm
+[P167] Bốn cấu hình SigLIP2 gốc, SigLIP2 tinh chỉnh, SigLIP tinh chỉnh và SigLIP gốc được gọi chung là mô hình thuần: truy vấn được mã hóa rồi xếp hạng chỉ theo cosine, không phân tích câu và không tái xếp hạng. Với CIR ở mức mô hình thuần, vector truy vấn là tổng của vector ảnh tham chiếu và vector câu chỉnh sửa. Cấu hình hệ thống chỉ chạy được trên dữ liệu có nhãn loại, giới tính và màu, nên không áp dụng cho hai benchmark công khai.
+[P168] 3.1.3. Độ đo và kiểm định thống kê
+[P169] Mỗi truy vấn lấy mười kết quả đầu. Em báo Recall@1, Recall@5, Recall@10 và mAP@10; AP@10 của mỗi truy vấn được chuẩn hóa bằng số nhỏ hơn giữa số sản phẩm liên quan và 10. Khi so hai cấu hình, em dùng bootstrap 1.000 lần ghép cặp theo truy vấn với seed 42 để tính khoảng tin cậy 95% của hiệu số; một chênh lệch được coi là có ý nghĩa khi khoảng tin cậy không chứa 0. Mọi bộ truy vấn được khóa bằng SHA-256 trước khi chạy. Tuy vậy, quá trình đánh giá không phải chỉ chạy một lần. Cấu hình Text→Ảnh cfg_v5_11 được xây dựng sau khi em đã xem kết quả của cfg_v5_09 trên bộ crawl đầu tiên. Cấu hình CIR cir_v1_08 được chọn sau khi thử cir_v1_07 và cir_v1_08 với ảnh của bộ crawl mới làm truy vấn. Bộ crawl mới cũng đã được chạy đánh giá hai lần, lần đầu với checkpoint SigLIP và lần thứ hai với checkpoint SigLIP2. Vì vậy số liệu của các cấu hình hệ thống hiện tại có thể lạc quan hơn so với một lần đánh giá hoàn toàn độc lập.
+[P170] 3.2. Đánh giá trên benchmark công khai
+[P171] 3.2.1. Dữ liệu và cách đo
+[P172] Em dùng hai benchmark công khai. Fashion200K [11] là bộ ảnh sản phẩm thời trang có mô tả tiếng Anh ngắn; em tải được 29.786 trên 29.787 ảnh của phần test từ đường dẫn chính thức. Vì Fashion200K không có giao thức Text→Ảnh chính thức, em tự đặt giao thức: mỗi mô tả sản phẩm duy nhất là một truy vấn, tổng cộng 9.853 câu, và ảnh đúng là mọi ảnh có mô tả trùng khít. Trung bình mỗi câu chỉ có khoảng 3 ảnh đúng trong gần 30 nghìn ảnh. FashionIQ [12] là benchmark CIR với câu chỉnh sửa do người viết, chia theo ba loại váy, áo sơ mi và áo phông; phần validation tải được 14.975 trên 15.415 ảnh do một số đường dẫn Amazon đã hỏng, giữ lại 5.669 trên 6.016 cặp có đủ ảnh tham chiếu và ảnh đích. Mỗi cặp chỉ có đúng một ảnh đích.
+[P173] Với Ảnh→Ảnh, em đo trên Fashion200K: mỗi ảnh của sản phẩm có từ hai ảnh trở lên là một truy vấn, ảnh đúng là các ảnh khác của cùng sản phẩm, tổng cộng 26.741 truy vấn thuộc 7.620 sản phẩm. Đây là giao thức do em tự đặt.
+[P174] Trước khi chạy, em kiểm tra trùng lặp giữa ảnh benchmark và 139.139 ảnh của tập huấn luyện bằng SHA-1 và pHash. Không có ảnh nào trùng tuyệt đối; chỉ 6 ảnh Fashion200K và 2 ảnh FashionIQ có pHash gần với ảnh Kaggle, chạy lại sau khi loại các ảnh này thì kết quả chênh không quá 0,0001. Để đánh giá được bằng tiếng Việt, em dịch truy vấn sang tiếng Việt bằng mô hình vinai-translate-en2vi-v2 [14]. Bản dịch máy dịch sai khá nhiều thuật ngữ thời trang theo nghĩa đen, chẳng hạn “top” thành “đầu”, “gown” thành “áo choàng”, “bomber” thành “máy bay ném bom”. Em sửa bằng 27 quy tắc có điều kiện, thay đổi 2.597 trên 9.853 câu của Fashion200K, và dùng bản đã sửa làm bản chính. Câu chỉnh sửa của FashionIQ chưa được sửa theo cách này nên kết quả tiếng Việt trên FashionIQ vẫn chịu ảnh hưởng của lỗi dịch.
+[P175] 3.2.2. Kết quả truy vấn
+[P176] Bảng 3.3. Kết quả mô hình thuần trên benchmark công khai
+  | Tác vụ | Chỉ số | SigLIP2 gốc | SigLIP2 tinh chỉnh | SigLIP tinh chỉnh | SigLIP gốc
+  | Fashion200K Text→Ảnh, tiếng Anh (9.853) | Recall@10 | 0,599 | 0,214 | 0,002 | 0,601
+  | Fashion200K Text→Ảnh, tiếng Anh (9.853) | mAP@10 | 0,323 | 0,062 | 0,000 | 0,317
+  | Fashion200K Text→Ảnh, tiếng Việt (9.853) | Recall@10 | 0,335 | 0,106 | 0,011 | 0,062
+  | Fashion200K Text→Ảnh, tiếng Việt (9.853) | mAP@10 | 0,142 | 0,028 | 0,002 | 0,019
+  | Fashion200K Ảnh→Ảnh (26.741) | Recall@10 | 0,933 | 0,751 | 0,731 | 0,921
+  | Fashion200K Ảnh→Ảnh (26.741) | mAP@10 | 0,680 | 0,407 | 0,399 | 0,664
+  | FashionIQ CIR, tiếng Anh (5.669) | Recall@10 | 0,278 | 0,093 | 0,027 | 0,260
+  | FashionIQ CIR, tiếng Anh (5.669) | Recall@50 | 0,456 | 0,220 | 0,073 | 0,425
+  | FashionIQ CIR, tiếng Việt (5.669) | Recall@10 | 0,234 | 0,076 | 0,045 | 0,140
+  | FashionIQ CIR, tiếng Việt (5.669) | Recall@50 | 0,397 | 0,189 | 0,116 | 0,262
+[P177] Kết quả trên benchmark công khai không đẹp đối với checkpoint em đang dùng, và em nghĩ cần nói thẳng điều đó. Trên mọi tác vụ, SigLIP2 tinh chỉnh thấp hơn SigLIP2 gốc và khoảng tin cậy của hiệu số đều nằm hẳn dưới 0: Text→Ảnh tiếng Anh thấp hơn 0,385 [−0,396; −0,375], tiếng Việt thấp hơn 0,229 [−0,239; −0,219], Ảnh→Ảnh thấp hơn 0,182 [−0,187; −0,177]. Nói cách khác, sau khi tinh chỉnh trên dữ liệu thời trang có câu mô tả tiếng Việt, mô hình mất đi một phần đáng kể khả năng tổng quát mà mô hình gốc vốn có trên ảnh và câu tiếng Anh.
+[P178] Em chưa có thí nghiệm để khẳng định nguyên nhân, nhưng có vài khả năng hợp lý. Mô hình chỉ được học với câu tiếng Việt khá dài, trong khi mô tả của Fashion200K là những cụm tiếng Anh ngắn chừng năm từ. Ảnh huấn luyện chủ yếu là ảnh sản phẩm trên nền trơn, khác phong cách ảnh của Fashion200K và Amazon. Thêm vào đó, như đã thấy trong nhật ký huấn luyện, mô hình tiếp tục được cập nhật rất lâu sau khi kết quả trên validation đã bão hòa. Với SigLIP tinh chỉnh, tình trạng còn nặng hơn: Text→Ảnh tiếng Anh gần như về 0. Em đã kiểm tra lại toàn bộ đường xử lý văn bản của checkpoint này và tái lập đúng số đo cũ trên 250 truy vấn của bộ crawl đầu tiên, nên đây không phải lỗi cài đặt; quan sát thêm cho thấy các vector câu tiếng Anh của checkpoint này rất giống nhau, cosine trung bình giữa chúng 0,65 so với 0,38 ở câu tiếng Việt.
+[P179] Dù vậy, khi so hai checkpoint đã tinh chỉnh với nhau, SigLIP2 vẫn hơn SigLIP một cách có ý nghĩa ở mọi tác vụ, ví dụ Text→Ảnh tiếng Việt cao hơn 0,096 [+0,089; +0,102]. Một kết quả đáng chú ý khác là Ảnh→Ảnh của SigLIP2 gốc đạt Recall@10 = 0,933, cho thấy riêng bộ mã hóa ảnh của SigLIP2 gốc đã rất mạnh trong việc nhận ra cùng một sản phẩm.
+[P180] 3.2.3. So sánh với các kết quả đã công bố
+[P181] Trên FashionIQ, các phương pháp có giám sát được công bố như CLIP4Cir [2] với backbone RN50x4 đạt Recall@10 trung bình 38,32 và Recall@50 là 61,74. Đo theo cùng cách không loại ảnh tham chiếu, SigLIP2 gốc, chưa từng học trên FashionIQ, đạt 26,79 và 45,34, còn SigLIP2 tinh chỉnh đạt 8,70 và 21,84. Hai con số này không so trực tiếp được với bài báo: các phương pháp công bố được huấn luyện trên chính tập train của FashionIQ, còn gallery của em thiếu 440 ảnh. Em chỉ đặt cạnh để thấy mô hình gốc đã đi được khoảng hai phần ba quãng đường của một phương pháp có giám sát mà không cần học trên FashionIQ, còn việc tinh chỉnh theo hướng của em không giúp gì cho bài toán CIR kiểu FashionIQ.
+[P182] 3.3. Đánh giá trên bộ benchmark tự xây
+[P183] 3.3.1. Xây dựng bộ benchmark
+[P184] Bộ benchmark tự xây gồm ba phần, tất cả lấy từ ảnh trên trang chính thức của các thương hiệu thời trang Việt Nam. Bộ crawl đầu tiên được chia theo mẫu sản phẩm thành phần dev và phần test, phân tầng theo thương hiệu và loại với seed 42; các biến thể màu của cùng một mẫu luôn nằm cùng một phía nên không có sản phẩm nào xuất hiện ở cả hai phần. Phần dev dùng để chỉnh hệ thống, phần test để đánh giá. Bộ crawl mới được thu thập sau, loại mọi sản phẩm đã có trong bộ đầu tiên theo URL, SHA-1 và pHash, và được dùng làm phép thử thêm cho Text→Ảnh vì không tham gia vào việc chỉnh cấu hình Text→Ảnh; riêng với CIR, ảnh của bộ này đã được dùng khi chọn cấu hình cir_v1_08.
+[P185] Bảng 3.4. Quy mô bộ benchmark tự xây
+  | Phần | Ảnh | Loại / thương hiệu | Truy vấn Text→Ảnh | Câu không dấu | Cặp CIR
+  | Bộ crawl đầu tiên, dev | 3.131 | 49 / 11 | 204 | 31 | 120
+  | Bộ crawl đầu tiên, test | 6.926 | 47 / 11 | 250 | 48 | 120
+  | Bộ crawl mới | 3.587 | 42 / 14 | 209 | 33 | 120
+[P186] Trong đánh giá Text→Ảnh, một sản phẩm được coi là liên quan tới truy vấn khi khớp đồng thời loại sản phẩm, màu và giới tính mà truy vấn nhắm tới. Riêng giới tính, các loại phân biệt giới rõ như váy đầm, áo ngực, giày cao gót phải khớp chặt, còn ở các loại trung tính như áo thun, ba lô, đồng hồ, kính mắt thì sản phẩm unisex cũng được tính là khớp. Sản phẩm liên quan được xác định từ nhãn theo đúng quy tắc này; bộ truy vấn được khóa bằng SHA-256 trước khi chạy.
+[P187] Với CIR, sản phẩm được coi là đúng khi cùng loại với ảnh gốc và mang đúng màu hoặc giới tính sau khi đổi; ảnh gốc bị loại khỏi kết quả. Em kiểm tra lại toàn bộ bộ benchmark bằng một script độc lập: không ảnh nào trong ba phần trùng SHA-1 với 139.052 ảnh huấn luyện có trên máy, không ảnh nào trùng giữa các phần, cả tám tệp truy vấn khớp mã SHA-256 đã khóa, mọi truy vấn có ít nhất một ảnh đúng, và mọi ảnh đúng của CIR đều nằm trong gallery và mang đúng thuộc tính đích.
+[P188] Tuy nhiên, bộ này vẫn có những giới hạn sau. Thứ nhất, ảnh đúng được xác định theo thuộc tính, nên một truy vấn có rất nhiều ảnh đúng: trung vị khoảng 17 đến 20 ảnh, có truy vấn tới 913 ảnh. Thứ hai, 100 câu mỗi bộ là tên sản phẩm thật, có cả mã hàng, nhưng vẫn được chấm theo thuộc tính chứ không đòi đúng chính sản phẩm đó. Thứ ba, câu chỉnh sửa CIR sinh theo mẫu, chỉ đổi màu hoặc giới tính, và khoảng một nửa số câu bị lặp lại. Thứ tư, nhãn suy ra từ danh mục trên trang nên có nhiễu. Cuối cùng, ảnh Tiki từng dùng khi huấn luyện không còn trên máy nên em chưa kiểm tra trùng được với phần này.
+[P189] 3.3.2. Kết quả của mô hình thuần
+[P190] Bảng 3.5. Kết quả mô hình thuần trên bộ benchmark tự xây
+  | Bộ và tác vụ | Chỉ số | SigLIP2 gốc | SigLIP2 tinh chỉnh | SigLIP tinh chỉnh | SigLIP gốc
+  | Bộ crawl đầu tiên, test, Text→Ảnh (250) | Recall@10 | 0,868 | 0,888 | 0,556 | 0,664
+  | Bộ crawl đầu tiên, test, Text→Ảnh (250) | mAP@10 | 0,399 | 0,442 | 0,173 | 0,259
+  | Bộ crawl đầu tiên, test, CIR (120) | Recall@10 | 0,433 | 0,542 | 0,283 | 0,300
+  | Bộ crawl đầu tiên, test, CIR (120) | mAP@10 | 0,058 | 0,075 | 0,042 | 0,030
+  | Bộ crawl mới, Text→Ảnh (209) | Recall@10 | 0,866 | 0,943 | 0,617 | 0,670
+  | Bộ crawl mới, Text→Ảnh (209) | mAP@10 | 0,339 | 0,396 | 0,170 | 0,261
+  | Bộ crawl mới, CIR (120) | Recall@10 | 0,325 | 0,392 | 0,258 | 0,250
+  | Bộ crawl mới, CIR (120) | mAP@10 | 0,038 | 0,040 | 0,031 | 0,023
+[P191] Trên dữ liệu tiếng Việt của các thương hiệu trong nước, bức tranh đảo ngược so với benchmark công khai. SigLIP2 tinh chỉnh cao hơn SigLIP2 gốc ở mọi dòng. Trên bộ crawl mới, Text→Ảnh của bản tinh chỉnh cao hơn bản gốc 0,077 Recall@10 [+0,029; +0,124] và 0,057 mAP@10 [+0,016; +0,101], cả hai đều có ý nghĩa. Trên phần test của bộ crawl đầu tiên, mức tăng Recall@10 là 0,020 và khoảng tin cậy [−0,020; +0,060] còn chứa 0, nhưng mAP@10 tăng 0,044 [+0,008; +0,075] có ý nghĩa. Mức tăng rõ nhất nằm ở câu không dấu và câu ghép từ nhãn: trên bộ crawl mới, Recall@10 với câu không dấu tăng từ 0,667 lên 0,849, với câu ghép từ nhãn từ 0,780 lên 0,917.
+[P192] Như vậy việc tinh chỉnh là một sự đánh đổi chứ không đơn thuần tốt lên hay xấu đi: mô hình hợp hơn với tiếng Việt và với ảnh sản phẩm của các thương hiệu trong nước, đổi lại mất bớt khả năng tổng quát sang tiếng Anh và ảnh quốc tế. SigLIP2 tinh chỉnh vẫn hơn SigLIP tinh chỉnh rất xa, Recall@10 Text→Ảnh cao hơn 0,332 trên bộ crawl đầu tiên và 0,325 trên bộ crawl mới. Ngược lại, SigLIP tinh chỉnh còn kém chính mô hình gốc của nó ở mAP@10, nghĩa là lần huấn luyện SigLIP trước đây gần như không đem lại lợi ích nào.
+[P193] Ở mức mô hình thuần, CIR yếu hơn hẳn Text→Ảnh, Recall@10 cao nhất chỉ 0,542. Cách cộng vector ảnh với vector câu không đủ để mô hình hiểu “giữ nguyên kiểu dáng nhưng đổi màu”; vector ảnh tham chiếu thường kéo kết quả về chính những sản phẩm có màu cũ.
+[P194] 3.3.3. Kết quả của toàn hệ thống
+[P195] Khi thêm tầng phân tích truy vấn và tái xếp hạng, kết quả tăng mạnh, nhất là ở mAP và ở CIR. Trên phần test của bộ crawl đầu tiên, Text→Ảnh đạt Recall@10 = 0,900 và mAP@10 = 0,793; CIR đạt Recall@10 = 0,925 và mAP@10 = 0,881. Trên bộ crawl mới, Text→Ảnh đạt 0,938 và 0,774; CIR đạt 0,950 và 0,918. Bảng dưới so hai checkpoint qua đúng pipeline của ứng dụng trên phần test của bộ crawl đầu tiên.
+[P196] Bảng 3.6. So sánh SigLIP và SigLIP2 qua pipeline ứng dụng trên phần test của bộ crawl đầu tiên
+  | Chỉ số | n | SigLIP | SigLIP2 | Chênh lệch | KTC 95%
+  | A. Text→Ảnh, baseline | A. Text→Ảnh, baseline | A. Text→Ảnh, baseline | A. Text→Ảnh, baseline | A. Text→Ảnh, baseline | A. Text→Ảnh, baseline
+  | Recall@1 | 250 | 0,240 | 0,616 | +0,376 | [+0,308; +0,448]
+  | Recall@10 | 250 | 0,556 | 0,888 | +0,332 | [+0,268; +0,388]
+  | mAP@10 | 250 | 0,173 | 0,442 | +0,270 | [+0,225; +0,313]
+  | Sai lĩnh vực@10 | 250 | 0,196 | 0,049 | −0,147 | [−0,187; −0,107]
+  | Recall@10, tên sản phẩm thật | 100 | 0,570 | 0,960 | +0,390 | [+0,300; +0,490]
+  | Recall@10, câu ghép từ nhãn | 150 | 0,547 | 0,840 | +0,293 | [+0,213; +0,367]
+  | Recall@10, câu không dấu | 48 | 0,229 | 0,792 | +0,563 | [+0,396; +0,708]
+  | B. Text→Ảnh, cfg_v5_11 (hiện tại) | B. Text→Ảnh, cfg_v5_11 (hiện tại) | B. Text→Ảnh, cfg_v5_11 (hiện tại) | B. Text→Ảnh, cfg_v5_11 (hiện tại) | B. Text→Ảnh, cfg_v5_11 (hiện tại) | B. Text→Ảnh, cfg_v5_11 (hiện tại)
+  | Recall@1 | 250 | 0,824 | 0,836 | +0,012 | [−0,020; +0,044]
+  | Recall@10 | 250 | 0,884 | 0,900 | +0,016 | [−0,012; +0,044]
+  | mAP@10 | 250 | 0,756 | 0,793 | +0,037 | [+0,016; +0,058]
+  | Sai lĩnh vực@10 | 250 | 0,036 | 0,018 | −0,018 | [−0,034; −0,004]
+  | Recall@10, tên sản phẩm thật | 100 | 0,720 | 0,800 | +0,080 | [+0,030; +0,130]
+  | Recall@10, câu ghép từ nhãn | 150 | 0,993 | 0,967 | −0,027 | [−0,053; −0,007]
+  | Recall@10, câu không dấu | 48 | 1,000 | 0,958 | −0,042 | [−0,104; 0,000]
+  | C. CIR, baseline | C. CIR, baseline | C. CIR, baseline | C. CIR, baseline | C. CIR, baseline | C. CIR, baseline
+  | Recall@1 | 120 | 0,042 | 0,025 | −0,017 | [−0,067; +0,033]
+  | Recall@10 | 120 | 0,158 | 0,083 | −0,075 | [−0,158; 0,000]
+  | mAP@10 | 120 | 0,018 | 0,008 | −0,010 | [−0,023; +0,001]
+  | Sai lĩnh vực@10 | 120 | 0,339 | 0,349 | +0,010 | [−0,039; +0,059]
+  | D. CIR, cir_v1_08 (hiện tại) | D. CIR, cir_v1_08 (hiện tại) | D. CIR, cir_v1_08 (hiện tại) | D. CIR, cir_v1_08 (hiện tại) | D. CIR, cir_v1_08 (hiện tại) | D. CIR, cir_v1_08 (hiện tại)
+  | Recall@1 | 120 | 0,892 | 0,908 | +0,017 | [0,000; +0,042]
+  | Recall@10 | 120 | 0,925 | 0,925 | 0,000 | [0,000; 0,000]
+  | mAP@10 | 120 | 0,883 | 0,881 | −0,002 | [−0,016; +0,012]
+  | Sai lĩnh vực@10 | 120 | 0,000 | 0,000 | 0,000 | [0,000; 0,000]
+[P197] Khi chỉ dùng cosine thuần, SigLIP2 vượt xa SigLIP: Recall@10 tăng từ 0,556 lên 0,888, mAP@10 từ 0,173 lên 0,442, và tỉ lệ kết quả sai lĩnh vực trong mười kết quả đầu giảm từ 19,6% xuống 4,9%. Câu không dấu được cải thiện nhiều nhất: Recall@10 tăng từ 0,229 lên 0,792. Nhiều khả năng nguyên nhân chính là tokenizer Gemma đa ngôn ngữ biểu diễn câu tiếng Việt tốt hơn tokenizer tiếng Anh của SigLIP.
+[P198] Qua pipeline đầy đủ, khoảng cách thu hẹp lại nhiều. Với cfg_v5_11, Recall@10 chỉ tăng 0,016 và khoảng tin cậy [−0,012; +0,044] vẫn chứa 0, nên chưa thể kết luận SigLIP2 tốt hơn ở chỉ số này. mAP@10 tăng 0,037 với khoảng tin cậy nằm hẳn trên 0, nghĩa là SigLIP2 đưa sản phẩm đúng lên vị trí cao hơn. Rõ nhất là nhóm truy vấn bằng tên sản phẩm thật, gần với cách người dùng gõ nhất: Recall@10 tăng từ 0,720 lên 0,800. Ngược lại, câu ghép từ nhãn giảm nhẹ từ 0,993 xuống 0,967 và câu không dấu từ 1,000 xuống 0,958; hai nhóm này vốn đã sát mức tối đa với SigLIP, nên chỉ cần vài truy vấn trượt khỏi top-10 là chỉ số giảm. Tỉ lệ sai lĩnh vực giảm một nửa, từ 3,6% xuống 1,8%.
+[P199] Với CIR, hai checkpoint cho Recall@10 bằng nhau ở 0,925 và mAP@10 gần như không đổi, 0,883 so với 0,881. Ở cấu hình baseline, SigLIP2 thấp hơn SigLIP (Recall@10 0,083 so với 0,158), nhưng cấu hình này đi qua bộ trộn CIR chưa được huấn luyện nên cả hai checkpoint đều gần như không dùng được, và con số này không phản ánh chất lượng của bản thân mô hình. Độ trễ p95 của Text→Ảnh đo trong lúc chạy đánh giá là 40 ms với SigLIP2 và 53 ms với SigLIP, đều dưới ngưỡng 200 ms.
+[P200] Tóm lại, SigLIP2 mạnh hơn hẳn SigLIP ở bản thân mô hình khi tìm bằng câu chữ. Khi đã có tầng phân tích truy vấn và tái xếp hạng thì khoảng cách giữa hai checkpoint thu hẹp lại, vì tầng này bù được phần lớn chỗ yếu của SigLIP; lợi ích của SigLIP2 khi đó thể hiện chủ yếu ở mAP, ở truy vấn bằng tên sản phẩm thật và ở việc giảm kết quả sai lĩnh vực. Ngược lại, với SigLIP2, tầng xử lý quanh mô hình không còn đóng góp nhiều vào Recall@10 như với SigLIP, mà chủ yếu cải thiện thứ hạng.
+[P201] Trên bộ crawl mới, em còn chạy lần lượt các cấu hình trung gian, mỗi cấu hình thêm một thành phần vào mô hình, để thấy đóng góp của từng thành phần.
+[P202] Bảng 3.7. Thành phần các cấu hình Text→Ảnh và CIR
+  | Luồng | Cấu hình | Thành phần
+  | Text→Ảnh | baseline | Chỉ mô hình: mã hóa câu bằng nhánh văn bản, trả về các ảnh có cosine cao nhất với vector câu. Không phân tích câu, không tái xếp hạng.
+  | Text→Ảnh | cfg_v5_01 | Baseline + bộ phân tích câu (tách loại, màu, giới tính) + điểm thưởng cho sản phẩm khớp thuộc tính, nhân với hệ số γ = 1,5
+  | Text→Ảnh | cfg_v5_09 | Baseline + bộ phân tích câu + điểm thưởng thuộc tính, γ = 1,0 (cấu hình khóa trước khi đánh giá)
+  | Text→Ảnh | cfg_v5_10 | Baseline + bộ phân tích câu + xếp hạng theo phân loại 3 tầng (lĩnh vực → nhóm → loại): loại bỏ sản phẩm khác lĩnh vực, trừ điểm khi khác nhóm, cộng điểm khi đúng loại, màu, giới tính
+  | Text→Ảnh | cfg_v5_11 (hiện tại) | Baseline + xếp hạng 3 tầng như cfg_v5_10 + bộ phân tích v3 + khôi phục dấu cho câu không dấu trước khi mã hóa + bổ sung 30 sản phẩm cùng loại vào danh sách ứng viên + trọng số giới tính ×3
+  | CIR | baseline | Chỉ mô hình: bộ trộn ảnh – văn bản của checkpoint ghép vector ảnh tham chiếu với vector câu chỉnh sửa thành một vector truy vấn. Không phân tích câu, không tái xếp hạng.
+  | CIR | cir_v1_05 | Baseline + bộ phân tích câu + điểm thưởng thuộc tính, γ = 1,0 (cấu hình khóa trước khi đánh giá)
+  | CIR | cir_v1_06 | Baseline + bộ phân tích câu + xếp hạng 3 tầng, giữ lĩnh vực, nhóm và loại của ảnh tham chiếu trừ khi câu yêu cầu đổi
+  | CIR | cir_v1_07 | Mô hình, nhưng dùng thẳng vector ảnh tham chiếu thay cho bộ trộn + bộ phân tích v3 + xếp hạng 3 tầng; giữ loại, màu, giới tính gốc trừ thuộc tính câu yêu cầu đổi (giới tính ×5 khi câu nêu giới tính); bổ sung sản phẩm cùng loại khớp thuộc tính đích; bỏ ảnh gốc khỏi kết quả
+  | CIR | cir_v1_08 (hiện tại) | cir_v1_07 + điểm màu tính theo cả nhãn lẫn màu đo trên ảnh + nhân đôi điểm màu khi câu nêu màu + bổ sung sản phẩm trông đúng màu đích dù nhãn khác
+[P203] Bảng 3.8. Kết quả Text→Ảnh trên bộ crawl mới theo từng cấu hình, SigLIP và SigLIP2
+  | Chỉ số | baseline | cfg_v5_01 | cfg_v5_09 | cfg_v5_10 | cfg_v5_11
+(hiện tại)
+  | A. SigLIP | A. SigLIP | A. SigLIP | A. SigLIP | A. SigLIP | A. SigLIP
+  | Recall@1 | 0,215 | 0,665 | 0,665 | 0,756 | 0,866
+  | Recall@10 | 0,617 | 0,756 | 0,756 | 0,828 | 0,900
+  | mAP@10 | 0,170 | 0,488 | 0,487 | 0,621 | 0,769
+  | Recall@10, câu ghép từ nhãn (109) | 0,716 | 0,890 | 0,890 | 0,945 | 0,973
+  | Recall@10, tên sản phẩm thật (100) | 0,510 | 0,610 | 0,610 | 0,700 | 0,820
+  | Recall@10, câu không dấu (33) | 0,424 | 0,788 | 0,788 | 0,939 | 0,970
+  | Tỉ lệ sai lĩnh vực@10 | 0,170 | 0,167 | 0,166 | 0,019 | 0,010
+  | Độ trễ p95, ms | 36,5 | 52,8 | 41,6 | 42,5 | 49,5
+  | B. SigLIP2 | B. SigLIP2 | B. SigLIP2 | B. SigLIP2 | B. SigLIP2 | B. SigLIP2
+  | Recall@1 | 0,555 | 0,813 | 0,823 | 0,818 | 0,857
+  | Recall@10 | 0,943 | 0,976 | 0,976 | 0,904 | 0,938
+  | mAP@10 | 0,396 | 0,673 | 0,675 | 0,731 | 0,774
+  | Recall@10, câu ghép từ nhãn (109) | 0,917 | 0,982 | 0,982 | 0,973 | 0,982
+  | Recall@10, tên sản phẩm thật (100) | 0,970 | 0,970 | 0,970 | 0,830 | 0,890
+  | Recall@10, câu không dấu (33) | 0,848 | 0,970 | 0,970 | 1,000 | 0,970
+  | Tỉ lệ sai lĩnh vực@10 | 0,046 | 0,050 | 0,050 | 0,000 | 0,000
+  | Độ trễ p95, ms | 28,1 | 33,6 | 31,0 | 34,4 | 51,3
+[P204] Các cột còn lại lần lượt thêm từng thành phần vào mô hình, nên hiệu giữa hai cột liền nhau cho biết đóng góp của thành phần vừa thêm. Hai cấu hình cfg_v5_01 và cfg_v5_09 chỉ khác hệ số γ và cho kết quả gần như trùng nhau, nên em chỉ bàn cfg_v5_09. Với SigLIP, mỗi thành phần đều làm kết quả tốt lên rõ rệt. Bộ phân tích thuộc tính kèm điểm thưởng tăng Recall@10 thêm 0,139 [+0,091; +0,191] và mAP@10 thêm 0,317 [+0,271; +0,363] so với cosine thuần. Xếp hạng theo phân loại ba tầng của cfg_v5_10 tăng tiếp Recall@10 thêm 0,072 [+0,029; +0,120] và kéo tỉ lệ sai lĩnh vực từ 16,6% xuống 1,9%. Các bổ sung của cfg_v5_11 thêm 0,072 [+0,029; +0,115] nữa. Cộng lại, tầng xử lý đưa Recall@10 của SigLIP từ 0,617 lên 0,900 (+0,282 [+0,215; +0,349]) và mAP@10 từ 0,170 lên 0,769 (+0,600 [+0,549; +0,650]); riêng với mAP@10, gần 80% giá trị cuối cùng đến từ tầng xử lý chứ không đến từ mô hình.
+[P205] Với SigLIP2, bức tranh khác hẳn. Bộ phân tích và điểm thưởng vẫn tăng mạnh mAP@10 (+0,279 [+0,232; +0,328]) nhưng gần như không còn chỗ để tăng Recall@10 (+0,033 [+0,005; +0,062]), vì cosine thuần đã đạt 0,943. Đáng chú ý nhất là bước lọc cứng theo lĩnh vực của cfg_v5_10: bước này làm Recall@10 giảm 0,072 [−0,110; −0,038] so với cfg_v5_09. Mức giảm tập trung ở nhóm câu lấy từ tên sản phẩm thật, nơi 14 truy vấn mất sản phẩm đúng khỏi top-10 và không truy vấn nào được thêm. Lý giải hợp lý nhất là khi bộ phân tích nhận nhầm loại sản phẩm trong một tên dài, bước lọc loại bỏ luôn lĩnh vực chứa sản phẩm đúng; em chưa kiểm tra từng trường hợp để khẳng định điều này. Cấu hình cfg_v5_11 gỡ lại một phần (+0,033 [0,000; +0,067]), nhưng Recall@10 cuối cùng (0,938) vẫn thấp hơn cfg_v5_09 (−0,038 [−0,072; −0,005]) và không khác cosine thuần (−0,005 [−0,048; +0,038]). Đổi lại, cfg_v5_11 cho Recall@1 và mAP@10 cao nhất trong năm cấu hình (0,857 và 0,774; mAP@10 cao hơn cosine thuần 0,378 [+0,328; +0,427]), không còn kết quả sai lĩnh vực, và độ trễ p95 51,3 ms vẫn thấp hơn nhiều so với ngưỡng 200 ms. Kết quả này cho thấy khi mô hình đã đủ mạnh, tầng xử lý chủ yếu sắp xếp lại thứ hạng chứ không giúp tìm thêm sản phẩm đúng, và bước lọc cứng theo lĩnh vực nên được nới ra, chẳng hạn chỉ áp dụng khi bộ phân tích nhận ra loại sản phẩm với độ chắc chắn cao.
+[P206] Bảng 3.9. Kết quả CIR trên bộ crawl mới theo từng cấu hình
+  | Cấu hình | Recall@1 | Recall@10 | mAP@10 | Recall@10, đổi màu | Recall@10, đổi giới tính | Tỉ lệ sai lĩnh vực@10 | Độ trễ p95, ms
+  | baseline | 0,008 | 0,183 | 0,010 | 0,167 | 0,222 | 0,059 | 31,5
+  | cir_v1_05 | 0,167 | 0,458 | 0,060 | 0,536 | 0,278 | 0,066 | 35,6
+  | cir_v1_06 | 0,450 | 0,575 | 0,192 | 0,560 | 0,611 | 0,025 | 39,2
+  | cir_v1_07 | 0,933 | 0,950 | 0,913 | 0,929 | 1,000 | 0,000 | 21,5
+  | cir_v1_08 (hiện tại) | 0,942 | 0,950 | 0,918 | 0,929 | 1,000 | 0,000 | 19,6
+  | cir_v1_08 (hiện tại), SigLIP | 0,933 | 0,958 | 0,912 | 0,940 | 1,000 | 0,000 | 21,9
+[P207] Với CIR, khoảng cách giữa các cấu hình lớn hơn nhiều so với Text→Ảnh. Bộ trộn ảnh – văn bản chạy một mình chỉ đạt Recall@10 = 0,183, tức gần như chưa làm được nhiệm vụ; thêm điểm thưởng thuộc tính (cir_v1_05) và giữ đúng lĩnh vực, loại của ảnh tham chiếu (cir_v1_06) nâng lên 0,458 và 0,575. Bước nhảy lớn nhất đến ở cir_v1_07, khi em bỏ bộ trộn, dùng thẳng vector ảnh tham chiếu và để bộ phân tích câu quyết định thuộc tính nào cần đổi: Recall@10 lên 0,950. Cấu hình hiện tại cir_v1_08 giữ nguyên mức này, cao hơn bộ trộn chạy một mình 0,767 [+0,692; +0,842]; phần cấu hình này thêm vào là điểm màu theo cả nhãn lẫn màu đo trên ảnh, giúp tỉ lệ kết quả đúng màu trong mười kết quả đầu tăng từ 0,750 lên 0,839 và mAP@10 nhích từ 0,913 lên 0,918. Với cùng cấu hình, SigLIP đạt 0,958, chỉ hơn SigLIP2 một cặp trên 120. Có hai điều cần lưu ý khi đọc các con số này. Thứ nhất, kết quả CIR cao chủ yếu nhờ luật thuộc tính chứ không nhờ mô hình học được cách kết hợp ảnh với câu. Thứ hai, độ liên quan được xác định từ nhãn crawl, trong đó nhãn màu kém tin cậy hơn nhãn loại và nhãn giới tính, nên các chỉ số liên quan đến màu có nhiễu.
+[P208] Con số CIR của hệ thống rất cao, nhưng cần đọc đúng. Sản phẩm đúng được lọc từ ba cột loại, giới tính, màu của nhãn, và cách xếp hạng của hệ thống cũng dựa trên chính ba thuộc tính đó; câu chỉnh sửa lại sinh theo mẫu đều nằm trong từ điển của bộ phân tích. Vì vậy chỉ cần hiểu đúng câu chỉnh sửa là mười kết quả đầu gần như chắc chắn có sản phẩm liên quan. Kết quả này cho thấy tầng xử lý hoạt động đúng thiết kế, nhưng có tính vòng tròn và không nói được gì về khả năng hiểu những yêu cầu tự do như “ngắn hơn và có tay áo”.
+[P209] 3.3.4. Tìm kiếm ảnh bằng ảnh
+[P210] Luồng Ảnh→Ảnh chỉ dùng độ tương đồng cosine giữa vector ảnh, không qua bộ phân tích hay điểm thưởng. Em lấy ngẫu nhiên 200 ảnh có đủ nhãn loại, giới tính, màu trong bộ crawl đầu tiên; 192 ảnh trong số đó có sản phẩm khác cùng loại, cùng giới tính, cùng màu để làm nhãn đúng, nên các chỉ số dưới đây tính trên 192 ảnh này. Sau khi loại chính ảnh truy vấn ra khỏi kết quả, Recall@1 đạt 0,453, Recall@5 đạt 0,734, Recall@10 đạt 0,802 [0,745; 0,859] và mAP@10 đạt 0,328; với SigLIP, Recall@10 là 0,745. Trên bộ crawl mới, Recall@10 của SigLIP2 chỉ còn 0,663. Kết quả Ảnh→Ảnh thấp hơn luồng Text→Ảnh vì ảnh truy vấn không nói rõ người dùng quan tâm thuộc tính nào: hai chiếc áo cùng kiểu dáng nhưng khác màu vẫn rất giống nhau về hình ảnh. Ngoài ra, ảnh thương hiệu có người mẫu, phông nền và góc chụp khác nhau, và nhãn màu suy ra từ trang khá nhiễu, nên nhãn đúng ở luồng này cũng nhiễu. Khi dùng thật, kết quả Ảnh→Ảnh nhìn chung đúng kiểu dáng, và người dùng có thể chuyển sang CIR nếu muốn đổi màu hay giới tính.
+[P211] 3.4. So sánh kết quả giữa hai loại benchmark
+[P212] Cùng một checkpoint SigLIP2 tinh chỉnh mà Recall@10 Text→Ảnh là 0,943 trên bộ crawl mới nhưng chỉ 0,214 trên Fashion200K. Lý do lớn nhất nằm ở cách xác định ảnh đúng. Trên Fashion200K, 93,9% truy vấn chỉ có từ 1 đến 5 ảnh đúng trong gần 30 nghìn ảnh; FashionIQ thì mỗi cặp đúng một ảnh. Trên bộ tự xây, gần một nửa số truy vấn Text→Ảnh có hơn 20 ảnh đúng, và với nhóm có hơn 100 ảnh đúng, chỉ cần xếp ngẫu nhiên cũng đã có xác suất khoảng 0,39 đến 0,47 lọt một ảnh đúng vào top-10. Gallery của bộ tự xây cũng nhỏ hơn, truy vấn ngắn và theo mẫu, CIR chỉ đổi màu hoặc giới tính. Ngược lại, benchmark công khai có phần thiệt riêng: FashionIQ bỏ qua những ảnh hợp lệ khác ngoài ảnh đích, và truy vấn tiếng Việt là bản dịch máy. Chỉ một phần của chênh lệch đến từ việc mô hình thực sự hợp với dữ liệu tiếng Việt hơn.
+[P213] Để tách hai yếu tố này, em chia truy vấn theo số ảnh đúng thành bốn nhóm cố định: 1–5, 6–20, 21–100 và trên 100, rồi so trong cùng một nhóm, kèm mức ngẫu nhiên tương ứng.
+[P214] Bảng 3.10. Recall@10 của SigLIP2 gốc và SigLIP2 tinh chỉnh theo nhóm số ảnh đúng, so với mức ngẫu nhiên
+  | Bộ và tác vụ | Số ảnh đúng | Số truy vấn | Ngẫu nhiên | SigLIP2 gốc | SigLIP2 tinh chỉnh | Chênh lệch
+  | Fashion200K, Text→Ảnh, tiếng Anh | 1–5 | 9.256 | 0,001 | 0,598 | 0,208 | −0,390
+  | Fashion200K, Text→Ảnh, tiếng Anh | 6–20 | 568 | 0,003 | 0,618 | 0,298 | −0,320
+  | Fashion200K, Text→Ảnh, tiếng Anh | 21–100 | 27 | 0,013 | 0,815 | 0,667 | −0,148
+  | Fashion200K, Text→Ảnh, tiếng Anh | Trên 100 | 2 | — | — | — | —
+  | Fashion200K, Text→Ảnh, tiếng Việt | 1–5 | 9.256 | 0,001 | 0,331 | 0,102 | −0,229
+  | Fashion200K, Text→Ảnh, tiếng Việt | 6–20 | 568 | 0,003 | 0,407 | 0,164 | −0,243
+  | Fashion200K, Text→Ảnh, tiếng Việt | 21–100 | 27 | 0,013 | 0,296 | 0,333 | +0,037
+  | Fashion200K, Text→Ảnh, tiếng Việt | Trên 100 | 2 | — | — | — | —
+  | Bộ crawl đầu tiên (test), Text→Ảnh | 1–5 | 31 | 0,006 | 0,452 | 0,710 | +0,258
+  | Bộ crawl đầu tiên (test), Text→Ảnh | 6–20 | 96 | 0,015 | 0,906 | 0,865 | −0,041
+  | Bộ crawl đầu tiên (test), Text→Ảnh | 21–100 | 72 | 0,065 | 0,903 | 0,944 | +0,041
+  | Bộ crawl đầu tiên (test), Text→Ảnh | Trên 100 | 51 | 0,391 | 1,000 | 0,961 | −0,039
+  | Bộ crawl mới, Text→Ảnh | 1–5 | 35 | 0,011 | 0,857 | 0,914 | +0,057
+  | Bộ crawl mới, Text→Ảnh | 6–20 | 77 | 0,030 | 0,844 | 0,909 | +0,065
+  | Bộ crawl mới, Text→Ảnh | 21–100 | 58 | 0,113 | 0,879 | 0,966 | +0,087
+  | Bộ crawl mới, Text→Ảnh | Trên 100 | 39 | 0,466 | 0,897 | 1,000 | +0,103
+  | Bộ crawl đầu tiên (test), CIR | 1–5 | 29 | 0,005 | 0,241 | 0,379 | +0,138
+  | Bộ crawl đầu tiên (test), CIR | 6–20 | 54 | 0,015 | 0,333 | 0,500 | +0,167
+  | Bộ crawl đầu tiên (test), CIR | 21–100 | 31 | 0,064 | 0,677 | 0,742 | +0,065
+  | Bộ crawl đầu tiên (test), CIR | Trên 100 | 6 | — | — | — | —
+  | Bộ crawl mới, CIR | 1–5 | 37 | 0,012 | 0,243 | 0,216 | −0,027
+  | Bộ crawl mới, CIR | 6–20 | 50 | 0,033 | 0,300 | 0,440 | +0,140
+  | Bộ crawl mới, CIR | 21–100 | 33 | 0,096 | 0,455 | 0,515 | +0,060
+  | Bộ crawl mới, CIR | Trên 100 | 0 | — | — | — | —
+[P215] Khi chỉ nhìn nhóm khó nhất, từ 1 đến 5 ảnh đúng, mức ngẫu nhiên trên mọi bộ đều gần 0, nên đây là chỗ so công bằng nhất. Ở nhóm này, SigLIP2 tinh chỉnh trên tiếng Việt vẫn đạt 0,710 và 0,914 với Text→Ảnh, cao hơn SigLIP2 gốc có ý nghĩa trên bộ crawl đầu tiên (+0,258 [+0,097; +0,419]); trong khi trên Fashion200K, cũng ở nhóm khó nhất, bản tinh chỉnh vẫn thua bản gốc rõ rệt. Như vậy hiện tượng đảo chiều giữa bản tinh chỉnh và bản gốc không phải do bộ tự xây dễ hơn mà là thật; cái mà độ dễ của bộ tự xây làm phóng đại là mức tuyệt đối của Recall@10. Lưu ý mỗi nhóm của bộ tự xây chỉ có vài chục truy vấn nên khoảng tin cậy khá rộng.
+[P216] Hình 3.1. Kết quả của bốn cấu hình mô hình trên benchmark công khai và bộ benchmark tự xây
+[P217] Tóm lại, hai loại benchmark đo hai thứ khác nhau và bổ sung cho nhau. Benchmark công khai có quy mô lớn, truy vấn do người viết, cách chấm chặt, nên đo tốt khả năng tổng quát; nhưng nó bằng tiếng Anh, không có nhãn để chạy được cả hệ thống, và giao thức Text→Ảnh, Ảnh→Ảnh là do em tự đặt nên không so trực tiếp được với bài báo. Bộ tự xây đúng miền bài toán, được kiểm soát rò rỉ kỹ và chạy được cả hệ thống; nhưng nhỏ, truy vấn sinh tự động và cách chấm lỏng. Vì vậy em chỉ so thứ hạng giữa các cấu hình trong từng bộ, không so mức tuyệt đối giữa hai bộ, và lấy bộ crawl mới làm số chính cho phần dữ liệu tự xây vì bộ này không được dùng để chỉnh cấu hình Text→Ảnh.
+[P218] 3.5. Đánh giá độ trễ của hệ thống
+[P219] Độ trễ của cả bốn luồng được đo trên gallery của bộ crawl đầu tiên 10.057 ảnh, efSearch = 128, mỗi truy vấn lấy 10 kết quả như khi dùng ứng dụng. Mỗi luồng chạy 20 truy vấn khởi động, sau đó chạy ba lượt toàn bộ truy vấn của bộ đánh giá: 250 câu cho Text→Ảnh, 120 cặp cho CIR và 200 ảnh cho Ảnh→Ảnh. Với Ảnh→Ảnh, em đo cả khi ảnh đã nằm trong bộ nhớ và khi phải đọc từ đĩa.
+[P220] Bảng 3.11. Độ trễ của bốn luồng trên gallery của bộ crawl đầu tiên, đơn vị ms
+  | Luồng | p50 | p95 | p99 | Kết luận
+  | Text→Ảnh | 28,43 | 48,45 | 62,93 | Đạt
+  | Ảnh→Ảnh, ảnh trong bộ nhớ | 62,47 | 82,59 | 93,29 | Đạt
+  | Ảnh→Ảnh, đọc từ đĩa | 82,25 | 134,88 | 154,86 | Đạt
+  | CIR Catalog | 15,36 | 27,42 | 32,63 | Đạt
+  | CIR Upload | 86,48 | 114,22 | 127,30 | Đạt
+[P221] Cả bốn luồng đều có p95 dưới 200 ms. Hai luồng phải nhận ảnh là Ảnh→Ảnh và CIR Upload chậm hơn hẳn, vì phải giải mã và tiền xử lý ảnh trên CPU trước khi đưa lên GPU. Ảnh→Ảnh có p95 = 82,59 ms khi ảnh đã nằm trong bộ nhớ và 134,88 ms khi phải đọc từ đĩa. CIR Upload có p95 = 114,22 ms, chậm hơn Ảnh→Ảnh trong bộ nhớ vì phải đoán thêm loại sản phẩm của ảnh tải lên. Phần tìm kiếm thì rất nhanh: với vector SigLIP2, chỉ mục FAISS HNSW với efSearch = 128 cho Recall@10 bằng 99,98% so với tìm vét cạn trên gallery của bộ crawl đầu tiên, thời gian tìm dưới 1 ms mỗi truy vấn.
+[P222] Trên hai benchmark công khai, em cũng đo độ trễ của SigLIP2 tinh chỉnh khi máy nguội và cắm sạc, chạy 20 truy vấn khởi động rồi 5 lượt, mỗi lượt 200 truy vấn. Trên gallery 29.786 ảnh của Fashion200K, p95 của Text→Ảnh là 31,5 ms, CIR trên catalog 28,9 ms, Ảnh→Ảnh với ảnh tải lên 62,9 ms và CIR với ảnh tải lên 82,5 ms. Trên gallery 6.182 ảnh áo sơ mi của FashionIQ, bốn con số tương ứng là 27,9 ms, 31,2 ms, 57,4 ms và 84,9 ms. Cả bốn luồng đều dưới ngưỡng 200 ms.
+[P223] 3.6. Ảnh hưởng của độ dài truy vấn
+[P224] Để biết mô hình thực sự dùng bao nhiêu phần của câu truy vấn, em cắt nội dung câu còn N token đầu nhưng vẫn đệm đủ đến độ dài lúc huấn luyện, rồi đo lại trên tập dev của bộ crawl đầu tiên và 2.000 câu Fashion200K. Với SigLIP2, cắt còn 16 token cho Recall@10 không đổi so với câu đầy đủ, cả ở mô hình thuần lẫn cả hệ thống; chỉ khi cắt còn 8 token thì Recall@10 mô hình thuần mới giảm từ 0,922 xuống 0,887. Với SigLIP cần khoảng 32 token mới giữ được kết quả. Kết quả này khớp với thống kê độ dài: truy vấn thời trang tiếng Việt rất ngắn, nên độ dài tối đa 64 token của SigLIP2 là dư thừa cho tra cứu.
+[P225] Hình 3.2. Recall@10 khi cắt nội dung truy vấn còn N token
+[P226] 3.7. Đánh giá mức độ đáp ứng yêu cầu đề ra
+[P227] Bảng dưới tổng hợp từng chỉ tiêu, tách rõ mô hình thuần với cả hệ thống và dữ liệu tự xây với dữ liệu công khai.
+[P228] Bảng 3.12. Đối chiếu các chỉ tiêu của đề tài
+  | Chỉ tiêu | Ngưỡng | Mức | Bộ crawl đầu tiên | Bộ crawl mới | Benchmark công khai | Kết luận
+  | Recall@10 Text→Ảnh | ≥ 0,85 | Hệ thống | 0,900 | 0,938 | — | Đạt trên dữ liệu tiếng Việt, cả ở mức mô hình; không đạt trên benchmark công khai
+  | Recall@10 Text→Ảnh | ≥ 0,85 | Mô hình thuần | 0,888 | 0,943 | 0,214 (EN), 0,106 (VI) | Đạt trên dữ liệu tiếng Việt, cả ở mức mô hình; không đạt trên benchmark công khai
+  | mAP Text→Ảnh | ≥ 0,75 | Hệ thống | 0,793 | 0,774 | — | Chỉ đạt khi có tầng xử lý, trên dữ liệu tiếng Việt
+  | mAP Text→Ảnh | ≥ 0,75 | Mô hình thuần | 0,442 | 0,396 | 0,062 (EN), 0,028 (VI) | Chỉ đạt khi có tầng xử lý, trên dữ liệu tiếng Việt
+  | Recall@10 CIR, nếu áp chung | ≥ 0,85 | Hệ thống | 0,925 | 0,950 | — | Hệ thống đạt nhưng có tính vòng tròn; mô hình thuần không đạt
+  | Recall@10 CIR, nếu áp chung | ≥ 0,85 | Mô hình thuần | 0,542 | 0,392 | 0,093 (FashionIQ, EN) | Hệ thống đạt nhưng có tính vòng tròn; mô hình thuần không đạt
+  | Recall@10 Ảnh→Ảnh, nếu áp chung | ≥ 0,85 | Mô hình thuần | 0,802 | 0,663 | 0,751 (Fashion200K); SigLIP2 gốc đạt 0,933 | Chưa đạt
+  | Độ trễ p95 | < 200 ms | Hệ thống | 27,42–134,88 ms | — | 27,9–84,9 ms | Đạt ở cả bốn luồng
+[P229] Trong bảng, cột bộ crawl đầu tiên là phần test của bộ này, riêng Ảnh→Ảnh đo trên 200 ảnh lấy ngẫu nhiên từ toàn bộ bộ crawl đầu tiên; luồng Ảnh→Ảnh chỉ dùng mô hình nên không có mức hệ thống riêng. Như vậy câu trả lời là: hệ thống đạt các chỉ tiêu chính về độ chính xác và độ trễ cho luồng Text→Ảnh trên dữ liệu tiếng Việt của các thương hiệu trong nước, đúng với bài toán đề tài đặt ra, và đạt cả trên bộ crawl mới, bộ không được dùng để chỉnh cấu hình Text→Ảnh. Riêng chỉ tiêu mAP chỉ đạt nhờ tầng phân tích truy vấn và tái xếp hạng; bản thân mô hình còn cách khá xa. Luồng Ảnh→Ảnh chưa đạt nếu áp chung ngưỡng 0,85. Trên benchmark công khai, không cấu hình mô hình thuần nào đạt đồng thời cả Recall@10 lẫn mAP; SigLIP2 gốc đạt Recall@10 Ảnh→Ảnh nhưng mAP chỉ 0,680, còn checkpoint đã tinh chỉnh thì thấp hơn đáng kể.
+[P230] KẾT LUẬN
+[P231] Qua bài tập lớn này, em đã xây dựng một hệ thống tra cứu sản phẩm thời trang đa phương thức gồm SigLIP2 SO400M đã tinh chỉnh, chỉ mục FAISS HNSW, tầng phân tích truy vấn tiếng Việt và một ứng dụng bốn luồng chạy được như phần mềm Windows, cùng quy trình sinh mô tả ảnh ngoại tuyến bằng InternVL2-2B kết hợp Vintern-1B. Hệ thống được đánh giá trên cả hai benchmark công khai Fashion200K, FashionIQ và trên bộ benchmark em tự xây từ ảnh của 17 thương hiệu thời trang Việt Nam, với bộ truy vấn khóa trước và khoảng tin cậy bootstrap cho mọi so sánh.
+[P232] Trên dữ liệu tiếng Việt, hệ thống đạt mục tiêu đề ra cho luồng chính. Trên bộ crawl mới, bộ không được dùng để chỉnh cấu hình Text→Ảnh, Text→Ảnh đạt Recall@10 = 0,938 và mAP@10 = 0,774. CIR đạt Recall@10 = 0,950, nhưng con số này lạc quan vì ảnh của bộ này đã được dùng khi chọn cấu hình CIR. Cả bốn luồng có p95 dưới 200 ms. Việc tinh chỉnh SigLIP2 giúp mô hình tốt hơn mô hình gốc trên dữ liệu tiếng Việt, rõ nhất ở câu không dấu, và SigLIP2 vượt xa checkpoint SigLIP cũ ở mọi phép đo.
+[P233] Điều em học được nhiều nhất lại đến từ benchmark công khai. Cùng checkpoint đó thấp hơn hẳn mô hình gốc trên Fashion200K và FashionIQ, nghĩa là cái giá của việc hợp với dữ liệu tiếng Việt là mất bớt khả năng tổng quát. Nếu chỉ đánh giá trên dữ liệu tự thu thập, em sẽ không thấy được điều này. Bên cạnh đó, phần lớn mức mAP và gần như toàn bộ kết quả CIR của hệ thống đến từ tầng xử lý quanh mô hình chứ không từ bản thân mô hình; kết quả CIR trên bộ tự xây còn có tính vòng tròn vì sản phẩm đúng được dựng từ chính các thuộc tính mà hệ thống dùng để xếp hạng. Bộ benchmark tự xây cũng còn nhỏ, truy vấn sinh theo mẫu và chấm theo thuộc tính nên con số Recall@10 tuyệt đối mang tính lạc quan. Luồng Ảnh→Ảnh chưa đạt ngưỡng 0,85.
+[P234] Do thời gian và hiểu biết còn hạn chế, bài làm chắc chắn còn thiếu sót. Em rất mong nhận được góp ý của thầy cô để hoàn thiện thêm.
+[P235] Em xin chân thành cảm ơn!
+[P236] TÀI LIỆU THAM KHẢO
+[P237] [1] X. Zhai, B. Mustafa, A. Kolesnikov, and L. Beyer, “Sigmoid Loss for Language Image Pre-Training,” in Proceedings of the IEEE/CVF International Conference on Computer Vision, 2023, pp. 19730–19742.
+[P238] [2] A. Baldrati, M. Bertini, T. Uricchio, and A. Del Bimbo, “Effective Conditioned and Composed Image Retrieval Combining CLIP-Based Features,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022, pp. 21466–21474.
+[P239] [3] Z. Chen et al., “How Far Are We to GPT-4V? Closing the Gap to Commercial Multimodal Models with Open-Source Suites,” arXiv preprint arXiv:2404.16821, 2024.
+[P240] [4] K. T. Doan et al., “Vintern-1B: An Efficient Multimodal Large Language Model for Vietnamese,” arXiv preprint arXiv:2408.12480, 2024.
+[P241] [5] Y. A. Malkov and D. A. Yashunin, “Efficient and Robust Approximate Nearest Neighbor Search Using Hierarchical Navigable Small World Graphs,” IEEE Transactions on Pattern Analysis and Machine Intelligence, vol. 42, no. 4, pp. 824–836, 2020.
+[P242] [6] M. Douze, A. Guzhva, C. Deng, J. Johnson, G. Szilvasy, P.-E. Mazaré, M. Lomeli, L. Hosseini, and H. Jégou, “The Faiss library,” arXiv preprint arXiv:2401.08281, 2024.
+[P243] [7] P. Aggarwal, “Fashion Product Images Dataset,” Kaggle, 2019. https://www.kaggle.com/datasets/paramaggarwal/fashion-product-images-dataset
+[P244] [8] K. E. Ak, J. H. Lim, J. Y. Tham, and A. A. Kassim, “Efficient Multi-Attribute Similarity Learning Towards Attribute-Based Fashion Search,” in Proceedings of the IEEE Winter Conference on Applications of Computer Vision, 2018, pp. 1671–1679.
+[P245] [9] A. Radford et al., “Learning Transferable Visual Models From Natural Language Supervision,” in Proceedings of the 38th International Conference on Machine Learning, 2021, pp. 8748–8763.
+[P246] [10] M. Tschannen et al., “SigLIP 2: Multilingual Vision-Language Encoders with Improved Semantic Understanding, Localization, and Dense Features,” arXiv preprint arXiv:2502.14786, 2025.
+[P247] [11] X. Han, Z. Wu, P. X. Huang, X. Zhang, M. Zhu, Y. Li, Y. Zhao, and L. S. Davis, “Automatic Spatially-Aware Fashion Concept Discovery,” in Proceedings of the IEEE International Conference on Computer Vision, 2017, pp. 1463–1471.
+[P248] [12] H. Wu, Y. Gao, X. Guo, Z. Al-Halah, S. Rennie, K. Grauman, and R. Feris, “Fashion IQ: A New Dataset Towards Retrieving Images by Natural Language Feedback,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2021, pp. 11307–11317.
+[P249] [13] M. Wortsman et al., “Robust Fine-Tuning of Zero-Shot Models,” in Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition, 2022, pp. 7959–7971.
+[P250] [14] T. H. Nguyen, T. H. Le, and D. Q. Nguyen, “A Vietnamese-English Neural Machine Translation System,” in Proceedings of Interspeech 2022 (Show and Tell), 2022.
+[P251] [15] E. J. Hu et al., “LoRA: Low-Rank Adaptation of Large Language Models,” in Proceedings of the International Conference on Learning Representations, 2022.
+[P252] PHỤ LỤC
+[P253] Thông tin tái lập
+[P254] Số liệu được tổng hợp ngày 05/12/2026.
+[P255] Mã SHA-256 của checkpoint SigLIP2: 2a67b15f4f0d8288de652247dbc5da731ef27a33e4d7c859fa584a772183bb5a; của checkpoint SigLIP dùng để so sánh: 5ceac0189763ea383f4abbb7d47aacdb4232dc61941b9e91f16439039cd22111.
+[P256] Mã SHA-256 của catalog đã làm sạch: aaec78681b80a39ebd6e07f70130ab600b0df1f13315354312741f930b9474ab.
+[P257] Mã SHA-256 của bộ truy vấn Text→Ảnh trên bộ crawl đầu tiên: 07a42f34f6579dca6bcafadbb54e22f4143fda0d3ff5f5906c1f264a91551a2d; của bộ cặp CIR trên bộ crawl đầu tiên: 335038775b60c695be3ff6dcc60c70015498bdbfa8882f36c225c713b02555b4.
+[P258] Mã SHA-256 của bộ truy vấn Text→Ảnh trên phần test của bộ crawl đầu tiên: c521cd07a2b548b9edbc8b7d78cef0cff2dd0dc434134eccca057c5b77a2c36e; của bộ cặp CIR: 65889f2d453c2e9dcd6a94af09ef4d57807b042949b13e653eb5671822f71a1b.
+[P259] Mã SHA-256 của bộ truy vấn Text→Ảnh trên bộ crawl mới: 04c32f1cf7600dcedabcddd2c1dcb930b624268188988cdad1c59f8bcbae4fbf; của bộ cặp CIR: cbf21a6348faaa650dbb2c2c913d5472fa79d3dc37de6949e02d6c4b539d50ad.
+[P260] Kết quả benchmark công khai và bộ benchmark tự xây được lưu cùng script sinh kết quả trong thư mục reports/hoan_thien của mã nguồn; mỗi tệp kết quả ghi kèm mã SHA-256 của checkpoint, mã commit và seed 42.

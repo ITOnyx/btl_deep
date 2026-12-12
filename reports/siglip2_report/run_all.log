@@ -1,0 +1,100 @@
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 7/888 [00:00<00:12, 69.34it/s]Loading weights:   2%|▏         | 14/888 [00:00<00:36, 23.91it/s]Loading weights:   2%|▏         | 18/888 [00:00<00:41, 21.04it/s]Loading weights:   2%|▏         | 22/888 [00:00<00:35, 24.67it/s]Loading weights:   3%|▎         | 26/888 [00:01<00:53, 16.18it/s]Loading weights:   3%|▎         | 30/888 [00:01<00:46, 18.45it/s]Loading weights:   4%|▎         | 33/888 [00:01<00:45, 18.69it/s]Loading weights:   4%|▍         | 36/888 [00:02<01:06, 12.84it/s]Loading weights:   4%|▍         | 39/888 [00:02<00:56, 15.09it/s]Loading weights:   5%|▍         | 42/888 [00:02<00:53, 15.91it/s]Loading weights:   5%|▌         | 45/888 [00:02<00:57, 14.76it/s]Loading weights:   5%|▌         | 47/888 [00:02<01:06, 12.67it/s]Loading weights:   6%|▌         | 50/888 [00:03<01:08, 12.17it/s]Loading weights:   6%|▌         | 53/888 [00:03<01:02, 13.40it/s]Loading weights:   6%|▌         | 55/888 [00:03<01:15, 11.05it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 250.38it/s]
+[merged_test_gallery] 1600/13914 đã lưu phần part_000000.npy  (18s, mã hóa 243, dùng lại 1357)
+[merged_test_gallery] 3200/13914 đã lưu phần part_001600.npy  (41s, mã hóa 768, dùng lại 2432)
+[merged_test_gallery] 4800/13914 đã lưu phần part_003200.npy  (43s, mã hóa 812, dùng lại 3988)
+[merged_test_gallery] 6400/13914 đã lưu phần part_004800.npy  (61s, mã hóa 1182, dùng lại 5218)
+[merged_test_gallery] 8000/13914 đã lưu phần part_006400.npy  (88s, mã hóa 1795, dùng lại 6205)
+[merged_test_gallery] 9600/13914 đã lưu phần part_008000.npy  (118s, mã hóa 2387, dùng lại 7213)
+[merged_test_gallery] 11200/13914 đã lưu phần part_009600.npy  (148s, mã hóa 2993, dùng lại 8207)
+[merged_test_gallery] 12800/13914 đã lưu phần part_011200.npy  (174s, mã hóa 3521, dùng lại 9279)
+[merged_test_gallery] 13914/13914 đã lưu phần part_012800.npy  (195s, mã hóa 3939, dùng lại 9975)
+[merged_test_gallery] xong 13914 vector trong 199s
+index/crawl_v2_gallery/id_map.json: OK
+index/crawl_v3_gallery/id_map.json: OK
+index/merged_test_gallery/id_map.json: OK
+== vit2 test_gallery (per-query)
+config: D:\Kì 7\Hoc_sau_ver4\config.yaml.bak_vit2 | ngưỡng: vit2
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 7/888 [00:00<00:15, 58.34it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:23, 37.86it/s]Loading weights:   2%|▏         | 20/888 [00:00<00:20, 42.42it/s]Loading weights:   3%|▎         | 25/888 [00:00<00:34, 25.17it/s]Loading weights:   3%|▎         | 30/888 [00:00<00:32, 26.47it/s]Loading weights:   4%|▍         | 34/888 [00:01<00:42, 20.08it/s]Loading weights:   5%|▌         | 46/888 [00:01<00:23, 35.46it/s]Loading weights:   6%|▌         | 52/888 [00:01<00:25, 33.02it/s]Loading weights:   7%|▋         | 59/888 [00:01<00:21, 37.92it/s]Loading weights:   7%|▋         | 64/888 [00:02<00:31, 26.58it/s]Loading weights:   8%|▊         | 70/888 [00:02<00:26, 30.58it/s]Loading weights:   8%|▊         | 75/888 [00:02<00:27, 29.58it/s]Loading weights:   9%|▉         | 79/888 [00:02<00:32, 24.59it/s]Loading weights:   9%|▉         | 83/888 [00:02<00:31, 25.58it/s]Loading weights:  10%|▉         | 86/888 [00:02<00:31, 25.42it/s]Loading weights:  10%|█         | 89/888 [00:03<00:33, 24.19it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 278.67it/s]
+model_only {'r1': 0.3179, 'r5': 0.4967, 'r10': 0.5629, 'ap': 0.2986}
+cfg_v5_09 {'r1': 0.649, 'r5': 0.6954, 'r10': 0.7219, 'ap': 0.5719}
+cfg_v5_11 {'r1': 0.9139, 'r5': 0.9801, 'r10': 0.9868, 'ap': 0.9188}
+cir_v1_01 {'r1': 0.0667, 'r5': 0.2417, 'r10': 0.3, 'ap': 0.1113}
+cir_v1_05 {'r1': 0.2083, 'r5': 0.475, 'r10': 0.55, 'ap': 0.2444}
+cir_v1_08 {'r1': 0.975, 'r5': 0.9833, 'r10': 0.9917, 'ap': 0.9765}
+i2i {'r1': 0.5449, 'r5': 0.7949, 'r10': 0.8526, 'ap': 0.5462}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\siglip2_report\vit2_check_test_gallery.json
+== test_gallery
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 8/888 [00:00<00:19, 44.23it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:30, 28.92it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:27, 31.32it/s]Loading weights:   3%|▎         | 26/888 [00:00<00:18, 46.79it/s]Loading weights:   4%|▎         | 32/888 [00:01<00:30, 28.01it/s]Loading weights:   4%|▍         | 36/888 [00:01<00:28, 29.53it/s]Loading weights:   5%|▍         | 41/888 [00:01<00:26, 32.13it/s]Loading weights:   5%|▌         | 45/888 [00:01<00:35, 23.50it/s]Loading weights:   6%|▌         | 49/888 [00:01<00:33, 25.10it/s]Loading weights:   6%|▌         | 53/888 [00:02<00:42, 19.72it/s]Loading weights:   7%|▋         | 60/888 [00:02<00:32, 25.84it/s]Loading weights:   7%|▋         | 65/888 [00:02<00:28, 28.46it/s]Loading weights:   8%|▊         | 69/888 [00:02<00:35, 23.21it/s]Loading weights:   8%|▊         | 73/888 [00:02<00:40, 19.88it/s]Loading weights:   9%|▊         | 76/888 [00:03<00:48, 16.77it/s]Loading weights:   9%|▉         | 78/888 [00:03<00:49, 16.21it/s]Loading weights:   9%|▉         | 82/888 [00:03<00:48, 16.51it/s]Loading weights:  76%|███████▋  | 678/888 [00:03<00:00, 988.84it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 246.84it/s]
+model_only {'r1': 0.7815, 'r5': 0.9536, 'r10': 0.9735, 'ap': 0.6939}
+cfg_v5_09 {'r1': 0.9139, 'r5': 0.9603, 'r10': 0.9735, 'ap': 0.9005}
+cfg_v5_11 {'r1': 0.947, 'r5': 0.9868, 'r10': 0.9934, 'ap': 0.9464}
+cir_v1_01 {'r1': 0.0667, 'r5': 0.25, 'r10': 0.2917, 'ap': 0.1}
+cir_v1_05 {'r1': 0.2833, 'r5': 0.5167, 'r10': 0.5833, 'ap': 0.2727}
+cir_v1_08 {'r1': 0.975, 'r5': 0.9833, 'r10': 0.9833, 'ap': 0.9748}
+i2i {'r1': 0.5833, 'r5': 0.7692, 'r10': 0.8718, 'ap': 0.5249}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\siglip2_report\test_gallery.json
+== latency
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:41, 21.07it/s]Loading weights:   1%|          | 7/888 [00:00<00:43, 20.37it/s]Loading weights:   1%|          | 11/888 [00:00<00:37, 23.27it/s]Loading weights:   2%|▏         | 19/888 [00:00<00:22, 38.48it/s]Loading weights:   3%|▎         | 24/888 [00:00<00:30, 27.89it/s]Loading weights:   3%|▎         | 28/888 [00:00<00:28, 30.36it/s]Loading weights:   4%|▎         | 33/888 [00:01<00:25, 33.14it/s]Loading weights:   4%|▍         | 37/888 [00:01<00:42, 19.92it/s]Loading weights:   5%|▍         | 40/888 [00:01<00:47, 17.85it/s]Loading weights:   5%|▌         | 46/888 [00:01<00:39, 21.25it/s]Loading weights:   6%|▌         | 49/888 [00:02<00:39, 21.01it/s]Loading weights:   7%|▋         | 58/888 [00:02<00:28, 28.86it/s]Loading weights:   7%|▋         | 62/888 [00:02<00:28, 29.36it/s]Loading weights:   7%|▋         | 66/888 [00:02<00:28, 29.19it/s]Loading weights:   8%|▊         | 70/888 [00:02<00:26, 30.73it/s]Loading weights:   8%|▊         | 74/888 [00:03<00:38, 20.93it/s]Loading weights:   9%|▊         | 77/888 [00:03<00:37, 21.56it/s]Loading weights:  10%|▉         | 87/888 [00:03<00:22, 35.04it/s]Loading weights:  10%|█         | 92/888 [00:03<00:30, 25.71it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 246.16it/s]
+t2i {'p50': 28.83, 'p95': 54.07, 'p99': 67.66, 'p95_each_run': [56.56, 53.7, 53.83], 'n_per_run': 151, 'runs': 3}
+cir_catalog {'p50': 7.18, 'p95': 15.95, 'p99': 18.87, 'p95_each_run': [16.59, 15.65, 15.03], 'n_per_run': 120, 'runs': 3}
+cir_upload {'p50': 84.28, 'p95': 125.44, 'p99': 140.1, 'p95_each_run': [122.48, 118.48, 134.77], 'n_per_run': 120, 'runs': 3}
+i2i_ram {'p50': 78.94, 'p95': 109.26, 'p99': 120.34, 'p95_each_run': [100.54, 111.07, 110.94], 'n_per_run': 200, 'runs': 3}
+i2i_disk {'p50': 89.17, 'p95': 136.99, 'p99': 164.36, 'p95_each_run': [137.54, 136.99, 134.43], 'n_per_run': 200, 'runs': 3}
+== crawl_v2
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   1%|          | 6/888 [00:00<00:20, 42.48it/s]Loading weights:   1%|          | 11/888 [00:00<00:55, 15.72it/s]Loading weights:   2%|▏         | 14/888 [00:00<00:55, 15.67it/s]Loading weights:   2%|▏         | 20/888 [00:01<00:58, 14.91it/s]Loading weights:   2%|▏         | 22/888 [00:01<01:18, 11.04it/s]Loading weights:   3%|▎         | 30/888 [00:01<00:47, 18.16it/s]Loading weights:   4%|▍         | 34/888 [00:01<00:41, 20.43it/s]Loading weights:   5%|▍         | 41/888 [00:02<00:31, 26.57it/s]Loading weights:   5%|▌         | 45/888 [00:02<00:36, 23.06it/s]Loading weights:   6%|▌         | 54/888 [00:02<00:27, 30.77it/s]Loading weights:   7%|▋         | 64/888 [00:02<00:20, 41.19it/s]Loading weights:   8%|▊         | 69/888 [00:03<00:30, 26.97it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 286.69it/s]
+t2i model_only {'r1': 0.596, 'r5': 0.844, 'r10': 0.904, 'ap10': 0.4343, 'type_p10': 0.7024, 'gender_p10': 0.8678, 'colour_p10': 0.5347, 'dom_err10': 0.0552, 'n': 250}
+t2i cfg_v5_01 {'r1': 0.776, 'r5': 0.884, 'r10': 0.916, 'ap10': 0.6835, 'type_p10': 0.7744, 'gender_p10': 0.9695, 'colour_p10': 0.7927, 'dom_err10': 0.0548, 'n': 250}
+t2i cfg_v5_09 {'r1': 0.776, 'r5': 0.884, 'r10': 0.92, 'ap10': 0.6836, 'type_p10': 0.7748, 'gender_p10': 0.9695, 'colour_p10': 0.7919, 'dom_err10': 0.0548, 'n': 250}
+t2i cfg_v5_10 {'r1': 0.756, 'r5': 0.812, 'r10': 0.844, 'ap10': 0.6921, 'type_p10': 0.77, 'gender_p10': 0.8983, 'colour_p10': 0.8403, 'dom_err10': 0.0364, 'n': 250}
+t2i cfg_v5_11 {'r1': 0.86, 'r5': 0.908, 'r10': 0.92, 'ap10': 0.7838, 'type_p10': 0.8432, 'gender_p10': 1.0, 'colour_p10': 0.7879, 'dom_err10': 0.0324, 'n': 250}
+t2i cfg_v5_12 {'r1': 0.864, 'r5': 0.904, 'r10': 0.92, 'ap10': 0.7805, 'type_p10': 0.8384, 'gender_p10': 1.0, 'colour_p10': 0.7919, 'dom_err10': 0.032, 'n': 250}
+cir cir_v1_01 {'r1': 0.0167, 'r5': 0.05, 'r10': 0.0667, 'ap10': 0.0074, 'type_p10': 0.195, 'gender_p10': 0.5258, 'colour_p10': 0.0783, 'dom_err10': 0.3958, 'n': 120}
+cir cir_v1_05 {'r1': 0.075, 'r5': 0.1667, 'r10': 0.1917, 'ap10': 0.0345, 'type_p10': 0.1925, 'gender_p10': 0.6408, 'colour_p10': 0.2625, 'dom_err10': 0.4167, 'n': 120}
+cir cir_v1_06 {'r1': 0.3083, 'r5': 0.3583, 'r10': 0.4083, 'ap10': 0.1851, 'type_p10': 0.7025, 'gender_p10': 0.7575, 'colour_p10': 0.2842, 'dom_err10': 0.125, 'n': 120}
+cir cir_v1_07 {'r1': 0.9417, 'r5': 0.95, 'r10': 0.9583, 'ap10': 0.9183, 'type_p10': 1.0, 'gender_p10': 0.9867, 'colour_p10': 0.8025, 'dom_err10': 0.0, 'n': 120}
+cir cir_v1_08 {'r1': 0.95, 'r5': 0.95, 'r10': 0.9583, 'ap10': 0.9316, 'type_p10': 0.9783, 'gender_p10': 0.9817, 'colour_p10': 0.835, 'dom_err10': 0.0, 'n': 120}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\crawl_v2_eval\siglip2
+83s
+== crawl_v3
+CẢNH BÁO: crawl_v3 đã chạy trước đó (D:\Kì 7\Hoc_sau_ver4\reports\crawl_v3_eval\summary.json); đây là lần chạy thứ hai, đã được duyệt.
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:24, 36.54it/s]Loading weights:   1%|          | 8/888 [00:00<00:36, 24.41it/s]Loading weights:   1%|          | 11/888 [00:00<00:56, 15.53it/s]Loading weights:   1%|▏         | 13/888 [00:00<00:55, 15.66it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:44, 19.78it/s]Loading weights:   2%|▏         | 20/888 [00:00<00:39, 21.79it/s]Loading weights:   3%|▎         | 27/888 [00:01<00:25, 33.22it/s]Loading weights:   3%|▎         | 31/888 [00:01<00:34, 24.49it/s]Loading weights:   4%|▍         | 35/888 [00:01<00:39, 21.79it/s]Loading weights:   4%|▍         | 38/888 [00:01<00:38, 22.17it/s]Loading weights:   5%|▌         | 45/888 [00:01<00:29, 28.26it/s]Loading weights:   6%|▌         | 49/888 [00:02<00:33, 25.40it/s]Loading weights:   6%|▌         | 52/888 [00:02<00:34, 23.99it/s]Loading weights:   6%|▌         | 55/888 [00:02<00:35, 23.53it/s]Loading weights:   7%|▋         | 58/888 [00:02<00:39, 21.15it/s]Loading weights:   7%|▋         | 64/888 [00:02<00:28, 28.89it/s]Loading weights:   9%|▉         | 78/888 [00:02<00:19, 41.66it/s]Loading weights:   9%|▉         | 83/888 [00:03<00:25, 32.07it/s]Loading weights:  10%|▉         | 87/888 [00:03<00:27, 29.56it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 264.56it/s]
+t2i model_only {'r1': 0.555, 'r5': 0.8565, 'r10': 0.9426, 'ap10': 0.3959, 'type_p10': 0.5947, 'gender_p10': 0.9425, 'colour_p10': 0.408, 'dom_err10': 0.0455, 'n': 209}
+t2i cfg_v5_01 {'r1': 0.8134, 'r5': 0.9091, 'r10': 0.9761, 'ap10': 0.6732, 'type_p10': 0.7373, 'gender_p10': 0.9875, 'colour_p10': 0.7264, 'dom_err10': 0.0502, 'n': 209}
+t2i cfg_v5_09 {'r1': 0.823, 'r5': 0.9091, 'r10': 0.9761, 'ap10': 0.6745, 'type_p10': 0.7373, 'gender_p10': 0.9875, 'colour_p10': 0.7264, 'dom_err10': 0.0502, 'n': 209}
+t2i cfg_v5_10 {'r1': 0.8182, 'r5': 0.8756, 'r10': 0.9043, 'ap10': 0.7312, 'type_p10': 0.7823, 'gender_p10': 0.9363, 'colour_p10': 0.768, 'dom_err10': 0.0, 'n': 209}
+t2i cfg_v5_11 {'r1': 0.8565, 'r5': 0.9234, 'r10': 0.9378, 'ap10': 0.7735, 'type_p10': 0.7895, 'gender_p10': 1.0, 'colour_p10': 0.7404, 'dom_err10': 0.0, 'n': 209}
+t2i cfg_v5_12 {'r1': 0.8469, 'r5': 0.9234, 'r10': 0.9426, 'ap10': 0.7691, 'type_p10': 0.7842, 'gender_p10': 1.0, 'colour_p10': 0.753, 'dom_err10': 0.0, 'n': 209}
+cir cir_v1_01 {'r1': 0.0083, 'r5': 0.1167, 'r10': 0.1833, 'ap10': 0.0098, 'type_p10': 0.225, 'gender_p10': 0.64, 'colour_p10': 0.1625, 'dom_err10': 0.0592, 'n': 120}
+cir cir_v1_05 {'r1': 0.1667, 'r5': 0.3417, 'r10': 0.4583, 'ap10': 0.0604, 'type_p10': 0.21, 'gender_p10': 0.7458, 'colour_p10': 0.475, 'dom_err10': 0.0658, 'n': 120}
+cir cir_v1_06 {'r1': 0.45, 'r5': 0.5333, 'r10': 0.575, 'ap10': 0.1915, 'type_p10': 0.7825, 'gender_p10': 0.765, 'colour_p10': 0.2983, 'dom_err10': 0.025, 'n': 120}
+cir cir_v1_07 {'r1': 0.9333, 'r5': 0.9417, 'r10': 0.95, 'ap10': 0.9129, 'type_p10': 0.9967, 'gender_p10': 0.9908, 'colour_p10': 0.75, 'dom_err10': 0.0, 'n': 120}
+cir cir_v1_08 {'r1': 0.9417, 'r5': 0.9417, 'r10': 0.95, 'ap10': 0.918, 'type_p10': 0.9183, 'gender_p10': 0.9858, 'colour_p10': 0.8392, 'dom_err10': 0.0, 'n': 120}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\crawl_v3_eval\siglip2
+67s
+== merged
+[transformers] Model config: bos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49406. This may result in unexpected behavior.
+[transformers] Model config: eos_token_id must be `None` or an integer within the vocabulary (between 0 and 31999), got 49407. This may result in unexpected behavior.
+Loading weights:   0%|          | 0/888 [00:00<?, ?it/s]Loading weights:   0%|          | 4/888 [00:00<00:24, 36.04it/s]Loading weights:   2%|▏         | 17/888 [00:00<00:13, 65.20it/s]Loading weights:   4%|▎         | 32/888 [00:00<00:08, 95.62it/s]Loading weights:   5%|▍         | 42/888 [00:00<00:14, 60.05it/s]Loading weights:   6%|▌         | 52/888 [00:00<00:12, 66.69it/s]Loading weights:   7%|▋         | 60/888 [00:00<00:12, 63.75it/s]Loading weights:   8%|▊         | 68/888 [00:01<00:22, 37.20it/s]Loading weights:   8%|▊         | 74/888 [00:01<00:22, 36.17it/s]Loading weights:   9%|▉         | 79/888 [00:01<00:31, 25.56it/s]Loading weights:   9%|▉         | 83/888 [00:02<00:32, 25.00it/s]Loading weights:  10%|▉         | 87/888 [00:02<00:40, 19.79it/s]Loading weights:  10%|█         | 90/888 [00:02<00:39, 20.37it/s]Loading weights:  11%|█         | 99/888 [00:02<00:26, 30.29it/s]Loading weights:  12%|█▏        | 106/888 [00:02<00:20, 37.27it/s]Loading weights:  12%|█▎        | 111/888 [00:03<00:26, 29.64it/s]Loading weights:  13%|█▎        | 115/888 [00:03<00:26, 29.25it/s]Loading weights:  13%|█▎        | 119/888 [00:03<00:26, 28.83it/s]Loading weights:  14%|█▍        | 123/888 [00:03<00:27, 27.83it/s]Loading weights:  70%|███████   | 622/888 [00:03<00:00, 1039.21it/s]Loading weights: 100%|██████████| 888/888 [00:03<00:00, 243.38it/s] 
+Dựng lại GT trên test_gallery cũ: lệch 0/151 câu, 0/120 cặp
+  test_gallery cũ model_only: R@10=0.9735 (công bố 0.9735)
+  test_gallery cũ cfg_v5_11: R@10=0.9934 (công bố 0.9934)
+  test_gallery cũ cir_v1_08: R@10=0.9833 (công bố 0.9833)
+model_only {"nghiem": {"r1": 0.7483, "r5": 0.9338, "r10": 0.9536, "ap": 0.5101}, "bo_qua_thieu_mau": {"r1": 0.7483, "r5": 0.9338, "r10": 0.9536, "ap": 0.5106}}
+cfg_v5_11 {"nghiem": {"r1": 0.9272, "r5": 0.9735, "r10": 0.9868, "ap": 0.7552}, "bo_qua_thieu_mau": {"r1": 0.9272, "r5": 0.9735, "r10": 0.9868, "ap": 0.7552}}
+cir_i2i_baseline {"nghiem": {"r1": 0.1083, "r10": 0.5, "ap": 0.1542}, "bo_qua_thieu_mau": {"r1": 0.1083, "r10": 0.5, "ap": 0.1543}}
+cir_v1_08 {"nghiem": {"r1": 0.9833, "r10": 0.9833, "ap": 0.8408}, "bo_qua_thieu_mau": {"r1": 0.9833, "r10": 0.9833, "ap": 0.8408}}
+i2i {"nghiem": {"r1": 0.4844, "r10": 0.8073, "ap": 0.239}, "bo_qua_thieu_mau": {"r1": 0.5469, "r10": 0.8385, "ap": 0.2521}}
+Xong -> D:\Kì 7\Hoc_sau_ver4\reports\siglip2_report\merged_test_gallery
+ALL DONE

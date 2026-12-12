@@ -1,0 +1,40 @@
+{
+ "checkpoint_hash": "5ceac0189763ea38",
+ "parity": {
+  "n": 200,
+  "min": 0.99978065,
+  "mean": 0.99999236,
+  "n_ge_0999": 200
+ },
+ "self_top1_samples": [
+  {
+   "pid": "15970",
+   "top1": "15970",
+   "cos": 1.0
+  },
+  {
+   "pid": "1855",
+   "top1": "1855",
+   "cos": 1.0
+  },
+  {
+   "pid": "7990",
+   "top1": "7990",
+   "cos": 1.0
+  }
+ ],
+ "ann_test_gallery": {
+  "n_vectors": 1290,
+  "efSearch": 128,
+  "recall10_vs_flat": 1.0,
+  "ms_per_query": 0.354,
+  "ms_per_query_batch200": 0.028
+ },
+ "ann_reference_gallery": {
+  "n_vectors": 38646,
+  "efSearch": 128,
+  "recall10_vs_flat": 1.0,
+  "ms_per_query": 0.505,
+  "ms_per_query_batch200": 0.082
+ }
+}

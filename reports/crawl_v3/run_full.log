@@ -1,0 +1,214 @@
+﻿=== CRAWL V3 [full] nguồn=['pantio', 'cardina', 'oldsailor', 'teelab', 'dottie', 'chautfifth', 'coolmate', 'yame', 'ivymoda_v3', 'watchstore', 'aristino', 'bitis', 'rabity', 'matkinhshady'] | loại trừ 11691 URL đã có ===
+[pantio] bắt đầu: cần thêm 700 (đã có 0)
+[cardina] bắt đầu: cần thêm 600 (đã có 0)
+[oldsailor] bắt đầu: cần thêm 450 (đã có 0)
+[teelab] bắt đầu: cần thêm 160 (đã có 0)
+[dottie] bắt đầu: cần thêm 100 (đã có 0)
+[chautfifth] bắt đầu: cần thêm 80 (đã có 0)
+[coolmate] bắt đầu: cần thêm 600 (đã có 0)
+[yame] bắt đầu: cần thêm 500 (đã có 0)
+[ivymoda_v3] bắt đầu: cần thêm 500 (đã có 0)
+[watchstore] bắt đầu: cần thêm 350 (đã có 0)
+[aristino] bắt đầu: cần thêm 250 (đã có 0)
+[bitis] bắt đầu: cần thêm 220 (đã có 0)
+[rabity] bắt đầu: cần thêm 110 (đã có 0)
+[matkinhshady] bắt đầu: cần thêm 20 (đã có 0)
+  [ivymoda_v3] 25/500 drop={}
+  [teelab] 25/160 drop={'blurry': 3}
+  [coolmate] 25/600 drop={'blurry': 1, 'banner_url_keyword': 2}
+  [ivymoda_v3] 50/500 drop={}
+  [teelab] 50/160 drop={'blurry': 6}
+  [coolmate] 50/600 drop={'blurry': 2, 'banner_url_keyword': 2}
+  [chautfifth] 25/80 drop={}
+  [watchstore] 25/350 drop={}
+  [yame] 25/500 drop={'out_of_scope': 6}
+  [ivymoda_v3] 75/500 drop={'blurry': 2}
+  [teelab] 75/160 drop={'blurry': 8}
+  [coolmate] 75/600 drop={'blurry': 2, 'banner_url_keyword': 2}
+  [teelab] 100/160 drop={'blurry': 8}
+  [ivymoda_v3] 100/500 drop={'blurry': 5}
+  [bitis] 25/220 drop={}
+  [rabity] 25/110 drop={'blurry': 1}
+  [coolmate] 100/600 drop={'blurry': 3, 'banner_url_keyword': 3}
+  [aristino] 25/250 drop={}
+  [teelab] 125/160 drop={'blurry': 9}
+  [chautfifth] 50/80 drop={'blurry': 1}
+  [watchstore] 50/350 drop={}
+  [cardina] 25/600 drop={}
+  [ivymoda_v3] 125/500 drop={'blurry': 8}
+  [pantio] 25/700 drop={}
+  [coolmate] 125/600 drop={'blurry': 3, 'banner_url_keyword': 4}
+  [dottie] 25/100 drop={}
+  [oldsailor] 25/450 drop={}
+  [teelab] 150/160 drop={'blurry': 12}
+  [yame] 50/500 drop={'out_of_scope': 9, 'blurry': 2, 'banner': 1}
+  [coolmate] 150/600 drop={'blurry': 3, 'banner_url_keyword': 4}
+  [aristino] 50/250 drop={}
+  [ivymoda_v3] 150/500 drop={'blurry': 15}
+  [watchstore] 75/350 drop={}
+  [rabity] 50/110 drop={'blurry': 2}
+  [coolmate] 175/600 drop={'blurry': 3, 'banner_url_keyword': 8, 'out_of_scope': 1}
+  [yame] 75/500 drop={'out_of_scope': 10, 'blurry': 3, 'banner': 1}
+  [ivymoda_v3] 175/500 drop={'blurry': 27}
+  [aristino] 75/250 drop={}
+  [coolmate] 200/600 drop={'blurry': 4, 'banner_url_keyword': 9, 'out_of_scope': 1}
+  [yame] 100/500 drop={'out_of_scope': 13, 'blurry': 3, 'banner': 4}
+  [ivymoda_v3] 200/500 drop={'blurry': 34}
+  [rabity] 75/110 drop={'blurry': 2}
+  [coolmate] 225/600 drop={'blurry': 4, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [cardina] 50/600 drop={}
+  [pantio] 50/700 drop={}
+  [bitis] 50/220 drop={}
+  [yame] 125/500 drop={'out_of_scope': 15, 'blurry': 4, 'banner': 4}
+  [dottie] 50/100 drop={}
+  [oldsailor] 50/450 drop={}
+  [ivymoda_v3] 225/500 drop={'blurry': 42}
+  [coolmate] 250/600 drop={'blurry': 5, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [yame] 150/500 drop={'out_of_scope': 15, 'blurry': 6, 'banner': 5}
+  [aristino] 100/250 drop={}
+  [ivymoda_v3] 250/500 drop={'blurry': 44}
+  [coolmate] 275/600 drop={'blurry': 6, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [watchstore] 100/350 drop={}
+  [yame] 175/500 drop={'out_of_scope': 16, 'blurry': 6, 'banner': 5}
+  [coolmate] 300/600 drop={'blurry': 6, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [ivymoda_v3] 275/500 drop={'blurry': 47}
+  [watchstore] 125/350 drop={}
+  [ivymoda_v3] 300/500 drop={'blurry': 47}
+  [coolmate] 325/600 drop={'blurry': 6, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [bitis] 75/220 drop={}
+  [yame] 200/500 drop={'out_of_scope': 18, 'blurry': 7, 'banner': 6}
+  [aristino] 125/250 drop={}
+  [dottie] 75/100 drop={}
+  [cardina] 75/600 drop={}
+  [pantio] 75/700 drop={}
+  [ivymoda_v3] 325/500 drop={'blurry': 47}
+  [coolmate] 350/600 drop={'blurry': 8, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [watchstore] 150/350 drop={'blurry': 1}
+  [oldsailor] 75/450 drop={}
+  [ivymoda_v3] 350/500 drop={'blurry': 48}
+  [coolmate] 375/600 drop={'blurry': 8, 'banner_url_keyword': 9, 'out_of_scope': 2}
+  [watchstore] 175/350 drop={'blurry': 1}
+  [aristino] 150/250 drop={}
+  [ivymoda_v3] 375/500 drop={'blurry': 49}
+  [coolmate] 400/600 drop={'blurry': 8, 'banner_url_keyword': 9, 'out_of_scope': 3}
+  [watchstore] 200/350 drop={'blurry': 2}
+  [dottie] 100/100 drop={}
+  [ivymoda_v3] 400/500 drop={'blurry': 51}
+  [watchstore] 225/350 drop={'blurry': 2}
+  [coolmate] 425/600 drop={'blurry': 10, 'banner_url_keyword': 9, 'out_of_scope': 3}
+  [cardina] 100/600 drop={}
+  [ivymoda_v3] 425/500 drop={'blurry': 54}
+  [pantio] 100/700 drop={}
+  [coolmate] 450/600 drop={'blurry': 11, 'banner_url_keyword': 9, 'out_of_scope': 3}
+  [bitis] 100/220 drop={}
+  [oldsailor] 100/450 drop={}
+  [ivymoda_v3] 450/500 drop={'blurry': 55}
+  [coolmate] 475/600 drop={'blurry': 11, 'banner_url_keyword': 9, 'out_of_scope': 4}
+  [bitis] 125/220 drop={}
+  [ivymoda_v3] 475/500 drop={'blurry': 58, 'out_of_scope': 6}
+  [coolmate] 500/600 drop={'blurry': 11, 'banner_url_keyword': 9, 'out_of_scope': 4}
+  [bitis] 150/220 drop={}
+  [cardina] 125/600 drop={}
+  [pantio] 125/700 drop={}
+  [watchstore] 250/350 drop={'blurry': 2}
+  [ivymoda_v3] 500/500 drop={'blurry': 59, 'out_of_scope': 6}
+  [bitis] 175/220 drop={}
+  [oldsailor] 125/450 drop={}
+python.exe : C:\Users\nguye\AppData\Local\Programs\Python\Python312\Lib\site-packages\PIL\Image.py:981: UserWarning: 
+Palette images with Transparency expressed in bytes should be converted to RGBA images
+At line:1 char:302
++ ... tch {} } }; & "C:\Users\nguye\AppData\Local\Programs\Python\Python312 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\nguye\... to RGBA images:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  warnings.warn(
+  [coolmate] 525/600 drop={'blurry': 13, 'banner_url_keyword': 10, 'out_of_scope': 4}
+  [aristino] 175/250 drop={}
+  [watchstore] 275/350 drop={'blurry': 2}
+  [coolmate] 550/600 drop={'blurry': 13, 'banner_url_keyword': 10, 'out_of_scope': 4}
+  [bitis] 200/220 drop={}
+  [yame] 225/500 drop={'out_of_scope': 19, 'blurry': 9, 'banner': 6}
+  [coolmate] 575/600 drop={'blurry': 13, 'banner_url_keyword': 10, 'out_of_scope': 4}
+  [cardina] 150/600 drop={'out_of_scope': 1}
+  [pantio] 150/700 drop={}
+  [aristino] 200/250 drop={}
+  [watchstore] 300/350 drop={'blurry': 2}
+  [oldsailor] 150/450 drop={}
+  [coolmate] 600/600 drop={'blurry': 13, 'banner_url_keyword': 10, 'out_of_scope': 5}
+  [yame] 250/500 drop={'out_of_scope': 19, 'blurry': 13, 'banner': 6}
+  [watchstore] 325/350 drop={'blurry': 2}
+  [aristino] 225/250 drop={'blurry': 1}
+  [cardina] 175/600 drop={'out_of_scope': 1}
+  [pantio] 175/700 drop={}
+  [oldsailor] 175/450 drop={}
+  [yame] 275/500 drop={'out_of_scope': 19, 'blurry': 13, 'banner': 6}
+  [aristino] 250/250 drop={'blurry': 1}
+  [watchstore] 350/350 drop={'blurry': 3}
+  [oldsailor] 200/450 drop={}
+  [cardina] 200/600 drop={'out_of_scope': 1}
+  [pantio] 200/700 drop={}
+  [oldsailor] 225/450 drop={}
+  [oldsailor] 250/450 drop={}
+  [cardina] 225/600 drop={'out_of_scope': 1}
+  [pantio] 225/700 drop={}
+  [oldsailor] 275/450 drop={}
+  [cardina] 250/600 drop={'out_of_scope': 1}
+  [yame] 300/500 drop={'out_of_scope': 19, 'blurry': 13, 'banner': 6}
+  [oldsailor] 300/450 drop={'banner': 2}
+  [pantio] 250/700 drop={'banner': 1}
+  [oldsailor] 325/450 drop={'banner': 3}
+  [cardina] 275/600 drop={'out_of_scope': 1}
+  [pantio] 275/700 drop={'banner': 1}
+  [oldsailor] 350/450 drop={'banner': 4}
+  [oldsailor] 375/450 drop={'banner': 4}
+  [cardina] 300/600 drop={'out_of_scope': 1}
+  [pantio] 300/700 drop={'banner': 1}
+  [oldsailor] 400/450 drop={'banner': 4}
+  [cardina] 325/600 drop={'out_of_scope': 1, 'banner': 1}
+  [pantio] 325/700 drop={'banner': 1}
+  [oldsailor] 425/450 drop={'banner': 4}
+  [cardina] 350/600 drop={'out_of_scope': 1, 'banner': 1}
+  [oldsailor] 450/450 drop={'banner': 4}
+  [pantio] 350/700 drop={'banner': 1}
+  [cardina] 375/600 drop={'out_of_scope': 1, 'banner': 1}
+  [pantio] 375/700 drop={'banner': 1}
+  [cardina] 400/600 drop={'out_of_scope': 1, 'banner': 1}
+  [pantio] 400/700 drop={'banner': 1}
+  [pantio] 425/700 drop={'banner': 1}
+  [cardina] 425/600 drop={'out_of_scope': 1, 'banner': 1}
+  [cardina] 450/600 drop={'out_of_scope': 1, 'banner': 1}
+  [pantio] 450/700 drop={'banner': 1}
+  [cardina] 475/600 drop={'out_of_scope': 2, 'banner': 1}
+  [pantio] 475/700 drop={'banner': 1}
+  [cardina] 500/600 drop={'out_of_scope': 2, 'banner': 1}
+  [pantio] 500/700 drop={'banner': 1}
+  [cardina] 525/600 drop={'out_of_scope': 2, 'banner': 1}
+  [pantio] 525/700 drop={'banner': 1}
+  [cardina] 550/600 drop={'out_of_scope': 2, 'banner': 2}
+  [pantio] 550/700 drop={'banner': 1}
+  [cardina] 575/600 drop={'out_of_scope': 2, 'banner': 2}
+  [pantio] 575/700 drop={'banner': 1}
+  [cardina] 600/600 drop={'out_of_scope': 2, 'banner': 2}
+  [pantio] 600/700 drop={'banner': 1}
+  [pantio] 625/700 drop={'banner': 1}
+  [pantio] 650/700 drop={'banner': 1}
+  [pantio] 675/700 drop={'banner': 1}
+  [pantio] 700/700 drop={'banner': 1}
+
+=== TỔNG KẾT ===
+- aristino     pass=250/250 drop={'blurry': 1} 
+- bitis        pass=218/220 drop={} 
+- cardina      pass=600/600 drop={'out_of_scope': 2, 'banner': 2} 
+- chautfifth   pass=61/80 drop={'blurry': 2} 
+- coolmate     pass=600/600 drop={'blurry': 13, 'banner_url_keyword': 10, 'out_of_scope': 5} 
+- dottie       pass=100/100 drop={} 
+- ivymoda_v3   pass=500/500 drop={'blurry': 59, 'out_of_scope': 6} 
+- matkinhshady pass=7/20 drop={} 
+- oldsailor    pass=450/450 drop={'banner': 4} 
+- pantio       pass=700/700 drop={'banner': 1} 
+- rabity       pass=77/110 drop={'blurry': 2} 
+- teelab       pass=153/160 drop={'blurry': 12} 
+- watchstore   pass=350/350 drop={'blurry': 3} 
+- yame         pass=308/500 drop={'out_of_scope': 19, 'blurry': 14, 'banner': 6} 
+Tổng pass: 4374 | nhãn: {'ok': 4066, 'needs_review': 308}
