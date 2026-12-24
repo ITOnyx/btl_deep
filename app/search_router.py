@@ -49,6 +49,8 @@ I2I_EXTRA = 5
 # Mỗi thương hiệu hiện tối đa BRAND_CAP sản phẩm (giữ nguyên thứ hạng) để một thương hiệu không chiếm hết lưới.
 # Sản phẩm không rõ thương hiệu không bị giới hạn.
 BRAND_CAP = 10
+# Trường "brand" của các sản phẩm này là tên bộ dữ liệu, tức không rõ thương hiệu -> cũng không bị giới hạn.
+UNCAPPED_BRANDS: FrozenSet[str] = frozenset({"shopping100k", "unknown"})
 
 T2I, I2I, CIR_UPLOAD, SIMILAR, CIR_CATALOG = "text_to_image", "image_to_image", "cir_upload", "similar", "cir_catalog"
 _METHOD = {
@@ -100,7 +102,7 @@ def cap_per_brand(results: List[Dict[str, Any]], cap: int = BRAND_CAP) -> List[D
     kept = []
     for r in results:
         b = str(r.get("brand") or "").strip().casefold()
-        if b:
+        if b and b not in UNCAPPED_BRANDS:
             seen[b] = seen.get(b, 0) + 1
             if seen[b] > cap:
                 continue

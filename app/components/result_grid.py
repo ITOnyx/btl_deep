@@ -23,6 +23,7 @@ logger = logging.getLogger(__name__)
 
 # Giá trị trường "brand" là tên bộ dữ liệu chứ không phải thương hiệu thật -> không hiện, không lọc
 DATASET_BRANDS = frozenset({"Shopping100k", "Unknown", "unknown"})
+MIN_FILTER_COUNT = TOP_N_SHOWN  # cột lọc chỉ hiện giá trị có đủ sản phẩm để lấp một lưới
 MAX_PILLS = 12  # số lựa chọn tối đa mỗi trường lọc (nhiều nhất trước)
 
 # (trường, nhãn, hàm hiển thị giá trị)
@@ -51,6 +52,18 @@ def user_filter_options(results: Sequence[Dict[str, Any]]) -> Dict[str, List[Tup
     opts = filter_options(results)
     opts["brand"] = [(v, n) for v, n in opts.get("brand", []) if v not in DATASET_BRANDS]
     return {f: vals[:MAX_PILLS] for f, vals in opts.items()}
+
+
+def side_filter_options(results: Sequence[Dict[str, Any]],
+                        min_count: int = MIN_FILTER_COUNT) -> Dict[str, List[Tuple[str, int]]]:
+    """Lựa chọn của cột lọc bên trái: chỉ giữ giá trị có >= min_count sản phẩm trong kết quả. Bỏ cả nhóm khi không
+    còn giá trị nào, hoặc chỉ còn một giá trị mà mọi kết quả đều có (chọn vào không thay đổi gì)."""
+    out = {}
+    for field, values in user_filter_options(results).items():
+        kept = [(v, n) for v, n in values if n >= min_count]
+        if len(kept) >= 2 or (kept and kept[0][1] < len(results)):
+            out[field] = kept
+    return out
 
 
 def visible_filter_fields(opts: Dict[str, List[Tuple[str, int]]], selected: Dict[str, Sequence[str]]) -> List[str]:
@@ -171,14 +184,15 @@ SORTS = ("Phù hợp nhất", "Tên A → Z", "Tên Z → A")
 
 
 def _render_filter_sidebar(results: Sequence[Dict[str, Any]], nonce: int) -> Dict[str, List[str]]:
-    """Cột lọc bên trái kiểu sàn thương mại: mỗi nhóm là tiêu đề + danh sách ô chọn (giá trị kèm số lượng)."""
-    opts = user_filter_options(results)
+    """Cột lọc bên trái kiểu sàn thương mại: mỗi nhóm là tiêu đề + danh sách ô chọn (giá trị kèm số lượng).
+    Giá trị không đủ MIN_FILTER_COUNT sản phẩm không được đưa vào (side_filter_options)."""
+    opts = side_filter_options(results)
     selected: Dict[str, List[str]] = {}
     any_on = False
     with st.container(key=f"u_side_{nonce}"):
         for field, label, fmt in USER_FILTERS:
             values = opts.get(field) or []
-            if len(values) < 2:
+            if not values:
                 continue
             st.markdown(f'<div class="u-side-head">{html.escape(label)}</div>', unsafe_allow_html=True)
             chosen = []
