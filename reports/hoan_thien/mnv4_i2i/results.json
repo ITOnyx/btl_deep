@@ -1,0 +1,249 @@
+{
+ "backbone": "mobilenetv4_conv_medium.e500_r224_in1k",
+ "n_params": 8434512,
+ "dim": 1280,
+ "device": "cuda",
+ "hnsw": {
+  "M": 32,
+  "efConstruction": 200,
+  "efSearch": 128
+ },
+ "fashion200k": {
+  "SigLIP2 gốc": {
+   "r@1": 0.8064,
+   "r@5": 0.9076,
+   "r@10": 0.9329,
+   "ap@10": 0.6797,
+   "n_queries": 26741
+  },
+  "SigLIP2 tinh chỉnh": {
+   "r@1": 0.7123,
+   "r@5": 0.8175,
+   "r@10": 0.8487,
+   "ap@10": 0.5555,
+   "n_queries": 26741
+  },
+  "mnv4_in1k": {
+   "r@1": 0.4096,
+   "r@5": 0.533,
+   "r@10": 0.5834,
+   "ap@10": 0.2611,
+   "n_queries": 26741
+  },
+  "mnv4_ft": {
+   "r@1": 0.4076,
+   "r@5": 0.5356,
+   "r@10": 0.5836,
+   "ap@10": 0.2645,
+   "n_queries": 26741
+  },
+  "bootstrap": {
+   "mnv4_in1k_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.8487,
+     "mean_b": 0.5834,
+     "diff_b_minus_a": -0.2652,
+     "ci_low": -0.2711,
+     "ci_high": -0.2593
+    },
+    "ap@10": {
+     "mean_a": 0.5555,
+     "mean_b": 0.2611,
+     "diff_b_minus_a": -0.2943,
+     "ci_low": -0.2987,
+     "ci_high": -0.2901
+    }
+   },
+   "mnv4_ft_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.8487,
+     "mean_b": 0.5836,
+     "diff_b_minus_a": -0.265,
+     "ci_low": -0.2708,
+     "ci_high": -0.259
+    },
+    "ap@10": {
+     "mean_a": 0.5555,
+     "mean_b": 0.2645,
+     "diff_b_minus_a": -0.291,
+     "ci_low": -0.2952,
+     "ci_high": -0.2867
+    }
+   },
+   "mnv4_in1k_minus_SigLIP2 gốc": {
+    "r@10": {
+     "mean_a": 0.9329,
+     "mean_b": 0.5834,
+     "diff_b_minus_a": -0.3495,
+     "ci_low": -0.3555,
+     "ci_high": -0.3441
+    },
+    "ap@10": {
+     "mean_a": 0.6797,
+     "mean_b": 0.2611,
+     "diff_b_minus_a": -0.4186,
+     "ci_low": -0.4226,
+     "ci_high": -0.4142
+    }
+   },
+   "mnv4_ft_minus_SigLIP2 gốc": {
+    "r@10": {
+     "mean_a": 0.9329,
+     "mean_b": 0.5836,
+     "diff_b_minus_a": -0.3493,
+     "ci_low": -0.3553,
+     "ci_high": -0.3436
+    },
+    "ap@10": {
+     "mean_a": 0.6797,
+     "mean_b": 0.2645,
+     "diff_b_minus_a": -0.4152,
+     "ci_low": -0.4193,
+     "ci_high": -0.411
+    }
+   }
+  }
+ },
+ "crawl_v2": {
+  "n_gallery": 10057,
+  "mnv4_in1k": {
+   "r@1": 0.2917,
+   "r@5": 0.5677,
+   "r@10": 0.7031,
+   "ap@10": 0.1536,
+   "n": 192
+  },
+  "mnv4_ft": {
+   "r@1": 0.3177,
+   "r@5": 0.5625,
+   "r@10": 0.6771,
+   "ap@10": 0.2123,
+   "n": 192
+  },
+  "SigLIP2 tinh chỉnh": {
+   "r@1": 0.4635,
+   "r@5": 0.7188,
+   "r@10": 0.7969,
+   "ap@10": 0.3117,
+   "n": 192
+  },
+  "bootstrap": {
+   "mnv4_in1k_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.7969,
+     "mean_b": 0.7031,
+     "diff_b_minus_a": -0.0938,
+     "ci_low": -0.1562,
+     "ci_high": -0.0312
+    },
+    "ap@10": {
+     "mean_a": 0.3117,
+     "mean_b": 0.1536,
+     "diff_b_minus_a": -0.1581,
+     "ci_low": -0.1968,
+     "ci_high": -0.1213
+    }
+   },
+   "mnv4_ft_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.7969,
+     "mean_b": 0.6771,
+     "diff_b_minus_a": -0.1198,
+     "ci_low": -0.1875,
+     "ci_high": -0.0573
+    },
+    "ap@10": {
+     "mean_a": 0.3117,
+     "mean_b": 0.2123,
+     "diff_b_minus_a": -0.0995,
+     "ci_low": -0.1349,
+     "ci_high": -0.0638
+    }
+   }
+  }
+ },
+ "crawl_v3": {
+  "n_gallery": 3587,
+  "mnv4_in1k": {
+   "r@1": 0.2065,
+   "r@5": 0.3967,
+   "r@10": 0.5326,
+   "ap@10": 0.0889,
+   "n": 184
+  },
+  "mnv4_ft": {
+   "r@1": 0.1902,
+   "r@5": 0.413,
+   "r@10": 0.5109,
+   "ap@10": 0.112,
+   "n": 184
+  },
+  "SigLIP2 tinh chỉnh": {
+   "r@1": 0.3152,
+   "r@5": 0.5761,
+   "r@10": 0.6793,
+   "ap@10": 0.1755,
+   "n": 184
+  },
+  "bootstrap": {
+   "mnv4_in1k_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.6793,
+     "mean_b": 0.5326,
+     "diff_b_minus_a": -0.1467,
+     "ci_low": -0.2174,
+     "ci_high": -0.0707
+    },
+    "ap@10": {
+     "mean_a": 0.1755,
+     "mean_b": 0.0889,
+     "diff_b_minus_a": -0.0866,
+     "ci_low": -0.1144,
+     "ci_high": -0.0583
+    }
+   },
+   "mnv4_ft_minus_SigLIP2 tinh chỉnh": {
+    "r@10": {
+     "mean_a": 0.6793,
+     "mean_b": 0.5109,
+     "diff_b_minus_a": -0.1685,
+     "ci_low": -0.2337,
+     "ci_high": -0.1087
+    },
+    "ap@10": {
+     "mean_a": 0.1755,
+     "mean_b": 0.112,
+     "diff_b_minus_a": -0.0635,
+     "ci_low": -0.0905,
+     "ci_high": -0.0392
+    }
+   }
+  }
+ },
+ "latency_crawl_v2": {
+  "mnv4_in1k": {
+   "ram": {
+    "p50": 58.37,
+    "p95": 97.94,
+    "p99": 119.73
+   },
+   "disk": {
+    "p50": 100.37,
+    "p95": 195.48,
+    "p99": 250.45
+   }
+  },
+  "mnv4_ft": {
+   "ram": {
+    "p50": 63.69,
+    "p95": 80.63,
+    "p99": 93.57
+   },
+   "disk": {
+    "p50": 106.6,
+    "p95": 185.8,
+    "p99": 222.39
+   }
+  }
+ }
+}

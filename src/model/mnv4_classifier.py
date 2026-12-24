@@ -1,6 +1,6 @@
 """MobileNetV4 phụ trợ: phân loại ảnh tải lên (loại, giới tính, màu) và cổng chặn ảnh không phải thời trang.
 
-Chỉ dùng trong app (không thuộc lõi truy vấn SigLIP2, không đưa vào báo cáo).
+Backbone đã tinh chỉnh ở đây cũng là bộ mã hóa ảnh cho lựa chọn Ảnh→Ảnh (src/serve/mnv4_retrieval.py).
 Một đường code duy nhất cho train / đánh giá / suy luận: build_model, preprocess_image, MNV4Classifier.
 Checkpoint: data/catalog/mnv4/best.pt (state_dict + danh sách nhãn).
 """

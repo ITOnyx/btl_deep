@@ -20,7 +20,7 @@ import numpy as np
 
 logger = logging.getLogger(__name__)
 _LOCK = threading.Lock()
-STREAMS = ("text_to_image", "image_to_image", "cir_catalog", "cir_upload", "similar")
+STREAMS = ("text_to_image", "image_to_image", "image_to_image_mnv4", "cir_catalog", "cir_upload", "similar")
 MAX_TEXT_CHARS = 200
 
 

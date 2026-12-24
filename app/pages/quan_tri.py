@@ -14,7 +14,8 @@ from app.seller_store import SellerStore
 from app.shell import page_header, stat_row
 from app.ui_style import inject_base_css
 
-STREAM_VI = {"text_to_image": "Văn bản → Ảnh", "image_to_image": "Ảnh → Ảnh", "cir_catalog": "Kết hợp (Catalog)",
+STREAM_VI = {"text_to_image": "Văn bản → Ảnh", "image_to_image": "Ảnh → Ảnh",
+             "image_to_image_mnv4": "Ảnh → Ảnh (MobileNetV4)", "cir_catalog": "Kết hợp (Catalog)",
              "cir_upload": "Kết hợp (Tải lên)", "similar": "Tìm tương tự"}
 fmt = lambda v: "–" if v is None else f"{v:.0f}"  # noqa: E731
 

@@ -1,0 +1,118 @@
+{
+ "gpu": "NVIDIA GeForce RTX 2050",
+ "models": {
+  "SigLIP2 tinh chỉnh": {
+   "so_chieu": 1152,
+   "kich_thuoc_chi_muc_MB": 49.1,
+   "tham_so_nhanh_anh_trieu": 427.89,
+   "gpu_moi_truy_van": {
+    "tien_xu_ly": {
+     "p50": 51.03,
+     "p95": 130.39,
+     "mean": 58.1
+    },
+    "ma_hoa": {
+     "p50": 51.85,
+     "p95": 75.16,
+     "mean": 51.82
+    },
+    "tim_kiem": {
+     "p50": 0.78,
+     "p95": 1.3,
+     "mean": 0.84
+    },
+    "tong": {
+     "p50": 107.09,
+     "p95": 203.05,
+     "mean": 110.76
+    },
+    "n": 600
+   },
+   "gpu_thong_luong": {
+    "anh_moi_giay": 33.8,
+    "uoc_tinh_10057_anh_giay": 297.5,
+    "gpu_mem_dinh_MB": 3013.7
+   },
+   "cpu_moi_truy_van": {
+    "tien_xu_ly": {
+     "p50": 42.45,
+     "p95": 79.56,
+     "mean": 43.19
+    },
+    "ma_hoa": {
+     "p50": 787.46,
+     "p95": 877.4,
+     "mean": 799.43
+    },
+    "tim_kiem": {
+     "p50": 3.85,
+     "p95": 37.91,
+     "mean": 10.81
+    },
+    "tong": {
+     "p50": 837.9,
+     "p95": 946.6,
+     "mean": 853.43
+    },
+    "n": 50
+   }
+  },
+  "MobileNetV4": {
+   "so_chieu": 1280,
+   "kich_thuoc_chi_muc_MB": 54.2,
+   "tham_so_nhanh_anh_trieu": 8.43,
+   "gpu_moi_truy_van": {
+    "tien_xu_ly": {
+     "p50": 13.84,
+     "p95": 43.26,
+     "mean": 18.33
+    },
+    "ma_hoa": {
+     "p50": 14.11,
+     "p95": 23.81,
+     "mean": 15.48
+    },
+    "tim_kiem": {
+     "p50": 0.47,
+     "p95": 0.65,
+     "mean": 0.49
+    },
+    "tong": {
+     "p50": 29.74,
+     "p95": 65.76,
+     "mean": 34.3
+    },
+    "n": 600
+   },
+   "gpu_thong_luong": {
+    "anh_moi_giay": 954.8,
+    "uoc_tinh_10057_anh_giay": 10.5,
+    "gpu_mem_dinh_MB": 863.0
+   },
+   "cpu_moi_truy_van": {
+    "tien_xu_ly": {
+     "p50": 12.69,
+     "p95": 21.91,
+     "mean": 12.22
+    },
+    "ma_hoa": {
+     "p50": 44.93,
+     "p95": 61.43,
+     "mean": 48.2
+    },
+    "tim_kiem": {
+     "p50": 0.54,
+     "p95": 0.88,
+     "mean": 0.58
+    },
+    "tong": {
+     "p50": 58.46,
+     "p95": 87.13,
+     "mean": 61.0
+    },
+    "n": 50
+   }
+  }
+ },
+ "torch_threads_cpu": 8
+}

@@ -13,6 +13,12 @@ from app.components.results_view import render_results
 from app.query_log import log_query
 from app.engine_service import validate_and_load_image, ImageValidationError
 
+# khóa -> (nhãn, tên luồng trong log độ trễ: tách riêng để không trộn p50/p95 của hai mô hình)
+ENCODERS = {
+    "siglip2": ("SigLIP2 (mặc định)", "image_to_image"),
+    "mnv4": ("MobileNetV4 (so sánh)", "image_to_image_mnv4"),
+}
+
 
 def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
     st.caption("Tìm kiếm sản phẩm tương đồng từ hình ảnh.")
@@ -21,6 +27,13 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
         st.session_state["i2i_results"] = None
     if "i2i_elapsed_s" not in st.session_state:
         st.session_state["i2i_elapsed_s"] = 0.0
+
+    encoder = st.radio(
+        "Mô hình mã hóa ảnh", list(ENCODERS), format_func=lambda k: ENCODERS[k][0], horizontal=True, key="i2i_encoder",
+        help="MobileNetV4 chỉ có nhánh ảnh nên chỉ thay được SigLIP2 ở luồng này. Điểm cosine của hai mô hình "
+             "không cùng thang đo; hãy so thứ tự kết quả và thời gian. Nút Tìm tương tự luôn dùng SigLIP2.",
+    )
+    stream = ENCODERS[encoder][1]
 
     col_up, col_preview = st.columns([3, 2])
     img_to_search: Image.Image | None = None
@@ -59,7 +72,8 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
 
         btn_search = st.button("Tìm kiếm", type="primary", key="btn_i2i_submit", use_container_width=True)
 
-    # Ảnh truy vấn đổi (tải ảnh khác / chọn mẫu khác / bỏ ảnh) -> bỏ kết quả của ảnh cũ
+    # Ảnh truy vấn đổi (tải ảnh khác / chọn mẫu khác / bỏ ảnh) hoặc đổi mô hình -> bỏ kết quả cũ
+    img_source = (encoder, img_source)
     if st.session_state.get("i2i_img_source") != img_source:
         st.session_state["i2i_results"] = None
         st.session_state["i2i_img_source"] = img_source
@@ -73,16 +87,14 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
     elif btn_search:
         with st.spinner("Đang tìm kiếm..."):
             try:
-                results, elapsed_ms = service.search_image_to_image(
-                    image_input=img_to_search,
-                    top_k=config["top_k"],
-                )
+                search = service.search_image_to_image_mnv4 if encoder == "mnv4" else service.search_image_to_image
+                results, elapsed_ms = search(image_input=img_to_search, top_k=config["top_k"])
                 st.session_state["i2i_results"] = results
                 st.session_state["i2i_elapsed_s"] = elapsed_ms / 1000.0
-                log_query("image_to_image", elapsed_ms, config_id="model_only", gallery=config.get("gallery_name"),
+                log_query(stream, elapsed_ms, config_id="model_only", gallery=config.get("gallery_name"),
                           top_k=config["top_k"], n_results=len(results))
             except Exception as e:
-                log_query("image_to_image", None, config_id="model_only", gallery=config.get("gallery_name"),
+                log_query(stream, None, config_id="model_only", gallery=config.get("gallery_name"),
                           top_k=config["top_k"], ok=False, error=type(e).__name__)
                 show_search_error(e)
                 st.session_state["i2i_results"] = None
@@ -90,5 +102,5 @@ def render_tab_image_to_image(service: Any, config: Dict[str, Any]) -> None:
     saved_results = st.session_state.get("i2i_results")
     if saved_results is not None:
         elapsed_s = st.session_state.get("i2i_elapsed_s", 0.0)
-        st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s:.2f} giây")
+        st.caption(f"Tìm thấy {len(saved_results)} kết quả trong {elapsed_s * 1000:.0f} ms bằng {ENCODERS[encoder][0].split(' (')[0]}")
         render_results(service, config, saved_results, key="i2i")

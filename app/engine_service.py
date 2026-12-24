@@ -463,7 +463,8 @@ class AppSearchService:
         top_k: int = 10,
         parsed_query: Optional[Dict[str, Any]] = None,
         config_id: str = "cfg_v5_09",
-        candidate_pool: int = 100
+        candidate_pool: int = 100,
+        hnsw: Optional[FaissHNSWIndex] = None,
     ) -> List[Dict[str, Any]]:
         """
         Executes search ranking and scores computation for legacy configurations:
@@ -484,7 +485,7 @@ class AppSearchService:
             use_bonus = False
 
         fetch_k = top_k if not use_bonus else min(len(self.id_map), max(top_k, candidate_pool))
-        scores, indices = self.hnsw.search(query_vec, top_k=fetch_k)
+        scores, indices = (hnsw or self.hnsw).search(query_vec, top_k=fetch_k)
         cand_scores = scores[0]
         cand_indices = indices[0]
 
@@ -1178,6 +1179,27 @@ class AppSearchService:
         elapsed_ms = (time.perf_counter() - t0) * 1000.0
 
         return results, elapsed_ms
+
+    @_gpu_guard
+    def search_image_to_image_mnv4(self, image_input: Image.Image, top_k: int = 10) -> Tuple[List[Dict[str, Any]], float]:
+        """Ảnh→Ảnh với MobileNetV4 thay cho nhánh ảnh SigLIP2 (để so sánh, chỉ trang kỹ thuật dùng): cosine thuần
+        trên chỉ mục riêng index/mnv4/<gallery>. Mô hình và chỉ mục nạp ở lần gọi đầu, không tính vào elapsed_ms.
+        Returns: (results, elapsed_ms)"""
+        from src.serve import mnv4_retrieval as mnv4
+
+        _check_request(None, top_k, "model_only", ("model_only",))
+        if image_input is None:
+            raise SearchInputError("Chưa có ảnh truy vấn.")
+        try:
+            encoder = mnv4.get_encoder(self.device)
+            if getattr(self, "_mnv4_hnsw", None) is None:
+                self._mnv4_hnsw = mnv4.load_index(self.index_dir, encoder.checkpoint_hash, ef_search=self.ef_search)
+        except mnv4.MNV4IndexError as e:
+            raise SearchInputError(str(e)) from e
+        t0 = time.perf_counter()
+        q_vec = _check_query_vector(encoder.encode_images([image_input]))
+        results = self._execute_ranking(query_vec=q_vec, top_k=top_k, config_id="model_only", hnsw=self._mnv4_hnsw)
+        return results, (time.perf_counter() - t0) * 1000.0
 
     def search_similar_by_item(self, item_id: str, top_k: int = 10) -> Tuple[List[Dict[str, Any]], float]:
         """"Tìm tương tự" từ một sản phẩm đã có trong gallery: cosine thuần (model_only) giữa vector ảnh đã lưu

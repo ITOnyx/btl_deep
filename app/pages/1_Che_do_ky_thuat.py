@@ -20,7 +20,8 @@ from app.tabs.image_to_image import render_tab_image_to_image
 from app.tabs.text_to_image import render_tab_text_to_image
 from app.ui_style import inject_base_css
 
-STREAM_VI = {"text_to_image": "Văn bản → Ảnh", "image_to_image": "Ảnh → Ảnh", "cir_catalog": "Kết hợp (Catalog)",
+STREAM_VI = {"text_to_image": "Văn bản → Ảnh", "image_to_image": "Ảnh → Ảnh",
+             "image_to_image_mnv4": "Ảnh → Ảnh (MobileNetV4)", "cir_catalog": "Kết hợp (Catalog)",
              "cir_upload": "Kết hợp (Tải lên)", "similar": "Tìm tương tự"}
 
 

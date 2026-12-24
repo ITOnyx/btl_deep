@@ -222,3 +222,21 @@ def test_quan_tri_cac_tab_khong_loi(env):
 def test_trang_dang_nhap_dang_ky(env):
     at = _app("pages/dang_nhap.py")
     assert not _exc(at) and [t.label for t in at.tabs][:2] == ["Đăng nhập", "Đăng ký bán hàng"]
+
+
+def test_ky_thuat_tim_bang_anh_hai_mo_hinh(env, tmp_path, monkeypatch):
+    """Trang kỹ thuật, kho mặc định: tìm bằng cùng ảnh mẫu với SigLIP2 rồi MobileNetV4."""
+    from app.query_log import read_log
+    log = tmp_path / "q.jsonl"
+    monkeypatch.setenv("FASHIONSEARCH_QUERY_LOG", str(log))
+    at = _login(_app("pages/1_Che_do_ky_thuat.py"), "qa_admin", env["admin_pw"])
+    assert not _exc(at), _exc(at)
+    at.checkbox(key="i2i_use_sample").check().run()
+    for enc in ("siglip2", "mnv4"):
+        at.radio(key="i2i_encoder").set_value(enc).run()
+        at.button(key="btn_i2i_submit").click().run()
+        assert not _exc(at) and not at.error, (_exc(at), [e.value for e in at.error])
+        res = at.session_state["i2i_results"]
+        assert len(res) == 10 and res[0]["cosine_score"] > 0.99, enc  # ảnh mẫu có sẵn trong kho: hạng 1 là chính nó
+        print(enc, at.session_state["i2i_elapsed_s"], [r["item_id"] for r in res])
+    assert [r["stream"] for r in read_log(log)] == ["image_to_image", "image_to_image_mnv4"]
